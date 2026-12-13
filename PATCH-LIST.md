@@ -22,3 +22,9 @@
 
 ## Done in v1
 - Splash crash (tier key shadowed) fixed; story dots 44 px; SW media skip; real art wired in.
+
+## v1.1 notes
+- Toast messages still sit over the toy controls for ~2.6 s after a win (unchanged).
+- LIFE CODE cards are checked to fit in LITE mode. In DEEP CODE mode the longest cards can run taller than an iPad landscape screen (normal page scroll).
+- Navy theme uses the system font; the Lyceum web fonts were not copied (open question 3).
+- Done in v1.1: Navy theme, story/toy/field/card fit, icons on every tab row, hub demo-button icon.

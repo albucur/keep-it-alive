@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Keep It Alive · tools/test_v1.py · 4-viewport Playwright QA for build v1.
+"""Keep It Alive · tools/test_v1.py · 4-viewport Playwright QA (build v1.1; file name kept from v1).
 Run from anywhere: python3 tools/test_v1.py [--root DIR] [--quick]
 Serves the site root (default: this file's parent's parent) on 127.0.0.1, drives Chromium and asserts:
  console/page errors, broken images, HTTP status, external requests, horizontal overflow (tools/overflow.js),
@@ -16,7 +16,11 @@ ROOT = os.path.abspath(args.root or os.path.dirname(os.path.dirname(os.path.absp
 SHOTS = os.path.join(ROOT, 'tools', 'shots')
 OVERFLOW_JS = open(os.path.join(ROOT, 'tools', 'overflow.js'), encoding='utf-8').read()
 VIEWPORTS = [('1024x768', 1024, 768, False), ('1180x820', 1180, 820, False), ('768x1024', 768, 1024, True), ('1440x900', 1440, 900, False)]
-if args.quick: VIEWPORTS = VIEWPORTS[:1]
+FIT_EXTRA = [('1180x740', 1180, 740, True), ('1024x690', 1024, 690, True)]  # iPad landscape with Safari chrome
+if args.quick: VIEWPORTS = VIEWPORTS[:1]; FIT_EXTRA = FIT_EXTRA[:1]
+SWSRC = open(os.path.join(ROOT, 'sw.js'), encoding='utf-8').read()
+CACHE = re.search(r"const CACHE = '([^']+)'", SWSRC).group(1)
+BUILD = re.search(r"const KIA_BUILD = '([^']+)'", SWSRC).group(1)
 
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
@@ -45,6 +49,18 @@ TARGET_JS = r"""() => { const bad = [];
   let w = r.width, h = r.height; if ((e.type === 'checkbox' || e.type === 'radio') && e.closest('label')) { const lr = e.closest('label').getBoundingClientRect(); w = Math.max(w, lr.width); h = Math.max(h, lr.height); }
   if (w < 43.5 || h < 43.5) bad.push((e.tagName + '.' + (typeof e.className === 'string' ? e.className.trim().replace(/\s+/g, '.') : '') + ' "' + (e.textContent || e.value || '').trim().slice(0, 24) + '" ' + Math.round(w) + 'x' + Math.round(h)));
  }); return bad.slice(0, 10); }"""
+CONTRAST_JS = r"""() => {
+ function rgb(s) { const m = s.match(/rgba?\(([^)]+)\)/); if (!m) return null; const p = m[1].split(/[ ,\/]+/).filter(Boolean).map(Number); return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 }; }
+ function lum(c) { return [c.r, c.g, c.b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }).reduce((a, v, i) => a + v * [.2126, .7152, .0722][i], 0); }
+ function bgOf(e) { const stack = []; for (let n = e; n; n = n.parentElement) { const c = rgb(getComputedStyle(n).backgroundColor); if (c && c.a > 0) { stack.push(c); if (c.a >= .95) break; } }
+   let base = { r: 7, g: 12, b: 34 }; for (let i = stack.length - 1; i >= 0; i--) { const c = stack[i]; base = { r: c.r * c.a + base.r * (1 - c.a), g: c.g * c.a + base.g * (1 - c.a), b: c.b * c.a + base.b * (1 - c.a) }; } return base; }
+ const bad = []; const sel = 'p, li, dd, .muted, .t-sub, .t-title, .t-code, .cap-s, .cap-n, .lc-plain, .lc-title, .btn, .ltabs a, .apptabs a, .chip, .tb-name, .tb-zone, .q-text, .stage-q, .opt, .mlog-row, h1, h2, h3';
+ [...document.querySelectorAll(sel)].slice(0, 400).forEach(e => { const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || e.closest('[hidden], .tile.locked, .locked, .lc-card.locked, svg, canvas, .splash, .intro, .kia-banner, .dr-thumb') || !e.textContent.trim()) return;
+   if (parseFloat(cs.opacity) < 1) return; const r = e.getBoundingClientRect(); if (!r.width || !r.height) return;
+   const fg = rgb(cs.color); if (!fg) return; const bg = bgOf(e); const L1 = lum(fg), L2 = lum(bg); const ratio = (Math.max(L1, L2) + .05) / (Math.min(L1, L2) + .05);
+   const big = parseFloat(cs.fontSize) >= 24 || (parseFloat(cs.fontSize) >= 18.66 && +cs.fontWeight >= 700); const need = big ? 3 : 4.5;
+   if (ratio < need) bad.push(e.tagName + '.' + String(e.className).slice(0, 20) + ' "' + e.textContent.trim().slice(0, 18) + '" ' + ratio.toFixed(2)); });
+ return [...new Set(bad)].slice(0, 10); }"""
 IMG_JS = r"""async () => { const imgs = [...document.images]; imgs.forEach(i => { i.loading = 'eager'; });
  await Promise.all(imgs.map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; setTimeout(r, 4000); })));
  return imgs.filter(i => !i.complete || i.naturalWidth === 0).map(i => i.getAttribute('src')); }"""
@@ -84,6 +100,12 @@ def page_checks(vp, page, watch, name, url, shotdir):
     check(vp, name + ': overflow', not ov, json.dumps(ov[:4]))
     tg = page.evaluate(TARGET_JS)
     check(vp, name + ': touch>=44', not tg, '; '.join(tg[:5]))
+    noico = page.evaluate("() => [...document.querySelectorAll('.ltabs a, .apptabs a, .hub-buttons .btn')].filter(a => !a.querySelector('svg')).map(a => a.textContent.trim().slice(0, 20))")
+    check(vp, name + ': tab icons', not noico, str(noico[:5]))
+    if not name.startswith(('hub', 'demo-hub', 'f1-', 'f2-', 'f3-', 'demo-f')):
+        check(vp, name + ': app tab row with icons', page.evaluate("() => document.querySelectorAll('.apptabs a svg').length") >= 6)
+    lowc = page.evaluate(CONTRAST_JS)
+    check(vp, name + ': contrast AA spot-check', not lowc, '; '.join(lowc[:4]))
     ke = page.evaluate("document.querySelectorAll('.katex-error').length")
     check(vp, name + ': 0 katex-error', ke == 0, str(ke))
     if name.startswith('demo-') and (name.endswith('-code') or name.endswith('deck')):
@@ -192,13 +214,46 @@ def functional(vp, browser, w, h, touch, shotdir):
         check(vp, '%s: 0 external requests' % mode, not watch.external, str(watch.external[:3]))
         ctx.close()
 
+FIT_JS = r"""() => { const vh = window.innerHeight, out = [];
+ function inV(sel, all) { const els = all ? [...document.querySelectorAll(sel)] : [document.querySelector(sel)]; els.forEach(e => { if (!e) { out.push(sel + ' missing'); return; } const r = e.getBoundingClientRect(); if (r.top < -1 || r.bottom > vh + 1) out.push(sel + ' ' + Math.round(r.top) + '..' + Math.round(r.bottom) + ' vh ' + vh); }); }
+ inV('.topbar .tb-title'); inV('.ltabs a', true); inV('#story .story-crisis'); inV('#story .story-fig'); inV('#story [data-prev]'); inV('#story [data-next]'); inV('#story .story-cap');
+ const f = document.querySelector('#story .story-fig').getBoundingClientRect(); if (f.height < 165) out.push('panel too small ' + Math.round(f.height));
+ if (Math.abs(f.width / f.height - 4 / 3) > .02) out.push('panel not 4:3 ' + (f.width / f.height).toFixed(3));
+ const cap = document.querySelector('#story .story-cap'); const lines = cap.querySelectorAll('.cap-n, .cap-s'); if (lines.length && lines[0].getBoundingClientRect().height < 20) out.push('caption collapsed');
+ return out; }"""
+
+def fit_checks(vp, browser, w, h, touch, shotdir):
+    ctx = new_ctx(browser, w, h, touch, mode='demo'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
+    n = 0; bad = []
+    for f in ('f1', 'f2', 'f3'):
+        goto(page, 'chapters/ch1/%s/index.html#story' % f)
+        cnt = page.evaluate("() => KIA_STORY.length")
+        for i in range(cnt):
+            page.evaluate("i => { window.scrollTo(0, 0); KIACH.storyAt(i); }", i); page.wait_for_timeout(40)
+            out = page.evaluate(FIT_JS); n += 1
+            if out: bad.append('%s p%d: %s' % (f, i + 1, out[0]))
+            if f == 'f1' and i == 0: page.screenshot(path=os.path.join(shotdir, 'fit-f1-p1.png'))
+    check(vp, 'story fit: %d panels (heading, tabs, buttons, panel, caption on screen)' % n, not bad, '; '.join(bad[:4]))
+    # toy + field stage fits the screen; LIFE CODE cards fit the screen
+    goto(page, 'chapters/ch1/f1/index.html#toy'); page.evaluate("t => KIACH.show(t, true)", 'toy')
+    th = page.evaluate("() => document.querySelector('#toy canvas').getBoundingClientRect().height")
+    check(vp, 'toy stage fits screen', th <= h - 100, 'canvas h=%d' % th)
+    page.evaluate("t => KIACH.show(t, true)", 'field')
+    fh = page.evaluate("() => document.querySelector('#field canvas').getBoundingClientRect().height")
+    check(vp, 'field stage fits screen', fh <= h - 100, 'canvas h=%d' % fh)
+    goto(page, 'deck/index.html')
+    tall = page.evaluate("() => [...document.querySelectorAll('.lc-card')].filter(c => c.getBoundingClientRect().height > innerHeight - 80).map(c => c.id || c.querySelector('.lc-title').textContent.slice(0, 20))")
+    check(vp, 'LIFE CODE cards fit screen', not tall, str(tall[:4]))
+    check(vp, 'fit: console/page errors', not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
+    ctx.close()
+
 def offline(vp, browser, w, h, touch, shotdir):
     ctx = new_ctx(browser, w, h, touch, mode='demo', sw='allow'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
     goto(page, 'chapters/ch1/f1/index.html#code')
     page.evaluate("() => navigator.serviceWorker.ready")
     n = page.evaluate(r"""async () => { const want = (await (await fetch('../../../sw.js')).text()).match(/const PRE = (\[[\s\S]*?\]);/)[1]; const pre = JSON.parse(want);
-        for (let i = 0; i < 80; i++) { const ks = await caches.has('kia-v1') ? await (await caches.open('kia-v1')).keys() : []; if (ks.length >= pre.length) return [ks.length, pre.length]; await new Promise(r => setTimeout(r, 250)); }
-        const ks = await (await caches.open('kia-v1')).keys(); return [ks.length, pre.length]; }""")
+        for (let i = 0; i < 80; i++) { const ks = await caches.has('%s') ? await (await caches.open('%s')).keys() : []; if (ks.length >= pre.length) return [ks.length, pre.length]; await new Promise(r => setTimeout(r, 250)); }
+        const ks = await (await caches.open('%s')).keys(); return [ks.length, pre.length]; }""".replace('%s', CACHE))
     check(vp, 'offline: SW precached every PRE entry', n[0] >= n[1], 'cached %d / PRE %d' % tuple(n))
     page.reload(wait_until='load')  # now controlled by the SW
     ctx.set_offline(True); watch.reset()
@@ -223,7 +278,16 @@ def static_checks():
     pre = json.loads(re.search(r'const PRE = (\[.*?\]);', sw, re.S).group(1))
     miss = [x for x in pre if x != './' and not os.path.exists(os.path.join(ROOT, x[2:]))]
     check('static', 'sw.js PRE paths all exist (%d)' % len(pre), not miss, str(miss[:5]))
-    check('static', "sw.js CACHE 'kia-v1' + KIA_BUILD 'v1' + media skip", "const CACHE = 'kia-v1'" in sw and "const KIA_BUILD = 'v1'" in sw and '/video/' in sw and '/audio/' in sw)
+    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v1-1' and BUILD == 'v1.1' and '/video/' in sw and '/audio/' in sw)
+    stale = []
+    for d, ds, fs in os.walk(ROOT):
+        ds[:] = [x for x in ds if x not in ('shots', '.git', 'vendor', 'tests', 'docs')]
+        for f in fs:
+            if f.endswith('.html'):
+                t = open(os.path.join(d, f), encoding='utf-8').read()
+                if 'build v1<' in t or 'build v1 ' in t: stale.append(f)
+                if 'build-tag' in t and 'build v1.1' not in t: stale.append(f)
+    check('static', 'every page shows build v1.1', not stale, str(stale[:5]))
 
 def main():
     t0 = time.time()
@@ -245,7 +309,12 @@ def main():
             ctx.close()
             check(vp, 'pages: 0 external requests', not watch.external and not watch2.external, str((watch.external + watch2.external)[:3]))
             functional(vp, browser, w, h, touch, shotdir)
+            fit_checks(vp, browser, w, h, touch, shotdir)
             offline(vp, browser, w, h, touch, shotdir)
+        for vp, w, h, touch in FIT_EXTRA:
+            print('== fit viewport %s (iPad + Safari chrome)' % vp)
+            shotdir = os.path.join(SHOTS, vp); os.makedirs(shotdir, exist_ok=True)
+            fit_checks(vp, browser, w, h, touch, shotdir)
         browser.close()
     srv.shutdown()
     by = {}

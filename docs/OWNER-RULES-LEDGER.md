@@ -9,6 +9,11 @@
 6. **Cost and stability:** look at screenshots once; run long jobs in the background; resume from the last saved milestone after a crash; progress updates only at real milestones (every 10–20 min at most).
 7. Overnight rule (2026-12-13): don't start a full milestone above 95% usage; publish after Chapter I and at the end.
 
+## v1.1 rules (Alex, 2026-12-13, after iPad test)
+8. **Fit rule:** every story panel plus its text fits on one iPad screen, with its heading and top buttons visible and no scrolling needed to reach them. Same rule for toys, LIFE CODE cards, Field Trials and checkride screens where it matters. Test at 1024×768, 1180×820, 768×1024, 1440×900 and iPad landscape with Safari bars (≈1180×740, 1024×690).
+9. **Tab icons, consistent through the app:** icons on every tab row (lesson tabs, hub, deck, archive, checkrides, admin), one icon per concept reused everywhere, local inline SVG only (offline).
+10. **Dark mode = Navy theme:** the Navy palette from https://pearl-aurora-eagle-umbra.grok.me/ is the single theme. Body text stays WCAG AA, KaTeX light on dark, art looks good on navy.
+
 ## M0 decisions (all defaults accepted)
 1. Hub artifact: one evolving creature, *The Organism*.
 2. Ghost guide: Charlie (Darwin) as hologram guide from Ch III; Lynn Margulis stars in Ch IV.

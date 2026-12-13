@@ -60,3 +60,23 @@
 .sp-cap b { font-size: 1.8rem; letter-spacing: .08em; } .sp-cap span { font-family: var(--mono); }
 .sp-skip { position: absolute; right: 1rem; bottom: 1rem; }
 @media (prefers-reduced-motion: reduce) { .shake, .flash, .viable-stamp { animation: none; } }
+
+/* v1.1 Navy theme */
+.mira-pic { border-color: var(--gold); background: var(--card2); }
+.mira-line { color: #c9d2ee; }
+.stem-mini { color: #ff9a8f; }
+.tier-btn { background: linear-gradient(160deg, var(--card2), var(--card)); border-color: var(--line2); color: var(--ink); }
+.tier-btn:hover:not(.locked), .tier-btn:focus-visible { border-color: var(--blue); }
+.tb-state { color: var(--gold2); }
+.fuel { background: #22305f; }
+.opt { background: var(--card); color: var(--ink); border-color: var(--line2); }
+.opt[aria-checked="true"], .opt[aria-pressed="true"] { background: rgba(77, 163, 255, .18); border-color: var(--blue); }
+.q-hint { background: rgba(224, 178, 90, .1); border-color: var(--gold); }
+.plan-item { background: var(--card2); border-color: var(--line2); }
+.push { background: rgba(240, 138, 114, .12); }
+.part-msg.good { color: var(--teal-l); } .part-msg.bad { color: #ff9a8f; }
+.verdict { background: var(--card); }
+.sim canvas { background: var(--bg2); }
+.flash { background: rgba(160, 190, 255, .25); }
+.splash { background: var(--bg); }
+.ride-page .q-card .q-text { color: var(--ink); }

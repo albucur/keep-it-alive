@@ -1,43 +1,44 @@
 # Keep It Alive · STATUS
 
-**Build:** `v1` (Engine + Chapter I · The Leaky Bubble) · **Updated:** 2026-12-13 (publish run)
-**Live:** https://albucur.github.io/keep-it-alive/ — needs one-time GitHub Pages toggle (main / root). Repo `albucur/keep-it-alive` is public; v1 is on `main`.
-**Release archive:** `site-v1.tar.gz` SHA-256 `18cf91ce0bc110b7556489afc3e8935ae92fadc06a4e62afb5aad8c6c0abff2d` (owner bot store `backups/keep-it-alive/v1-ch1/`).
-**Publish commit:** `3fa1e6f5318b7f8e2ed8e1d704353b350629cb69` · **backup branch:** `backup/main-bdaeccf`.
-**GitHub Pages:** needs one-time GitHub Pages toggle (main / root). `GET /repos/albucur/keep-it-alive/pages` returned 404; `POST` to enable `main` / `/` returned 403 (`Resource not accessible by integration`). Live URLs were not polled.
+**Build:** `v1.1` (Navy theme · iPad fit · tab icons) on top of v1 (Engine + Chapter I) · **Updated:** 2026-12-13 (America/New_York)
+**Live:** v1 is live at https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). v1.1 is packed and verified, waiting for publish.
+**Release archive:** `site-v1.1.tar.gz` in the owner bot's persistent store under `backups/keep-it-alive/v1.1/` (SHA-256 in `site-v1.1.tar.gz.sha256`). Previous: `v1-ch1/site-v1.tar.gz`.
+**main sha:** _(the v1.1 publish run fills this in)_ · **backup branch:** `backup/main-<v1 sha>` is created by the publish run.
 
 ## ★ ALEX: PLEASE TEST ON iPAD
-1. Open the live link in Safari, then Share → Add to Home Screen. Open it from the icon.
-2. Hub: the Tank shows zone I; tap **WATCH INTRO**, swipe/tap through, close it.
-3. Chapter I → I.1 *Oil and Water*: read all story panels (art should be the real Bio-Lume Lab panels, no gradient placeholders).
-4. TOY: build a micelle (M1), a sheet (M2), then close the bubble (M3). Try the **Break-One-Rule** switch once.
-5. LIFE CODE tab: equations render as typeset math (no red error text). Flip LITE / DEEP.
-6. FIELD TRIAL *Detergent Drift*: drag a feed, set filters, run the waves; check the one-line simplification note.
-7. Finish I.2 and I.3, then MIRA ASKS: the dive splash plays and **SKIP →** works; Deep Vent stays "? · CLOAKED" until a perfect Savanna.
-8. Turn on Airplane Mode after one full visit and reload: pages and math still work offline.
-9. Check that every button is easy to hit with a finger in portrait and landscape.
+1. Open the live link after the v1.1 publish. If you still see the old cream look, close and reopen the app once (the offline cache updates to `kia-v1-1`).
+2. Lessons I.1–I.3, STORY tab: step through every panel in landscape **and** portrait. The heading, the tab row, the panel, the ← / → buttons and the caption should all sit on one screen with no scrolling. Long captions scroll inside their own box.
+3. Tab rows: lesson tabs (Story, Toy, LIFE CODE, Field Trial, Mutation Log) and the new section row on the shell pages (The Tank, Chapter I, Toys & Field Trials, Checkrides, LIFE CODE, Specimen Drawer). Each concept should use the same icon everywhere.
+4. Navy theme: is text easy to read everywhere? Is LIFE CODE math light on dark? Do the art panels look good on navy?
+5. TOY and FIELD TRIAL: the simulation stage fits on screen.
+6. LIFE CODE (vault and lesson tab): each card fits one screen (one wide card per row, text in two columns on iPad landscape).
+7. MIRA ASKS: tier buttons, questions and results read well on navy.
+8. Airplane Mode after one full visit, then reload: everything still works offline.
 
 ## ★ OPEN QUESTIONS FOR ALEX
-1. **Professor / Demo passcodes.** The build ships *placeholder* SHA-256 hashes in `assets/js/admin.js` (no passcode env vars were set at build time and no plaintext is stored anywhere). Tell the bot the two passcodes you want; it will swap in their hashes (plaintext never goes into any file).
-2. Art flaws kept on purpose (see PATCH-LIST.md): Avram in a red sweater instead of the vest on p22/p25; the I.2 tardigrade (p14) is more prominent than "easy to miss". Reroll or keep?
-3. First publish creates the repo. OK to create `albucur/keep-it-alive` as **public** with GitHub Pages on `main` / root (your M0 default)?
+1. **Professor / Demo passcodes** (still open from v1): the build ships placeholder SHA-256 hashes in `assets/js/admin.js`. Tell the bot the two passcodes you want; only their hashes go into the code.
+2. Kept art flaws (red sweater on p22/p25; a p14 tardigrade that's easy to spot): reroll or keep?
+3. Navy theme uses the app's system font. Want the Lyceum serif headings (Cinzel) too? That needs a vendored font file.
 
-## QA results (v1, on the bot's computer)
+## QA results (v1.1, on the bot's computer)
 | Gate | Result |
 |---|---|
 | `python3 tests/verify_answers.py` | **PASS** · 30 items × 200 seeds · 34,000 checks, 0 failed, 2 harmless warnings |
-| `python3 tools/test_v1.py` (Playwright, Chromium) | **PASS** · 1,043 checks, 0 failed (3 static + 260 × 4 viewports: 1024×768, 1180×820, 768×1024 touch, 1440×900) |
-| Offline reload (service worker, `set_offline(True)`) | **PASS** · all 128 PRE entries cached; `document.fonts.check('1em KaTeX_Main')` true; KaTeX renders, 0 `.katex-error` |
-| External requests / CDN | **0** (every request is same-origin; KaTeX 0.16.11 vendored) |
-| Copy grep (forbidden phrases, `FORBID` in tests/verify_answers.py) | **0 hits** (only the forbid-regex inside the test itself) |
-| Secret grep (password, passphrase, token, secret, cookie, api_key, ghp_, github_pat, emails, vault ids) | **Clean.** Hits are story words only ("The Draper's Secret Lens", "secret lenses") and the passcode field's `type="password"` attribute. No emails. |
+| `python3 tools/test_v1.py` | **PASS** · 1,386 checks, 0 failed: 4 static + 343 × 4 viewports (1024×768, 1180×820, 768×1024 touch, 1440×900) + fit checks at iPad-with-Safari heights 1180×740 and 1024×690 |
+| Story fit | all 25 panels pass at all 6 sizes: title, tabs, crisis line, 4:3 panel, ← / → buttons and caption all inside the viewport |
+| Tab icons | every lesson tab, section tab and hub button has its icon (checked on every page) |
+| Contrast | WCAG AA spot-check (4.5:1 body, 3:1 large) passes on every page and viewport |
+| Offline reload | **PASS** · all 128 PRE entries cached in `kia-v1-1`; KaTeX_Main font loaded; math renders, 0 `.katex-error` |
+| External requests / CDN | **0** |
+| Copy grep (forbidden phrases, `FORBID` in tests/verify_answers.py) | **0 hits** |
+| Secret grep | **Clean** (only story words like "The Draper's Secret Lens" and the passcode field's `type="password"`) |
 
 ## What's live
-v1 is on `main` at `3fa1e6f5318b7f8e2ed8e1d704353b350629cb69` (backup `backup/main-bdaeccf`; archive SHA-256 `18cf91ce0bc110b7556489afc3e8935ae92fadc06a4e62afb5aad8c6c0abff2d`). GitHub Pages is not serving yet: needs one-time GitHub Pages toggle (main / root). Target: https://albucur.github.io/keep-it-alive/
+v1 (Engine + Chapter I) on `main`.
 
 ## What's waiting on Alex
-- iPad test pass (checklist above) and the 3 open questions.
+- The iPad test pass above and the 3 open questions.
 
 ## Next
-- One-time GitHub Pages toggle: Settings → Pages → Deploy from branch `main` / root. After that, https://albucur.github.io/keep-it-alive/index.html and https://albucur.github.io/keep-it-alive/sw.js should return HTTP 200 and `sw.js` should contain `kia-v1`.
+- Publish v1.1 with a fresh, small CloudAgent run (backup branch first, then a STATUS.md sha follow-up commit).
 - Milestone 2: Chapter II · Power Plant (script + checkride plan for approval first).

@@ -1,5 +1,13 @@
 # Keep It Alive · CHANGES
 
+## v1.1 · Navy theme, iPad fit, tab icons (2026-12-13)
+- **Navy theme** is the only theme. The palette comes from the Navy theme at https://pearl-aurora-eagle-umbra.grok.me/ (its `css/style.css` `:root`): navy backgrounds and cards, light ink, gold accents and links, electric-blue selection. Bio-Lume teal is kept for science accents and gold for stars. KaTeX is light on dark, art sits on deep navy, and `theme-color` is #070C22.
+- **iPad fit rule:** each story panel and its caption fit on one screen, with the heading, tab row and ← / → buttons visible. `KIACH.fitStory` sizes the 4:3 art to the available height, the caption scrolls in its own box, and sizes are recomputed on resize, rotation and Safari bar changes. Toy and Field Trial stages are capped to the screen height. LIFE CODE cards are one wide card per row with two text columns.
+- **Tab icons everywhere:** one inline-SVG icon per concept (`assets/js/icons.js`), on lesson tabs, a new section tab row on every shell page, hub buttons (now incl. CHAPTER I, SAVE/RESTORE, WATCH INTRO, DEMO MODE), tile codes and section headings.
+- Build `v1.1`: `sw.js` cache `kia-v1-1`, `KIA_BUILD = 'v1.1'`, 128 PRE entries (all exist).
+- Tests: `tools/test_v1.py` gained story-fit (25 panels × 6 viewports), tab-icon, WCAG AA contrast, toy, field and card fit, and build-label checks.
+- Fix: hub EXIT DEMO MODE label kept its icon.
+
 ## v1 · Engine + Chapter I (2026-12-13)
 - Core engine: hub (The Tank, zones I–IX), progress store (`kia.v1` localStorage), SAVE / RESTORE codes, intro slideshow, Professor / Demo modes (SHA-256 passcodes, docked banner via `--banner-h`, SHOW ANSWERS + PLUG THEM IN ribbon), `?from=` return links, offline service worker (`kia-v1`).
 - Chapter I · The Leaky Bubble: I.1 *Oil and Water*, I.2 *Bigger Is Not Better*, I.3 *The Water Rush*. 25 story panels, 3 Specimen Drawer records, 5 cast portraits.

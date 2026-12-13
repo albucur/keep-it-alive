@@ -60,7 +60,7 @@
     document.querySelector('[data-act="save"]').onclick = function () { KIA_SAVEPANEL.open(); };
     document.querySelector('[data-act="intro"]').onclick = function () { KIA_INTRO.play(true); };
     document.querySelector('[data-act="demo"]').onclick = function () { if (A.mode()) { KIA_ADMIN.setMode(''); location.reload(); } else A.prompt('demo'); };
-    if (A.mode()) document.querySelector('[data-act="demo"]').textContent = 'EXIT ' + (A.isProf() ? 'PROFESSOR' : 'DEMO') + ' MODE';
+    if (A.mode()) { var db = document.querySelector('[data-act="demo"]'); db.innerHTML = (window.KIA_ICONS ? KIA_ICONS.get('eye') : '') + 'EXIT ' + (A.isProf() ? 'PROFESSOR' : 'DEMO') + ' MODE'; db.setAttribute('data-iconed', '1'); }
     A.longPress(document.getElementById('build-corner'), 3000, function () { A.prompt('prof'); });
     if (window.KIA_INTRO) KIA_INTRO.autoplay();
   }

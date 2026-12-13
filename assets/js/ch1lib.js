@@ -78,11 +78,12 @@
     $('.pg', root).textContent = (i + 1) + ' / ' + SP.length;
     K.storyAt(C.id, i, SP.length);
     if (window.KIA_MATH) KIA_MATH.render(cap);
+    fitStory();
   }
   function mountStory(panels) {
     SP = panels; var root = $('#story-root');
-    root.innerHTML = '<div class="panel" style="margin-bottom:1rem"><span class="chip teal">' + C.code + ' · ' + C.anchor + '</span><p style="margin:.5rem 0 0"><b>Crisis:</b> ' + C.crisis + '</p></div>' +
-      '<div class="story"><div><figure class="story-fig"></figure><div class="story-nav"><button class="btn ghost" data-prev aria-label="Previous panel">←</button><div class="dots" role="group" aria-label="Panels"></div><button class="btn" data-next aria-label="Next panel">→</button></div><div class="center muted pg mono"></div></div><div class="story-cap" aria-live="polite"></div></div>';
+    root.innerHTML = '<div class="panel story-crisis"><span class="chip teal">' + C.code + ' · ' + C.anchor + '</span><p style="margin:.5rem 0 0"><b>Crisis:</b> ' + C.crisis + '</p></div>' +
+      '<div class="story"><div class="story-figcol"><figure class="story-fig"></figure><div class="story-nav"><button class="btn ghost" data-prev aria-label="Previous panel">←</button><div class="dots" role="group" aria-label="Panels"></div><button class="btn" data-next aria-label="Next panel">→</button></div><div class="center muted pg mono"></div></div><div class="story-cap" aria-live="polite"></div></div>';
     var dots = $('.dots', root);
     panels.forEach(function (p, k) { var b = el('button'); b.type = 'button'; b.setAttribute('aria-label', 'Panel ' + (k + 1)); b.onclick = function () { storyAt(k); }; dots.appendChild(b); });
     $('[data-prev]', root).onclick = function () { storyGo(-1); }; $('[data-next]', root).onclick = function () { storyGo(1); };
@@ -90,12 +91,29 @@
     fig.addEventListener('pointerdown', function (e) { x0 = e.clientX; });
     fig.addEventListener('pointerup', function (e) { if (x0 == null) return; var dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 40) storyGo(dx < 0 ? 1 : -1); });
     storyAt(0);
+    window.addEventListener('resize', fitStory);
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', fitStory);
+    window.addEventListener('kia:tab', function (e) { if (e.detail === 'story') setTimeout(fitStory, 0); });
+    if (window.ResizeObserver) { var ro = new ResizeObserver(function () { fitStory(); }); ['.topbar', '.ltabs', '#ret-slot', '.story-crisis'].forEach(function (s) { var n = document.querySelector(s); if (n) ro.observe(n); }); }
+  }
+  /* v1.1 fit rule: the whole panel + its caption fit on one screen (iPad included) with the heading, tabs and buttons visible. */
+  function fitStory() {
+    var root = $('#story-root'); if (!root) return; var grid = $('.story', root); if (!grid || !grid.offsetParent) return;
+    var fig = $('.story-fig', root), col = $('.story-figcol', root), cap = $('.story-cap', root), nav = $('.story-nav', root), pg = $('.pg', root);
+    var vh = Math.min(window.innerHeight, window.visualViewport ? window.visualViewport.height : 1e9);
+    var top = grid.getBoundingClientRect().top + (window.scrollY || 0);
+    var avail = Math.max(280, vh - top - 12);
+    var two = getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length > 1;
+    var navH = nav.offsetHeight + pg.offsetHeight + 10, colW = col.clientWidth, h;
+    if (two) { h = Math.min(colW * 0.75, avail - navH); cap.style.maxHeight = Math.floor(avail) + 'px'; }
+    else { var capMin = Math.max(170, avail * 0.34); h = Math.max(170, Math.min(colW * 0.75, avail - navH - capMin - 16)); cap.style.maxHeight = Math.floor(Math.max(120, avail - h - navH - 16)) + 'px'; }
+    fig.style.width = Math.floor(h * 4 / 3) + 'px'; fig.style.height = Math.floor(h) + 'px';
   }
   /* ---------- Toy shell ---------- */
   function toyShell(o) {
     var T = C.toy, root = $('#toy-root');
     root.innerHTML = '';
-    var head = el('div', 'lc-head', '<h2>' + T.name + '</h2><span class="chip amber">TOY</span>');
+    var head = el('div', 'lc-head', '<h2 class="ico-h">' + KIA_ICONS.get('toy') + T.name + '</h2><span class="chip amber">TOY</span>');
     root.appendChild(head);
     var brief = el('details', 'panel'); brief.style.marginBottom = '1rem';
     brief.innerHTML = '<summary style="min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:800">BRIEFING · goal, controls, rules</summary><p><b>Goal.</b> ' + T.goal + '</p><p><b>Fail.</b> ' + T.fail + '</p><p><b>Controls.</b> ' + T.controls + '</p><p><b>Rules.</b> ' + T.constraints + '</p><p><b>Stars.</b> ' + T.par + '</p>';
@@ -152,7 +170,7 @@
   /* ---------- Field Trial shell ---------- */
   function fieldShell(o) {
     var F = C.field, root = $('#field-root'); root.innerHTML = '';
-    root.appendChild(el('div', 'lc-head', '<h2>FIELD TRIAL · ' + F.name + '</h2><span class="chip teal">' + F.time + '</span>'));
+    root.appendChild(el('div', 'lc-head', '<h2 class="ico-h">' + KIA_ICONS.get('field') + 'FIELD TRIAL · ' + F.name + '</h2><span class="chip teal">' + F.time + '</span>'));
     var intro = el('div', 'panel'); intro.style.marginBottom = '1rem';
     intro.innerHTML = '<p>' + F.setting + '</p><p><b>Goal.</b> ' + F.goal + '</p><p class="muted"><b>Controls.</b> ' + F.controls + '</p><p class="muted"><b>Stars.</b> ' + F.scoring + '</p><p><i>' + F.lines + '</i></p><p class="muted" style="font-size:.8rem">Optional for finishing the lesson; needed for all the stars. Best: <span data-best>' + stars(K.les(C.id).field.stars) + '</span></p>';
     root.appendChild(intro);
@@ -184,7 +202,7 @@
     root.innerHTML = h;
   }
   window.KIACH = { cfg: C, el: el, $: $, stars: stars, toast: toast, rng: mulberry32, canvas: canvas, dragDrop: dragDrop, show: show, current: function () { return current; },
-    mountStory: mountStory, storyAt: function (i) { storyAt(i); }, toyShell: toyShell, win: win, fieldShell: fieldShell, fieldDone: fieldDone, renderLog: renderLog };
+    mountStory: mountStory, fitStory: function () { fitStory(); }, storyAt: function (i) { storyAt(i); }, toyShell: toyShell, win: win, fieldShell: fieldShell, fieldDone: fieldDone, renderLog: renderLog };
   boot();
 })();
 

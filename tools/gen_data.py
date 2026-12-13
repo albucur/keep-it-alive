@@ -81,6 +81,7 @@ for li, L in enumerate(D['LESSONS']):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070C22">
 <title>{code} {title} · Keep It Alive</title>
 <link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="../../../assets/css/shared.css">
@@ -90,7 +91,7 @@ for li, L in enumerate(D['LESSONS']):
 <header class="topbar"><div class="wrap">
 <a href="../index.html" id="back-link">← CHAPTER I</a>
 <div class="tb-title"><small>{code} · CHAPTER I · THE LEAKY BUBBLE</small>{title}</div>
-<span class="build-tag">build v1</span>
+<span class="build-tag">build v1.1</span>
 </div></header>
 <nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
 {tabs}

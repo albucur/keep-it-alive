@@ -2,9 +2,9 @@
 
 An interactive biology casebook for Avram (8th grade, IB MYP). The student is the life-support officer for one fragile bubble of life, "The Organism", inside the Tidewell Biodome. Each chapter adds a survival system (membrane, power, recipe, merger, ...) and ends with a MIRA ASKS checkride. Sibling project to *Build the Suit* (`albucur/physics-workshop`).
 
-- **Live:** https://albucur.github.io/keep-it-alive/ (after first publish)
+- **Live:** https://albucur.github.io/keep-it-alive/
 - **Repo:** `albucur/keep-it-alive` (public, GitHub Pages, `main` / root)
-- **Build:** v1 = engine + Chapter I · The Leaky Bubble
+- **Build:** v1.1 = engine + Chapter I · The Leaky Bubble, Navy theme, iPad fit rule, tab icons
 - **Stack:** static HTML/CSS/vanilla JS, no build step, no CDN. KaTeX 0.16.11 + mhchem vendored. Works offline (service worker `kia-v1`). Progress in localStorage.
 
 ## Quick start

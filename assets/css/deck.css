@@ -54,3 +54,33 @@
 .fx-read { font: .82rem/1.45 var(--mono); margin-top: .4rem; color: #d1fae5; }
 .fx-read .katex { color: #fff; }
 .fx-cap { font-size: .78rem; color: #9fc7c0; margin-top: .3rem; }
+
+/* v1.1 Navy theme */
+.lc-card { background: var(--card); border-color: var(--line); color: var(--ink); scroll-margin-top: calc(var(--banner-h, 0px) + 130px); }
+.lc-card.kind-HISTORY::before { background: #c79a5b; }
+.lc-card.kind-DEPRECATED { background: #1a1a3c; }
+.lc-card.kind-DEPRECATED::before { background: repeating-linear-gradient(180deg, var(--red) 0 8px, transparent 8px 12px); }
+.lc-card.kind-DEPRECATED .lc-title { text-decoration-color: rgba(239, 107, 95, .7); }
+.lc-eq { background: var(--bg2); border-color: var(--line2); color: var(--ink); }
+.lc-eq .katex, .lc-card .katex { color: var(--ink); }
+.sym-btn { border-color: rgba(45, 212, 191, .5); background: rgba(45, 212, 191, .1); color: var(--teal-l); }
+.sym-btn[aria-expanded="true"] { background: var(--teal); color: var(--on-accent); }
+.sym-pop { background: var(--bg2); color: var(--ink); border: 1px solid var(--line2); }
+.lc-bonus { background: rgba(224, 178, 90, .1); }
+.lc-deep { border-top-color: rgba(45, 212, 191, .4); }
+.lc-deep .deep-tag { color: var(--teal-l); }
+.lc-card.locked { background: repeating-linear-gradient(135deg, #0c1534 0 12px, #101b40 12px 24px); color: #a9b6dc; border-color: var(--line2); }
+.lc-card.locked .lc-title, .lc-card.locked .lc-plain { color: #b3c0e6; }
+.lc-card.decrypting .lc-title, .lc-card.decrypting .lc-plain { color: var(--teal-l); }
+.mira-holo { background: linear-gradient(90deg, rgba(77, 163, 255, .16), rgba(45, 212, 191, .06)); border-color: rgba(77, 163, 255, .45); }
+.fx-drawer { background: var(--card); color: var(--ink); border-color: var(--blue); }
+.fx-bar { background: var(--bg2); }
+.fx-tabs button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: var(--on-accent); }
+.fx-body canvas { background: #050918; }
+.lc-list { align-items: start; }
+.lc-plain { line-height: 1.42; }
+/* v1.1 fit: one wide card per row, its content flows into two columns so each card fits one screen */
+.lc-list { grid-template-columns: minmax(0, 1fr); }
+.lc-card { columns: 2 19rem; column-gap: 1.6rem; column-rule: 1px solid var(--line); }
+.lc-card > * { break-inside: avoid; -webkit-column-break-inside: avoid; }
+.lc-card .lc-top, .lc-card .lc-title { break-after: avoid; }

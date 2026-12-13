@@ -15,3 +15,10 @@
 @keyframes rise { from { transform: translateY(0); opacity: .9; } to { transform: translateY(-470px); opacity: 0; } }
 .stamp { animation: stampIn .6s cubic-bezier(.2, 1.6, .4, 1) both; transform-box: fill-box; }
 @keyframes stampIn { from { opacity: 0; } }
+
+/* v1.1 Navy theme */
+.intro { background: var(--bg); }
+.intro .in-cap { background: linear-gradient(180deg, transparent, rgba(7, 12, 34, .94) 40%); }
+.intro .in-k { color: var(--gold); }
+.intro .in-dots i.on { background: var(--gold); }
+.intro .in-skip { background: rgba(16, 27, 64, .8); }

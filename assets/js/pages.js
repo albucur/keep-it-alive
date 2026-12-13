@@ -8,6 +8,7 @@
     { id: 'f3', code: 'I.3', title: 'The Water Rush', anchor: 'Leeuwenhoek and Hooke', toy: 'BUBBLE BUILDER · WATER RUSH', field: 'STORM, THEN SUN', blurb: 'Fresh water floods in. Pumps, a wall, or a pop.' }
   ];
   var TIERS = [['tide', 'Tide Pool', '0 m · 25 °C'], ['reef', 'Reef', '30 m · ≈ 4 atm'], ['savanna', 'Savanna', '35 °C · strong sun'], ['vent', 'Deep Vent', '2,500 m · 250 atm']];
+  function ico(k) { return window.KIA_ICONS && KIA_ICONS.get(k) ? '<span class="t-ico">' + KIA_ICONS.get(k) + '</span>' : ''; }
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
   function stars(n) { var s = '<span class="stars" aria-label="' + n + ' of 3 stars">'; for (var i = 0; i < 3; i++) s += i < n ? '★' : '<span class="off">★</span>'; return s + '</span>'; }
   function rideTile(host, from) {
@@ -18,7 +19,7 @@
       var s = st[x[0]].cleared ? ' ✓' : K.tierOpen(x[0]) ? '' : ' · sealed';
       return '<span class="chip ' + (st[x[0]].cleared ? 'teal' : '') + '">' + (cloaked ? '? · CLOAKED' : x[1] + s) + '</span>';
     }).join(' ');
-    t.innerHTML = '<span class="t-badge">' + (K.state.viable ? 'VIABLE ✓' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">MIRA ASKS · CHECKRIDE</span><span class="t-title">Chapter I · The Leaky Bubble</span>' +
+    t.innerHTML = '<span class="t-badge">' + (K.state.viable ? 'VIABLE ✓' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('ride') + 'MIRA ASKS · CHECKRIDE</span><span class="t-title">Chapter I · The Leaky Bubble</span>' +
       '<span class="t-sub">Tide Pool, then Reef, then Savanna. Think from first principles.</span><div class="row gap" style="margin:.3rem 0">' + chips + '</div>' +
       (open ? '<a class="btn amber" href="' + R + 'chapters/ch1/ride.html' + (from ? '?from=' + from : '') + '">START CHECKRIDE</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> (all three lessons)</p>');
     host.appendChild(t);
@@ -32,7 +33,7 @@
       [['toy', 'TOY', l.toy, s.toy.stars], ['field', 'FIELD TRIAL', l.field, s.field.stars]].forEach(function (x) {
         var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (x[3] ? ' done' : ''));
         if (open) a.href = R + 'chapters/ch1/' + l.id + '/index.html?from=toys#' + x[0]; else a.setAttribute('aria-disabled', 'true');
-        a.innerHTML = '<span class="t-badge">' + (open ? x[1] : 'SEALED') + '</span><span class="t-code">' + l.code + ' · ' + x[1] + '</span><span class="t-title">' + x[2] + '</span>' + stars(x[3]);
+        a.innerHTML = '<span class="t-badge">' + (open ? x[1] : 'SEALED') + '</span><span class="t-code">' + ico(x[0]) + l.code + ' · ' + x[1] + '</span><span class="t-title">' + x[2] + '</span>' + stars(x[3]);
         g.appendChild(a);
       });
       sec.appendChild(g); host.appendChild(sec);
@@ -50,7 +51,7 @@
       var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
       var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
       if (open) a.href = l.id + '/index.html'; else a.setAttribute('aria-disabled', 'true');
-      a.innerHTML = '<span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">TOY ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
+      a.innerHTML = '<span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('story') + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">TOY ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
       host.appendChild(a);
     });
     rideTile(document.getElementById('ride'), '');
@@ -62,7 +63,7 @@
       var open = gateOpen(r), from = half ? '&from=ch1' : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
-      a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
+      a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
       host.appendChild(a);
     });
   }

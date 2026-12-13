@@ -8,3 +8,7 @@
 .key-table th, .key-table td { border-bottom: 1px solid var(--line); padding: .4rem .3rem; text-align: left; vertical-align: top; }
 .key-table th { font: 800 .7rem var(--mono); letter-spacing: .08em; color: var(--muted); }
 .key-wrap { overflow-x: auto; max-width: 100%; }
+
+/* v1.1 Navy theme */
+.prof-panel { background: #1b1a2e; color: var(--ink); border-color: var(--gold); }
+.prof-panel .ans { border-top-color: rgba(224, 178, 90, .5); }

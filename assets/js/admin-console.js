@@ -4,7 +4,7 @@
   var K = window.KIA, A = window.KIA_ADMIN, host = document.getElementById('console');
   function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); }
   if (!A.isProf()) {
-    host.innerHTML = '<div class="panel"><h2>PROFESSOR MODE REQUIRED</h2><p class="muted">Long-press the <b>build v1</b> label on THE TANK for 3 seconds, or enter the passcode here.</p><button class="btn" data-enter>ENTER PASSCODE</button></div>';
+    host.innerHTML = '<div class="panel"><h2>PROFESSOR MODE REQUIRED</h2><p class="muted">Long-press the <b>build v1.1</b> label on THE TANK for 3 seconds, or enter the passcode here.</p><button class="btn" data-enter>ENTER PASSCODE</button></div>';
     host.querySelector('[data-enter]').onclick = function () { A.prompt('prof'); };
     return;
   }
