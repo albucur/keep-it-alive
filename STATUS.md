@@ -1,9 +1,9 @@
 # Keep It Alive · STATUS
 
-**Build:** `v1.2` (Demo passcode set · DEEP CODE landscape fit · win toast moved) on top of v1.1 (Navy theme · iPad fit · tab icons) · **Updated:** 2026-12-13 (America/New_York)
-**Live:** v1.1 is live at https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). v1.2 is packed and verified, not published.
-**Release archive:** `site-v1.2.tar.gz` in the owner bot's persistent store under `backups/keep-it-alive/v1.2/` (SHA-256 in `site-v1.2.tar.gz.sha256`). Previous: `v1.1/site-v1.1.tar.gz`.
-**main sha:** _(the v1.2 publish run fills this in)_ · **backup branch:** `backup/main-<v1.1 sha>` is created by the publish run.
+**Build:** `v1.2` (Demo passcode set · DEEP CODE landscape fit · win toast moved) on top of v1.1 (Navy theme · iPad fit · tab icons) · **Updated:** 2026-12-13 (publish run)
+**Live:** https://albucur.github.io/keep-it-alive/ — v1.2 commit is on `main` (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). Poll every 15 s for 4 minutes: `index.html` HTTP 200; `sw.js` HTTP 200 and still contains `kia-v1-1` (`kia-v1-2` was not seen). The Pages deploy for this commit was still in progress.
+**Release archive:** `site-v1.2.tar.gz` SHA-256 `50f1f8e74d2af1c1f50a5df0f54412a373f6b4de80973fd2ca3792a4e261d9f4` (owner bot store `backups/keep-it-alive/v1.2/`). Previous: `v1.1/site-v1.1.tar.gz`.
+**Publish commit:** `fc2cbcc80803b0cffff1826aac7d824b2efcf0c1` · **backup branch:** `backup/main-c3c3589`.
 
 ## ★ ALEX: PLEASE TEST ON iPAD (landscape)
 1. Open the live link after v1.2 is published. If it looks like v1.1, close and reopen the app once (the offline cache updates to `kia-v1-2`).
@@ -32,11 +32,10 @@
 | Secret grep | **Clean.** The plaintext Demo passcode is not written anywhere as a passcode. The ordinary English word appears only in unrelated text ("four tiers", "four views") |
 
 ## What's live
-v1.1 on `main`.
+v1.2 source is on `main`. The public site still served the previous deploy (`kia-v1-1`) when the 4-minute poll ended (`index.html` 200, `sw.js` 200).
 
 ## What's waiting on Alex
-- v1.2 publish approval, the iPad test pass, and the open questions.
+- The iPad test pass once `sw.js` serves `kia-v1-2`, and the open questions.
 
 ## Next
-- Publish v1.2 when asked (fresh small CloudAgent run: backup branch, SHA check, replace, STATUS sha follow-up, live checks).
 - Milestone 2: Chapter II · Power Plant.
