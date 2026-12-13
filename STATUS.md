@@ -1,9 +1,10 @@
 # Keep It Alive · STATUS
 
-**Build:** `v1` (Engine + Chapter I · The Leaky Bubble) · **Updated:** 2026-12-13 (America/New_York)
-**Live:** not yet published. Target: https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, public, GitHub Pages from `main` root).
-**Release archive:** `site-v1.tar.gz` in the owner bot's persistent store under `backups/keep-it-alive/v1-ch1/` (SHA-256 in `site-v1.tar.gz.sha256`).
-**main sha:** _(filled in by the publish run)_ · **backup branch:** none yet (first publish).
+**Build:** `v1` (Engine + Chapter I · The Leaky Bubble) · **Updated:** 2026-12-13 (publish run)
+**Live:** https://albucur.github.io/keep-it-alive/ — needs one-time GitHub Pages toggle (main / root). Repo `albucur/keep-it-alive` is public; v1 is on `main`.
+**Release archive:** `site-v1.tar.gz` SHA-256 `18cf91ce0bc110b7556489afc3e8935ae92fadc06a4e62afb5aad8c6c0abff2d` (owner bot store `backups/keep-it-alive/v1-ch1/`).
+**Publish commit:** `3fa1e6f5318b7f8e2ed8e1d704353b350629cb69` · **backup branch:** `backup/main-bdaeccf`.
+**GitHub Pages:** needs one-time GitHub Pages toggle (main / root). `GET /repos/albucur/keep-it-alive/pages` returned 404; `POST` to enable `main` / `/` returned 403 (`Resource not accessible by integration`). Live URLs were not polled.
 
 ## ★ ALEX: PLEASE TEST ON iPAD
 1. Open the live link in Safari, then Share → Add to Home Screen. Open it from the icon.
@@ -32,11 +33,11 @@
 | Secret grep (password, passphrase, token, secret, cookie, api_key, ghp_, github_pat, emails, vault ids) | **Clean.** Hits are story words only ("The Draper's Secret Lens", "secret lenses") and the passcode field's `type="password"` attribute. No emails. |
 
 ## What's live
-Nothing yet. v1 is packed and verified, waiting for the first CloudAgent publish.
+v1 is on `main` at `3fa1e6f5318b7f8e2ed8e1d704353b350629cb69` (backup `backup/main-bdaeccf`; archive SHA-256 `18cf91ce0bc110b7556489afc3e8935ae92fadc06a4e62afb5aad8c6c0abff2d`). GitHub Pages is not serving yet: needs one-time GitHub Pages toggle (main / root). Target: https://albucur.github.io/keep-it-alive/
 
 ## What's waiting on Alex
 - iPad test pass (checklist above) and the 3 open questions.
 
 ## Next
-- Publish v1 (fresh, small CloudAgent run), then STATUS.md follow-up commit with the new sha.
+- One-time GitHub Pages toggle: Settings → Pages → Deploy from branch `main` / root. After that, https://albucur.github.io/keep-it-alive/index.html and https://albucur.github.io/keep-it-alive/sw.js should return HTTP 200 and `sw.js` should contain `kia-v1`.
 - Milestone 2: Chapter II · Power Plant (script + checkride plan for approval first).
