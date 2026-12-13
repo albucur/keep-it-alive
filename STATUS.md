@@ -1,9 +1,9 @@
 # Keep It Alive · STATUS
 
-**Build:** `v1.1` (Navy theme · iPad fit · tab icons) on top of v1 (Engine + Chapter I) · **Updated:** 2026-12-13 (America/New_York)
-**Live:** v1 is live at https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). v1.1 is packed and verified, waiting for publish.
-**Release archive:** `site-v1.1.tar.gz` in the owner bot's persistent store under `backups/keep-it-alive/v1.1/` (SHA-256 in `site-v1.1.tar.gz.sha256`). Previous: `v1-ch1/site-v1.tar.gz`.
-**main sha:** _(the v1.1 publish run fills this in)_ · **backup branch:** `backup/main-<v1 sha>` is created by the publish run.
+**Build:** `v1.1` (Navy theme · iPad fit · tab icons) on top of v1 (Engine + Chapter I) · **Updated:** 2026-12-13 (publish run)
+**Live:** https://albucur.github.io/keep-it-alive/ — v1.1 is live (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). `index.html` HTTP 200; `sw.js` HTTP 200 and contains `kia-v1-1`.
+**Release archive:** `site-v1.1.tar.gz` SHA-256 `6e1a632ae95c5d8fa2bfd8be2e546ea383eea0146b06152cf73f389b31e79dd3` (owner bot store `backups/keep-it-alive/v1.1/`). Previous: `v1-ch1/site-v1.tar.gz`.
+**Publish commit:** `1515e97fcc5912cb8c1c1fa0a6b1222437deb5d6` · **backup branch:** `backup/main-6e19097`.
 
 ## ★ ALEX: PLEASE TEST ON iPAD
 1. Open the live link after the v1.1 publish. If you still see the old cream look, close and reopen the app once (the offline cache updates to `kia-v1-1`).
@@ -34,11 +34,10 @@
 | Secret grep | **Clean** (only story words like "The Draper's Secret Lens" and the passcode field's `type="password"`) |
 
 ## What's live
-v1 (Engine + Chapter I) on `main`.
+v1.1 is live at https://albucur.github.io/keep-it-alive/ on `main` at `1515e97fcc5912cb8c1c1fa0a6b1222437deb5d6` (backup `backup/main-6e19097`; archive SHA-256 `6e1a632ae95c5d8fa2bfd8be2e546ea383eea0146b06152cf73f389b31e79dd3`). `index.html` and `sw.js` returned HTTP 200; `sw.js` contains `kia-v1-1`.
 
 ## What's waiting on Alex
 - The iPad test pass above and the 3 open questions.
 
 ## Next
-- Publish v1.1 with a fresh, small CloudAgent run (backup branch first, then a STATUS.md sha follow-up commit).
 - Milestone 2: Chapter II · Power Plant (script + checkride plan for approval first).
