@@ -2,10 +2,11 @@
 
 > Taking over? Read `START-HERE.md` then `WORKFLOW-RULES.md` first (repo root).
 
-**Updated:** 2026-12-13 (America/New_York) · **Build:** `v1.2` is live (Demo passcode set · DEEP CODE landscape fit · win toast moved, on top of v1.1 Navy theme · iPad fit · tab icons) · service-worker cache `kia-v1-2`.
-**Live:** https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root).
+**Updated:** 2026-12-13 (America/New_York, publish run) · **Build:** `v1.2.1` handover is live (zero-start docs; app identical to v1.2: Demo passcode · DEEP CODE landscape fit · win toast, on top of v1.1 Navy theme · iPad fit · tab icons) · service-worker cache `kia-v1-2`.
+**Live:** https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). `START-HERE.md`, `index.html`, and `sw.js` all HTTP 200; live `sw.js` contains `kia-v1-2`.
 **Handover (v1.2.1):** the zero-start handover is in place: `START-HERE.md`, `WORKFLOW-RULES.md`, rewritten `docs/HANDOVER.md`, and the non-shipped `handover/` folder (art sources, plans, scripts, previews, `ONBOARDING-PROMPT.md`). App behaviour is identical to v1.2; the cache name stays `kia-v1-2`.
-**Release archives:** kept by whichever bot builds (rule 2 and 4 in `WORKFLOW-RULES.md`). The publish run records the live commit SHA and backup branch in the git log and in a follow-up STATUS commit.
+**Release archive:** `site-v1.2.1-handover.tar.gz` SHA-256 `c2f905b4677f8f5db7230b7afbdf96a72a6fce10e707e806e3daf31aec90cccb` (owner bot store `backups/keep-it-alive/v1.2.1-handover/`).
+**Publish commit:** `b8bed33176f4c7950b93dec2fc30d83b4abe8d84` · **backup branch:** `backup/main-e8f7485`.
 **Next:** Chapter II · Power Plant (script and checkride plan for Alex's approval first). Waiting on Alex: the questions below.
 
 
@@ -37,11 +38,10 @@
 | Secret grep | **Clean.** The plaintext Demo passcode is not written anywhere as a passcode. The ordinary English word appears only in unrelated text ("four tiers", "four views") |
 
 ## What's live
-v1.1 on `main`.
+v1.2.1 handover is on `main` and served at https://albucur.github.io/keep-it-alive/. App behaviour matches v1.2; cache `kia-v1-2`. `START-HERE.md` HTTP 200.
 
 ## What's waiting on Alex
-- v1.2 publish approval, the iPad test pass, and the open questions.
+- The iPad test pass, and the open questions.
 
 ## Next
-- Publish v1.2 when asked (fresh small CloudAgent run: backup branch, SHA check, replace, STATUS sha follow-up, live checks).
-- Milestone 2: Chapter II · Power Plant.
+- Milestone 2: Chapter II · Power Plant (script and checkride plan for Alex's approval first).
