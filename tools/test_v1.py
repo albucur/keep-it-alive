@@ -281,7 +281,7 @@ def static_checks():
     check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v1-2' and BUILD == 'v1.2' and '/video/' in sw and '/audio/' in sw)
     stale = []
     for d, ds, fs in os.walk(ROOT):
-        ds[:] = [x for x in ds if x not in ('shots', '.git', 'vendor', 'tests', 'docs')]
+        ds[:] = [x for x in ds if x not in ('shots', '.git', 'vendor', 'tests', 'docs', 'handover')]
         for f in fs:
             if f.endswith('.html'):
                 t = open(os.path.join(d, f), encoding='utf-8').read()
@@ -289,6 +289,10 @@ def static_checks():
                 if 'build-tag' in t and 'build v1.2' not in t: stale.append(f)
     check('static', 'every page shows build v1.2', not stale, str(stale[:5]))
 
+    check('static', 'handover/ is not precached (no sw.js PRE entry, no html inside)', not [x for x in pre if x.startswith('./handover')] and not [f for d, ds, fs in os.walk(os.path.join(ROOT, 'handover')) for f in fs if f.endswith('.html')])
+    import subprocess
+    sc = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'secret_scan.py')], capture_output=True, text=True)
+    check('static', 'secret + personal-detail + banned-copy scan clean', sc.returncode == 0, sc.stdout[-300:])
     adm = open(os.path.join(ROOT, 'assets', 'js', 'admin.js'), encoding='utf-8').read()
     dh = re.search(r"var DEMO_HASH = '([0-9a-f]{64})'", adm)
     check('static', 'demo passcode hash is set (not the v1 placeholder) and stored as SHA-256 only', dh and dh.group(1) != 'd88896ddd7be84f850a575351ec2a870e88c936e8a6199897a1fb53da00d27b8')

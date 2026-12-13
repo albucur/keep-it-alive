@@ -3,7 +3,7 @@
 Re-run whenever files are added: python3 tools/gen_sw.py"""
 import os, json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP_DIRS = {'tests', 'tools', 'docs', '.git', 'node_modules', 'archives', 'refs', 'video', 'audio'}
+SKIP_DIRS = {'tests', 'tools', 'docs', '.git', 'node_modules', 'archives', 'refs', 'video', 'audio', 'handover'}
 SKIP_FILES = {'sw.js', '.nojekyll', 'MANIFEST.txt'}
 EXT = {'.html', '.js', '.css', '.woff2', '.woff', '.jpg', '.jpeg', '.png', '.webp', '.svg', '.webmanifest', '.json'}
 pre = []

@@ -1,26 +1,29 @@
 # Keep It Alive · HANDOVER (zero-knowledge pickup)
 
+> **Read `START-HERE.md` and `WORKFLOW-RULES.md` first** (repo root). This file is the technical manual behind them. Updated 2026-12-13 for the v1.2.1 zero-start handover.
+
 ## 1. Project
-Interactive biology course for Avram (nearly 14, IB MYP, American expat in India; primary personal tie-in **ice hockey**, secondary volleyball, drums, video games). Owner: Alex Bucur (GitHub `albucur`). Sibling of *Build the Suit* (`albucur/physics-workshop`), which sets the quality bar and the house patterns (Story / Toy / Code / Field Trial / Log tabs, checkride tiers, Professor Mode).
+Interactive, offline-capable, iPad-first biology course for Avram (14; primary personal tie-in **ice hockey**, secondary volleyball, drums, video games; only Avram has blue hair). Owner: Alex Bucur (GitHub `albucur`, America/New_York). Sibling of *Build the Suit* (`albucur/physics-workshop`), which sets the quality bar and the house patterns (Story / Toy / Code / Field Trial / Log tabs, checkride tiers, Professor Mode).
 
-Cast: **Mira** (lab lead; examiner look in MIRA ASKS; rare half-smile, full smile saved for the Finale), **Pip Osmo** (cheerful, blunders), **The Leak** (entropy antagonist, no gore), **Avram** (canonical refs `refs/avram-arena-drums.png`, `refs/avram-bunk-stretch.png`; blue hair). Historical anchors appear only in historical-only panels (Ch I: Robert Hooke, face shadowed; Antonie van Leeuwenhoek).
+Unifying artifact: **The Organism**, kept alive in **THE TANK** at **Tidewell Biodome**. Cast: **Mira** (lab lead; examiner look in MIRA ASKS; rare half-smile, full smile saved for the Finale), **Pip Osmo** (cheerful, blunders), **The Leak** (entropy antagonist, no gore), **Avram** (canonical refs `refs/avram-arena-drums.png`, `refs/avram-bunk-stretch.png`; blue hair). Historical anchors appear only in historical-only panels (Ch I: Robert Hooke, face shadowed; Antonie van Leeuwenhoek). Later cast (Charlie the Darwin hologram, The Drain, Spore, The Grinder) is specified in `handover/plans/M0-proposal.md` section 2.
 
-Syllabus (M0, locked): 9 chapters + Finale, 32 lessons (4 STRETCH). I The Leaky Bubble · II Power Plant · III The Recipe and the Editor · IV The Merger · V Too Big to Breathe · VI Crawling Out · VII Running Hot · VIII The Arms Race · IX Thinking Meat · Finale.
+Syllabus (M0, locked): 9 chapters + Finale, 32 lessons (4 STRETCH). I The Leaky Bubble · II Power Plant · III The Recipe and the Editor · IV The Merger · V Too Big to Breathe · VI Crawling Out · VII Running Hot · VIII The Arms Race · IX Thinking Meat · Finale. Full chapter-by-chapter plan: `handover/plans/M0-proposal.md` section 3.
 
-## 2. Links
-- Live: https://albucur.github.io/keep-it-alive/ · Repo: `albucur/keep-it-alive`
-- Release archives + art backups: owner bot store, `backups/keep-it-alive/` (`v1-ch1/site-v1.tar.gz` + `.sha256` + `.manifest.txt`; `art/ch1/` raw sheets, crops, prompts; `art/refs`, `art/m1-model-sheets`, `art/m1-style-swatch`).
+## 2. Links and where things live
+- Live: https://albucur.github.io/keep-it-alive/ · Repo: `albucur/keep-it-alive` (public; Pages from `main` / root, already enabled).
+- Everything that used to exist only on the previous bot's computer is now in `handover/` (see `handover/README.md`): raw art sheets, rejected alternates, contact sheets, art prompts, the M0 proposal and Chapter I plan as docx/pdf/md with their generator scripts, release scripts, previews.
+- Release archives (`site-vNN.tar.gz`) were kept in the previous bot's own store and are not in the repo. They are reproducible from git history; a new bot keeps its own (WORKFLOW-RULES 2 and 4).
 
 ## 3. Architecture
 - Static site, no bundler. Every page sets `<html data-root="../..">` so shared JS builds relative links (`KIA.root()`).
 - `assets/js/store.js`: progress model `window.KIA` (localStorage `kia.v1`; Professor/Demo write only to a sessionStorage shadow `kia.shadow.v1`). Gates: lesson n opens when n−1 is done; Tide Pool after I.1–I.3; Reef after Tide; Savanna after Reef (certifies MEMBRANE VIABLE ✓); Deep Vent after a **perfect** Savanna (cloaked until then).
-- `assets/js/admin.js`: Professor / Demo modes (sessionStorage `kia.mode`), passcodes compared as SHA-256 only (`ADMIN_HASH`, `DEMO_HASH` — currently placeholders), 3 s long-press entry, lockout backoff, banner that sets CSS `--banner-h` (topbar, tabs, modals, splash caption dock under it), ribbon tools, `?demo=` magic link, `?from=` return links, SW registration.
+- `assets/js/admin.js`: Professor / Demo modes (sessionStorage `kia.mode`), passcodes compared as SHA-256 only (`ADMIN_HASH` = parked placeholder, `DEMO_HASH` = the real Demo passcode as a hash), 3 s long-press entry, lockout backoff, banner that sets CSS `--banner-h` (topbar, tabs, modals, splash caption dock under it), ribbon tools, `?demo=` magic link, `?from=` return links, SW registration.
 - `assets/js/prof-answers.js`: SHOW ANSWERS + PLUG THEM IN (reads `window.KIA_QZ`; calls `KIA_TOY_I1..3.solve(id)`, `KIA_FIELD_I1..3.solve()`, `KIA_RIDE.plug()`).
 - `assets/js/ch1lib.js`: lesson shell `window.KIACH` (tabs, story viewer, toy/field shells, win cards, Mutation Log), `KIA_DRAW` canvas helpers.
 - Lessons: `chapters/ch1/f1..f3/index.html` (inline `KIA_LESSON` config) + `story.js`, `toys.js` (`KIA_TOY_In`: `solve`, `fail`, `state`, `run`), `field.js` (`KIA_FIELD_In`: `solve`, `run`, `result`).
 - LIFE CODE: `assets/js/deck-data.js` (17 cards, LITE/DEEP), `deck.js`, `decktab.js`, `deckpage.js`; math via `assets/js/math.js` (delimiters \( \) and \[ \] only, never dollar signs).
 - MIRA ASKS: `assets/js/ride-config.js` (the ONE place for tiers, draws 5/4/3/3, passes 4/3/2/2, fuel, hint cost, splash spec), `chapters/ch1/ride-data.js` (30 items, seeded generators), `assets/js/ride.js` (`KIA_RIDE_ENGINE` pure engine + `KIA_RIDE` page API), `assets/js/ride-splash.js` (2.5 s canvas dive; SKIP →, tap, Space/Enter/Esc; reduced-motion still frame).
-- `sw.js`: generated by `tools/gen_sw.py`. `CACHE = 'kia-v1'`, `KIA_BUILD = 'v1'`, precaches every shipped file (128 entries), skips `/video/` and `/audio/`, cache-first with network fill. Bump both strings every build (v1.1: 'kia-v1-1' / 'v1.1'; v1.2: 'kia-v1-2' / 'v1.2').
+- `sw.js`: generated by `tools/gen_sw.py`. currently `CACHE = 'kia-v1-2'`, `KIA_BUILD = 'v1.2'`, precaches every shipped file (128 entries; folders tests, tools, docs, refs, handover are skipped), skips `/video/` and `/audio/`, cache-first with network fill. Bump both strings every build (v1.1: 'kia-v1-1' / 'v1.1'; v1.2: 'kia-v1-2' / 'v1.2').
 
 ## 3a. Theme: Navy (v1.1)
 Source: https://pearl-aurora-eagle-umbra.grok.me/ ("The Lyceum", `css/style.css` `:root`, fetched 2026-12-13; the site has a single Navy theme, no switcher). Adopted in `assets/css/shared.css` `:root`:
@@ -53,31 +56,37 @@ Kept from Bio-Lume: teal #2dd4bf / #5EEAD4 (science accents) and coral #f08a72. 
 
 ## 4. File map
 ```
+START-HERE.md WORKFLOW-RULES.md STATUS.md README.md CHANGES.md PATCH-LIST.md   living docs (root)
 index.html toys.html checkrides.html  hub + shortcut pages
 chapters/ch1/{index,ride}.html, ride-data.js, f1..f3/{index.html,story.js,toys.js,field.js}
 deck/ archive/ (records.js, record.html) admin/ (Professor console)
 assets/css (shared, deck, ride, intro, admin) · assets/js (engine) · assets/art/{ch1,cast} (JPEG) · assets/icons
 assets/vendor/katex  KaTeX 0.16.11 + contrib/mhchem + auto-render + fonts (pinned; do not upgrade casually)
-refs/                Avram canonicals, Bio-Lume Lab swatch, M1 model sheets (art references; not precached)
+refs/                Avram canonicals, Bio-Lume Lab swatch, M1 model sheets + prompts.md (art references; not precached)
 tests/               verify_answers.py (+ report), answer-keys/ch1.json, constants.json, katex_check.js, dump_ride.js
 tools/               gen_data.py (ch1_content.json → data/lesson pages), gen_pages.py (shell pages), gen_sw.py,
-                     make_placeholders.py, crop_sheet.py, overflow.js, class_audit.js, test_v1.py, sheets/ (art review + prompts)
-docs/                HANDOVER.md, OWNER-RULES-LEDGER.md, plans/ (ch1-script.md, ch1-checkride-plan.md, V1-DECISION-LOG.md, M0 proposal)
+                     make_placeholders.py, crop_sheet.py, overflow.js, class_audit.js, test_v1.py, secret_scan.py,
+                     sheets/ (art review + sheet prompts)
+docs/                HANDOVER.md, OWNER-RULES-LEDGER.md, plans/ (ch1-script.md, ch1-checkride-plan.md, V1 / V1.1 / V1.2 decision logs)
+handover/            NOT shipped (excluded from sw.js, the tests' page walk and the cache): ONBOARDING-PROMPT.md, README.md,
+                     art-source/ (raw sheets, alternates, contact sheets, prompts), plans/ (M0 + Ch I docx/pdf/md + src/),
+                     publish/ (cloud-agent job text), scripts/ (pack + verify), previews/ (screenshots v1 to v1.2)
 ```
 
 ## 5. Build / test / publish procedure
-1. Work in a local copy on the bot's own computer (`/workspace/kia-vN-build/`). Never develop in the Cursor cloud agent.
-2. Content edits: edit `tools/ch1_content.json` → `python3 tools/gen_data.py`; shell pages → `python3 tools/gen_pages.py`; new/removed files → `python3 tools/gen_sw.py` (bump `kia-vN` / `vN` in gen_sw.py).
-3. Gates (all must pass): `python3 tests/verify_answers.py` (exit 0, writes `tests/verify_answers-report.txt`) and `python3 tools/test_v1.py` (exit 0; includes story fit, icon and contrast checks; screenshots in `tools/shots/`, never shipped). Browser: Playwright 1.64 (Python) with its bundled Chromium in `~/.cache/ms-playwright/chromium-1248` (fallback `/usr/bin/google-chrome`). Look at key screenshots once.
-4. Greps: zero forbidden copy phrases (list in `FORBID`, tests/verify_answers.py); zero external `<script src>` / `<link href>`; zero secrets.
-5. Pack: `tar -czf site-vN.tar.gz --exclude=./tools/shots --exclude='__pycache__' -C <build> .`, save to the store with `.sha256` and `.manifest.txt`; extract into a fresh folder and re-run both gates there.
-6. Publish via a fresh, small Cursor cloud-agent run: create `backup/main-<sha>`; verify archive SHA-256 (stop on mismatch); replace main's content (keep named folders); commit + push; follow-up commit updating STATUS.md with the new sha; live checks (URLs 200, `build vN` visible); report shas. Keep only the last 1–2 backups.
+The rules are in `WORKFLOW-RULES.md`; this is the mechanical detail.
+1. Work in a local copy on the bot's own computer (`kia-vN-build/`). Never develop in a cloud agent.
+2. Content edits: edit `tools/ch1_content.json` → `python3 tools/gen_data.py` (writes deck-data.js, story.js, lesson pages, records.js); shell pages → `python3 tools/gen_pages.py`; new/removed files → `python3 tools/gen_sw.py` (bump `CACHE` / `KIA_BUILD` in it when a shipped file changes, and update the static check in `tools/test_v1.py` that hardcodes them). The generators are Chapter I shaped; expect to parametrise them for Chapter II (a `ch2_content.json` with the same schema).
+3. Gates (all must pass): `python3 tests/verify_answers.py` (exit 0, writes `tests/verify_answers-report.txt`), `python3 tools/test_v1.py` (exit 0; story fit, icons, WCAG AA contrast, toy/field/LIFE CODE fit, DEEP CODE fit, demo-passcode unlock when `KIA_DEMO_PW` is set in the shell, offline reload, static checks incl. the secret scan), `python3 tools/secret_scan.py` (clean). Screenshots land in `tools/shots/` (git-ignored, never shipped). Browser: Playwright (Python) with its bundled Chromium. Look at key screenshots once.
+4. Pack: `bash handover/scripts/pack_release.sh vN <out-dir>` (excludes `tools/shots`, `__pycache__`, `.git`; writes `.sha256` and `.manifest.txt`), then `bash handover/scripts/verify_release.sh <archive>` extracts to a fresh folder and re-runs both gates.
+5. Publish via a fresh publish-only job (WORKFLOW-RULES 2; template `handover/publish/CLOUD-AGENT-PUBLISH-JOB.md`).
+6. Chapter workflow: script + checkride plan (use `docs/plans/ch1-script.md` as the template and `handover/plans/src/` as the docx generator) → Alex approves → model sheets / panel sheets (see `handover/README.md` art pipeline) → engine work → QA → pack → Alex approves → publish.
 
 ## 6. Standing rules
-See `docs/OWNER-RULES-LEDGER.md`. Never put credentials, passcodes or tokens in any file.
+`WORKFLOW-RULES.md` (non-negotiable list) and `docs/OWNER-RULES-LEDGER.md` (dated history of every rule and locked decision). Never put credentials, passcodes or tokens in any file; never put personal details (where he studies or lives) in the repo.
 
 ## 7. Current state
-v1.1 live on main; v1.2 (Demo passcode set, DEEP CODE landscape fit, win toast moved) packed and verified locally, not published. See STATUS.md.
+v1.2 is live on `main` (cache `kia-v1-2`). The v1.2.1 handover adds docs and `handover/` only. See `STATUS.md` for open questions and the iPad test list.
 
 ## 8. Roadmap
 M2 Chapter II · Power Plant → M3 Ch III → … → Finale (one BONUS crossover cameo with *Build the Suit*). Each chapter: script + checkride plan for Alex's approval → model sheets / art → engine work → QA → publish.

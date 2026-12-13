@@ -1,5 +1,12 @@
 # Keep It Alive · CHANGES
 
+## v1.2.1 · Zero-start handover (2026-12-13) · docs and non-shipped files only
+- App behaviour is identical to v1.2. No shipped file changed: cache name stays `kia-v1-2`, `KIA_BUILD = 'v1.2'`, 128 PRE entries.
+- New root docs: `START-HERE.md` (what the app is, owner, learner, state, reading order, repo map, setup) and `WORKFLOW-RULES.md` (20 numbered non-negotiable rules; the same list is at the top of START-HERE).
+- New `handover/` folder (not shipped; skipped by `tools/gen_sw.py` and the test page walk): raw art sheets, rejected alternates and contact sheets, art prompts, the M0 proposal and Chapter I plan (docx, pdf, md) with their generator scripts, pack/verify scripts, a cloud-agent publish job template, previews v1 to v1.2, `ONBOARDING-PROMPT.md`.
+- New `tools/secret_scan.py` (secrets, personal details, banned copy) and two new static checks in `tools/test_v1.py` (handover not precached; scan clean).
+- Docs rewritten for a zero-context reader: `docs/HANDOVER.md`, `README.md`, `STATUS.md`, `docs/OWNER-RULES-LEDGER.md` (rules 14 to 19). Personal details removed from every file.
+
 ## v1.2 · Demo passcode, DEEP CODE landscape fit, win toast (2026-12-13)
 - **Demo passcode** set to the one Alex chose. Only its SHA-256 is stored in `assets/js/admin.js`. Input is trimmed and lowercased before hashing (case-insensitive, stray spaces ignored), both in the passcode box and in the `?demo=` link.
 - **Professor mode parked:** its placeholder hash stays, per Alex.

@@ -1,5 +1,7 @@
 # Keep It Alive · OWNER RULES LEDGER
 
+> The current non-negotiable list is `WORKFLOW-RULES.md` (repo root). This ledger is the dated history behind it.
+
 ## Standing rules (Alex, 2026-12-13)
 1. **Build on the bot's own computer**, not in the Cursor agent: working copy, coding, tests, typechecks, builds, screenshots and screenshot review all happen there.
 2. **The Cursor agent only publishes finished, verified work.** Pack each passing milestone as a numbered archive (`site-vNN.tar.gz`) in the persistent store with its SHA-256, then send a short exact job: (a) create `backup/main-<current main sha>`; (b) verify archive SHA-256, stop on mismatch; (c) replace main's content keeping named folders, commit with the given message, push; (d) follow-up commit updating STATUS.md with the new sha; (e) quick live checks (URLs 200, version string) and report shas. Small runs; a fresh run per publish.
@@ -19,6 +21,14 @@
 12. **Demo passcode** is set, stored as a SHA-256 hash only. The plaintext never goes into any file.
 13. **Professor mode parked:** leave it on its placeholder until Alex asks. There are no saved games or scores to protect yet.
 
+## Handover rules (Alex, 2026-12-13, zero-start handover)
+14. **Workflow rules are handed over prominently.** `WORKFLOW-RULES.md` (root) and the top of `START-HERE.md` carry the full numbered list so no rule gets lost when another bot takes over. A new bot confirms the rules back and waits for Alex's go (rule 20 there).
+15. **Publish reports are clean:** no SHAs, branches or hashes unless something failed; they go in STATUS.md. Say what is live, what changed, the live link and what to test on the iPad.
+16. **No personal details in the repo:** Avram by first name and interests only (ice hockey primary; volleyball, drums, video games). No name of the institution he attends, no country, city or address anywhere. `python3 tools/secret_scan.py` enforces it.
+17. **Only Avram has blue hair/streaks.** Regenerate any other character drawn with blue hair. (Checked 2026-12-13 on the Chapter I contact sheets: only Avram.)
+18. **Approval per chapter:** Alex approves each chapter's script and checkride plan, then its model sheets and art, before building.
+19. **Everything that matters lives in the repo:** art sources, plans, scripts and previews are in `handover/` so a bot on any account can take over from the public repo alone.
+
 ## M0 decisions (all defaults accepted)
 1. Hub artifact: one evolving creature, *The Organism*.
 2. Ghost guide: Charlie (Darwin) as hologram guide from Ch III; Lynn Margulis stars in Ch IV.
@@ -36,7 +46,7 @@
 
 ## Personal tie-ins (Alex, 2026-12-13)
 - Avram: **ice hockey is the principal tie-in**; volleyball and drums secondary; video games stay.
-- Kids are at school overseas (Avram in India); don't imply they're at the Falls Church home.
+- Only Avram has blue hair; no details about where he studies or lives in the repo (rule 16).
 
 ## Style
 - Bio-Lume Lab look: warm sunset amber, sandstone and coral against a bioluminescent teal/emerald tank; zero text in generated art.

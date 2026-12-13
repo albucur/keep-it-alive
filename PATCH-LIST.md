@@ -1,7 +1,9 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
 ## Open: needs Alex
-- [ ] **Passcodes:** replace placeholder Professor/Demo hashes in `assets/js/admin.js` (`ADMIN_HASH`, `DEMO_HASH`) once Alex picks passcodes. Never store the plaintext.
+- [ ] **Professor mode** is parked on its placeholder hash (`ADMIN_HASH` in `assets/js/admin.js`). Alex will set a passcode when there are saved games and scores to watch. Never store the plaintext. (The Demo passcode is set, as a hash only.)
+- [ ] Kept art flaws below: reroll or keep?
+- [ ] Navy theme uses the system font; add the Lyceum serif headings (needs a vendored font file)?
 
 ## Kept art flaws (minor; reroll only if Alex asks)
 - p2: The Leak rises inside the tank column rather than out of the tray.
@@ -33,3 +35,8 @@
 - Done in v1.2: Demo passcode set (hash only), DEEP CODE landscape fit, win toast moved off the controls.
 - At 1024×690 in Demo Mode (banner shown) the 2 longest DEEP CODE cards scroll slightly inside their own box. Everything is still visible with the heading and tabs on screen.
 - Professor mode parked (placeholder).
+
+## v1.2.1 notes
+- Handover only; no app change. Blue-hair audit (2026-12-13): in all 25 Chapter I panels only Avram has blue hair.
+- Generators (`tools/gen_data.py`, `tools/gen_pages.py`) are Chapter I shaped; parametrise them when building Chapter II.
+- Release archives from v1 to v1.2 were kept in the previous bot's store and are not in the repo; git history reproduces them.
