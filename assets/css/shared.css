@@ -305,3 +305,9 @@ a.tile:hover { border-color: var(--blue); }
 .toy-stage canvas { width: auto; max-width: 100%; max-height: calc(100dvh - var(--banner-h, 0px) - 150px); margin: 0 auto; }
 @media (orientation: portrait) { .toy-stage canvas { max-height: calc(55dvh - var(--banner-h, 0px)); } }
 .ico-h { display: flex; align-items: center; gap: .45rem; } .ico-h > svg:first-child { width: 1.15em; height: 1.15em; flex: none; color: var(--gold); }
+/* v1.2: the completion toast sits top-right under the tab row instead of over the toy controls */
+.toast { top: calc(var(--banner-h, 0px) + 124px); bottom: auto; left: 1rem; right: auto; pointer-events: none; transform: none; max-width: min(26rem, calc(100% - 2rem)); animation: toastInTop .3s ease-out; }
+@keyframes toastInTop { from { opacity: 0; transform: translateY(-8px); } }
+/* v1.2: the completion toast sits top-right under the tab row instead of over the toy controls */
+.toast { top: calc(var(--banner-h, 0px) + 124px); bottom: auto; left: 1rem; right: auto; pointer-events: none; transform: none; max-width: min(26rem, calc(100% - 2rem)); animation: toastInTop .3s ease-out; }
+@keyframes toastInTop { from { opacity: 0; transform: translateY(-8px); } }

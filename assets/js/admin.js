@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var ADMIN_HASH = '67ff798ce9caab2f869f30a0e986d834586b32973abac3b209c6fcfc754ef1b6';
-  var DEMO_HASH = 'd88896ddd7be84f850a575351ec2a870e88c936e8a6199897a1fb53da00d27b8';
+  var DEMO_HASH = '04efaf080f5a3e74e1c29d1ca6a48569382cbbcd324e8d59d2b83ef21c039f00';
   var LOCK = 'kia.lock';
   function sha256(str) {
     var s = unescape(encodeURIComponent(String(str)));
@@ -40,7 +40,7 @@
   (function magic() {
     var u; try { u = new URL(location.href); } catch (e) { return; }
     if (!u.searchParams.has('demo')) return;
-    var pass = u.searchParams.get('demo') || '';
+    var pass = (u.searchParams.get('demo') || '').trim().toLowerCase();
     u.searchParams.delete('demo');
     try { history.replaceState(history.state, '', u.pathname + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '') + u.hash); } catch (e) { }
     if (sha256(pass) === DEMO_HASH) { setMode('demo'); ss('kia.skipIntro', '1'); }
@@ -98,7 +98,7 @@
       e.preventDefault();
       var L = lockInfo(), now = Date.now();
       if (L.until > now) { msg.textContent = 'Locked. Try again in ' + Math.ceil((L.until - now) / 1000) + ' s.'; return; }
-      var h = sha256(inp.value);
+      var h = sha256(inp.value.trim().toLowerCase()); /* passcodes are case-insensitive; stray spaces ignored */
       inp.value = '';
       var ok = (kind === 'prof' && h === ADMIN_HASH) || (kind === 'demo' && (h === DEMO_HASH || h === ADMIN_HASH));
       if (ok) { lockSet({ fails: 0, until: 0 }); setMode(kind); ss('kia.skipIntro', '1'); close(); location.reload(); return; }

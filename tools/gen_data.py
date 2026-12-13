@@ -91,7 +91,7 @@ for li, L in enumerate(D['LESSONS']):
 <header class="topbar"><div class="wrap">
 <a href="../index.html" id="back-link">← CHAPTER I</a>
 <div class="tb-title"><small>{code} · CHAPTER I · THE LEAKY BUBBLE</small>{title}</div>
-<span class="build-tag">build v1.1</span>
+<span class="build-tag">build v1.2</span>
 </div></header>
 <nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
 {tabs}

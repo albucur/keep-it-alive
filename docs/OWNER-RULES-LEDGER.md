@@ -14,6 +14,11 @@
 9. **Tab icons, consistent through the app:** icons on every tab row (lesson tabs, hub, deck, archive, checkrides, admin), one icon per concept reused everywhere, local inline SVG only (offline).
 10. **Dark mode = Navy theme:** the Navy palette from https://pearl-aurora-eagle-umbra.grok.me/ is the single theme. Body text stays WCAG AA, KaTeX light on dark, art looks good on navy.
 
+## v1.2 rules (Alex, 2026-12-13)
+11. **Always landscape:** the app is always used on iPad landscape. Landscape fit (including DEEP CODE cards, with heading and top buttons visible) is the priority. Portrait is secondary but must not break.
+12. **Demo passcode** is set, stored as a SHA-256 hash only. The plaintext never goes into any file.
+13. **Professor mode parked:** leave it on its placeholder until Alex asks. There are no saved games or scores to protect yet.
+
 ## M0 decisions (all defaults accepted)
 1. Hub artifact: one evolving creature, *The Organism*.
 2. Ghost guide: Charlie (Darwin) as hologram guide from Ch III; Lynn Margulis stars in Ch IV.

@@ -1,5 +1,13 @@
 # Keep It Alive · CHANGES
 
+## v1.2 · Demo passcode, DEEP CODE landscape fit, win toast (2026-12-13)
+- **Demo passcode** set to the one Alex chose. Only its SHA-256 is stored in `assets/js/admin.js`. Input is trimmed and lowercased before hashing (case-insensitive, stray spaces ignored), both in the passcode box and in the `?demo=` link.
+- **Professor mode parked:** its placeholder hash stays, per Alex.
+- **DEEP CODE landscape fit:** in landscape (≥ 901 px wide) LIFE CODE card content flows into 3 columns. Each card is capped at the screen height minus the sticky bars, and a taller card scrolls inside its own body (`.lc-body` wrapper added in `deck.js`). Switching LITE/DEEP keeps the card being read in place. Portrait is unchanged.
+- **Win toast:** the lesson-complete toast moved from bottom-center (over the toy controls) to top-left under the tab row, over the simulation, and lets taps pass through.
+- Build `v1.2`: `sw.js` cache `kia-v1-2`, `KIA_BUILD = 'v1.2'`, 128 PRE entries.
+- Tests: DEEP CODE fit at 5 landscape sizes (student + Demo), demo-passcode unlock test (value only from the `KIA_DEMO_PW` env var, never stored), static checks that the Demo hash is no longer the placeholder and Professor is still parked.
+
 ## v1.1 · Navy theme, iPad fit, tab icons (2026-12-13)
 - **Navy theme** is the only theme. The palette comes from the Navy theme at https://pearl-aurora-eagle-umbra.grok.me/ (its `css/style.css` `:root`): navy backgrounds and cards, light ink, gold accents and links, electric-blue selection. Bio-Lume teal is kept for science accents and gold for stars. KaTeX is light on dark, art sits on deep navy, and `theme-color` is #070C22.
 - **iPad fit rule:** each story panel and its caption fit on one screen, with the heading, tab row and ← / → buttons visible. `KIACH.fitStory` sizes the 4:3 art to the available height, the caption scrolls in its own box, and sizes are recomputed on resize, rotation and Safari bar changes. Toy and Field Trial stages are capped to the screen height. LIFE CODE cards are one wide card per row with two text columns.

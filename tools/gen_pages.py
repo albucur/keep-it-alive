@@ -21,7 +21,7 @@ def page(path, title, body, css, js, root, extra_html_attr='', body_attr='', hea
 
 def topbar(root, back_href, back_label, small, title):
     return ('<header class="topbar"><div class="wrap">\n<a href="%s" id="back-link">%s</a>\n'
-            '<div class="tb-title"><small>%s</small>%s</div>\n<span class="build-tag">build v1.1</span>\n</div></header>') % (back_href, back_label, small, title)
+            '<div class="tb-title"><small>%s</small>%s</div>\n<span class="build-tag">build v1.2</span>\n</div></header>') % (back_href, back_label, small, title)
 
 # ---------- app tab row: one icon per concept, same row on every shell page ----------
 APPTABS = [('hub', 'index.html', 'tank', 'THE TANK'), ('ch1', 'chapters/ch1/index.html', 'chapter', 'CHAPTER I'),
@@ -57,7 +57,7 @@ hub_body = '''<main class="wrap hub" id="main">
 <div class="ch-tiles" id="chapters"></div>
 <p class="foot muted">Works offline once loaded. Progress stays on this device; use SAVE / RESTORE to move it.</p>
 </main>
-<div class="corner-build" id="build-corner" aria-hidden="true">build v1.1</div>'''
+<div class="corner-build" id="build-corner" aria-hidden="true">build v1.2</div>'''
 page('index.html', 'Keep It Alive · The Tank', hub_body,
      ['assets/css/shared.css', 'assets/css/intro.css', 'assets/css/admin.css'],
      ['assets/js/store.js', 'assets/js/save.js', 'assets/js/savepanel.js', 'assets/js/admin.js', 'assets/js/icons.js', 'assets/js/intro.js', 'assets/js/hub.js'], '', body_attr=' class="hub-page"', head_extra='<link rel="manifest" href="manifest.webmanifest">\n')

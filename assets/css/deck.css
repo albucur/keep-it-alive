@@ -84,3 +84,20 @@
 .lc-card { columns: 2 19rem; column-gap: 1.6rem; column-rule: 1px solid var(--line); }
 .lc-card > * { break-inside: avoid; -webkit-column-break-inside: avoid; }
 .lc-card .lc-top, .lc-card .lc-title { break-after: avoid; }
+/* v1.2 landscape fit: LIFE CODE cards (LITE and DEEP CODE) fit under the sticky heading/tabs; a taller card scrolls inside its own body */
+.lc-body { display: contents; }
+@media (orientation: landscape) and (min-width: 901px) {
+  .lc-card { columns: 3 13rem; }
+  .lc-card { max-height: calc(100dvh - var(--banner-h, 0px) - 190px); display: flex; flex-direction: column; }
+  .lc-card > .lc-body { display: block; flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; columns: 3 13rem; column-gap: 1.6rem; column-rule: 1px solid var(--line); padding-right: .2rem; -webkit-overflow-scrolling: touch; }
+  .lc-body > * { break-inside: avoid; -webkit-column-break-inside: avoid; }
+  .lc-body > .lc-top, .lc-body > .lc-title { break-after: avoid; }
+}
+/* v1.2 landscape fit: LIFE CODE cards (LITE and DEEP CODE) fit under the sticky heading/tabs; a taller card scrolls inside its own body */
+.lc-body { display: contents; }
+@media (orientation: landscape) and (min-width: 901px) {
+  .lc-card { max-height: calc(100dvh - var(--banner-h, 0px) - 190px); display: flex; flex-direction: column; columns: auto; }
+  .lc-card > .lc-body { display: block; flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; columns: 3 13rem; column-gap: 1.6rem; column-rule: 1px solid var(--line); padding-right: .2rem; -webkit-overflow-scrolling: touch; }
+  .lc-body > * { break-inside: avoid; -webkit-column-break-inside: avoid; }
+  .lc-body > .lc-top, .lc-body > .lc-title { break-after: avoid; }
+}

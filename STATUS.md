@@ -1,43 +1,42 @@
 # Keep It Alive · STATUS
 
-**Build:** `v1.1` (Navy theme · iPad fit · tab icons) on top of v1 (Engine + Chapter I) · **Updated:** 2026-12-13 (publish run)
-**Live:** https://albucur.github.io/keep-it-alive/ — v1.1 is live (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). `index.html` HTTP 200; `sw.js` HTTP 200 and contains `kia-v1-1`.
-**Release archive:** `site-v1.1.tar.gz` SHA-256 `6e1a632ae95c5d8fa2bfd8be2e546ea383eea0146b06152cf73f389b31e79dd3` (owner bot store `backups/keep-it-alive/v1.1/`). Previous: `v1-ch1/site-v1.tar.gz`.
-**Publish commit:** `1515e97fcc5912cb8c1c1fa0a6b1222437deb5d6` · **backup branch:** `backup/main-6e19097`.
+**Build:** `v1.2` (Demo passcode set · DEEP CODE landscape fit · win toast moved) on top of v1.1 (Navy theme · iPad fit · tab icons) · **Updated:** 2026-12-13 (America/New_York)
+**Live:** v1.1 is live at https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). v1.2 is packed and verified, not published.
+**Release archive:** `site-v1.2.tar.gz` in the owner bot's persistent store under `backups/keep-it-alive/v1.2/` (SHA-256 in `site-v1.2.tar.gz.sha256`). Previous: `v1.1/site-v1.1.tar.gz`.
+**main sha:** _(the v1.2 publish run fills this in)_ · **backup branch:** `backup/main-<v1.1 sha>` is created by the publish run.
 
-## ★ ALEX: PLEASE TEST ON iPAD
-1. Open the live link after the v1.1 publish. If you still see the old cream look, close and reopen the app once (the offline cache updates to `kia-v1-1`).
-2. Lessons I.1–I.3, STORY tab: step through every panel in landscape **and** portrait. The heading, the tab row, the panel, the ← / → buttons and the caption should all sit on one screen with no scrolling. Long captions scroll inside their own box.
-3. Tab rows: lesson tabs (Story, Toy, LIFE CODE, Field Trial, Mutation Log) and the new section row on the shell pages (The Tank, Chapter I, Toys & Field Trials, Checkrides, LIFE CODE, Specimen Drawer). Each concept should use the same icon everywhere.
-4. Navy theme: is text easy to read everywhere? Is LIFE CODE math light on dark? Do the art panels look good on navy?
-5. TOY and FIELD TRIAL: the simulation stage fits on screen.
-6. LIFE CODE (vault and lesson tab): each card fits one screen (one wide card per row, text in two columns on iPad landscape).
-7. MIRA ASKS: tier buttons, questions and results read well on navy.
-8. Airplane Mode after one full visit, then reload: everything still works offline.
+## ★ ALEX: PLEASE TEST ON iPAD (landscape)
+1. Open the live link after v1.2 is published. If it looks like v1.1, close and reopen the app once (the offline cache updates to `kia-v1-2`).
+2. On THE TANK tap **DEMO MODE** and enter the Demo passcode you chose. DEMO MODE should open (capitals and extra spaces are fine). Everything unlocks and nothing is saved.
+3. LIFE CODE vault and each lesson's LIFE CODE tab: switch to **DEEP CODE** and scroll through the cards in landscape. Each card should sit fully on screen under the top bar, with the heading visible. The longest cards may scroll inside their own box.
+4. Finish a Toy: the "complete · LIFE CODE decrypted" message now appears top-left over the simulation, not over the controls, and taps pass through it.
+5. Story panels, toys and Field Trials should still fit as in v1.1.
+6. Airplane Mode after one full visit, then reload: everything still works offline.
 
 ## ★ OPEN QUESTIONS FOR ALEX
-1. **Professor / Demo passcodes** (still open from v1): the build ships placeholder SHA-256 hashes in `assets/js/admin.js`. Tell the bot the two passcodes you want; only their hashes go into the code.
+1. **Professor mode is parked** (your call: no saved games or scores yet). It keeps its placeholder code, so nobody can open it for now. Say when you want it set.
 2. Kept art flaws (red sweater on p22/p25; a p14 tardigrade that's easy to spot): reroll or keep?
-3. Navy theme uses the app's system font. Want the Lyceum serif headings (Cinzel) too? That needs a vendored font file.
+3. Navy theme uses the system font. Add the Lyceum serif headings (Cinzel)? That needs a vendored font file.
 
-## QA results (v1.1, on the bot's computer)
+## QA results (v1.2, on the bot's computer)
 | Gate | Result |
 |---|---|
 | `python3 tests/verify_answers.py` | **PASS** · 30 items × 200 seeds · 34,000 checks, 0 failed, 2 harmless warnings |
-| `python3 tools/test_v1.py` | **PASS** · 1,386 checks, 0 failed: 4 static + 343 × 4 viewports (1024×768, 1180×820, 768×1024 touch, 1440×900) + fit checks at iPad-with-Safari heights 1180×740 and 1024×690 |
-| Story fit | all 25 panels pass at all 6 sizes: title, tabs, crisis line, 4:3 panel, ← / → buttons and caption all inside the viewport |
-| Tab icons | every lesson tab, section tab and hub button has its icon (checked on every page) |
-| Contrast | WCAG AA spot-check (4.5:1 body, 3:1 large) passes on every page and viewport |
-| Offline reload | **PASS** · all 128 PRE entries cached in `kia-v1-1`; KaTeX_Main font loaded; math renders, 0 `.katex-error` |
+| `python3 tools/test_v1.py` | **PASS** · 1,463 checks, 0 failed: 6 static + 4 main viewports (1024×768, 1180×820, 768×1024 touch, 1440×900) + iPad-with-Safari heights 1180×740 and 1024×690 + demo-passcode unlock test |
+| DEEP CODE fit (new) | 34 cards (vault + 3 lesson LIFE CODE tabs) × 5 landscape sizes × {student save with I.1–I.3 done, Demo Mode}: every card fits under the sticky top bar/tabs with the heading visible. Only 2 cards (1024×690, Demo banner) scroll inside their own box |
+| Demo passcode (new) | wrong passcode rejected; chosen passcode unlocks DEMO MODE (also in capitals with spaces); `?demo=` link works; stored hash is SHA-256 only and not the placeholder; Professor hash still the placeholder |
+| Story fit | all 25 panels at all 6 sizes |
+| Offline reload | **PASS** · all 128 PRE entries cached in `kia-v1-2`; KaTeX_Main loaded; 0 `.katex-error` |
 | External requests / CDN | **0** |
 | Copy grep (forbidden phrases, `FORBID` in tests/verify_answers.py) | **0 hits** |
-| Secret grep | **Clean** (only story words like "The Draper's Secret Lens" and the passcode field's `type="password"`) |
+| Secret grep | **Clean.** The plaintext Demo passcode is not written anywhere as a passcode. The ordinary English word appears only in unrelated text ("four tiers", "four views") |
 
 ## What's live
-v1.1 is live at https://albucur.github.io/keep-it-alive/ on `main` at `1515e97fcc5912cb8c1c1fa0a6b1222437deb5d6` (backup `backup/main-6e19097`; archive SHA-256 `6e1a632ae95c5d8fa2bfd8be2e546ea383eea0146b06152cf73f389b31e79dd3`). `index.html` and `sw.js` returned HTTP 200; `sw.js` contains `kia-v1-1`.
+v1.1 on `main`.
 
 ## What's waiting on Alex
-- The iPad test pass above and the 3 open questions.
+- v1.2 publish approval, the iPad test pass, and the open questions.
 
 ## Next
-- Milestone 2: Chapter II · Power Plant (script + checkride plan for approval first).
+- Publish v1.2 when asked (fresh small CloudAgent run: backup branch, SHA check, replace, STATUS sha follow-up, live checks).
+- Milestone 2: Chapter II · Power Plant.

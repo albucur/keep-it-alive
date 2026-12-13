@@ -4,7 +4,7 @@ An interactive biology casebook for Avram (8th grade, IB MYP). The student is th
 
 - **Live:** https://albucur.github.io/keep-it-alive/
 - **Repo:** `albucur/keep-it-alive` (public, GitHub Pages, `main` / root)
-- **Build:** v1.1 = engine + Chapter I · The Leaky Bubble, Navy theme, iPad fit rule, tab icons
+- **Build:** v1.2 = engine + Chapter I · The Leaky Bubble, Navy theme, iPad fit rule, tab icons, Demo passcode set, DEEP CODE landscape fit
 - **Stack:** static HTML/CSS/vanilla JS, no build step, no CDN. KaTeX 0.16.11 + mhchem vendored. Works offline (service worker `kia-v1`). Progress in localStorage.
 
 ## Quick start

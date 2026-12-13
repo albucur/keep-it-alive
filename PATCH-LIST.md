@@ -28,3 +28,8 @@
 - LIFE CODE cards are checked to fit in LITE mode. In DEEP CODE mode the longest cards can run taller than an iPad landscape screen (normal page scroll).
 - Navy theme uses the system font; the Lyceum web fonts were not copied (open question 3).
 - Done in v1.1: Navy theme, story/toy/field/card fit, icons on every tab row, hub demo-button icon.
+
+## v1.2 notes
+- Done in v1.2: Demo passcode set (hash only), DEEP CODE landscape fit, win toast moved off the controls.
+- At 1024×690 in Demo Mode (banner shown) the 2 longest DEEP CODE cards scroll slightly inside their own box. Everything is still visible with the heading and tabs on screen.
+- Professor mode parked (placeholder).

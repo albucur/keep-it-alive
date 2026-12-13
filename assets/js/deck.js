@@ -36,7 +36,7 @@
     if (c.bonus) h += '<p class="lc-bonus">' + c.bonus + '</p>';
     if (mode === 'deep' && c.deep) h += '<div class="lc-deep"><span class="deep-tag">DEEP CODE</span>' + c.deep + '</div>';
     h += '<div class="lc-foot"></div>';
-    art.innerHTML = h;
+    art.innerHTML = '<div class="lc-body">' + h + '</div>';
     var pop = art.querySelector('.sym-pop');
     art.querySelectorAll('.sym-btn').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -50,12 +50,15 @@
     });
     return art;
   }
+  function visibleCard() { var cards = [].slice.call(document.querySelectorAll('.lc-card')); for (var i = 0; i < cards.length; i++) { var r = cards[i].getBoundingClientRect(); if (r.bottom > 0 && r.top < window.innerHeight) return cards[i]; } return null; }
   function modeToggle(onChange) {
     var w = document.createElement('div'); w.className = 'seg'; w.setAttribute('role', 'group'); w.setAttribute('aria-label', 'Card depth');
     [['lite', 'LITE'], ['deep', 'DEEP CODE']].forEach(function (m) {
       var b = document.createElement('button'); b.type = 'button'; b.textContent = m[1]; b.setAttribute('data-mode', m[0]);
       b.setAttribute('aria-pressed', scmode() === m[0] ? 'true' : 'false');
-      b.onclick = function () { window.KIA.scmode(m[0]); w.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); if (onChange) onChange(m[0]); try { window.dispatchEvent(new CustomEvent('kia:scmode')); } catch (e) { } };
+      b.onclick = function () { var keepEl = visibleCard(); var keepTop = keepEl ? keepEl.getBoundingClientRect().top : null; window.KIA.scmode(m[0]); w.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); if (onChange) onChange(m[0]); try { window.dispatchEvent(new CustomEvent('kia:scmode')); } catch (e) { }
+        /* v1.2: keep the card being read where it was when LITE/DEEP changes card heights */
+        if (keepEl && keepTop != null && document.contains(keepEl)) { var nowTop = keepEl.getBoundingClientRect().top; if (Math.abs(nowTop - keepTop) > 1) window.scrollBy(0, nowTop - keepTop); } };
       w.appendChild(b);
     });
     return w;

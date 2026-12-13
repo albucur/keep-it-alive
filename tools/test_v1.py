@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Keep It Alive · tools/test_v1.py · 4-viewport Playwright QA (build v1.1; file name kept from v1).
+"""Keep It Alive · tools/test_v1.py · 4-viewport Playwright QA (build v1.2; file name kept from v1).
 Run from anywhere: python3 tools/test_v1.py [--root DIR] [--quick]
 Serves the site root (default: this file's parent's parent) on 127.0.0.1, drives Chromium and asserts:
  console/page errors, broken images, HTTP status, external requests, horizontal overflow (tools/overflow.js),
@@ -278,7 +278,7 @@ def static_checks():
     pre = json.loads(re.search(r'const PRE = (\[.*?\]);', sw, re.S).group(1))
     miss = [x for x in pre if x != './' and not os.path.exists(os.path.join(ROOT, x[2:]))]
     check('static', 'sw.js PRE paths all exist (%d)' % len(pre), not miss, str(miss[:5]))
-    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v1-1' and BUILD == 'v1.1' and '/video/' in sw and '/audio/' in sw)
+    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v1-2' and BUILD == 'v1.2' and '/video/' in sw and '/audio/' in sw)
     stale = []
     for d, ds, fs in os.walk(ROOT):
         ds[:] = [x for x in ds if x not in ('shots', '.git', 'vendor', 'tests', 'docs')]
@@ -286,8 +286,71 @@ def static_checks():
             if f.endswith('.html'):
                 t = open(os.path.join(d, f), encoding='utf-8').read()
                 if 'build v1<' in t or 'build v1 ' in t: stale.append(f)
-                if 'build-tag' in t and 'build v1.1' not in t: stale.append(f)
-    check('static', 'every page shows build v1.1', not stale, str(stale[:5]))
+                if 'build-tag' in t and 'build v1.2' not in t: stale.append(f)
+    check('static', 'every page shows build v1.2', not stale, str(stale[:5]))
+
+    adm = open(os.path.join(ROOT, 'assets', 'js', 'admin.js'), encoding='utf-8').read()
+    dh = re.search(r"var DEMO_HASH = '([0-9a-f]{64})'", adm)
+    check('static', 'demo passcode hash is set (not the v1 placeholder) and stored as SHA-256 only', dh and dh.group(1) != 'd88896ddd7be84f850a575351ec2a870e88c936e8a6199897a1fb53da00d27b8')
+    check('static', 'professor passcode stays parked (placeholder)', "var ADMIN_HASH = '67ff798ce9caab2f869f30a0e986d834586b32973abac3b209c6fcfc754ef1b6'" in adm)
+
+def deep_fit(vp, browser, w, h, touch, shotdir):
+    """v1.2: DEEP CODE cards fit the landscape screen once scrolled under the sticky heading/tabs (or scroll inside the card)."""
+    for mode in (None, 'demo'):
+        ctx = new_ctx(browser, w, h, touch, mode=mode); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
+        page.add_init_script("try{localStorage.setItem('kia.scmode','deep')}catch(e){}")
+        page.add_init_script("try{const s={v:1,les:{},ride:{},viable:0,deckSeen:{},t:0};['f1','f2','f3'].forEach(i=>s.les[i]={story:9,read:1,toy:{m:{M3:1},runs:1,miss:0,stars:3},field:{stars:3,runs:1},done:1,filed:{}});localStorage.setItem('kia.v1',JSON.stringify(s));}catch(e){}")
+        tag = 'demo+' if mode else ''
+        bad = []; n = 0; clipped = 0
+        for u in ('deck/index.html', 'chapters/ch1/f1/index.html#code', 'chapters/ch1/f2/index.html#code', 'chapters/ch1/f3/index.html#code'):
+            goto(page, u)
+            if '#' in u: page.evaluate("() => KIACH.show('code', true)"); page.wait_for_timeout(200)
+            ids = page.evaluate("() => [...document.querySelectorAll('.lc-card')].map(c => c.id)")
+            for cid in ids:
+                page.evaluate("id => { const c = document.getElementById(id); const st = [...document.querySelectorAll('.topbar, .ltabs, #kia-banner')].filter(e => ['sticky','fixed'].includes(getComputedStyle(e).position)); const sb = Math.max(0, ...st.map(e => e.getBoundingClientRect().bottom)); window.scrollTo(0, c.getBoundingClientRect().top + scrollY - sb - 8); }", cid)
+                page.wait_for_timeout(30)
+                r = page.evaluate("""id => { const c = document.getElementById(id); const cr = c.getBoundingClientRect(); const st = [...document.querySelectorAll('.topbar, .ltabs, #kia-banner')].filter(e => ['sticky','fixed'].includes(getComputedStyle(e).position));
+                    const sb = Math.max(0, ...st.map(e => e.getBoundingClientRect().bottom)); const heads = [...document.querySelectorAll('.topbar .tb-title, .ltabs a')].map(e => e.getBoundingClientRect());
+                    const body = c.querySelector('.lc-body'); const inner = body && body.scrollHeight > body.clientHeight + 1;
+                    return { top: cr.top, bottom: cr.bottom, sb: sb, vh: innerHeight, headsOk: heads.every(x => x.top >= -1 && x.bottom <= innerHeight + 1), inner: !!inner, deep: !!c.querySelector('.lc-deep') }; }""", cid)
+                n += 1; clipped += r['inner']
+                if not (r['headsOk'] and r['top'] >= r['sb'] - 1 and r['bottom'] <= r['vh'] + 1): bad.append('%s %s top=%d bottom=%d sb=%d vh=%d' % (u, cid, r['top'], r['bottom'], r['sb'], r['vh']))
+            if u == 'deck/index.html':
+                page.evaluate("() => { const c = [...document.querySelectorAll('.lc-card')].sort((a, b) => b.offsetHeight - a.offsetHeight)[0]; const st = [...document.querySelectorAll('.topbar, #kia-banner')].filter(e => ['sticky','fixed'].includes(getComputedStyle(e).position)); window.scrollTo(0, c.getBoundingClientRect().top + scrollY - Math.max(0, ...st.map(e => e.getBoundingClientRect().bottom)) - 8); }")
+                page.screenshot(path=os.path.join(shotdir, 'deep-longest-card%s.png' % ('-demo' if mode else '')))
+            check(vp, '%sDEEP CODE present on %s' % (tag, u), page.evaluate("() => document.querySelectorAll('.lc-deep').length") > 0)
+        check(vp, '%sDEEP CODE fit: %d cards fit landscape screen with heading + top buttons visible' % (tag, n), not bad, '; '.join(bad[:3]))
+        print('    %s%s deep cards: %d, %d scroll internally' % (vp, ' demo' if mode else '', n, clipped))
+        ov = page.evaluate(OVERFLOW_JS); check(vp, '%sDEEP CODE: no horizontal overflow' % tag, not ov, str(ov[:2]))
+        check(vp, '%sDEEP CODE: console/page errors' % tag, not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
+        ctx.close()
+
+def demo_passcode(browser):
+    import hashlib, os
+    vp = 'demo-unlock'
+    pw = os.environ.get('KIA_DEMO_PW')
+    adm = open(os.path.join(ROOT, 'assets', 'js', 'admin.js'), encoding='utf-8').read()
+    stored = re.search(r"var DEMO_HASH = '([0-9a-f]{64})'", adm).group(1)
+    if pw:
+        check(vp, 'stored demo hash equals sha256 of the chosen passcode (trimmed, lowercase)', hashlib.sha256(pw.strip().lower().encode()).hexdigest() == stored)
+    ctx = browser.new_context(viewport={'width': 1180, 'height': 820}, service_workers='block'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
+    goto(page, 'index.html')
+    def attempt(text):
+        page.click('[data-act=demo]'); page.wait_for_selector('#kia-pass')
+        page.fill('#kia-pass', text); page.click('.pass-box button[type=submit]'); page.wait_for_timeout(400)
+        return page.evaluate("() => ({ mode: sessionStorage.getItem('kia.mode'), banner: !!document.querySelector('#kia-banner.demo'), msg: (document.querySelector('.pass-msg') || {}).textContent || '' })")
+    r = attempt('definitely-wrong'); check(vp, 'wrong demo passcode rejected', not r['banner'] and r['mode'] != 'demo', str(r))
+    page.evaluate("() => { localStorage.removeItem('kia.lock'); document.querySelectorAll('.kia-modal').forEach(m => m.remove()); }")
+    if pw:
+        r = attempt('  ' + pw.strip().upper() + ' '); page.wait_for_timeout(300)
+        check(vp, 'chosen demo passcode unlocks DEMO MODE (case/space tolerant)', r['mode'] == 'demo' and r['banner'], str(r))
+        page.evaluate("() => { sessionStorage.removeItem('kia.mode'); }")
+        goto(page, 'index.html?demo=' + pw.strip())
+        check(vp, '?demo= magic link unlocks DEMO MODE', page.evaluate("() => sessionStorage.getItem('kia.mode')") == 'demo')
+    else:
+        print('    KIA_DEMO_PW not set: unlock-by-value skipped; static hash check only')
+    check(vp, 'demo unlock: console/page errors', not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
+    ctx.close()
 
 def main():
     t0 = time.time()
@@ -310,11 +373,14 @@ def main():
             check(vp, 'pages: 0 external requests', not watch.external and not watch2.external, str((watch.external + watch2.external)[:3]))
             functional(vp, browser, w, h, touch, shotdir)
             fit_checks(vp, browser, w, h, touch, shotdir)
+            if w > h: deep_fit(vp, browser, w, h, touch, shotdir)
             offline(vp, browser, w, h, touch, shotdir)
         for vp, w, h, touch in FIT_EXTRA:
             print('== fit viewport %s (iPad + Safari chrome)' % vp)
             shotdir = os.path.join(SHOTS, vp); os.makedirs(shotdir, exist_ok=True)
             fit_checks(vp, browser, w, h, touch, shotdir)
+            deep_fit(vp, browser, w, h, touch, shotdir)
+        demo_passcode(browser)
         browser.close()
     srv.shutdown()
     by = {}
