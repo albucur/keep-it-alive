@@ -1,0 +1,10 @@
+/* Keep It Alive · admin.css · Professor console + answer ribbon panel */
+.prof-panel { position: fixed; z-index: 880; top: calc(var(--banner-h, 0px) + 8px); right: 8px; width: min(30rem, calc(100vw - 16px)); max-height: calc(100vh - var(--banner-h, 0px) - 24px); overflow-y: auto; background: #fff7ed; color: #3b1d06; border: 3px solid #f59e0b; border-radius: 14px; box-shadow: 0 16px 50px rgba(0, 0, 0, .35); padding: .9rem 1rem; }
+.prof-panel h3 { margin: 0 0 .5rem; font: 800 .9rem var(--mono); letter-spacing: .08em; }
+.prof-panel .ans { border-top: 1px dashed #f59e0b; padding: .5rem 0; font-size: .88rem; }
+.prof-panel .ans b { font-family: var(--mono); }
+.console-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); margin: 1rem 0; }
+.key-table { width: 100%; border-collapse: collapse; font-size: .84rem; }
+.key-table th, .key-table td { border-bottom: 1px solid var(--line); padding: .4rem .3rem; text-align: left; vertical-align: top; }
+.key-table th { font: 800 .7rem var(--mono); letter-spacing: .08em; color: var(--muted); }
+.key-wrap { overflow-x: auto; max-width: 100%; }

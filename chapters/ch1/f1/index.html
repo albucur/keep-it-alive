@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I.1 Oil and Water · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+</head>
+<body class="lesson ch1 f1">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER I</a>
+<div class="tb-title"><small>I.1 · CHAPTER I · THE LEAKY BUBBLE</small>Oil and Water</div>
+<span class="build-tag">build v1</span>
+</div></header>
+<nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">TOY</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "f1",
+ "idx": 1,
+ "code": "I.1",
+ "title": "Oil and Water",
+ "anchor": "Robert Hooke (1665)",
+ "crisis": "The Organism is a loose cloud of useful molecules in a tide pool and The Leak is spreading it into the sea.",
+ "mechanism": "Hydrophobic self-assembly: water's hydrogen-bond network is freest when greasy tails huddle, so two-tailed lipids form bilayers and close into bubbles with no blueprint.",
+ "unlock": "LIPID WALL (sub-card of MEMBRANE)",
+ "stack": "<b>STACK LINK · Build the Suit IV.4 · Crowd Physics</b>: molecules jostle at random, so anything not walled in spreads out (that is all The Leak is). Plus a self-contained Matter Kitchen recap: water is polar (lopsided charge), oil is not.",
+ "prev": null,
+ "next": "../f2/index.html",
+ "nextLabel": "I.2 · Bigger Is Not Better",
+ "toy": {
+  "name": "BUBBLE BUILDER · SELF-ASSEMBLY",
+  "hook": "window.KIA_TOY_I1",
+  "goal": "Wall in the Organism's contents before The Leak spreads them: keep at least 90% of the cargo inside after 60 s.",
+  "fail": "Retention falls below 90% at t = 60 s, or the lipids form micelles (no cargo space) or an open sheet (edges leak).",
+  "controls": "Pick a lipid from the shelf (tails: 1 or 2; tail length n = 12–20 carbons; head size a₀ = 0.50–0.90 nm²), drag a batch of 100–5,000 into the tray, tap RUN. The engine computes P and self-assembles the matching shape.",
+  "constraints": "Lipids are the only building material; no glue, no frame. Tray at 25 °C, seawater. Shape follows the packing parameter only.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Hide the tails",
+    "goal": "Make any structure with zero tails touching water. Expected discovery: one-tailed lipids make micelles (tails hidden, but no room inside). Pass: shape = micelle or bilayer."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Make a sheet",
+    "goal": "Make a flat double sheet. Pass: P between 0.5 and 1. Mira: \"A sheet. With edges. Edges are where water touches tails.\""
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Close the bubble",
+    "goal": "Enclose the cargo and keep ≥ 90% after 60 s. Only a closed vesicle passes (sheet half-life 12 s; vesicle half-life 600 s → 93.3% at 60 s)."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Fewest lipids",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Enclose a vesicle of radius 50 nm with the fewest lipids. Par: within 5% of N = 2·4πr²/a₀ (≈ 89,760 at a₀ = 0.70 nm²). Video-game framing in copy: \"Charm slots are limited. Spend them well.\""
+   }
+  ],
+  "par": "★ M3 passed · ★★ M3 passed in ≤ 3 RUNs · ★★★ ★★ plus M4 within 5% of par.",
+  "breakrule": {
+   "name": "TURN OFF THE HYDROPHOBIC EFFECT",
+   "what": "Water stops caring about tails. Assembly halts at once; any existing bilayer disperses (sheet and vesicle half-life drop to 3 s); retention hits 0% by t ≈ 15 s; the Organism greys out and The Leak takes a bow. Console: \"RULE BROKEN: water no longer cares. Neither does your wall.\" Switch resets on exit; it never counts toward missions or stars."
+  }
+ },
+ "field": {
+  "name": "DETERGENT DRIFT",
+  "setting": "Reef tank intake. A cleaning crew rinsed soapy buckets into the overflow; single-tail detergent molecules are slipping into the walls of a culture of Organism-like cells.",
+  "goal": "Keep the walls' average packing parameter above 0.50 through three detergent waves (20%, 40%, 60% of wall molecules).",
+  "controls": "Drag a lipid feed (standard head a₀ = 0.70 nm², P = 0.60, or small head a₀ = 0.55 nm², P = 0.77) into the intake; drag filter cartridges onto the pipe (each removes 0.10 of the detergent fraction). A live wall meter shows sheet vs micelle.",
+  "scoring": "★ all three waves held · ★★ with ≤ 3 filters · ★★★ with ≤ 1 filter (needs the small-head lipid: limit x ≤ 0.57, so only wave 3 needs one filter).",
+  "lines": "Pip: \"I thought soap made things cleaner.\" Mira: \"It does. It dissolves walls. Germs have walls. So do we.\"",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v1.1",
+  "title": "Wall Added. Wall Does Not Have Doors.",
+  "entries": [
+   {
+    "tag": "NEW FEATURE",
+    "t": "Self-assembling lipid wall. No blueprint, no foreman. Water does all the work and doesn't even know it."
+   },
+   {
+    "tag": "HARDWARE",
+    "t": "Phospholipid bilayer, about 4–5 nm thick. Heads out, tails in, both rows facing the water."
+   },
+   {
+    "tag": "THE NUMBERS",
+    "t": "Two tails: P ≈ 0.60 → bilayer. About 9 × 10⁴ lipids per 100 nm vesicle."
+   },
+   {
+    "tag": "DEPRECATED",
+    "t": "\"Oil and water hate each other.\" Molecules have no feelings. Water just likes itself more."
+   },
+   {
+    "tag": "ROLLED BACK",
+    "t": "Single-tail lipids. Formed micelles: great at hiding tails, useless at holding anything."
+   },
+   {
+    "tag": "WONTFIX",
+    "t": "Wall has no doors. Nothing gets in, nothing gets out. Ticket reassigned to v1.3 and Chapter II."
+   },
+   {
+    "tag": "KEPT / FIX",
+    "t": "Edges were the bug. Closing the sheet into a sphere is the fix. Small tears self-heal."
+   },
+   {
+    "tag": "LEDGER",
+    "t": "Hooke (1665) for the word. Gorter &amp; Grendel (1925) for counting two layers. Kauzmann (1959) for naming the effect."
+   },
+   {
+    "tag": "NEXT",
+    "t": "v1.2: make it bigger. What could go wrong."
+   }
+  ],
+  "online": {
+   "card": "LIPID WALL · ONLINE",
+   "on": "Self-sealing bilayer around the Organism's contents. Heals small tears on its own.",
+   "off": "Doors. Size control. Water balance.",
+   "next": "I.2 · Bigger Is Not Better"
+  }
+ },
+ "cards": [
+  "hydrophobic",
+  "amphiphile",
+  "packing",
+  "bilayer",
+  "hooke-cells",
+  "dep-repel"
+ ]
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

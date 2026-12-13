@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F2937">
+<title>Keep It Alive · The Tank</title>
+<link rel="stylesheet" href="assets/css/shared.css">
+<link rel="stylesheet" href="assets/css/intro.css">
+<link rel="stylesheet" href="assets/css/admin.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body class="hub-page">
+<main class="wrap hub" id="main">
+<section class="hub-hero">
+<p class="kicker">BIOLOGY · AN INTERACTIVE CASEBOOK</p>
+<h1 class="hub-title">Keep It Alive</h1>
+<p class="muted">You are the life-support officer for one fragile bubble of life. Every chapter, the tank gets harder. Keep it alive.</p>
+</section>
+<div class="tank-wrap"><div id="tank" aria-label="The Tank: zones I to IX"></div></div>
+<div class="statusbar" id="status"></div>
+<nav class="hub-buttons" aria-label="Shortcuts">
+<a class="btn" href="toys.html?from=hub" data-icon="toy">ALL TOYS &amp; FIELD TRIALS</a>
+<a class="btn" href="checkrides.html?from=hub" data-icon="ride">ALL CHECKRIDES</a>
+<a class="btn" href="deck/index.html?from=hub" data-icon="code">LIFE CODE</a>
+<a class="btn" href="archive/index.html?from=hub" data-icon="drawer">SPECIMEN DRAWER</a>
+<button type="button" class="btn ghost" data-act="save">SAVE / RESTORE</button>
+<button type="button" class="btn ghost" data-act="intro">WATCH INTRO</button>
+<button type="button" class="btn ghost" data-act="demo">DEMO MODE</button>
+</nav>
+<h2>Chapters</h2>
+<div class="ch-tiles" id="chapters"></div>
+<p class="foot muted">Works offline once loaded. Progress stays on this device; use SAVE / RESTORE to move it.</p>
+</main>
+<div class="corner-build" id="build-corner" aria-hidden="true">build v1</div>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/save.js"></script>
+<script src="assets/js/savepanel.js"></script>
+<script src="assets/js/admin.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/intro.js"></script>
+<script src="assets/js/hub.js"></script>
+</body>
+</html>

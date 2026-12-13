@@ -1,0 +1,49 @@
+{
+ "R_J_per_molK": 8.314,
+ "ATM_Pa": 101325,
+ "ZERO_C_K": 273.15,
+ "T25_K": 298.15,
+ "T35_K": 308.15,
+ "tanford": {
+  "v_per_tail": [
+   0.0274,
+   0.0269
+  ],
+  "lc": [
+   0.15,
+   0.1265
+  ],
+  "note": "v = tails·(0.0274 + 0.0269·n) nm³, l_c = 0.15 + 0.1265·n nm"
+ },
+ "k_water_fL_per_um2_s_per_osmolL": 0.02,
+ "pump_I3_fL_per_s": 1.5,
+ "toy_I1": {
+  "cargo_r_nm": 10,
+  "apex_r_nm": 50,
+  "a0_nm2": 0.7,
+  "n": 16,
+  "tails": 2,
+  "need_cargo": 3590,
+  "par_apex": 89760,
+  "P_std": 0.6017,
+  "P_small": 0.7657,
+  "P_det": 0.3
+ },
+ "toy_I3": {
+  "r_um": 5,
+  "V0_fL": 523.6,
+  "tear_volume_ratio": 1.0606,
+  "shrivel_ratio": 0.9,
+  "Pi_1osmolL_298K_kPa": 2479
+ },
+ "field_I2": {
+  "J": 40,
+  "q": 30,
+  "briefs_um3": [
+   200,
+   1000,
+   4000
+  ],
+  "par_um2": 3900
+ }
+}

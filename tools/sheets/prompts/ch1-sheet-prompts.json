@@ -1,0 +1,170 @@
+{
+ "sheets": [
+  {
+   "name": "lab-sheet-1",
+   "map": [
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "/workspace/m1-art/refs/bio-lume-lab-style-swatch.jpg",
+    "/workspace/m1-art/refs/avram-arena-drums.png",
+    "/workspace/m1-art/refs/avram-bunk-stretch.png",
+    "/workspace/m1-art/model-sheets/mira-default-sheet.jpg",
+    "/workspace/m1-art/model-sheets/pip-osmo-sheet.jpg",
+    "/workspace/m1-art/model-sheets/the-leak-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) Dawn in THE TANK bay: a shallow glass tide-pool tray on a brass stand holds a faint glowing cloud of tiny amber, teal and coral specks drifting apart in clear water; Avram leans over the rim, nose wrinkled; Mira beside him holding a softly glowing blank tablet, deadpan; Pip peers in from behind holding a sample jar; warm sunrise through the dome. Panel two (upper right) The same tide-pool tray: The Leak rises out of the water, a semi-transparent smug figure of slowly dripping water, half-lidded eyes, edges blurring to mist, the glowing specks streaming toward his open hands; Avram steps back alarmed, Mira unimpressed with arms folded, Pip clutching his sample jar. Panel three (lower left) A sunlit workbench beside THE TANK: Avram holds up a clear vial in which amber oil droplets bead and float as separate blobs in water, smug and certain; Mira, arms folded, raises one sharp brow in sceptical challenge; coral and brass instruments soft-focus behind. Panel four (lower right) Avram's wrist tablet projects a large glowing hologram above the bench: a dense network of pale-teal water-molecule beads, with one amber greasy tail wedged into it, the beads hugging the tail arranged in a stiff orderly cage while the rest move freely; Avram and Mira watch from the lower left, faces lit by the hologram. Characters: Avram is the 14-year-old boy from the Avram reference images (same face and hair), wearing a sand field vest over a dark tee with a teal wrist tablet; Mira is the 17-year-old girl from the Mira model sheet (olive field jacket, grey tee, sharp dark brows, deadpan), teen-appropriate, never romantic; Pip Osmo is the 19-year-old intern from the Pip sheet (messy sandy hair, oversized cream lab coat, teal waders, blank coloured sticky notes on sleeves); The Leak is the translucent smug water-droplet figure from The Leak sheet, cartoonish, not frightening. Bio-Lume Lab style matching the style swatch: anime/game-cinematic painted, bright biodome daylight through a glass dome, sand, coral and sunset-amber surroundings, bioluminescent teal and emerald for living things; THE TANK is a tall cylindrical glass tank with brass bands. Microscale colour code: lipids amber, water small pale-teal beads, salt ions larger coral beads. Faces large and readable, calm uncluttered lower third in each panel, teen-appropriate, no gore, no weapons. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  },
+  {
+   "name": "lab-sheet-2",
+   "map": [
+    "p5",
+    "p6",
+    "p9",
+    "p10"
+   ],
+   "refs": [
+    "/workspace/m1-art/refs/bio-lume-lab-style-swatch.jpg",
+    "/workspace/m1-art/refs/avram-arena-drums.png",
+    "/workspace/m1-art/refs/avram-bunk-stretch.png",
+    "/workspace/m1-art/model-sheets/mira-default-sheet.jpg",
+    "/workspace/m1-art/model-sheets/pip-osmo-sheet.jpg",
+    "/workspace/m1-art/model-sheets/the-leak-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) A glowing hologram above the bench: dozens of lipid molecules (round teal heads with two amber tails each) snapping together into a double sheet, two rows with tails pointing inward and heads facing out; Avram gestures at it excitedly as if diagramming an ice-hockey play with his hands; Mira watches with a small smug look. Panel two (upper right) Hologram sequence left to right: a flat lipid double sheet with ragged edges glowing warning amber, the sheet curling, and a closed glossy amber-walled sphere wrapped around teal and coral specks; Avram points at the glowing edge, Mira gives a small approving nod, Pip hopefully holds up a ring of keys. Panel three (lower left) THE TANK, late morning: inside the tall glass tank floats a small glossy amber-walled bubble with a teal glowing interior and coral specks, intact; The Leak sulks at the edge of a tray, arms crossed, dripping; Avram and Pip fist-bump in the foreground; Mira holds her tablet, deadpan, one brow up. Panel four (lower right) THE TANK bay: Avram turns a large brass dial on the tank's control pedestal, grinning; inside the tall glass tank the amber-walled bubble has swollen to beach-ball size, filling much of the water column; Mira beside him, arms folded, one brow raised in sceptical warning; sunlit dome and coral planters. Characters: Avram is the 14-year-old boy from the Avram reference images (same face and hair), wearing a sand field vest over a dark tee with a teal wrist tablet; Mira is the 17-year-old girl from the Mira model sheet (olive field jacket, grey tee, sharp dark brows, deadpan), teen-appropriate, never romantic; Pip Osmo is the 19-year-old intern from the Pip sheet (messy sandy hair, oversized cream lab coat, teal waders, blank coloured sticky notes on sleeves); The Leak is the translucent smug water-droplet figure from The Leak sheet, cartoonish, not frightening. Bio-Lume Lab style matching the style swatch: anime/game-cinematic painted, bright biodome daylight through a glass dome, sand, coral and sunset-amber surroundings, bioluminescent teal and emerald for living things; THE TANK is a tall cylindrical glass tank with brass bands. Microscale colour code: lipids amber, water small pale-teal beads, salt ions larger coral beads. Faces large and readable, calm uncluttered lower third in each panel, teen-appropriate, no gore, no weapons. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  },
+  {
+   "name": "lab-sheet-3",
+   "map": [
+    "p11",
+    "p12",
+    "p13",
+    "p14"
+   ],
+   "refs": [
+    "/workspace/m1-art/refs/bio-lume-lab-style-swatch.jpg",
+    "/workspace/m1-art/refs/avram-arena-drums.png",
+    "/workspace/m1-art/refs/avram-bunk-stretch.png",
+    "/workspace/m1-art/model-sheets/mira-default-sheet.jpg",
+    "/workspace/m1-art/model-sheets/pip-osmo-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) A holographic cutaway of an oversized amber-walled bubble projected above the tank: its outer rim glows bright teal and busy with moving specks while its centre is grey, dim and sluggish; Avram leans in, puzzled; Mira points to the grey core with a stylus, deadpan. Panel two (upper right) Above the workbench a glowing hologram of two spheres built from small glowing unit cubes, one twice as wide as the other; outer skin cubes glow teal, inner cubes glow amber, and the larger sphere has far more amber cubes; Avram counts on his fingers, focused; Mira gives a crisp nod; Pip watches over Avram's shoulder. Panel three (lower left) Pip, blank sticky notes fluttering on his sleeves, proudly holds up a brown paper bag pleated into an accordion, delighted with himself; Mira beside him gives a reluctant narrow-eyed concession look; Avram grins and mimes marking a calendar in the air; bright lab bench with brass fittings and coral. Panel four (lower right) Microscope station at the tank rim: a large brass-and-glass microscope projects a big round glowing view of a tide-pool water drop onto a curved wall: tiny single-celled swimmers, glassy diatoms, small ciliates; and clearly tucked at the lower-right edge of the round view, half behind a diatom, ONE small cute chubby eight-legged tardigrade (water bear) with stubby legs, small but unmistakable; Avram and Mira look up at the projection from the left. Characters: Avram is the 14-year-old boy from the Avram reference images (same face and hair), wearing a sand field vest over a dark tee with a teal wrist tablet; Mira is the 17-year-old girl from the Mira model sheet (olive field jacket, grey tee, sharp dark brows, deadpan), teen-appropriate, never romantic; Pip Osmo is the 19-year-old intern from the Pip sheet (messy sandy hair, oversized cream lab coat, teal waders, blank coloured sticky notes on sleeves); The Leak is the translucent smug water-droplet figure from The Leak sheet, cartoonish, not frightening. Bio-Lume Lab style matching the style swatch: anime/game-cinematic painted, bright biodome daylight through a glass dome, sand, coral and sunset-amber surroundings, bioluminescent teal and emerald for living things; THE TANK is a tall cylindrical glass tank with brass bands. Microscale colour code: lipids amber, water small pale-teal beads, salt ions larger coral beads. Faces large and readable, calm uncluttered lower third in each panel, teen-appropriate, no gore, no weapons. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  },
+  {
+   "name": "lab-sheet-4",
+   "map": [
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "refs": [
+    "/workspace/m1-art/refs/bio-lume-lab-style-swatch.jpg",
+    "/workspace/m1-art/refs/avram-arena-drums.png",
+    "/workspace/m1-art/refs/avram-bunk-stretch.png",
+    "/workspace/m1-art/model-sheets/mira-default-sheet.jpg",
+    "/workspace/m1-art/model-sheets/pip-osmo-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) THE TANK, afternoon: inside the tall glass tank a handful of small glossy amber-walled bubbles glow evenly bright teal, all healthy; Avram relaxes against the tank rail, satisfied; Mira, tablet in hand, glances meaningfully toward Pip wandering past in the background carrying two buckets. Panel two (upper right) THE TANK bay, early afternoon: Pip, cheerful and distracted, carries a small glowing amber bubble in a glass vial toward two basins on a bench, one of blue-green seawater with a white salt-crust ring and one of clear rainwater; blank coloured sticky notes on the basins are swapped, one half-peeling; Avram in the background raises a hand in warning; Mira glances up from her tablet. Panel three (lower left) The amber-walled bubble floats in the clear freshwater basin, visibly swollen, round, taut and shiny, its wall stretched thin and glowing warning amber, a soft amber alarm light pulsing over the bench; Mira stares at Pip with a stern flat look; Pip smiles nervously, hands half-raised. Panel four (lower right) The swollen bubble bursts with a gentle sparkly pop, a soft spray of glittering teal and amber specks drifting outward in the basin like confetti (calm, zero gore); Pip mortified with hands on his head; Avram wincing; Mira presses her palm to her forehead in a facepalm. Characters: Avram is the 14-year-old boy from the Avram reference images (same face and hair), wearing a sand field vest over a dark tee with a teal wrist tablet; Mira is the 17-year-old girl from the Mira model sheet (olive field jacket, grey tee, sharp dark brows, deadpan), teen-appropriate, never romantic; Pip Osmo is the 19-year-old intern from the Pip sheet (messy sandy hair, oversized cream lab coat, teal waders, blank coloured sticky notes on sleeves); The Leak is the translucent smug water-droplet figure from The Leak sheet, cartoonish, not frightening. Bio-Lume Lab style matching the style swatch: anime/game-cinematic painted, bright biodome daylight through a glass dome, sand, coral and sunset-amber surroundings, bioluminescent teal and emerald for living things; THE TANK is a tall cylindrical glass tank with brass bands. Microscale colour code: lipids amber, water small pale-teal beads, salt ions larger coral beads. Faces large and readable, calm uncluttered lower third in each panel, teen-appropriate, no gore, no weapons. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  },
+  {
+   "name": "lab-sheet-5",
+   "map": [
+    "p21",
+    "p22",
+    "p25",
+    "a3"
+   ],
+   "refs": [
+    "/workspace/m1-art/refs/bio-lume-lab-style-swatch.jpg",
+    "/workspace/m1-art/refs/avram-arena-drums.png",
+    "/workspace/m1-art/refs/avram-bunk-stretch.png",
+    "/workspace/m1-art/model-sheets/mira-default-sheet.jpg",
+    "/workspace/m1-art/model-sheets/pip-osmo-sheet.jpg",
+    "/workspace/m1-art/model-sheets/the-leak-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) Avram stands before a large glowing hologram of a membrane cross-section: small pale-teal water beads pass through the amber bilayer in both directions but more flow toward the side crowded with larger coral salt beads, which cannot pass; Mira beside him, sceptical brow raised, stylus poised. Panel two (upper right) On the bench a tall glass U-tube with a membrane at the bottom bend; the water in the faintly coral-tinted salty arm has risen higher than the clear arm; Avram presses a brass piston down on the salty arm to hold the levels even, concentrating; Mira watches deadpan holding her tablet. Panel three (lower left) THE TANK at golden hour: inside the tall glass tank an intact amber-walled bubble floats, and inside it a small glowing teal vacuole visibly pulses, squeezing out a tiny jet of water; The Leak sulks outside the glass; Avram, relaxed and proud, gestures at it; Mira beside him, tablet lowered, shows a rare, small, subtle closed-mouth warm half-smile, one corner of her mouth lifted (not a grin, not romantic); Pip in the background gives two thumbs up. Panel four (lower right) Specimen-drawer still life on a sunlit lab bench: a black ice-hockey puck lying beside a tiny glowing amber cell bubble no bigger than a grain of sand, with a brass magnifying glass and a small specimen jar, a brass drawer half-open; mysterious cold-case mood, no people. Characters: Avram is the 14-year-old boy from the Avram reference images (same face and hair), wearing a sand field vest over a dark tee with a teal wrist tablet; Mira is the 17-year-old girl from the Mira model sheet (olive field jacket, grey tee, sharp dark brows, deadpan), teen-appropriate, never romantic; Pip Osmo is the 19-year-old intern from the Pip sheet (messy sandy hair, oversized cream lab coat, teal waders, blank coloured sticky notes on sleeves); The Leak is the translucent smug water-droplet figure from The Leak sheet, cartoonish, not frightening. Bio-Lume Lab style matching the style swatch: anime/game-cinematic painted, bright biodome daylight through a glass dome, sand, coral and sunset-amber surroundings, bioluminescent teal and emerald for living things; THE TANK is a tall cylindrical glass tank with brass bands. Microscale colour code: lipids amber, water small pale-teal beads, salt ions larger coral beads. Faces large and readable, calm uncluttered lower third in each panel, teen-appropriate, no gore, no weapons. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  },
+  {
+   "name": "hist-sheet-1",
+   "map": [
+    "p7",
+    "p8",
+    "p24",
+    "a2"
+   ],
+   "refs": [
+    "/workspace/m1-art/model-sheets/hooke-historical-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) London, 1665, night: Robert Hooke (lean, slightly stooped man about 30, long brown hair, face in three-quarter shadow) sits at a tall leather-and-brass compound microscope; an oil lamp's flame is focused through a water-filled glass globe onto a thin slice of cork; cluttered natural philosopher's workshop with brass instruments and glassware. Panel two (upper right) Close view of a drawing table, 1665: a quill and ink pot beside a large engraving-style drawing of cork's honeycomb of small box-like pores (picture only); a cork bottle stopper and a small knife beside it; a hand with a lace cuff holds the quill; candlelight, warm umber tones, one teal glint on a glass globe in the background. Panel three (lower left) London, 1677, a wood-panelled Royal Society meeting room lit by tall windows: Robert Hooke, seen from three-quarter behind so his face stays in shadow, stands beside a microscope on a table as bewigged gentlemen in dark coats lean in one by one to look, faces turning from doubt to surprise. Panel four (lower right) Rivalry still life: two quills crossed over a candlelit desk with a glass prism casting a small rainbow, sealed letters with red wax (illegible), and in the background two silhouetted 17th-century gentlemen glaring at each other from opposite sides, faces in shadow. 17th-century historical painted illustration, warm period light, period palette of umber, parchment, brass and candle or window daylight with one small teal accent. NO modern people, NO teenagers, NO modern clothing or tablets, no futuristic elements. Papers and drawings show only illegible scribble or pictures. Robert Hooke's face always stays in shadow or three-quarter silhouette (no authentic portrait exists). Calm lower third in each panel. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  },
+  {
+   "name": "hist-sheet-2",
+   "map": [
+    "p15",
+    "p16",
+    "p23",
+    "a1"
+   ],
+   "refs": [
+    "/workspace/m1-art/model-sheets/leeuwenhoek-historical-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) Delft, 1674, daylight at a tall leaded window: Antonie van Leeuwenhoek (broad face, long curled wig, dark coat, white collar, as on the reference sheet) holds a tiny flat brass-plate microscope with a single bead lens right up to his eye, squinting with intense focus; behind him shelves of folded cloth bolts from his draper's shop; small glass vials of water on the table. Panel two (upper right) Leeuwenhoek's study by candlelight: he leans back from his tiny microscope with a look of pure astonishment, one hand raised; on the desk a glass of murky lake water, a quill, and folded letters with red wax seals; single teal glint in the water glass. Panel three (lower left) Delft, 1677, Leeuwenhoek's study in daylight: a short line of respectably dressed citizens (a notary in black with a white collar, a pastor, a merchant) wait their turn as one bends to peer through Leeuwenhoek's tiny brass microscope; Leeuwenhoek stands beside them, arms folded, quietly confident; documents with wax seals on the table. Panel four (lower right) Secret-lens still life: a dark wooden cabinet with a half-open drawer revealing rows of tiny brass paddle microscopes and glinting glass bead lenses on velvet, lit by a shaft of window light; no people. 17th-century historical painted illustration, warm period light, period palette of umber, parchment, brass and candle or window daylight with one small teal accent. NO modern people, NO teenagers, NO modern clothing or tablets, no futuristic elements. Papers and drawings show only illegible scribble or pictures. Robert Hooke's face always stays in shadow or three-quarter silhouette (no authentic portrait exists). Calm lower third in each panel. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  },
+  {
+   "name": "lab-sheet-R1",
+   "map": [
+    "p9",
+    "p10",
+    "p13",
+    "p14"
+   ],
+   "refs": [
+    "/workspace/m1-art/refs/bio-lume-lab-style-swatch.jpg",
+    "/workspace/m1-art/refs/avram-arena-drums.png",
+    "/workspace/m1-art/refs/avram-bunk-stretch.png",
+    "/workspace/m1-art/model-sheets/mira-default-sheet.jpg",
+    "/workspace/m1-art/model-sheets/pip-osmo-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) THE TANK, late morning: inside the tall glass tank floats a small glossy amber-walled bubble with a glowing teal interior and coral specks, intact; at the edge of a tray a small translucent smug water-droplet figure sulks with arms crossed; in the foreground Avram (blue hair, sand field vest over dark tee) and Pip (messy sandy hair, cream lab coat, teal waders) bump fists, grinning; Mira holds her tablet, deadpan, one brow up. Panel two (upper right) THE TANK bay: Avram, the boy with spiky bright BLUE hair from the Avram references, in a sand field vest over a dark tee, turns a large brass dial on the tank's control pedestal, grinning; inside the tall glass tank the amber-walled bubble has swollen to beach-ball size, filling much of the water column; Mira beside him, arms folded, one brow raised in sceptical warning. Panel three (lower left) Pip (messy sandy hair, cream lab coat, sticky notes on sleeves) proudly holds up in both hands a brown paper bag pleated into an accordion, delighted with himself; Mira beside him gives a reluctant narrow-eyed concession look; Avram (blue hair) grins and taps the air with one finger as if ticking a box; empty hands otherwise, no calendars, no paper with writing; bright lab bench with brass fittings and coral. Panel four (lower right) Microscope station: a large brass microscope projects a big round glowing teal view of a water drop onto a curved wall, filled with tiny translucent single-celled swimmers, glassy diatoms and small hairy ciliates; at the lower-right edge INSIDE the glowing round view, half hidden behind a diatom, one tiny microscopic tardigrade (water bear: a plump translucent segmented micro-animal with eight stubby clawed legs and a round snout), the same tiny scale as the other microbes, easy to miss; NO animals outside the projection; Avram and Mira look up at it from the left. Characters: Avram is the 14-year-old boy from the Avram reference images (same face and hair), wearing a sand field vest over a dark tee with a teal wrist tablet; Mira is the 17-year-old girl from the Mira model sheet (olive field jacket, grey tee, sharp dark brows, deadpan), teen-appropriate, never romantic; Pip Osmo is the 19-year-old intern from the Pip sheet (messy sandy hair, oversized cream lab coat, teal waders, blank coloured sticky notes on sleeves); The Leak is the translucent smug water-droplet figure from The Leak sheet, cartoonish, not frightening. Bio-Lume Lab style matching the style swatch: anime/game-cinematic painted, bright biodome daylight through a glass dome, sand, coral and sunset-amber surroundings, bioluminescent teal and emerald for living things; THE TANK is a tall cylindrical glass tank with brass bands. Microscale colour code: lipids amber, water small pale-teal beads, salt ions larger coral beads. Faces large and readable, calm uncluttered lower third in each panel, teen-appropriate, no gore, no weapons. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  },
+  {
+   "name": "lab-sheet-R2",
+   "map": [
+    "p13",
+    "p14",
+    "p13b",
+    "p14b"
+   ],
+   "refs": [
+    "/workspace/m1-art/refs/bio-lume-lab-style-swatch.jpg",
+    "/workspace/m1-art/refs/avram-arena-drums.png",
+    "/workspace/m1-art/refs/avram-bunk-stretch.png",
+    "/workspace/m1-art/model-sheets/mira-default-sheet.jpg",
+    "/workspace/m1-art/model-sheets/pip-osmo-sheet.jpg"
+   ],
+   "prompt": "2x2 four-panel grid of four separate equal 4:3 illustrations: panel one (upper left) Pip's pleated bag: exactly three different people: on the left Avram, the boy with spiky bright BLUE hair in a sand field vest over a dark tee, grinning and pointing at the bag; in the centre Mira (olive jacket, dark hair bun) with a reluctant narrow-eyed concession look; on the right Pip (messy sandy hair, cream lab coat, coloured sticky notes) proudly holding up a brown paper bag pleated into a zigzag accordion; nobody holds any paper, calendar or sign; bright lab bench, brass fittings and coral. Panel two (upper right) Microscope station: a large brass microscope projects a big round glowing teal circle of magnified pond water onto a curved wall; the circle is filled with many tiny translucent single-celled organisms, glassy geometric diatoms and small hairy ciliates; near the bottom-right edge inside the circle, one very small amber-tinted tardigrade micro-animal, barrel-shaped segmented body with eight stubby legs, no bigger than the diatoms around it and partly behind one, easy to miss; no seals, no mammals, no large creatures anywhere; Avram (blue hair) and Mira look up at the projection from the left side of the frame. Panel three (lower left) Alternate angle of the same moment: exactly three different people: on the left Avram, the boy with spiky bright BLUE hair in a sand field vest over a dark tee, grinning and pointing at the bag; in the centre Mira (olive jacket, dark hair bun) with a reluctant narrow-eyed concession look; on the right Pip (messy sandy hair, cream lab coat, coloured sticky notes) proudly holding up a brown paper bag pleated into a zigzag accordion; nobody holds any paper, calendar or sign; bright lab bench, brass fittings and coral. Panel four (lower right) Alternate angle of the same moment, slightly closer: a large brass microscope projects a big round glowing teal circle of magnified pond water onto a curved wall; the circle is filled with many tiny translucent single-celled organisms, glassy geometric diatoms and small hairy ciliates; near the bottom-right edge inside the circle, one very small amber-tinted tardigrade micro-animal, barrel-shaped segmented body with eight stubby legs, no bigger than the diatoms around it and partly behind one, easy to miss; no seals, no mammals, no large creatures anywhere; Avram (blue hair) and Mira look up at the projection from the left side of the frame. Characters: Avram is the 14-year-old boy from the Avram reference images (same face and hair), wearing a sand field vest over a dark tee with a teal wrist tablet; Mira is the 17-year-old girl from the Mira model sheet (olive field jacket, grey tee, sharp dark brows, deadpan), teen-appropriate, never romantic; Pip Osmo is the 19-year-old intern from the Pip sheet (messy sandy hair, oversized cream lab coat, teal waders, blank coloured sticky notes on sleeves); The Leak is the translucent smug water-droplet figure from The Leak sheet, cartoonish, not frightening. Bio-Lume Lab style matching the style swatch: anime/game-cinematic painted, bright biodome daylight through a glass dome, sand, coral and sunset-amber surroundings, bioluminescent teal and emerald for living things; THE TANK is a tall cylindrical glass tank with brass bands. Microscale colour code: lipids amber, water small pale-teal beads, salt ions larger coral beads. Faces large and readable, calm uncluttered lower third in each panel, teen-appropriate, no gore, no weapons. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel."
+  }
+ ],
+ "singles": [
+  {
+   "name": "hist-p7-R1",
+   "refs": [
+    "/workspace/m1-art/model-sheets/hooke-historical-sheet.jpg"
+   ],
+   "prompt": "Single 4:3 painting. London, 1665, night: Robert Hooke (lean, slightly stooped man about 30, long brown hair, dark doublet, as on the reference sheet) seen from behind his shoulder in three-quarter back view, his face turned away from the viewer and lost in deep shadow, only the silhouette of his hair and cheek edge visible, bent over a tall leather-and-brass compound microscope; an oil lamp's flame is focused through a water-filled glass globe onto a thin slice of cork on the stage, the brightest spot in the image; cluttered natural philosopher's workshop with brass instruments and glassware. 17th-century historical painted illustration, warm period light, period palette of umber, parchment, brass and candle or window daylight with one small teal accent. NO modern people, NO teenagers, NO modern clothing or tablets, no futuristic elements. Papers and drawings show only illegible scribble or pictures. Robert Hooke's face always stays in shadow or three-quarter silhouette (no authentic portrait exists). Calm lower third in each panel. Clean thin gutters between the four equal panels. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos, and NO readable screens anywhere in any panel.",
+   "verdict": "rejected (rendered 4 repeated strips)"
+  },
+  {
+   "name": "hist-p7-R2",
+   "refs": [
+    "/workspace/m1-art/model-sheets/hooke-historical-sheet.jpg"
+   ],
+   "prompt": "One single full-frame painting, not a grid, not a triptych, no repeated panels. London, 1665, night: Robert Hooke (lean, slightly stooped man about 30, long brown hair, dark doublet with white collar, as on the reference sheet) seen from behind his shoulder in three-quarter back view, his face turned away and lost in deep shadow, bent over a tall leather-and-brass compound microscope on a wooden table; an oil lamp's flame is focused through a water-filled glass globe onto a thin slice of cork on the stage, the brightest spot; cluttered natural philosopher's workshop with brass instruments and glassware. 17th-century historical painted illustration, warm candle light, umber, parchment and brass palette with one small teal accent. NO modern people, NO teenagers, NO modern clothing or tablets. Absolutely NO text, NO labels, NO captions, NO words, NO letters, NO numbers, NO logos anywhere.",
+   "verdict": "kept as p7"
+  }
+ ]
+}

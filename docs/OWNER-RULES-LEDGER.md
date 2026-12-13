@@ -1,0 +1,33 @@
+# Keep It Alive · OWNER RULES LEDGER
+
+## Standing rules (Alex, 2026-12-13)
+1. **Build on the bot's own computer**, not in the Cursor agent: working copy, coding, tests, typechecks, builds, screenshots and screenshot review all happen there.
+2. **The Cursor agent only publishes finished, verified work.** Pack each passing milestone as a numbered archive (`site-vNN.tar.gz`) in the persistent store with its SHA-256, then send a short exact job: (a) create `backup/main-<current main sha>`; (b) verify archive SHA-256, stop on mismatch; (c) replace main's content keeping named folders, commit with the given message, push; (d) follow-up commit updating STATUS.md with the new sha; (e) quick live checks (URLs 200, version string) and report shas. Small runs; a fresh run per publish.
+3. **Milestones and saves:** conservative milestones; save a numbered version after each (archive + SHA-256, optional `milestone/vNN` branch); never publish partial milestones unless asked; never leave much work unsaved.
+4. **Backups:** `backup/main-<sha>` before every publish; keep only the previous one or two backups (branches and archives); prune older.
+5. **Docs stay current:** STATUS.md after every step (live, shas, tests, waiting on Alex, open questions, please-test list); HANDOVER.md and README.md good enough for a zero-knowledge bot; a patch list; never any credentials in files.
+6. **Cost and stability:** look at screenshots once; run long jobs in the background; resume from the last saved milestone after a crash; progress updates only at real milestones (every 10–20 min at most).
+7. Overnight rule (2026-12-13): don't start a full milestone above 95% usage; publish after Chapter I and at the end.
+
+## M0 decisions (all defaults accepted)
+1. Hub artifact: one evolving creature, *The Organism*.
+2. Ghost guide: Charlie (Darwin) as hologram guide from Ch III; Lynn Margulis stars in Ch IV.
+3. No anchor book as spine; Shubin (*Your Inner Fish*) as Ch V–VII source; Nick Lane (*The Vital Question*) as background for Ch II and IV.
+4. 9 chapters + Finale.
+5. Checkride tiers: Tide Pool → Reef → Savanna → Deep Vent.
+6. One `BONUS:` *Build the Suit* cameo in the Finale only.
+7. Repo `albucur/keep-it-alive` (public, GitHub Pages).
+8. Field Trials built from Chapter I.
+9. Optional booster shelf name: *Field Upgrades* (non-weapon).
+10. Reuse Avram canonicals from `albucur/physics-workshop` (`refs/avram-arena-drums.png`, `refs/avram-bunk-stretch.png`).
+
+## Chapter I decisions (all defaults accepted)
+1. Card vault is **LIFE CODE** everywhere. 2. The 3 lesson Toys are three modes of one BUBBLE BUILDER engine. 3. Keep 3 lessons (doors/gates deferred to Ch II and IX). 4. Pip's I.3 salt blunder and I.2 P04 concession stay. 5. Hidden tardigrade in I.2 P05. 6. Mira's half-smile at I.3 P08 (full smile saved for the Finale). 7. Hooke's face shadowed in historical panels. 8. Real SI units with a unit picker on every numeric answer. 9. Full 4-tier ladder on Ch I (30 items; draws 5/4/3/3, passes 4/3/2/2). 10. *Build the Suit* cited by chapter with self-contained bridge cards. 11. One-line simplification note on each Field Trial result. 12. Ch I panels generated in one pass; reroll only real defects.
+
+## Personal tie-ins (Alex, 2026-12-13)
+- Avram: **ice hockey is the principal tie-in**; volleyball and drums secondary; video games stay.
+- Kids are at school overseas (Avram in India); don't imply they're at the Falls Church home.
+
+## Style
+- Bio-Lume Lab look: warm sunset amber, sandstone and coral against a bioluminescent teal/emerald tank; zero text in generated art.
+- Historical sheets generated strictly separate from the lab cast.

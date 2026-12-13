@@ -1,0 +1,38 @@
+Keep It Alive v1 · verify_answers report
+seeds per item: 200 · items: 30 · checks passed: 34009 · failed: 0 · warnings: 2
+
+C1T1  tide     tools   tol 0.02   units µm⁻¹,µm,µm²,µm³              seed1 answer = 2
+C1T2  tide     tools   tol 0.02   units no unit,nm,nm²,nm³           seed1 answer = 0.43813985771299674
+C1T3  tide     commit  tol 0.02   units × (no unit),fL,osmol/L,µm³   seed1 answer = 4
+C1T4  tide     tools   tol 0.02   units kPa,atm,MPa,Pa,Pa·L,mol/L,J  seed1 answer = 2163.5314349999994
+C1T5  tide     bug     tol 0.02   units lipids,nm²,nm³,mol           seed1 answer = 95033.17777109124
+C1T6  tide     commit  (no numeric part)
+C1T7  tide     plan    tol exact  units pumps,fL/s,µm³,s             seed1 answer = 2
+C1T8  tide     mc      (no numeric part)
+C1R1  reef     tools   tol 0.02   units µm,nm,µm²,µm⁻¹               seed1 answer = 3.8181818181818183
+C1R2  reef     tools   tol exact  units daughters,µm,µm³,zmol/s      seed1 answer = 14
+C1R3  reef     bug     tol 0.02   units atm,kPa,MPa,J,mol/L,°C       seed1 answer = 12.026889217863308
+C1R4  reef     plan    tol 0.02   units no unit,µm,µm²,zmol/s        seed1 answer = 1.6
+C1R5  reef     tools   tol 0.003  units osmol/L,mol/m³,kPa,%         seed1 answer = 0.9566303671497991
+C1R6  reef     commit  (no numeric part)
+C1R7  reef     plan    tol 0.02   units osmol/L,mol/m³,kPa,%         seed1 answer = 0.72
+C1R8  reef     bug     (no numeric part)
+C1S1  savanna  tools   tol 0.01   units L,mL,osmol/L,osmol           seed1 answer = 1607.3999999999999
+C1S2  savanna  tools   tol 0.02   units µm,nm,µm²,µm⁻¹               seed1 answer = 4
+C1S3  savanna  commit  tol 0.01   units kPa,atm,MPa,Pa,Pa·L,mol/L,J  seed1 answer = 768.5877299999999
+C1S4  savanna  plan    tol exact  units pumps,fL/s,µm³,s             seed1 answer = 6
+C1S5  savanna  bug     tol 0.02   units no unit (layers),m²,µm²,cells seed1 answer = 2.04
+C1S6  savanna  mc      (no numeric part)
+C1S7  savanna  tools   tol 0.02   units %,µm,nm,µm²                  seed1 answer = 0.5
+C1S8  savanna  plan    (no numeric part)
+C1D1  vent     argue   (no numeric part)
+C1D2  vent     argue   (no numeric part)
+C1D3  vent     argue   (no numeric part)
+C1D4  vent     argue   (no numeric part)
+C1D5  vent     commit  tol 0.02   units × (no unit),fL,osmol/L,µm³   seed1 answer = 2.033037061881603
+C1D6  vent     tools   tol 0.01   units lipids,nm²,nm³,mol           seed1 answer = 141555.67698125096
+LIFE CODE: 17 card equations strict-compiled with KaTeX 0.16.11
+
+WARN C1T7: a named-mistake value equals the integer answer in 62 of 200 seeds (harmless: the right answer is checked first, so the student is marked right)
+WARN C1S4: a named-mistake value equals the integer answer in 22 of 200 seeds (harmless: the right answer is checked first, so the student is marked right)
+RESULT: PASS

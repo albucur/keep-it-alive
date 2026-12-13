@@ -1,0 +1,24 @@
+# Keep It Alive · PATCH LIST (open fixes and requests)
+
+## Open: needs Alex
+- [ ] **Passcodes:** replace placeholder Professor/Demo hashes in `assets/js/admin.js` (`ADMIN_HASH`, `DEMO_HASH`) once Alex picks passcodes. Never store the plaintext.
+
+## Kept art flaws (minor; reroll only if Alex asks)
+- p2: The Leak rises inside the tank column rather than out of the tray.
+- p4: faint Leak-like ghost in the background.
+- p6: Pip holds the finished sphere instead of a ring of keys.
+- p10: brass dial has tick marks only (fine, no numerals).
+- p11: Pip, not Mira, points at the grey core.
+- p13: The Leak cameos in the background; Mira also touches the bag.
+- p14: hidden tardigrade is larger and more prominent than "easy to miss".
+- p15/p16: Leeuwenhoek's microscope drawn tube-style, not a flat paddle.
+- p20: burst spray forms a Leak-like smiling face (reads as The Leak gloating).
+- p22, p25: Avram in a red sweater (from the drums canonical) instead of the vest; p25 Mira small in frame.
+- Story panels are 576×432 JPEG (crisp at lesson size; could be regenerated at higher resolution later).
+
+## Polish ideas (not blocking)
+- verify_answers warnings C1T7 / C1S4: a named-mistake value can equal the integer answer for some seeds (harmless; right answer is checked first). Could re-tune the mistake generators.
+- Toast messages sit over the toy controls for ~2.6 s after a win; consider docking them lower on small screens.
+
+## Done in v1
+- Splash crash (tier key shadowed) fixed; story dots 44 px; SW media skip; real art wired in.

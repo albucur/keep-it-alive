@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I.3 The Water Rush · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+</head>
+<body class="lesson ch1 f3">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER I</a>
+<div class="tb-title"><small>I.3 · CHAPTER I · THE LEAKY BUBBLE</small>The Water Rush</div>
+<span class="build-tag">build v1</span>
+</div></header>
+<nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">TOY</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "f3",
+ "idx": 3,
+ "code": "I.3",
+ "title": "The Water Rush",
+ "anchor": "Leeuwenhoek's witnesses and Hooke's replication (1677)",
+ "crisis": "Pip swaps the sticky notes and drops the seawater-salty Organism into fresh water; it swells and pops.",
+ "mechanism": "Osmosis: the membrane lets water through but not salt, so water flows toward the saltier side; osmotic pressure Π = cRT is far more than a bare bilayer can hold, so cells add a wall, match the salt, or pump water out.",
+ "unlock": "WATER BAILER (completes MEMBRANE · SYSTEM ONLINE)",
+ "stack": "<b>STACK LINK · Build the Suit Ch III · Pascal</b>: pressure in a fluid pushes equally in every direction, and it takes a real push (force per area) to stop a flow. Osmotic pressure is that push.",
+ "prev": "../f2/index.html",
+ "next": "../ride.html",
+ "nextLabel": "MIRA ASKS · CHECKRIDE",
+ "toy": {
+  "name": "BUBBLE BUILDER · WATER RUSH",
+  "hook": "window.KIA_TOY_I3",
+  "goal": "Keep the cell intact for 60 s while the outside salinity swings; par: fewest pumps.",
+  "fail": "Volume above +6% (membrane tears; area strain over 4%) or below −10% (cell shrivels and stalls).",
+  "controls": "Outside salinity follows the mission's schedule; Avram places pumps (each removes 1.5 fL/s of water, i.e. 1.5 µm³/s), toggles a wall (holds up to a set pressure), or adds trapped solute to match. Rhythm cue: each pump pulses on a steady eighth-note beat (drum tie-in, sound optional).",
+  "constraints": "Cell radius 5.0 µm (V₀ = 523.6 fL), inside 1.00 osmol/L, water permeability k = 0.02 fL µm⁻² s⁻¹ per osmol/L, membrane tears at 4% area strain.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Which way?",
+    "goal": "Commit, then see: predict swell / shrink / nothing for three beakers (fresh 0.00, matched 1.00, brine 2.00 osmol/L); then watch."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Find the match",
+    "goal": "Dial the outside salinity until the cell neither swells nor shrinks. Pass: 1.00 ± 0.02 osmol/L."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Survive the swing",
+    "goal": "Outside drops to 0.20 osmol/L for 60 s. Pumps needed for initial inflow: Q = 5.03 fL/s → n = 4. Par: 4 pumps."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Wall or pump?",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Choose a wall instead: what pressure must it hold in fresh water at 25 °C? Π = cRT = 2.48 MPa ≈ 24.5 atm."
+   }
+  ],
+  "par": "★ M1–M3 passed · ★★ M3 at par (no extra pumps) · ★★★ ★★ plus M4 within ±3%.",
+  "breakrule": {
+   "name": "LET SALT THROUGH THE MEMBRANE",
+   "what": "The membrane becomes leaky to solutes. Salt crosses until inside equals outside, so osmotic swelling never happens; but every useful molecule leaks out too and the Organism's contents match the sea within about 10 s (The Leak wins on points). Console: \"No more water rush. Also no more you.\" Never counts toward missions or stars."
+  }
+ },
+ "field": {
+  "name": "STORM, THEN SUN",
+  "setting": "Tidewell's outer tide pools. At 09:00 a storm drain bursts and floods a 1,000 L culture pool with 600 L of rain; by afternoon the savanna sun is evaporating it.",
+  "goal": "Keep a tray of marine cells (inside 1.00 osmol/L) between −10% and +6% volume through a compressed 3-minute day.",
+  "controls": "Timeline drag-and-drop: brine top-ups (3.0 osmol/L, 50 L blocks), pumps per tray, a shade canopy that halves evaporation, and one emergency move to the reef tank (costs a star).",
+  "scoring": "★ tray survives · ★★ no emergency move and ≤ par brine (250 L) · ★★★ ★★ plus canopy timed so no top-up is wasted.",
+  "lines": "Pip: \"Rain is just free water, right?\" Mira: \"For ferns.\"",
+  "time": "4–5 min"
+ },
+ "log": {
+  "version": "v1.3",
+  "title": "Stopped Exploding. Mostly.",
+  "entries": [
+   {
+    "tag": "NEW FEATURE",
+    "t": "Water bailer: a pulsing pump vacuole that throws water out as fast as it leaks in."
+   },
+   {
+    "tag": "HARDWARE",
+    "t": "Selective wall: water crosses, salt doesn't. Turns out that's both the problem and the point."
+   },
+   {
+    "tag": "THE NUMBERS",
+    "t": "Seawater vs fresh: Π ≈ 24 atm. Bare bilayer tears at about +6% volume."
+   },
+   {
+    "tag": "DEPRECATED",
+    "t": "\"Salt sucks water in.\" Nothing sucks. More free water crosses from the dilute side."
+   },
+   {
+    "tag": "ROLLED BACK",
+    "t": "Pip's sticky-note labelling system."
+   },
+   {
+    "tag": "WONTFIX",
+    "t": "Armour-plated wall. Holds 24 atm, but then nothing gets in or out. Plants took that build; we didn't."
+   },
+   {
+    "tag": "KEPT / FIX",
+    "t": "Pumps sized to inflow: ⌈k·A·ΔC / p⌉. Brine top-ups for storm days."
+   },
+   {
+    "tag": "LEDGER",
+    "t": "Leeuwenhoek and his Delft witnesses (1677). Hooke (Nov 1677) for checking instead of sneering. Pfeffer and van 't Hoff (1877–87) for the pressure."
+   },
+   {
+    "tag": "NEXT",
+    "t": "The bailer runs on credit. The Drain has sent an invoice."
+   }
+  ],
+  "online": {
+   "card": "MEMBRANE · SYSTEM ONLINE",
+   "on": "Self-sealing lipid wall · size governor · water bailer. The Organism holds its insides in, its size in check and its water out.",
+   "off": "POWER. Every pump stroke is billed, and nothing is paying.",
+   "next": "Chapter II · Power Plant"
+  }
+ },
+ "cards": [
+  "osmosis",
+  "vanthoff",
+  "bvh",
+  "lysis",
+  "osmofix"
+ ]
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

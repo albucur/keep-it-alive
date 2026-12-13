@@ -1,0 +1,446 @@
+{
+ "C1T1": {
+  "tier": "tide",
+  "fmt": "tools",
+  "cards": [
+   "sav"
+  ],
+  "seed1_params": {
+   "r": 1.5
+  },
+  "seed1_answer": 2,
+  "unit": "µm⁻¹",
+  "tol": 0.02,
+  "key_html": "cards: sav<br><b>2 µm⁻¹</b>"
+ },
+ "C1T2": {
+  "tier": "tide",
+  "fmt": "tools",
+  "cards": [
+   "packing"
+  ],
+  "seed1_params": {
+   "n": 14,
+   "a0": 0.96
+  },
+  "seed1_answer": 0.43813985771299674,
+  "unit": "no unit",
+  "tol": 0.02,
+  "key_html": "cards: packing<br><b>0.4381 no unit</b><br>follow: Cylinder (rod) micelles: 1/3 < P ≤ 1/2"
+ },
+ "C1T3": {
+  "tier": "tide",
+  "fmt": "commit",
+  "cards": [
+   "osmosis",
+   "bvh",
+   "lysis"
+  ],
+  "seed1_params": {
+   "c1": 0.8,
+   "c2": 0.2
+  },
+  "seed1_answer": 4,
+  "unit": "× (no unit)",
+  "tol": 0.02,
+  "key_html": "predict: It swells: water rushes in<br><b>4 × (no unit)</b><br>follow: It tears at about ×1.06, long before reaching the ideal factor"
+ },
+ "C1T4": {
+  "tier": "tide",
+  "fmt": "tools",
+  "cards": [
+   "vanthoff"
+  ],
+  "seed1_params": {
+   "dc": 0.85,
+   "tc": 33
+  },
+  "seed1_answer": 2163.5314349999994,
+  "unit": "kPa",
+  "tol": 0.02,
+  "key_html": "cards: vanthoff<br><b>2164 kPa</b>"
+ },
+ "C1T5": {
+  "tier": "tide",
+  "fmt": "bug",
+  "cards": [
+   "bilayer"
+  ],
+  "seed1_params": {
+   "r": 55,
+   "a0": 0.8
+  },
+  "seed1_answer": 95033.17777109124,
+  "unit": "lipids",
+  "tol": 0.02,
+  "key_html": "bad line 2<br>why: He used the volume (4/3)πr³ instead of the area 4πr²<br><b>95030 lipids</b>"
+ },
+ "C1T6": {
+  "tier": "tide",
+  "fmt": "commit",
+  "cards": [
+   "sav",
+   "rmax"
+  ],
+  "seed1_params": {
+   "r": 1
+  },
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "predict: Supply falls behind demand<br>follow: × 1/2"
+ },
+ "C1T7": {
+  "tier": "tide",
+  "fmt": "plan",
+  "cards": [
+   "osmofix"
+  ],
+  "seed1_params": {
+   "r": 3,
+   "dc": 0.9,
+   "pump": 1.5
+  },
+  "seed1_answer": 2,
+  "unit": "pumps",
+  "tol": "exact",
+  "key_html": "plan: 1) Measure the concentration gap ΔC across the membrane 2) Compute the inflow Q = k·4πr²·ΔC 3) Divide Q by one pump’s rate and round UP 4) Install the pumps before the cell swells<br><b>2 pumps</b>"
+ },
+ "C1T8": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "hydrophobic",
+   "dep-repel"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "mc: Tails huddling frees the water around them; the water’s gain in freedom drives the assembly<br>follow: Liquid water with its hydrogen-bond network"
+ },
+ "C1R1": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "rmax",
+   "sav"
+  ],
+  "seed1_params": {
+   "J": 70,
+   "q": 55
+  },
+  "seed1_answer": 3.8181818181818183,
+  "unit": "µm",
+  "tol": 0.02,
+  "key_html": "cards: rmax, sav<br><b>3.818 µm</b>"
+ },
+ "C1R2": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "divide"
+  ],
+  "seed1_params": {
+   "J": 40,
+   "q": 30,
+   "r": 9.5
+  },
+  "seed1_answer": 14,
+  "unit": "daughters",
+  "tol": "exact",
+  "key_html": "cards: divide<br><b>14 daughters</b>"
+ },
+ "C1R3": {
+  "tier": "reef",
+  "fmt": "bug",
+  "cards": [
+   "vanthoff"
+  ],
+  "seed1_params": {
+   "dc": 0.5,
+   "tc": 20
+  },
+  "seed1_answer": 12.026889217863308,
+  "unit": "atm",
+  "tol": 0.02,
+  "key_html": "bad line 2<br>why: Temperature must be in kelvin (T + 273.15)<br><b>12.03 atm</b>"
+ },
+ "C1R4": {
+  "tier": "reef",
+  "fmt": "plan",
+  "cards": [
+   "fold",
+   "rmax"
+  ],
+  "seed1_params": {
+   "J": 50,
+   "q": 30,
+   "r": 8
+  },
+  "seed1_answer": 1.6,
+  "unit": "no unit",
+  "tol": 0.02,
+  "key_html": "plan: 1) Find r_max = 3J/q 2) Compare the radius with r_max 3) Fold factor f = r / r_max (folding multiplies area only)<br><b>1.6 no unit</b>"
+ },
+ "C1R5": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "lysis",
+   "bvh"
+  ],
+  "seed1_params": {
+   "eps": 0.03,
+   "cin": 1
+  },
+  "seed1_answer": 0.9566303671497991,
+  "unit": "osmol/L",
+  "tol": 0.003,
+  "key_html": "cards: lysis, bvh<br><b>0.957 osmol/L</b>"
+ },
+ "C1R6": {
+  "tier": "reef",
+  "fmt": "commit",
+  "cards": [
+   "vanthoff"
+  ],
+  "seed1_params": {
+   "d": 30
+  },
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "predict: The air bubble shrinks; the cell stays the same size<br>follow: 1/(1 + d/10) of its surface volume (Boyle)"
+ },
+ "C1R7": {
+  "tier": "reef",
+  "fmt": "plan",
+  "cards": [
+   "bvh"
+  ],
+  "seed1_params": {
+   "ct": 0.6,
+   "ratio": 1.2
+  },
+  "seed1_answer": 0.72,
+  "unit": "osmol/L",
+  "tol": 0.02,
+  "key_html": "plan: 1) Note the solute is trapped: C_inside × V stays constant 2) At equilibrium in the test bath, inside = outside = C_test at volume V_test 3) So C_iso = C_test × V_test / V₀<br><b>0.720 osmol/L</b>"
+ },
+ "C1R8": {
+  "tier": "reef",
+  "fmt": "bug",
+  "cards": [
+   "sav",
+   "rmax"
+  ],
+  "seed1_params": {
+   "rs": 1.5,
+   "rb": 10
+  },
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "bad line 3<br>why: Skin per inside falls as 3/r, so the big cell has too little skin for its insides"
+ },
+ "C1S1": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "bvh"
+  ],
+  "seed1_params": {
+   "v1": 1900,
+   "c1": 0.94
+  },
+  "seed1_answer": 1607.3999999999999,
+  "unit": "L",
+  "tol": 0.01,
+  "key_html": "cards: bvh<br><b>1607 L</b><br>BUILT STEP: The amount of salt is the hidden constant: osmoles = C × V before and after."
+ },
+ "C1S2": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "fold"
+  ],
+  "seed1_params": {
+   "J": 30,
+   "q": 15
+  },
+  "seed1_answer": 4,
+  "unit": "µm",
+  "tol": 0.02,
+  "key_html": "cards: fold<br><b>4 µm</b><br>follow: When the length is not much longer than the radius (ends matter)<br>BUILT STEP: Model a long thread as a cylinder with ends ignored: A/V = 2/a."
+ },
+ "C1S3": {
+  "tier": "savanna",
+  "fmt": "commit",
+  "cards": [
+   "vanthoff",
+   "osmofix"
+  ],
+  "seed1_params": {
+   "dc": 0.3
+  },
+  "seed1_answer": 768.5877299999999,
+  "unit": "kPa",
+  "tol": 0.01,
+  "key_html": "predict: The walled cell holds; the wall-less one swells and pops<br><b>768.6 kPa</b>"
+ },
+ "C1S4": {
+  "tier": "savanna",
+  "fmt": "plan",
+  "cards": [
+   "osmofix"
+  ],
+  "seed1_params": {
+   "r": 8,
+   "dc": 0.5
+  },
+  "seed1_answer": 6,
+  "unit": "pumps",
+  "tol": "exact",
+  "key_html": "plan: 1) Membrane area A = 4πr² 2) Inflow Q = k·A·ΔC 3) Pumps n = ⌈Q / 1.5⌉<br><b>6 pumps</b>"
+ },
+ "C1S5": {
+  "tier": "savanna",
+  "fmt": "bug",
+  "cards": [
+   "bilayer"
+  ],
+  "seed1_params": {
+   "n": 4,
+   "ac": 100,
+   "film": 0.816
+  },
+  "seed1_answer": 2.04,
+  "unit": "no unit (layers)",
+  "tol": 0.02,
+  "key_html": "bad line 3<br>why: He divided the wrong way: layers = film area ÷ cell surface<br><b>2.04 no unit (layers)</b>"
+ },
+ "C1S6": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "rmax",
+   "osmofix"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "mc: Pumps sit in the membrane, so pump capacity also scales with r² while demand scales with r³<br>follow: More membrane per volume: folds, threads or division"
+ },
+ "C1S7": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "sav",
+   "bilayer"
+  ],
+  "seed1_params": {
+   "t": 5,
+   "r": 3
+  },
+  "seed1_answer": 0.5,
+  "unit": "%",
+  "tol": 0.02,
+  "key_html": "cards: sav, bilayer<br><b>0.5 %</b><br>BUILT STEP: Thin shell: shell volume ≈ area × thickness, so fraction ≈ 4πr²t ÷ (4/3)πr³ = 3t/r."
+ },
+ "C1S8": {
+  "tier": "savanna",
+  "fmt": "plan",
+  "cards": [
+   "osmofix",
+   "bvh"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "plan: 1) Wait for the rain; add brine with it to lift the pool back above 0.943 osmol/L 2) Keep pumps on standby in case the brine runs late 3) Raise the shade canopy early in the afternoon, before evaporation passes the limit"
+ },
+ "C1D1": {
+  "tier": "vent",
+  "fmt": "argue",
+  "cards": [
+   "packing",
+   "amphiphile"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "stance: Disagree: thickness is set by tail length (l_c); a thicker wall also blocks traffic in and out<br>hold: Hold: tail length sets thickness, and traffic matters"
+ },
+ "C1D2": {
+  "tier": "vent",
+  "fmt": "argue",
+  "cards": [
+   "vanthoff"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "stance: No: pressure acts inside and out, and water barely compresses<br>hold: Hold: no crushing for a water-filled cell"
+ },
+ "C1D3": {
+  "tier": "vent",
+  "fmt": "argue",
+  "cards": [
+   "animalcules"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "stance: Not dust: respectable witnesses watched, and Hooke reproduced it in 1677<br>hold: Hold: witnesses plus independent replication"
+ },
+ "C1D4": {
+  "tier": "vent",
+  "fmt": "argue",
+  "cards": [
+   "fold",
+   "rmax"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "tol": null,
+  "key_html": "stance: Not done: folding fixes area, but food still has to travel to the centre, and that trip grows with size<br>hold: Hold: distance to the middle is the next wall (Chapter V)"
+ },
+ "C1D5": {
+  "tier": "vent",
+  "fmt": "commit",
+  "cards": [
+   "vanthoff"
+  ],
+  "seed1_params": {
+   "th": 333,
+   "dc": 1.2
+  },
+  "seed1_answer": 2.033037061881603,
+  "unit": "× (no unit)",
+  "tol": 0.02,
+  "key_html": "predict: Roughly doubles<br><b>2.033 × (no unit)</b><br>follow: Only roughly: near 350 °C water and solutes are far from ideal"
+ },
+ "C1D6": {
+  "tier": "vent",
+  "fmt": "tools",
+  "cards": [
+   "bilayer"
+  ],
+  "seed1_params": {
+   "r": 65,
+   "d": 4.5,
+   "a0": 0.7
+  },
+  "seed1_answer": 141555.67698125096,
+  "unit": "lipids",
+  "tol": 0.01,
+  "key_html": "cards: bilayer<br><b>1.416×10^5 lipids</b><br>follow: When the thickness is tiny compared with the radius (d ≪ r)"
+ }
+}

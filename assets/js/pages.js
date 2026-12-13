@@ -1,0 +1,85 @@
+/* Keep It Alive · pages.js · shortcut pages: ALL TOYS & FIELD TRIALS, ALL CHECKRIDES, Chapter I picker, SPECIMEN DRAWER list + record */
+(function () {
+  'use strict';
+  var K = window.KIA, A = window.KIA_ADMIN, R = K.root();
+  var LES = [
+    { id: 'f1', code: 'I.1', title: 'Oil and Water', anchor: 'Robert Hooke (1665)', toy: 'BUBBLE BUILDER · SELF-ASSEMBLY', field: 'DETERGENT DRIFT', blurb: 'Grease, water and a wall that builds itself.' },
+    { id: 'f2', code: 'I.2', title: 'Bigger Is Not Better', anchor: 'Antonie van Leeuwenhoek (1674–1676)', toy: 'BUBBLE BUILDER · SIZE LIMIT', field: 'THE PLANKTON GRANT', blurb: 'Skin grows as r², hunger as r³. Somebody starves.' },
+    { id: 'f3', code: 'I.3', title: 'The Water Rush', anchor: 'Leeuwenhoek and Hooke', toy: 'BUBBLE BUILDER · WATER RUSH', field: 'STORM, THEN SUN', blurb: 'Fresh water floods in. Pumps, a wall, or a pop.' }
+  ];
+  var TIERS = [['tide', 'Tide Pool', '0 m · 25 °C'], ['reef', 'Reef', '30 m · ≈ 4 atm'], ['savanna', 'Savanna', '35 °C · strong sun'], ['vent', 'Deep Vent', '2,500 m · 250 atm']];
+  function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function stars(n) { var s = '<span class="stars" aria-label="' + n + ' of 3 stars">'; for (var i = 0; i < 3; i++) s += i < n ? '★' : '<span class="off">★</span>'; return s + '</span>'; }
+  function rideTile(host, from) {
+    var open = K.tierOpen('tide'), st = K.state.ride;
+    var t = el('div', 'tile' + (open ? '' : ' locked') + (K.state.viable ? ' done' : ''));
+    var chips = TIERS.map(function (x) {
+      var cloaked = x[0] === 'vent' && !K.tierOpen('vent');
+      var s = st[x[0]].cleared ? ' ✓' : K.tierOpen(x[0]) ? '' : ' · sealed';
+      return '<span class="chip ' + (st[x[0]].cleared ? 'teal' : '') + '">' + (cloaked ? '? · CLOAKED' : x[1] + s) + '</span>';
+    }).join(' ');
+    t.innerHTML = '<span class="t-badge">' + (K.state.viable ? 'VIABLE ✓' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">MIRA ASKS · CHECKRIDE</span><span class="t-title">Chapter I · The Leaky Bubble</span>' +
+      '<span class="t-sub">Tide Pool, then Reef, then Savanna. Think from first principles.</span><div class="row gap" style="margin:.3rem 0">' + chips + '</div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch1/ride.html' + (from ? '?from=' + from : '') + '">START CHECKRIDE</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> (all three lessons)</p>');
+    host.appendChild(t);
+  }
+  function toys() {
+    var host = document.getElementById('list');
+    LES.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id);
+      var sec = el('section', ''); sec.innerHTML = '<h2 style="margin-top:1.2rem">' + l.code + ' · ' + l.title + '</h2>';
+      var g = el('div', 'grid');
+      [['toy', 'TOY', l.toy, s.toy.stars], ['field', 'FIELD TRIAL', l.field, s.field.stars]].forEach(function (x) {
+        var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (x[3] ? ' done' : ''));
+        if (open) a.href = R + 'chapters/ch1/' + l.id + '/index.html?from=toys#' + x[0]; else a.setAttribute('aria-disabled', 'true');
+        a.innerHTML = '<span class="t-badge">' + (open ? x[1] : 'SEALED') + '</span><span class="t-code">' + l.code + ' · ' + x[1] + '</span><span class="t-title">' + x[2] + '</span>' + stars(x[3]);
+        g.appendChild(a);
+      });
+      sec.appendChild(g); host.appendChild(sec);
+    });
+  }
+  function checkrides() {
+    var host = document.getElementById('list'); rideTile(host, 'checkrides');
+    var g = el('div', 'grid'); g.style.marginTop = '1rem';
+    ['II · Power Plant', 'III · The Recipe and the Editor', 'IV · The Merger', 'V · Too Big to Breathe', 'VI · Crawling Out', 'VII · Running Hot', 'VIII · The Arms Race', 'IX · Thinking Meat'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    host.appendChild(g);
+  }
+  function ch1() {
+    var host = document.getElementById('lessons');
+    LES.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">TOY ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
+      host.appendChild(a);
+    });
+    rideTile(document.getElementById('ride'), '');
+    drawer(document.getElementById('drawer'), true);
+  }
+  function gateOpen(r) { return K.preview() || K.lessonDone(r.gate); }
+  function drawer(host, half) {
+    (window.KIA_RECORDS || []).forEach(function (r) {
+      var open = gateOpen(r), from = half ? '&from=ch1' : '';
+      var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
+      if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
+      host.appendChild(a);
+    });
+  }
+  function archive() { drawer(document.getElementById('list'), false); }
+  function record() {
+    var id = new URL(location.href).searchParams.get('id'), r = (window.KIA_RECORDS || []).filter(function (x) { return x.id === id; })[0], host = document.getElementById('rec');
+    if (!r) { host.innerHTML = '<p>That record is not in the drawer.</p>'; return; }
+    if (!gateOpen(r)) { host.innerHTML = '<div class="panel"><h2>SEALED</h2><p>This file unlocks ' + r.unlock + '.</p></div>'; return; }
+    host.innerHTML = '<article class="panel record"><img src="' + R + r.thumb + '" alt="" class="rec-img" width="640" height="480"><span class="chip amber">' + r.type + '</span>' + (r.status ? ' <span class="chip coral">' + r.status + '</span>' : '') + '<h1 style="margin-top:.6rem">' + r.title + '</h1>' + r.body.map(function (p) { return '<p>' + p + '</p>'; }).join('') + '<p><i>' + r.hook + '</i></p></article>';
+    document.title = r.title.replace(/<[^>]+>/g, '') + ' · SPECIMEN DRAWER';
+  }
+  function retLink() {
+    var rl = A.returnLink(), slot = document.getElementById('ret-slot');
+    if (rl && slot) { var a = el('a', 'ret-link', rl.label); a.href = rl.href; slot.appendChild(a); }
+  }
+  var page = document.body.getAttribute('data-page');
+  retLink();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, archive: archive, record: record }[page] || function () { })();
+  window.KIA_PAGES = { rideTile: rideTile, LES: LES };
+})();

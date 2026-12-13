@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I.2 Bigger Is Not Better · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+</head>
+<body class="lesson ch1 f2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER I</a>
+<div class="tb-title"><small>I.2 · CHAPTER I · THE LEAKY BUBBLE</small>Bigger Is Not Better</div>
+<span class="build-tag">build v1</span>
+</div></header>
+<nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">TOY</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "f2",
+ "idx": 2,
+ "code": "I.2",
+ "title": "Bigger Is Not Better",
+ "anchor": "Antonie van Leeuwenhoek (1674–1676)",
+ "crisis": "Avram inflates the bubble to store more fuel; the rim thrives but the core starves.",
+ "mechanism": "Surface-to-volume: supply enters through the skin (∝ r²) but demand comes from the insides (∝ r³), so there is a largest viable radius r_max = 3J/q; fixes are stay small, divide, fold or stretch.",
+ "unlock": "SIZE GOVERNOR (sub-card of MEMBRANE)",
+ "stack": "<b>STACK LINK · Build the Suit Ch II · Galileo</b>: double every length and areas grow ×4 while volumes grow ×8 (why giants can't just be scaled up). Plus <b>Build the Suit Ch I · Optics HUD</b>: a single lens of short focal length is a powerful magnifier (how Leeuwenhoek saw cells).",
+ "prev": "../f1/index.html",
+ "next": "../f3/index.html",
+ "nextLabel": "I.3 · The Water Rush",
+ "toy": {
+  "name": "BUBBLE BUILDER · SIZE LIMIT",
+  "hook": "window.KIA_TOY_I2",
+  "goal": "Grow the Organism as large as possible while every part of it stays fed (supply through the membrane ≥ demand from the volume).",
+  "fail": "The core flashes red (supply &lt; demand) and the creature loses fuel; three red flashes end the attempt.",
+  "controls": "Radius slider (0.5–12 µm), shape picker (sphere, thread, folded sphere), fold factor f (1.0–3.0), DIVIDE button (split into n equal daughters). Mission sets uptake J (20–90 zmol µm⁻² s⁻¹) and demand q (15–60 zmol µm⁻³ s⁻¹).",
+  "constraints": "J is fixed by the membrane (per µm² of skin); q is fixed by the chemistry (per µm³ of insides). Volume is conserved on division.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Find the edge",
+    "goal": "Grow a sphere until the core goes red; lock in the largest radius that stays fed. Pass: within ±3% of r_max = 3J/q (e.g. J = 40, q = 30 → 4.0 µm)."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Same cargo, new shape",
+    "goal": "Keep volume fixed at 1,000 µm³ (a sphere would need r = 6.20 µm, starving) and pass the supply test by switching to a thread or folded sphere."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Divide to survive",
+    "goal": "A cell at r = 6.0 µm with r_max = 4.0 µm must split into equal daughters that are all fed. Pass: n = 4 (fewest that works; (6/4)³ = 3.375)."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Biggest fed body",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Reach the largest total volume with fold factor capped at 2.0 and threads capped at 250 µm long. Copy: \"Charm slots: two. Pick your build.\""
+   }
+  ],
+  "par": "★ M1–M3 passed · ★★ each passed on the first lock-in · ★★★ ★★ plus M4 total volume ≥ 4,000 µm³.",
+  "breakrule": {
+   "name": "MAKE SKIN GROW LIKE INSIDES",
+   "what": "Area is forced to scale as r³ instead of r². Supply now rises as fast as demand, so the core never goes red at any size: the bubble swells until it hits the tank glass in about 8 s. Banner: \"THIS UNIVERSE DOES NOT EXIST.\" Mira: \"Congratulations. You broke geometry.\" Never counts toward missions or stars."
+  }
+ },
+ "field": {
+  "name": "THE PLANKTON GRANT",
+  "setting": "Tidewell Plankton Nursery Bay. A donor wants three \"giant single-cell\" display creatures; each must be fed everywhere and fit the 250 µm display port.",
+  "goal": "Design three cells (briefs A, B, C) at J = 40, q = 30 that meet a minimum volume and pass the supply test.",
+  "controls": "Drag-build each cell: sphere radius handle, thread radius and length handles, fold-factor dial (max 2.0). A live supply-vs-demand bar fills as you drag.",
+  "scoring": "★ all three briefs met · ★★ least total membrane area within 15% of par · ★★★ within 5% of par.",
+  "lines": "Mira: \"Biggest single cell. Fed. In a 250-micron port. Show me.\" Avram: \"Long and skinny. Like a stick, not a puck.\"",
+  "time": "4–5 min"
+ },
+ "log": {
+  "version": "v1.2",
+  "title": "Shrunk Self. Feels Great.",
+  "entries": [
+   {
+    "tag": "NEW FEATURE",
+    "t": "Size governor. Organism now checks skin against insides before growing."
+   },
+   {
+    "tag": "HARDWARE",
+    "t": "Optional membrane folds and a DIVIDE routine (volume conserved, skin added)."
+   },
+   {
+    "tag": "THE NUMBERS",
+    "t": "r_max = 3J/q. At J = 40, q = 30: 4.0 µm. Doubling r halves supply per demand."
+   },
+   {
+    "tag": "DEPRECATED",
+    "t": "Spontaneous generation. Life does not come from mud. Cells come from cells."
+   },
+   {
+    "tag": "ROLLED BACK",
+    "t": "Beach-ball mode (radius ×10). Rim fed, core starving, morale low."
+   },
+   {
+    "tag": "WONTFIX",
+    "t": "Infinite folding. Costs membrane, and food still has to travel to the middle. Filed as a cold case."
+   },
+   {
+    "tag": "KEPT / FIX",
+    "t": "Small is fast. When big is required: fold, flatten, stretch or split."
+   },
+   {
+    "tag": "LEDGER",
+    "t": "Leeuwenhoek (1674–76) for seeing small life. Galileo (1638) for the square–cube law. Pip (today) for \"more outside per inside.\""
+   },
+   {
+    "tag": "NEXT",
+    "t": "v1.3: somebody is moving the tank."
+   }
+  ],
+  "online": {
+   "card": "SIZE GOVERNOR · ONLINE",
+   "on": "Grows only while skin can feed the insides; divides when it can't.",
+   "off": "Water balance. Power.",
+   "next": "I.3 · The Water Rush"
+  }
+ },
+ "cards": [
+  "sav",
+  "rmax",
+  "divide",
+  "fold",
+  "animalcules",
+  "dep-spontgen"
+ ]
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

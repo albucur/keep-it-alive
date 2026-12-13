@@ -1,0 +1,2165 @@
+{
+ "LESSONS": [
+  {
+   "code": "I.1",
+   "title": "Oil and Water",
+   "anchor": "Robert Hooke (1665)",
+   "crisis": "The Organism is a loose cloud of useful molecules in a tide pool and The Leak is spreading it into the sea.",
+   "mechanism": "Hydrophobic self-assembly: water's hydrogen-bond network is freest when greasy tails huddle, so two-tailed lipids form bilayers and close into bubbles with no blueprint.",
+   "unlock": "LIPID WALL (sub-card of MEMBRANE)",
+   "stack": "{b:STACK LINK · Build the Suit IV.4 · Crowd Physics}: molecules jostle at random, so anything not walled in spreads out (that is all The Leak is). Plus a self-contained Matter Kitchen recap: water is polar (lopsided charge), oil is not.",
+   "panels": [
+    {
+     "set": "Lab",
+     "prompt": "Dawn inside THE TANK bay at Tidewell Biodome. A shallow glass tide-pool tray on a brass stand holds a faint glowing cloud of tiny amber, teal and coral specks drifting apart in clear water. Avram (14, sand field vest over dark tee, teal wrist tablet) leans over the rim, nose wrinkled; Mira (~17, olive field jacket, grey tee, sharp brows) stands beside him holding a softly glowing tablet, deadpan; Pip Osmo (~19, oversized lab coat, chest-high waders, sticky notes on sleeves) peers in from behind with a sample jar. Warm sunrise through the dome.",
+     "alt": "Avram, Mira and Pip lean over a tide-pool tray where a faint cloud of glowing specks is drifting apart.",
+     "lines": [
+      [
+       "n",
+       null,
+       "TIDEWELL BIODOME · THE TANK · DAY 1, 06:10. ORGANISM STATUS: SOUP."
+      ],
+      [
+       "a",
+       null,
+       "That's the Organism? It looks like someone sneezed in a puddle."
+      ],
+      [
+       "v",
+       "deadpan",
+       "It's every useful molecule we own. Currently relocating to the Pacific."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Same tide-pool tray. The Leak rises out of the water: a semi-transparent smug figure made of slowly dripping water, half-lidded eyes, edges blurring into mist, teal-grey, cartoon not frightening. The glowing specks stream outward toward his open hands. Avram steps back, alarmed; Mira unimpressed with arms folded; Pip clutches his sample jar.",
+     "alt": "The Leak, a smug figure made of dripping water, rises from the tray as the glowing specks stream toward him.",
+     "lines": [
+      [
+       "n",
+       null,
+       "CONTENTS DISPERSING · 4% PER MINUTE."
+      ],
+      [
+       "f",
+       null,
+       "Oh no. The Leak. He does this to my coffee too."
+      ],
+      [
+       "v",
+       "stern",
+       "He wants everything spread evenly, everywhere, forever. That's not a villain plan. That's physics."
+      ],
+      [
+       "a",
+       null,
+       "Okay. So we need a wall."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "A sunlit workbench beside THE TANK. Avram holds up a clear vial in which amber oil droplets bead and float as separate blobs in water, his expression smug and certain. Mira, arms folded, raises one sharp brow in sceptical challenge. Coral and brass instruments in soft focus behind.",
+     "alt": "Avram holds up a vial of oil beading in water while Mira raises a sceptical eyebrow.",
+     "lines": [
+      [
+       "a",
+       null,
+       "Walls in water. Wood rots, metal rusts. Oil, though. Oil never mixes. Because they hate each other."
+      ],
+      [
+       "v",
+       "eye-roll",
+       "Molecules don't hate. Try again."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Avram's wrist tablet projects a large glowing holographic zoom above the bench: a dense network of pale-teal water molecules linked by faint bonds, and one amber greasy tail wedged into it; the water molecules hugging the tail are arranged in a stiff, orderly cage while the rest move freely. Avram and Mira watch from the lower left, faces lit by the hologram. Microscale colour code: lipids amber, proteins teal, nucleic acids coral, water small pale-teal beads, salt ions larger coral beads.",
+     "alt": "A hologram shows water molecules forming a stiff cage around a greasy amber tail while the rest of the water moves freely.",
+     "lines": [
+      [
+       "n",
+       null,
+       "ZOOM ×10,000,000. WATER: STICKY, BUSY, PICKY."
+      ],
+      [
+       "v",
+       "deadpan",
+       "Water molecules grab each other nonstop. A greasy tail can't join in, so nearby water stands in a stiff little cage."
+      ],
+      [
+       "a",
+       null,
+       "So water isn't shoving oil away. Water's just freer when the grease huddles up."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Inside a glowing holographic tank above the bench, dozens of lipid molecules (round teal heads, two amber tails each) are snapping together on their own into a double sheet: two rows, tails pointing inward and touching, heads facing out toward the water on both sides. Avram gestures at it, excited, as if diagramming a hockey play; Mira watches with a small smug look. Microscale colour code: lipids amber, proteins teal, nucleic acids coral, water small pale-teal beads, salt ions larger coral beads.",
+     "alt": "Lipid molecules assemble themselves into a two-row sheet with heads facing out and tails tucked inside.",
+     "lines": [
+      [
+       "a",
+       null,
+       "Heads face the water, tails hide in the middle. Two rows, backs together, everybody facing out. It's a penalty-kill box."
+      ],
+      [
+       "v",
+       "smug",
+       "Nobody built it. It builds itself."
+      ],
+      [
+       "n",
+       null,
+       "SELF-ASSEMBLY · NO BLUEPRINT REQUIRED."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Holographic sequence in one frame, left to right: a flat lipid double sheet whose ragged edges glow warning amber, the sheet curling, and finally a closed glossy sphere (amber wall) wrapped around a cluster of teal and coral specks. Avram points at the glowing edge; Mira gives a small approving nod; Pip holds up a ring of keys hopefully. Microscale colour code: lipids amber, proteins teal, nucleic acids coral, water small pale-teal beads, salt ions larger coral beads.",
+     "alt": "A lipid sheet with glowing edges curls up and closes into a sphere around the specks; Pip hopefully holds up his keys.",
+     "lines": [
+      [
+       "a",
+       null,
+       "The edges leak. Tails touching water, like an open net. So it closes?"
+      ],
+      [
+       "v",
+       "tick-of-approval",
+       "It closes. A sheet with no edges is a bubble."
+      ],
+      [
+       "f",
+       null,
+       "Can it hold my keys?"
+      ],
+      [
+       "v",
+       "deadpan",
+       "No."
+      ]
+     ]
+    },
+    {
+     "set": "Historical-only",
+     "prompt": "London, 1665, night. Robert Hooke (lean, slightly stooped man about 30, long brown hair, face in three-quarter shadow; no authentic portrait exists) sits at a tall ornate brass-and-leather compound microscope. An oil lamp's flame is focused through a water-filled glass globe onto a thin slice of cork on the stage. Cluttered workshop of a natural philosopher: brass instruments, glassware, papers with illegible scribble.",
+     "alt": "Robert Hooke, face in shadow, studies a thin slice of cork under a large brass microscope lit by a lamp and a water globe.",
+     "lines": [
+      [
+       "n",
+       null,
+       "LONDON · 1665 · ROBERT HOOKE, CURATOR OF EXPERIMENTS AT THE ROYAL SOCIETY."
+      ],
+      [
+       "n",
+       null,
+       "He shaves cork paper-thin, focuses lamplight through a globe of water, and sees rows of tiny empty boxes."
+      ]
+     ]
+    },
+    {
+     "set": "Historical-only",
+     "prompt": "Close view of Hooke's drawing table, 1665: a quill and ink pot beside a large engraving-style drawing of cork's honeycomb of small box-like pores (picture only, no lettering); a cork bottle stopper and a small knife lie next to it; Hooke's hand (lace cuff) holds the quill. Candlelight, warm umber tones, one teal glint on the glass globe in the background.",
+     "alt": "Hooke's hand draws the honeycomb pattern of cork beside a cork stopper and a small knife.",
+     "lines": [
+      [
+       "n",
+       null,
+       "He calls them cells: Latin for small rooms. His own comparison was a honeycomb."
+      ],
+      [
+       "n",
+       null,
+       "He is looking at the empty walls of dead cork cells. What lived inside the rooms, nobody yet knew."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "THE TANK, late morning. Inside the tall glass tank floats a small glossy amber-walled bubble with a teal interior and coral specks, intact and glowing. The Leak sulks at the edge of the tray, arms crossed, dripping. Avram and Pip fist-bump in the foreground; Mira holds her tablet, deadpan, one brow up.",
+     "alt": "The new bubble floats intact in THE TANK while The Leak sulks; Avram and Pip fist-bump and Mira looks unimpressed.",
+     "lines": [
+      [
+       "n",
+       null,
+       "MUTATION LOG v1.1 · WALL ADDED."
+      ],
+      [
+       "a",
+       null,
+       "Wall: online. Leak: sulking."
+      ],
+      [
+       "v",
+       "deadpan",
+       "Your wall has no doors. Nothing gets in. It'll starve politely."
+      ],
+      [
+       "a",
+       null,
+       "Cool. Cool cool cool."
+      ]
+     ]
+    }
+   ],
+   "toy": {
+    "name": "BUBBLE BUILDER · SELF-ASSEMBLY",
+    "hook": "window.KIA_TOY_I1",
+    "goal": "Wall in the Organism's contents before The Leak spreads them: keep at least 90% of the cargo inside after 60 s.",
+    "fail": "Retention falls below 90% at t = 60 s, or the lipids form micelles (no cargo space) or an open sheet (edges leak).",
+    "controls": "Pick a lipid from the shelf (tails: 1 or 2; tail length n = 12–20 carbons; head size a₀ = 0.50–0.90 nm²), drag a batch of 100–5,000 into the tray, tap RUN. The engine computes P and self-assembles the matching shape.",
+    "constraints": "Lipids are the only building material; no glue, no frame. Tray at 25 °C, seawater. Shape follows the packing parameter only.",
+    "hidden": "Packing parameter P = v/(a₀·l_c) (shown only after M2 as the derived quantity; named on the LIFE CODE card).",
+    "missions": [
+     [
+      "M1",
+      "Hide the tails",
+      "Make any structure with zero tails touching water. Expected discovery: one-tailed lipids make micelles (tails hidden, but no room inside). Pass: shape = micelle or bilayer."
+     ],
+     [
+      "M2",
+      "Make a sheet",
+      "Make a flat double sheet. Pass: P between 0.5 and 1. Mira: \"A sheet. With edges. Edges are where water touches tails.\""
+     ],
+     [
+      "M3",
+      "Close the bubble",
+      "Enclose the cargo and keep ≥ 90% after 60 s. Only a closed vesicle passes (sheet half-life 12 s; vesicle half-life 600 s → 93.3% at 60 s)."
+     ],
+     [
+      "M4 · APEX",
+      "Fewest lipids",
+      "BONUS: Enclose a vesicle of radius 50 nm with the fewest lipids. Par: within 5% of N = 2·4πr²/a₀ (≈ 89,760 at a₀ = 0.70 nm²). Video-game framing in copy: \"Charm slots are limited. Spend them well.\""
+     ]
+    ],
+    "par": "★ M3 passed · ★★ M3 passed in ≤ 3 RUNs · ★★★ ★★ plus M4 within 5% of par.",
+    "breakrule": [
+     "TURN OFF THE HYDROPHOBIC EFFECT",
+     "Water stops caring about tails. Assembly halts at once; any existing bilayer disperses (sheet and vesicle half-life drop to 3 s); retention hits 0% by t ≈ 15 s; the Organism greys out and The Leak takes a bow. Console: \"RULE BROKEN: water no longer cares. Neither does your wall.\" Switch resets on exit; it never counts toward missions or stars."
+    ],
+    "api": [
+     "seed(n) → reseeds the mulberry32 RNG (default 1)",
+     "setLipid({tails, n, a0}) → returns {v, lc, P} using Tanford v = tails·(0.0274 + 0.0269n) nm³, l_c = 0.15 + 0.1265n nm",
+     "shape() → 'micelle' | 'cylinder' | 'bilayer' | 'inverted' (bands below)",
+     "drop(count) · run(seconds) → advances fixed dt = 1/30 s; no Math.random, no Date",
+     "breakRule(bool) · state() → {P, shape, closed, retained, lipidsUsed, runs, stars}"
+    ],
+    "math": [
+     [
+      "Tanford chain volume",
+      "v = tails × (0.0274 + 0.0269·n) nm³",
+      "n = 16, two tails → v = 0.9156 nm³"
+     ],
+     [
+      "Tanford chain length",
+      "l_c = 0.15 + 0.1265·n nm",
+      "n = 16 → l_c = 2.174 nm"
+     ],
+     [
+      "Packing parameter",
+      "P = v / (a₀·l_c)",
+      "one tail, a₀ = 0.70 → P = 0.301 (micelle); two tails → P = 0.602 (bilayer)"
+     ],
+     [
+      "Shape bands",
+      "P ≤ 1/3 sphere micelle · 1/3 < P ≤ 1/2 cylinder micelle · 1/2 < P ≤ 1 bilayer/vesicle · P > 1 inverted",
+      "boundary values belong to the lower band"
+     ],
+     [
+      "Retention",
+      "R(t) = 0.5^(t / t½); t½ = 3 s (no wall), 12 s (open sheet), 600 s (vesicle)",
+      "vesicle, 60 s → R = 93.3%; sheet → 3.1%"
+     ],
+     [
+      "Lipids per vesicle (thin shell)",
+      "N = 2 × 4πr² / a₀",
+      "r = 50 nm, a₀ = 0.70 nm² → N = 89,760"
+     ]
+    ]
+   },
+   "ft": {
+    "name": "DETERGENT DRIFT",
+    "setting": "Reef tank intake. A cleaning crew rinsed soapy buckets into the overflow; single-tail detergent molecules are slipping into the walls of a culture of Organism-like cells.",
+    "goal": "Keep the walls' average packing parameter above 0.50 through three detergent waves (20%, 40%, 60% of wall molecules).",
+    "controls": "Drag a lipid feed (standard head a₀ = 0.70 nm², P = 0.60, or small head a₀ = 0.55 nm², P = 0.77) into the intake; drag filter cartridges onto the pipe (each removes 0.10 of the detergent fraction). A live wall meter shows sheet vs micelle.",
+    "hidden": "Mixed packing P_mix = x·P_det + (1 − x)·P_lipid (linear mixing, a game simplification stated on the results screen); detergent P = 0.30.",
+    "scoring": "★ all three waves held · ★★ with ≤ 3 filters · ★★★ with ≤ 1 filter (needs the small-head lipid: limit x ≤ 0.57, so only wave 3 needs one filter).",
+    "lines": "Pip: \"I thought soap made things cleaner.\" Mira: \"It does. It dissolves walls. Germs have walls. So do we.\"",
+    "time": "3–4 min",
+    "check": "Standard lipid: x_max = (0.60 − 0.50)/(0.60 − 0.30) = 0.338 → waves 2 and 3 need 1 and 3 filters. Small head: x_max = 0.572 → only wave 3 needs 1 filter."
+   },
+   "cards": [
+    {
+     "id": "hydrophobic",
+     "kind": "MECHANISM",
+     "title": "The Hydrophobic Effect",
+     "plain": "Water molecules cling to each other with hydrogen bonds. A greasy (nonpolar) surface can't join in, so the water touching it is locked into a stiff cage. When greasy parts huddle together, less water is caged and the water gains freedom. That gain, not a repulsive force, pushes grease together.",
+     "eq": "\\Delta G = \\Delta H - T\\,\\Delta S",
+     "eqp": "ΔG = ΔH − T·ΔS (clustering frees water: ΔS > 0, so ΔG < 0)",
+     "sym": [
+      [
+       "ΔG",
+       "free-energy change (negative = happens on its own)",
+       "kJ/mol"
+      ],
+      [
+       "ΔH",
+       "enthalpy change (bond energy)",
+       "kJ/mol"
+      ],
+      [
+       "T",
+       "absolute temperature",
+       "K"
+      ],
+      [
+       "ΔS",
+       "entropy change (freedom)",
+       "kJ/(mol·K)"
+      ]
+     ],
+     "who": "Walter Kauzmann named \"hydrophobic bonding\"",
+     "when": "1959 (Charles Tanford's book {i:The Hydrophobic Effect}, 1973)",
+     "limits": "Needs liquid water. Near 25 °C the effect is mostly entropy; it weakens in the cold and changes character when hot.",
+     "stack": "Build the Suit IV (Heat Management: free energy, entropy) · Matter Kitchen polarity recap",
+     "bonus": "BONUS: In 1773 Benjamin Franklin poured a teaspoon of oil on a pond on Clapham Common; it calmed about half an acre of water, a film one molecule thick.",
+     "deep": "Transfer of a small hydrocarbon from oil into water at 25 °C: ΔH ≈ 0, ΔS strongly negative (caged water), so ΔG = ΔH − TΔS > 0. Reverse it (tails cluster) and ΔG < 0."
+    },
+    {
+     "id": "amphiphile",
+     "kind": "STRUCTURE",
+     "title": "Two-Faced Molecules (Amphiphiles)",
+     "plain": "A phospholipid has a head that loves water (charged or polar) and two greasy fatty-acid tails that hide from it. One molecule, two personalities: that split is what lets it build walls.",
+     "eq": "v \\approx 0.0274 + 0.0269\\,n\\ \\text{nm}^3,\\quad l_c \\approx 0.15 + 0.1265\\,n\\ \\text{nm}",
+     "eqp": "per tail: v ≈ 0.0274 + 0.0269·n nm³; l_c ≈ 0.15 + 0.1265·n nm",
+     "sym": [
+      [
+       "n",
+       "carbons in one fatty-acid tail",
+       "(count)"
+      ],
+      [
+       "v",
+       "volume of one tail",
+       "nm³"
+      ],
+      [
+       "l_c",
+       "fully stretched tail length",
+       "nm"
+      ]
+     ],
+     "who": "Charles Tanford",
+     "when": "1972",
+     "limits": "Saturated, fully stretched chains. A double bond kinks the tail: shorter and fatter.",
+     "stack": "Matter Kitchen polarity recap",
+     "bonus": "",
+     "deep": "Each CH₂ adds about 0.0269 nm³ and 0.1265 nm (the C–C bond projected on the chain axis); the end group adds the constants."
+    },
+    {
+     "id": "packing",
+     "kind": "LAW",
+     "title": "The Packing Parameter (Shape Rule)",
+     "plain": "Whether lipids make a ball, a tube or a sheet depends on their shape: how much tail volume sits under each head. Cone-shaped (one tail, big head) curves into a micelle; cylinder-shaped (two tails) lies flat in a bilayer.",
+     "eq": "P = \\dfrac{v}{a_0\\,l_c}",
+     "eqp": "P = v / (a₀ · l_c)",
+     "sym": [
+      [
+       "P",
+       "packing parameter",
+       "(no unit)"
+      ],
+      [
+       "v",
+       "total tail volume",
+       "nm³"
+      ],
+      [
+       "a₀",
+       "area per head at the water surface",
+       "nm²"
+      ],
+      [
+       "l_c",
+       "tail length",
+       "nm"
+      ]
+     ],
+     "who": "Jacob Israelachvili, D. John Mitchell & Barry Ninham",
+     "when": "1976",
+     "limits": "A geometric estimate. a₀ shifts with salt, pH and temperature; mixtures behave roughly like an average.",
+     "stack": "Build the Suit II (Galileo: geometry sets what a structure can do)",
+     "bonus": "",
+     "deep": "Bands: P ≤ 1/3 spherical micelle; 1/3–1/2 cylindrical micelle; 1/2–1 bilayer (vesicles); P > 1 inverted phases. Each band is the condition that a cone, wedge or cylinder of that shape can tile the surface with no gaps."
+    },
+    {
+     "id": "bilayer",
+     "kind": "MECHANISM",
+     "title": "Bilayers Close into Bubbles",
+     "plain": "A flat bilayer still has edges where tails touch water. Curling up and closing removes every edge, so a sheet seals itself into a hollow sphere (a vesicle). Small tears heal the same way.",
+     "eq": "N \\approx \\dfrac{2 \\cdot 4\\pi r^2}{a_0}",
+     "eqp": "N ≈ 2 × 4πr² / a₀",
+     "sym": [
+      [
+       "N",
+       "lipids in the vesicle",
+       "(count)"
+      ],
+      [
+       "r",
+       "vesicle radius",
+       "nm"
+      ],
+      [
+       "a₀",
+       "area per head",
+       "nm²"
+      ]
+     ],
+     "who": "Evert Gorter & François Grendel",
+     "when": "1925",
+     "limits": "Thin-shell estimate: good when r is much larger than the 4–5 nm bilayer thickness (the inner layer is slightly smaller).",
+     "stack": "Build the Suit II (scaling: area grows as r²)",
+     "bonus": "BONUS: Gorter and Grendel spread the lipids from red blood cells on water and found they covered about twice the cells' surface: two layers. Two of their errors happened to cancel; the answer survived anyway.",
+     "deep": "Two leaflets, head surfaces at r and r − d: N = 4π[r² + (r − d)²]/a₀. With r = 50 nm, d = 4 nm, a₀ = 0.70 nm²: N ≈ 82,900, about 8% below the thin-shell value."
+    },
+    {
+     "id": "hooke-cells",
+     "kind": "HISTORY",
+     "title": "Cells (Hooke, 1665)",
+     "plain": "Robert Hooke's book {i:Micrographia} showed cork as rows of tiny boxes he called cells. He was seeing the empty walls of dead plant cells, the first time anyone named the unit life is built from.",
+     "eq": "\\approx 1.2 \\times 10^{9}\\ \\text{cells per cubic inch}",
+     "eqp": "≈ 1.2 × 10⁹ cells per cubic inch (Hooke's own count for cork)",
+     "sym": [
+      [
+       "10⁹",
+       "one billion",
+       "(count)"
+      ]
+     ],
+     "who": "Robert Hooke",
+     "when": "1665",
+     "limits": "Hooke saw walls, not living contents; the idea that all living things are made of cells came in the 1830s (Schleiden, Schwann).",
+     "stack": "Build the Suit I (Optics HUD: lenses magnify)",
+     "bonus": "",
+     "deep": "Hooke estimated about 60 cells along a tenth of an inch, so roughly 1,100 per inch and over a billion per cubic inch."
+    },
+    {
+     "id": "dep-repel",
+     "kind": "DEPRECATED",
+     "title": "DEPRECATED · \"Oil and Water Repel Each Other\"",
+     "plain": "The old story: oil and water push each other apart. In fact oil and water molecules attract each other slightly. Water simply attracts itself far more, and grease huddling frees caged water. Replaced by: The Hydrophobic Effect.",
+     "eq": "E_{\\text{water–water}} > E_{\\text{oil–water}} > 0",
+     "eqp": "E(water–water) > E(oil–water) > 0: both attractive; water–water wins",
+     "sym": [
+      [
+       "E",
+       "strength of attraction between a molecule pair",
+       "kJ/mol"
+      ]
+     ],
+     "who": "Folk explanation; corrected by Kauzmann's analysis",
+     "when": "replaced 1959",
+     "limits": "Still a fine shortcut for cooking. Not for building cells.",
+     "stack": "Matter Kitchen polarity recap",
+     "bonus": "",
+     "deep": "If oil–water were truly repulsive, mixing would be strongly endothermic; measured ΔH of mixing small hydrocarbons into water at 25 °C is close to zero."
+    }
+   ],
+   "log": {
+    "version": "v1.1",
+    "title": "Wall Added. Wall Does Not Have Doors.",
+    "entries": [
+     [
+      "NEW FEATURE",
+      "Self-assembling lipid wall. No blueprint, no foreman. Water does all the work and doesn't even know it."
+     ],
+     [
+      "HARDWARE",
+      "Phospholipid bilayer, about 4–5 nm thick. Heads out, tails in, both rows facing the water."
+     ],
+     [
+      "THE NUMBERS",
+      "Two tails: P ≈ 0.60 → bilayer. About 9 × 10⁴ lipids per 100 nm vesicle."
+     ],
+     [
+      "DEPRECATED",
+      "\"Oil and water hate each other.\" Molecules have no feelings. Water just likes itself more."
+     ],
+     [
+      "ROLLED BACK",
+      "Single-tail lipids. Formed micelles: great at hiding tails, useless at holding anything."
+     ],
+     [
+      "WONTFIX",
+      "Wall has no doors. Nothing gets in, nothing gets out. Ticket reassigned to v1.3 and Chapter II."
+     ],
+     [
+      "KEPT / FIX",
+      "Edges were the bug. Closing the sheet into a sphere is the fix. Small tears self-heal."
+     ],
+     [
+      "LEDGER",
+      "Hooke (1665) for the word. Gorter & Grendel (1925) for counting two layers. Kauzmann (1959) for naming the effect."
+     ],
+     [
+      "NEXT",
+      "v1.2: make it bigger. What could go wrong."
+     ]
+    ],
+    "online": {
+     "card": "LIPID WALL · ONLINE",
+     "on": "Self-sealing bilayer around the Organism's contents. Heals small tears on its own.",
+     "off": "Doors. Size control. Water balance.",
+     "next": "I.2 · Bigger Is Not Better"
+    }
+   }
+  },
+  {
+   "code": "I.2",
+   "title": "Bigger Is Not Better",
+   "anchor": "Antonie van Leeuwenhoek (1674–1676)",
+   "crisis": "Avram inflates the bubble to store more fuel; the rim thrives but the core starves.",
+   "mechanism": "Surface-to-volume: supply enters through the skin (∝ r²) but demand comes from the insides (∝ r³), so there is a largest viable radius r_max = 3J/q; fixes are stay small, divide, fold or stretch.",
+   "unlock": "SIZE GOVERNOR (sub-card of MEMBRANE)",
+   "stack": "{b:STACK LINK · Build the Suit Ch II · Galileo}: double every length and areas grow ×4 while volumes grow ×8 (why giants can't just be scaled up). Plus {b:Build the Suit Ch I · Optics HUD}: a single lens of short focal length is a powerful magnifier (how Leeuwenhoek saw cells).",
+   "panels": [
+    {
+     "set": "Lab",
+     "prompt": "THE TANK bay. Avram turns a large brass dial on the tank's control pedestal, grinning; inside the tall glass tank the amber-walled bubble has swollen to beach-ball size and fills much of the water column. Mira stands beside him, arms folded, one brow raised in sceptical warning. Sunlit dome, coral planters.",
+     "alt": "Avram turns a dial and the bubble in THE TANK swells to the size of a beach ball while Mira looks sceptical.",
+     "lines": [
+      [
+       "a",
+       null,
+       "Bigger bubble, bigger fuel tank. Like a bigger goalie: covers more net."
+      ],
+      [
+       "v",
+       "sceptic",
+       "Bigger goalies get tired too. Watch the middle."
+      ],
+      [
+       "n",
+       null,
+       "RADIUS ×10 · CORE FUEL: DROPPING."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Holographic cutaway of the oversized bubble projected above the tank: the outer rim glows bright teal and busy with moving specks, while the centre is grey, dim and sluggish, specks barely moving. Avram leans in, puzzled; Mira points to the grey core with her stylus, deadpan. Microscale colour code: lipids amber, proteins teal, nucleic acids coral, water small pale-teal beads, salt ions larger coral beads.",
+     "alt": "A cutaway hologram shows the bubble's rim glowing and busy while its centre is grey and starved.",
+     "lines": [
+      [
+       "n",
+       null,
+       "CORE STARVING · RIM FINE."
+      ],
+      [
+       "a",
+       null,
+       "Edge is fine, middle's gassed. That's a third-period shift. Why?"
+      ],
+      [
+       "v",
+       "deadpan",
+       "Food comes in through the skin. Who eats it?"
+      ],
+      [
+       "a",
+       null,
+       "Everything inside."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Above the workbench, a glowing hologram shows two spheres built from small glowing unit cubes, one twice as wide as the other; the outer skin squares glow teal, the inner cubes glow amber, and the larger sphere has far more amber cubes. Avram counts on his fingers, focused; Mira gives a crisp nod; Pip watches over Avram's shoulder.",
+     "alt": "A hologram compares a small and a large sphere built from cubes; the large one has far more inside cubes than skin squares.",
+     "lines": [
+      [
+       "a",
+       null,
+       "Rink math. Make the rink twice as wide: boards double, ice goes ×4. In 3D, skin ×4, insides ×8."
+      ],
+      [
+       "v",
+       "tick-of-approval",
+       "Skin grows with r squared. Hunger grows with r cubed. Hunger wins."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Pip Osmo, sticky notes fluttering on his sleeves, holds up a paper bag he has pleated into an accordion, looking delighted with himself. Mira, beside him, gives a reluctant, narrow-eyed concession look. Avram, grinning, mimes marking a calendar in the air. Bright lab bench, brass fittings, coral.",
+     "alt": "Pip proudly holds up a pleated paper bag; Mira looks grudgingly convinced and Avram grins.",
+     "lines": [
+      [
+       "f",
+       null,
+       "So the trick isn't being big. It's having more outside per inside."
+      ],
+      [
+       "v",
+       "grudging",
+       "...Annoyingly, that's exactly it."
+      ],
+      [
+       "a",
+       null,
+       "Pip scores. Somebody mark the date."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Microscope station at the tank rim: a large brass-and-glass microscope projects a round glowing view of a tide-pool water drop onto a curved screen: tiny single-celled swimmers, glassy diatoms, a few beating-hair ciliates, all small. HIDDEN TARDIGRADE (running gag): one tiny chubby eight-legged tardigrade at the lower-right edge of the projected drop, half hidden behind a diatom, easy to miss. Avram and Mira look up at the screen from the left. Microscale colour code: lipids amber, proteins teal, nucleic acids coral, water small pale-teal beads, salt ions larger coral beads.",
+     "alt": "A microscope projects a tide-pool drop full of tiny single-celled swimmers; a small tardigrade hides at the lower right.",
+     "lines": [
+      [
+       "n",
+       null,
+       "TIDE-POOL SAMPLE · EVERY SINGLE CELL IN HERE IS TINY."
+      ],
+      [
+       "a",
+       null,
+       "They all stayed small. Everybody got the memo but us."
+      ],
+      [
+       "v",
+       "deadpan",
+       "Nature got the memo a few billion years ago. You got it at lunch."
+      ]
+     ]
+    },
+    {
+     "set": "Historical-only",
+     "prompt": "Delft, 1674, daylight at a tall leaded window. Antonie van Leeuwenhoek (broad face, long curled wig, dark coat, white collar, following the 1686 Verkolje portrait) holds a tiny flat brass-plate microscope with a single bead lens right up to his eye, squinting with intense focus. Behind him, shelves of folded cloth bolts from his draper's shop; on the table, small glass vials of water.",
+     "alt": "Antonie van Leeuwenhoek holds a tiny brass single-lens microscope to his eye at a window in his cloth shop.",
+     "lines": [
+      [
+       "n",
+       null,
+       "DELFT · 1674 · ANTONIE VAN LEEUWENHOEK, CLOTH MERCHANT."
+      ],
+      [
+       "n",
+       null,
+       "He makes lenses smaller than a pea, the best magnifying about 270 times, and refuses to say exactly how."
+      ]
+     ]
+    },
+    {
+     "set": "Historical-only",
+     "prompt": "Leeuwenhoek's study by candlelight: he leans back from his tiny microscope with a look of pure astonishment, one hand raised; on the desk, a glass of murky lake water, a quill, and several folded letters with red wax seals (illegible scribble only). Warm umber palette with a single teal glint in the water glass.",
+     "alt": "Leeuwenhoek leans back from his microscope, astonished, beside a glass of lake water and sealed letters.",
+     "lines": [
+      [
+       "n",
+       null,
+       "In a drop of lake water he finds animalcules: tiny living things, darting. He writes to the Royal Society in London. In Dutch."
+      ],
+      [
+       "n",
+       null,
+       "London's reply, roughly: really?"
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "THE TANK, afternoon. The Organism is small again: a handful of small glossy amber-walled bubbles glow evenly bright teal inside, all healthy. Avram relaxes against the tank rail, satisfied; Mira, tablet in hand, glances meaningfully toward Pip, who is wandering past in the background carrying two buckets.",
+     "alt": "Several small healthy bubbles glow in THE TANK; Avram relaxes while Mira glances at Pip carrying two buckets.",
+     "lines": [
+      [
+       "n",
+       null,
+       "MUTATION LOG v1.2 · SHRUNK SELF. FEELS GREAT."
+      ],
+      [
+       "a",
+       null,
+       "Small and fed beats big and gassed. Short shifts win games."
+      ],
+      [
+       "v",
+       "deadpan",
+       "Enjoy it. Someone's about to move your tank."
+      ]
+     ]
+    }
+   ],
+   "toy": {
+    "name": "BUBBLE BUILDER · SIZE LIMIT",
+    "hook": "window.KIA_TOY_I2",
+    "goal": "Grow the Organism as large as possible while every part of it stays fed (supply through the membrane ≥ demand from the volume).",
+    "fail": "The core flashes red (supply < demand) and the creature loses fuel; three red flashes end the attempt.",
+    "controls": "Radius slider (0.5–12 µm), shape picker (sphere, thread, folded sphere), fold factor f (1.0–3.0), DIVIDE button (split into n equal daughters). Mission sets uptake J (20–90 zmol µm⁻² s⁻¹) and demand q (15–60 zmol µm⁻³ s⁻¹).",
+    "constraints": "J is fixed by the membrane (per µm² of skin); q is fixed by the chemistry (per µm³ of insides). Volume is conserved on division.",
+    "hidden": "r_max = 3J/q (sphere), a_max = 2J/q (long thread), fold needed f = r/r_max, daughters needed n = ⌈(r/r_max)³⌉.",
+    "missions": [
+     [
+      "M1",
+      "Find the edge",
+      "Grow a sphere until the core goes red; lock in the largest radius that stays fed. Pass: within ±3% of r_max = 3J/q (e.g. J = 40, q = 30 → 4.0 µm)."
+     ],
+     [
+      "M2",
+      "Same cargo, new shape",
+      "Keep volume fixed at 1,000 µm³ (a sphere would need r = 6.20 µm, starving) and pass the supply test by switching to a thread or folded sphere."
+     ],
+     [
+      "M3",
+      "Divide to survive",
+      "A cell at r = 6.0 µm with r_max = 4.0 µm must split into equal daughters that are all fed. Pass: n = 4 (fewest that works; (6/4)³ = 3.375)."
+     ],
+     [
+      "M4 · APEX",
+      "Biggest fed body",
+      "BONUS: Reach the largest total volume with fold factor capped at 2.0 and threads capped at 250 µm long. Copy: \"Charm slots: two. Pick your build.\""
+     ]
+    ],
+    "par": "★ M1–M3 passed · ★★ each passed on the first lock-in · ★★★ ★★ plus M4 total volume ≥ 4,000 µm³.",
+    "breakrule": [
+     "MAKE SKIN GROW LIKE INSIDES",
+     "Area is forced to scale as r³ instead of r². Supply now rises as fast as demand, so the core never goes red at any size: the bubble swells until it hits the tank glass in about 8 s. Banner: \"THIS UNIVERSE DOES NOT EXIST.\" Mira: \"Congratulations. You broke geometry.\" Never counts toward missions or stars."
+    ],
+    "api": [
+     "seed(n) · setParams({J, q}) · setShape('sphere'|'thread'|'fold', {r, a, L, f})",
+     "supply() → J·A (zmol/s) · demand() → q·V (zmol/s) · fed() → supply ≥ demand",
+     "divide(n) → n spheres of radius r/n^(1/3) (volume conserved)",
+     "breakRule(bool) · state() → {r, A, V, supply, demand, fed, redFlashes, stars}"
+    ],
+    "math": [
+     [
+      "Sphere",
+      "A = 4πr², V = (4/3)πr³, A/V = 3/r",
+      "r = 2 µm → A/V = 1.5 µm⁻¹"
+     ],
+     [
+      "Starvation radius",
+      "J·4πr² = q·(4/3)πr³ → r_max = 3J/q",
+      "J = 40, q = 30 → r_max = 4.00 µm"
+     ],
+     [
+      "Thread (ends ignored)",
+      "A/V = 2/a → a_max = 2J/q",
+      "a_max = 2.667 µm"
+     ],
+     [
+      "Folded sphere",
+      "f·J·4πr² ≥ q·(4/3)πr³ → f ≥ r/r_max",
+      "r = 6 µm → f ≥ 1.50"
+     ],
+     [
+      "Division",
+      "daughter radius = r/n^(1/3); n_min = ⌈(r/r_max)³⌉",
+      "r = 6, r_max = 4 → n = 4; daughter r = 3.78 µm"
+     ]
+    ]
+   },
+   "ft": {
+    "name": "THE PLANKTON GRANT",
+    "setting": "Tidewell Plankton Nursery Bay. A donor wants three \"giant single-cell\" display creatures; each must be fed everywhere and fit the 250 µm display port.",
+    "goal": "Design three cells (briefs A, B, C) at J = 40, q = 30 that meet a minimum volume and pass the supply test.",
+    "controls": "Drag-build each cell: sphere radius handle, thread radius and length handles, fold-factor dial (max 2.0). A live supply-vs-demand bar fills as you drag.",
+    "hidden": "r_max = 3J/q = 4.0 µm, a_max = 2J/q ≈ 2.67 µm; fold f ≥ r/r_max; thread length L = V/(πa²).",
+    "scoring": "★ all three briefs met · ★★ least total membrane area within 15% of par · ★★★ within 5% of par.",
+    "lines": "Mira: \"Biggest single cell. Fed. In a 250-micron port. Show me.\" Avram: \"Long and skinny. Like a stick, not a puck.\"",
+    "time": "4–5 min",
+    "check": "A: V ≥ 200 µm³ → plain sphere r = 3.63 µm (< 4, fed). B: V ≥ 1,000 µm³ → sphere r = 6.20 µm needs f ≥ 1.55 (allowed) or thread a = 2.5 µm, L ≥ 50.9 µm. C: V ≥ 4,000 µm³ → sphere needs f ≥ 2.46 (> 2.0, refused); thread a = 2.5 µm, L = 203.7 µm (fits 250 µm)."
+   },
+   "cards": [
+    {
+     "id": "sav",
+     "kind": "LAW",
+     "title": "Surface-to-Volume Ratio",
+     "plain": "Everything a cell eats or dumps crosses its skin, but everything inside it needs feeding. Grow bigger and the skin falls behind the insides.",
+     "eq": "\\dfrac{A}{V} = \\dfrac{4\\pi r^2}{\\tfrac{4}{3}\\pi r^3} = \\dfrac{3}{r}",
+     "eqp": "A/V = 3/r (sphere); 6/L (cube of side L)",
+     "sym": [
+      [
+       "A",
+       "surface area",
+       "µm²"
+      ],
+      [
+       "V",
+       "volume",
+       "µm³"
+      ],
+      [
+       "r",
+       "radius",
+       "µm"
+      ]
+     ],
+     "who": "Galileo Galilei (square–cube law, {i:Two New Sciences})",
+     "when": "1638",
+     "limits": "Smooth shapes. Folds, flattening and long thin shapes cheat the rule (see Fold, Flatten, Stretch).",
+     "stack": "Build the Suit Ch II · Galileo (scaling)",
+     "bonus": "",
+     "deep": "Marginal version: dA/dV = 2/r for a sphere, so each extra µm³ of insides brings less and less new skin."
+    },
+    {
+     "id": "rmax",
+     "kind": "LAW",
+     "title": "The Starvation Radius",
+     "plain": "Supply comes in per square micrometre of skin; demand is per cubic micrometre of insides. Set them equal and there is a largest radius at which the cell can still feed itself.",
+     "eq": "J \\cdot 4\\pi r^2 = q \\cdot \\tfrac{4}{3}\\pi r^3 \\;\\Rightarrow\\; r_{\\max} = \\dfrac{3J}{q}",
+     "eqp": "J·4πr² = q·(4/3)πr³ → r_max = 3J/q",
+     "sym": [
+      [
+       "J",
+       "uptake per area of membrane",
+       "zmol µm⁻² s⁻¹"
+      ],
+      [
+       "q",
+       "consumption per volume",
+       "zmol µm⁻³ s⁻¹"
+      ],
+      [
+       "r_max",
+       "largest fed radius",
+       "µm"
+      ]
+     ],
+     "who": "Derived in the Toy; idea popularised by J. B. S. Haldane's essay \"On Being the Right Size\"",
+     "when": "1926",
+     "limits": "Assumes uniform demand and a fixed J; ignores how long food takes to reach the centre (that's Chapter V).",
+     "stack": "Build the Suit Ch II · Galileo",
+     "bonus": "BONUS: Haldane's essay also explains why a mouse survives a fall that a horse does not; same square–cube logic.",
+     "deep": "Supply/demand = 3J/(q·r): halves every time r doubles."
+    },
+    {
+     "id": "divide",
+     "kind": "MECHANISM",
+     "title": "Divide to Survive",
+     "plain": "Splitting one cell into equal daughters keeps the total volume but adds skin. Each daughter is smaller, so each is better fed.",
+     "eq": "r_d = \\dfrac{r}{n^{1/3}},\\qquad n_{\\min} = \\left\\lceil \\left(\\dfrac{r}{r_{\\max}}\\right)^{3} \\right\\rceil",
+     "eqp": "daughter radius r/n^(1/3); n_min = ⌈(r/r_max)³⌉; total area grows ×n^(1/3)",
+     "sym": [
+      [
+       "n",
+       "number of equal daughters",
+       "(count)"
+      ],
+      [
+       "r_d",
+       "daughter radius",
+       "µm"
+      ]
+     ],
+     "who": "Cells from cells: Robert Remak, popularised by Rudolf Virchow",
+     "when": "1852–1855",
+     "limits": "Equal split, volume conserved. Real cells copy their recipe first (Chapter III).",
+     "stack": "Build the Suit Ch II (scaling)",
+     "bonus": "",
+     "deep": "Total area after splitting: n·4π(r/n^(1/3))² = n^(1/3)·4πr²."
+    },
+    {
+     "id": "fold",
+     "kind": "MECHANISM",
+     "title": "Fold, Flatten, Stretch",
+     "plain": "If a cell must stay big, it can cheat geometry: fold its membrane (more skin per volume), flatten, or stretch into a long thin thread where no point is far from the surface.",
+     "eq": "f \\ge \\dfrac{r}{r_{\\max}},\\qquad a_{\\max} = \\dfrac{2J}{q}",
+     "eqp": "fold factor f ≥ r/r_max; thread radius a ≤ 2J/q",
+     "sym": [
+      [
+       "f",
+       "fold factor (real area ÷ smooth area)",
+       "(no unit)"
+      ],
+      [
+       "a",
+       "thread radius",
+       "µm"
+      ]
+     ],
+     "who": "Microvilli first seen clearly with the electron microscope",
+     "when": "1950s",
+     "limits": "Thread rule ignores the end caps (good when length ≫ radius). Folding costs membrane material.",
+     "stack": "Build the Suit Ch II (scaling)",
+     "bonus": "BONUS: The gut lining folds and refolds its surface; its absorbing area is many times its smooth area.",
+     "deep": "Thread: A/V = 2πaL/(πa²L) = 2/a, so J·2/a ≥ q gives a ≤ 2J/q."
+    },
+    {
+     "id": "animalcules",
+     "kind": "HISTORY",
+     "title": "Animalcules (Leeuwenhoek, 1674–1676)",
+     "plain": "A Delft cloth merchant with homemade single-bead lenses saw living single cells for the first time: protists in lake water (1674) and, in 1676, far smaller ones that were almost certainly bacteria.",
+     "eq": "M \\approx \\dfrac{250\\ \\text{mm}}{f}",
+     "eqp": "M ≈ 250 mm / f (simple magnifier)",
+     "sym": [
+      [
+       "M",
+       "magnification",
+       "(×)"
+      ],
+      [
+       "f",
+       "focal length of the lens",
+       "mm"
+      ]
+     ],
+     "who": "Antonie van Leeuwenhoek",
+     "when": "1674–1676",
+     "limits": "Simple-magnifier formula; a bead lens about 1 mm in focal length gives roughly 250×.",
+     "stack": "Build the Suit Ch I · Optics HUD",
+     "bonus": "BONUS: He wrote around 190 letters to the Royal Society, all in Dutch, and was elected a Fellow in 1680.",
+     "deep": "M = 250 mm/f assumes the image is viewed at the near point (25 cm)."
+    },
+    {
+     "id": "dep-spontgen",
+     "kind": "DEPRECATED",
+     "title": "DEPRECATED · Spontaneous Generation",
+     "plain": "The old idea: life springs from mud, meat or grain on its own. Leeuwenhoek argued that weevils and fleas hatch from eggs; Francesco Redi had shown maggots come from fly eggs (1668). Replaced by: cells come only from cells.",
+     "eq": "\\text{cell} \\rightarrow \\text{cell} + \\text{cell}",
+     "eqp": "cell → cell + cell (never mud → cell)",
+     "sym": [
+      [
+       "→",
+       "gives rise to",
+       ""
+      ]
+     ],
+     "who": "Redi (1668), Leeuwenhoek; final blow by Louis Pasteur",
+     "when": "1668–1862",
+     "limits": "How the very first cells arose is a separate open question (Finale, UNFINISHED BLUEPRINTS).",
+     "stack": "",
+     "bonus": "BONUS: Pasteur's swan-neck flasks (1859–1862) return in Chapter II.",
+     "deep": ""
+    }
+   ],
+   "log": {
+    "version": "v1.2",
+    "title": "Shrunk Self. Feels Great.",
+    "entries": [
+     [
+      "NEW FEATURE",
+      "Size governor. Organism now checks skin against insides before growing."
+     ],
+     [
+      "HARDWARE",
+      "Optional membrane folds and a DIVIDE routine (volume conserved, skin added)."
+     ],
+     [
+      "THE NUMBERS",
+      "r_max = 3J/q. At J = 40, q = 30: 4.0 µm. Doubling r halves supply per demand."
+     ],
+     [
+      "DEPRECATED",
+      "Spontaneous generation. Life does not come from mud. Cells come from cells."
+     ],
+     [
+      "ROLLED BACK",
+      "Beach-ball mode (radius ×10). Rim fed, core starving, morale low."
+     ],
+     [
+      "WONTFIX",
+      "Infinite folding. Costs membrane, and food still has to travel to the middle. Filed as a cold case."
+     ],
+     [
+      "KEPT / FIX",
+      "Small is fast. When big is required: fold, flatten, stretch or split."
+     ],
+     [
+      "LEDGER",
+      "Leeuwenhoek (1674–76) for seeing small life. Galileo (1638) for the square–cube law. Pip (today) for \"more outside per inside.\""
+     ],
+     [
+      "NEXT",
+      "v1.3: somebody is moving the tank."
+     ]
+    ],
+    "online": {
+     "card": "SIZE GOVERNOR · ONLINE",
+     "on": "Grows only while skin can feed the insides; divides when it can't.",
+     "off": "Water balance. Power.",
+     "next": "I.3 · The Water Rush"
+    }
+   }
+  },
+  {
+   "code": "I.3",
+   "title": "The Water Rush",
+   "anchor": "Leeuwenhoek's witnesses and Hooke's replication (1677)",
+   "crisis": "Pip swaps the sticky notes and drops the seawater-salty Organism into fresh water; it swells and pops.",
+   "mechanism": "Osmosis: the membrane lets water through but not salt, so water flows toward the saltier side; osmotic pressure Π = cRT is far more than a bare bilayer can hold, so cells add a wall, match the salt, or pump water out.",
+   "unlock": "WATER BAILER (completes MEMBRANE · SYSTEM ONLINE)",
+   "stack": "{b:STACK LINK · Build the Suit Ch III · Pascal}: pressure in a fluid pushes equally in every direction, and it takes a real push (force per area) to stop a flow. Osmotic pressure is that push.",
+   "panels": [
+    {
+     "set": "Lab",
+     "prompt": "THE TANK bay, early afternoon. Pip Osmo, cheerful and distracted, carries the small glowing Organism in a glass vial toward two basins on a bench: one with blue-green seawater and a white salt-crust ring, one with clear rainwater. Blank sticky notes on the two basins are visibly swapped (one half-peeling off). Avram, in the background, raises a hand in warning; Mira glances up from her tablet.",
+     "alt": "Pip carries the Organism toward two basins whose sticky notes are swapped while Avram raises a hand in warning.",
+     "lines": [
+      [
+       "n",
+       null,
+       "14:02 · TANK MAINTENANCE · PIP ON DUTY."
+      ],
+      [
+       "f",
+       null,
+       "Seawater for the Organism, fresh for the ferns. Sticky notes don't lie."
+      ],
+      [
+       "a",
+       null,
+       "Pip. Your sticky notes are on the wrong buckets."
+      ],
+      [
+       "f",
+       null,
+       "They're on buckets. That's the main thing."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "The Organism floats in the clear freshwater basin, visibly swollen: round, taut and shiny, its amber wall stretched thin and glowing a warning amber; a soft amber alarm light pulses over the bench. Mira stares at Pip with a stern, flat look; Pip smiles nervously, hands half-raised.",
+     "alt": "The Organism swells, round and taut, in fresh water while Mira stares sternly at a nervous Pip.",
+     "lines": [
+      [
+       "n",
+       null,
+       "OUTSIDE: FRESH. INSIDE: SEAWATER-SALTY. VOLUME +4%… +5%…"
+      ],
+      [
+       "v",
+       "stern",
+       "Pip."
+      ],
+      [
+       "f",
+       null,
+       "In my defence, it looks very healthy. Very round."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "The swollen bubble bursts with a gentle, sparkly pop: a soft spray of glittering teal and amber specks drifting outward in the basin like confetti (calm, zero gore). Pip, hands on his head, is mortified; Avram winces; Mira presses her palm to her forehead in a full facepalm.",
+     "alt": "The bubble pops in a soft spray of glittering specks; Pip clutches his head and Mira facepalms.",
+     "lines": [
+      [
+       "n",
+       null,
+       "MEMBRANE FAILURE · ORGANISM RESTORED FROM BACKUP."
+      ],
+      [
+       "v",
+       "facepalm",
+       "He put the salty water on the wrong side of the membrane."
+      ],
+      [
+       "a",
+       null,
+       "So it drank the bath until it popped."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "Avram stands before a large glowing hologram of a membrane cross-section: small pale-teal water beads pass freely through the amber bilayer in both directions, but more flow toward the side crowded with larger coral salt ions, which cannot pass. Mira beside him, sceptical brow raised, stylus poised. Microscale colour code: lipids amber, proteins teal, nucleic acids coral, water small pale-teal beads, salt ions larger coral beads.",
+     "alt": "A hologram shows water passing through the membrane toward the salty side while salt ions are blocked; Avram explains to a sceptical Mira.",
+     "lines": [
+      [
+       "a",
+       null,
+       "The wall's a blue line. Water's onside both ways, salt never crosses."
+      ],
+      [
+       "v",
+       "sceptic",
+       "So why does water pile in on the salty side?"
+      ],
+      [
+       "a",
+       null,
+       "Fresh side has more free water hitting the wall. More crosses in than out. Net flood."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "On the bench, a tall glass U-tube with a membrane at the bottom bend: the water column on the salty (faintly coral-tinted) arm has risen higher than the clear arm. Avram presses a brass piston down on the salty arm to hold the levels even, concentrating; Mira watches, deadpan, holding her tablet.",
+     "alt": "Avram presses a piston on the salty side of a U-tube to stop water rising while Mira watches.",
+     "lines": [
+      [
+       "n",
+       null,
+       "STACK LINK · BUILD THE SUIT III · PASCAL."
+      ],
+      [
+       "a",
+       null,
+       "Push back hard enough and the flood stops. That push is the osmotic pressure."
+      ],
+      [
+       "v",
+       "deadpan",
+       "Seawater against fresh: about twenty-four atmospheres. Your bubble takes almost none."
+      ]
+     ]
+    },
+    {
+     "set": "Historical-only",
+     "prompt": "Delft, 1677, Leeuwenhoek's study in daylight. A short line of respectably dressed Delft citizens (a notary in black with a white collar, a pastor, a well-to-do merchant) wait their turn as one bends to peer through Leeuwenhoek's tiny brass microscope; Leeuwenhoek stands beside them, arms folded, quietly confident. On the table, documents with wax seals (illegible scribble).",
+     "alt": "Respectable Delft citizens take turns looking through Leeuwenhoek's microscope as witnesses while he waits, confident.",
+     "lines": [
+      [
+       "n",
+       null,
+       "DELFT · 1677. London doubts the animalcules."
+      ],
+      [
+       "n",
+       null,
+       "Leeuwenhoek invites respected Delft witnesses, a notary and a pastor among them, to look for themselves and sign statements."
+      ]
+     ]
+    },
+    {
+     "set": "Historical-only",
+     "prompt": "London, November 1677, a wood-panelled Royal Society meeting room lit by tall windows. Robert Hooke (lean, slightly stooped, long brown hair, seen from three-quarter behind so his face stays in shadow) stands beside a microscope on a table as bewigged gentlemen in dark coats lean in one by one to look, their faces turning from doubt to surprise.",
+     "alt": "Hooke, seen from behind, shows a microscope to Royal Society gentlemen whose faces turn from doubt to surprise.",
+     "lines": [
+      [
+       "n",
+       null,
+       "LONDON · NOVEMBER 1677. Hooke builds his own instruments, hunts until he finds the animalcules too, and shows the Society."
+      ],
+      [
+       "n",
+       null,
+       "The doubting stops once they look."
+      ]
+     ]
+    },
+    {
+     "set": "Lab",
+     "prompt": "THE TANK at golden hour. Inside the tall glass tank the Organism floats intact in brackish water; inside it, a small glowing teal bubble (a water pump vacuole) visibly pulses, squeezing water out in a tiny jet. The Leak sulks outside the glass. Avram, relaxed and proud, gestures at it; Mira, beside him, shows a rare, small, restrained half-smile (warm, not romantic), tablet lowered; Pip in the background gives two thumbs up.",
+     "alt": "The intact Organism pulses a tiny water pump while Avram gestures proudly and Mira allows a rare half-smile.",
+     "lines": [
+      [
+       "a",
+       null,
+       "Three fixes: armour wall, match the salt, or bail nonstop. We bail. Penalty kill forever."
+      ],
+      [
+       "n",
+       null,
+       "MUTATION LOG v1.3 · STOPPED EXPLODING. MOSTLY. SYSTEM ONLINE: MEMBRANE."
+      ],
+      [
+       "v",
+       "half-smile",
+       "...Alive. For now. Don't make it weird."
+      ]
+     ]
+    }
+   ],
+   "toy": {
+    "name": "BUBBLE BUILDER · WATER RUSH",
+    "hook": "window.KIA_TOY_I3",
+    "goal": "Keep the cell intact for 60 s while the outside salinity swings; par: fewest pumps.",
+    "fail": "Volume above +6% (membrane tears; area strain over 4%) or below −10% (cell shrivels and stalls).",
+    "controls": "Outside salinity follows the mission's schedule; Avram places pumps (each removes 1.5 fL/s of water, i.e. 1.5 µm³/s), toggles a wall (holds up to a set pressure), or adds trapped solute to match. Rhythm cue: each pump pulses on a steady eighth-note beat (drum tie-in, sound optional).",
+    "constraints": "Cell radius 5.0 µm (V₀ = 523.6 fL), inside 1.00 osmol/L, water permeability k = 0.02 fL µm⁻² s⁻¹ per osmol/L, membrane tears at 4% area strain.",
+    "hidden": "Equilibrium volume V = V₀·C_in/C_out; tear limit V/V₀ = (1 + ε)^(3/2); inflow Q = k·A·ΔC; osmotic pressure Π = cRT.",
+    "missions": [
+     [
+      "M1",
+      "Which way?",
+      "Commit, then see: predict swell / shrink / nothing for three beakers (fresh 0.00, matched 1.00, brine 2.00 osmol/L); then watch."
+     ],
+     [
+      "M2",
+      "Find the match",
+      "Dial the outside salinity until the cell neither swells nor shrinks. Pass: 1.00 ± 0.02 osmol/L."
+     ],
+     [
+      "M3",
+      "Survive the swing",
+      "Outside drops to 0.20 osmol/L for 60 s. Pumps needed for initial inflow: Q = 5.03 fL/s → n = 4. Par: 4 pumps."
+     ],
+     [
+      "M4 · APEX",
+      "Wall or pump?",
+      "BONUS: Choose a wall instead: what pressure must it hold in fresh water at 25 °C? Π = cRT = 2.48 MPa ≈ 24.5 atm."
+     ]
+    ],
+    "par": "★ M1–M3 passed · ★★ M3 at par (no extra pumps) · ★★★ ★★ plus M4 within ±3%.",
+    "breakrule": [
+     "LET SALT THROUGH THE MEMBRANE",
+     "The membrane becomes leaky to solutes. Salt crosses until inside equals outside, so osmotic swelling never happens; but every useful molecule leaks out too and the Organism's contents match the sea within about 10 s (The Leak wins on points). Console: \"No more water rush. Also no more you.\" Never counts toward missions or stars."
+    ],
+    "api": [
+     "seed(n) · setSchedule([{t, Cout}]) · addPump() · removePump() · setWall(maxPa) · setInside(C)",
+     "run(seconds) → fixed dt = 1/30 s: dV = (k·A·(C_in − C_out) − pumps·1.5)·dt with C_in = n_solute/V",
+     "volumeRatio() · areaStrain() → (V/V₀)^(2/3) − 1 · torn() · shrivelled()",
+     "breakRule(bool) · state() → {V, ratio, strain, pumps, torn, stars}"
+    ],
+    "math": [
+     [
+      "Direction",
+      "water flows toward higher solute concentration",
+      "C_out < C_in → swell; C_out > C_in → shrink"
+     ],
+     [
+      "Equilibrium volume",
+      "V = V₀ · C_in / C_out (trapped solute, ideal)",
+      "C_out = 0.20 → V/V₀ = 5.0 (it tears long before)"
+     ],
+     [
+      "Tear limit",
+      "V_max/V₀ = (1 + ε)^(3/2)",
+      "ε = 0.04 → 1.0606 (+6.1%); minimum safe outside = 0.943 osmol/L"
+     ],
+     [
+      "Inflow",
+      "Q = k·4πr²·ΔC",
+      "r = 5, ΔC = 0.80 → Q = 5.027 fL/s; pumps = ⌈Q/1.5⌉ = 4"
+     ],
+     [
+      "Time to tear with no pumps",
+      "t ≈ (V_max − V₀)/Q",
+      "≈ 6.3 s"
+     ],
+     [
+      "Osmotic pressure",
+      "Π = c·R·T (c in mol/m³, R = 8.314 J mol⁻¹ K⁻¹, T in K)",
+      "ΔC = 1.00 osmol/L, 298.15 K → 2479 kPa = 24.46 atm"
+     ]
+    ]
+   },
+   "ft": {
+    "name": "STORM, THEN SUN",
+    "setting": "Tidewell's outer tide pools. At 09:00 a storm drain bursts and floods a 1,000 L culture pool with 600 L of rain; by afternoon the savanna sun is evaporating it.",
+    "goal": "Keep a tray of marine cells (inside 1.00 osmol/L) between −10% and +6% volume through a compressed 3-minute day.",
+    "controls": "Timeline drag-and-drop: brine top-ups (3.0 osmol/L, 50 L blocks), pumps per tray, a shade canopy that halves evaporation, and one emergency move to the reef tank (costs a star).",
+    "hidden": "Salt is conserved: C = total osmoles / volume; mixing C = (C₁V₁ + C₂V₂)/(V₁ + V₂); safe band C_in/1.0606 ≤ C_out ≤ C_in/0.90.",
+    "scoring": "★ tray survives · ★★ no emergency move and ≤ par brine (250 L) · ★★★ ★★ plus canopy timed so no top-up is wasted.",
+    "lines": "Pip: \"Rain is just free water, right?\" Mira: \"For ferns.\"",
+    "time": "4–5 min",
+    "check": "After rain: C = 0.625 osmol/L, below the tear limit 0.943. Brine needed: (1000 + 3x)/(1600 + x) ≥ 0.943 → x ≥ 247.2 L, so par = 250 L (five blocks) → C = 0.946 osmol/L. Afternoon: 1,750 osmol stays in the pool; cells hit −10% when C = 1.111, i.e. V = 1575 L, so at most 275 L may evaporate before the canopy must be up."
+   },
+   "cards": [
+    {
+     "id": "osmosis",
+     "kind": "MECHANISM",
+     "title": "Osmosis",
+     "plain": "When a membrane lets water through but blocks dissolved stuff, water flows toward the side with more dissolved particles (less free water). It isn't pulled by salt; more free water simply hits and crosses from the dilute side.",
+     "eq": "C_{\\text{out}} < C_{\\text{in}} \\;\\Rightarrow\\; \\text{water in (swell)}",
+     "eqp": "C_out < C_in → water in (swell); C_out > C_in → water out (shrink)",
+     "sym": [
+      [
+       "C",
+       "total dissolved particle concentration (osmolarity)",
+       "osmol/L"
+      ]
+     ],
+     "who": "Jean-Antoine Nollet (pig-bladder experiment); René Dutrochet named it",
+     "when": "1748; 1820s",
+     "limits": "Counts particles, not their type: 1 mol of table salt gives about 2 osmol (Na⁺ + Cl⁻).",
+     "stack": "Build the Suit IV.4 · Crowd Physics (random motion)",
+     "bonus": "",
+     "deep": "Equivalent statement: water moves down its own chemical-potential gradient, μ_w = μ_w° + RT ln x_w (water's mole fraction)."
+    },
+    {
+     "id": "vanthoff",
+     "kind": "LAW",
+     "title": "Osmotic Pressure",
+     "plain": "The pressure you would have to apply on the salty side to stop the water rush. It depends only on how many dissolved particles there are and the temperature.",
+     "eq": "\\Pi = i\\,c\\,R\\,T",
+     "eqp": "Π = i·c·R·T",
+     "sym": [
+      [
+       "Π",
+       "osmotic pressure",
+       "Pa"
+      ],
+      [
+       "i",
+       "particles per formula unit (NaCl ≈ 2)",
+       "(no unit)"
+      ],
+      [
+       "c",
+       "molar concentration",
+       "mol/m³ (1 mol/L = 1000 mol/m³)"
+      ],
+      [
+       "R",
+       "gas constant, 8.314",
+       "J mol⁻¹ K⁻¹"
+      ],
+      [
+       "T",
+       "absolute temperature",
+       "K"
+      ]
+     ],
+     "who": "Wilhelm Pfeffer measured it; Jacobus van 't Hoff found the law (first Nobel Prize in Chemistry, 1901)",
+     "when": "1877; 1886–1887",
+     "limits": "Dilute, ideal solutions. Seawater (about 1 osmol/L) is close enough; very concentrated brines are not.",
+     "stack": "Build the Suit Ch III · Pascal (pressure) · same form as the gas law PV = nRT",
+     "bonus": "",
+     "deep": "From equal chemical potential of water on both sides: Π·V̄_w = −RT ln x_w ≈ RT·n_s/n_w, so Π ≈ cRT (uses ln(1 − x) ≈ −x for small x)."
+    },
+    {
+     "id": "bvh",
+     "kind": "LAW",
+     "title": "The Swell-or-Shrink Rule",
+     "plain": "Particles trapped inside can't leave, so the cell gains or loses water until inside and outside match. Halve the outside concentration and the ideal cell doubles its volume.",
+     "eq": "C_1 V_1 = C_2 V_2 \\;\\Rightarrow\\; V_2 = V_1 \\dfrac{C_1}{C_2}",
+     "eqp": "C₁V₁ = C₂V₂ → V₂ = V₁ · C₁/C₂",
+     "sym": [
+      [
+       "C₁, C₂",
+       "inside concentration before, after",
+       "osmol/L"
+      ],
+      [
+       "V₁, V₂",
+       "cell volume before, after",
+       "fL (µm³)"
+      ]
+     ],
+     "who": "Boyle–van 't Hoff relation (named for its likeness to Boyle's law)",
+     "when": "1880s",
+     "limits": "Ignores the part of the cell that isn't water (proteins, structures): V = V_b + (V₀ − V_b)·C₀/C.",
+     "stack": "Build the Suit Ch III · Boyle-type inverse law",
+     "bonus": "",
+     "deep": "Equilibrium means C_in = C_out; with n trapped osmoles, C_in = n/V, so V = n/C_out."
+    },
+    {
+     "id": "lysis",
+     "kind": "NUMBER",
+     "title": "Membrane Stretch Limit",
+     "plain": "A bare lipid bilayer can stretch only about 3–5% in area before it tears. For a sphere that is only about 5–8% more volume: the Organism pops long before it reaches equilibrium.",
+     "eq": "\\dfrac{V_{\\max}}{V_0} = (1+\\varepsilon)^{3/2}",
+     "eqp": "V_max/V₀ = (1 + ε)^(3/2); ε = 0.04 → 1.061",
+     "sym": [
+      [
+       "ε",
+       "area strain at tearing (≈ 0.03–0.05)",
+       "(no unit)"
+      ],
+      [
+       "V_max",
+       "largest volume before tearing",
+       "fL"
+      ]
+     ],
+     "who": "Micropipette stretching experiments (Evan Evans and colleagues)",
+     "when": "1970s–2000s",
+     "limits": "Pure bilayers. Real cells add slack (folds) and a cytoskeleton.",
+     "stack": "Build the Suit (elastic limits)",
+     "bonus": "",
+     "deep": "A ∝ V^(2/3) for a sphere, so V ∝ A^(3/2)."
+    },
+    {
+     "id": "osmofix",
+     "kind": "MECHANISM",
+     "title": "Three Fixes: Wall, Match, Bail",
+     "plain": "Cells survive water rushes three ways: a stiff wall that holds the pressure (plants, bacteria), matching the outside salt (many sea creatures), or pumping water out nonstop (freshwater protists' contractile vacuoles). Pumping costs energy.",
+     "eq": "Q_{\\text{in}} = k\\,A\\,\\Delta C,\\qquad n_{\\text{pumps}} = \\left\\lceil \\dfrac{Q_{\\text{in}}}{p} \\right\\rceil",
+     "eqp": "Q_in = k·A·ΔC; pumps = ⌈Q_in / p⌉",
+     "sym": [
+      [
+       "Q_in",
+       "water inflow",
+       "fL/s"
+      ],
+      [
+       "k",
+       "water permeability",
+       "fL µm⁻² s⁻¹ per osmol/L"
+      ],
+      [
+       "A",
+       "membrane area",
+       "µm²"
+      ],
+      [
+       "ΔC",
+       "concentration difference",
+       "osmol/L"
+      ],
+      [
+       "p",
+       "one pump's rate",
+       "fL/s"
+      ]
+     ],
+     "who": "Contractile vacuoles were among the first cell structures seen under 18th-century microscopes",
+     "when": "1700s",
+     "limits": "Initial inflow only: as the cell swells ΔC shrinks, so the Toy steps it forward in time.",
+     "stack": "Build the Suit IV (every pump is an engine that needs fuel)",
+     "bonus": "BONUS: A pumping vacuole in a pond protist can fill and empty every few seconds.",
+     "deep": "Water flux J_w = L_p(ΔΠ − ΔP); a wall supplies ΔP so flux stops when ΔP = ΔΠ (turgor)."
+    }
+   ],
+   "log": {
+    "version": "v1.3",
+    "title": "Stopped Exploding. Mostly.",
+    "entries": [
+     [
+      "NEW FEATURE",
+      "Water bailer: a pulsing pump vacuole that throws water out as fast as it leaks in."
+     ],
+     [
+      "HARDWARE",
+      "Selective wall: water crosses, salt doesn't. Turns out that's both the problem and the point."
+     ],
+     [
+      "THE NUMBERS",
+      "Seawater vs fresh: Π ≈ 24 atm. Bare bilayer tears at about +6% volume."
+     ],
+     [
+      "DEPRECATED",
+      "\"Salt sucks water in.\" Nothing sucks. More free water crosses from the dilute side."
+     ],
+     [
+      "ROLLED BACK",
+      "Pip's sticky-note labelling system."
+     ],
+     [
+      "WONTFIX",
+      "Armour-plated wall. Holds 24 atm, but then nothing gets in or out. Plants took that build; we didn't."
+     ],
+     [
+      "KEPT / FIX",
+      "Pumps sized to inflow: ⌈k·A·ΔC / p⌉. Brine top-ups for storm days."
+     ],
+     [
+      "LEDGER",
+      "Leeuwenhoek and his Delft witnesses (1677). Hooke (Nov 1677) for checking instead of sneering. Pfeffer and van 't Hoff (1877–87) for the pressure."
+     ],
+     [
+      "NEXT",
+      "The bailer runs on credit. The Drain has sent an invoice."
+     ]
+    ],
+    "online": {
+     "card": "MEMBRANE · SYSTEM ONLINE",
+     "on": "Self-sealing lipid wall · size governor · water bailer. The Organism holds its insides in, its size in check and its water out.",
+     "off": "POWER. Every pump stroke is billed, and nothing is paying.",
+     "next": "Chapter II · Power Plant"
+    }
+   }
+  }
+ ],
+ "DRAWER": [
+  {
+   "id": "sd-lens-secret",
+   "type": "FIELD NOTE",
+   "title": "The Draper's Secret Lens",
+   "unlock": "after I.2",
+   "body": [
+    "Antonie van Leeuwenhoek made over 500 lenses and several hundred tiny brass microscopes, and never published how he made his best ones. Visitors were shown ordinary instruments; the best stayed in a cabinet.",
+    "Modern scans of surviving lenses suggest some were ground and polished, and some may have been made from blown or melted glass beads. The question was argued for three centuries.",
+    "He also never fully explained how he lit his specimens. A cloth merchant with no university training kept a better-guarded secret than most labs."
+   ],
+   "hook": "Avram: \"He's the guy who won't share his stick-taping method. And keeps scoring.\""
+  },
+  {
+   "id": "sd-hooke-newton",
+   "type": "RIVALRY FILE",
+   "title": "Hooke vs. Newton",
+   "unlock": "after I.1",
+   "body": [
+    "1672: young Isaac Newton sends the Royal Society his theory of light and colour. Robert Hooke, its Curator of Experiments, critiques it sharply. Newton is furious.",
+    "1676: Newton writes to Hooke, \"If I have seen further it is by standing on the shoulders of giants.\" Some historians read it as a dig at Hooke's short stature; others think it was ordinary politeness. Unproven either way.",
+    "1686: Hooke claims he gave Newton the inverse-square idea for gravity; Newton strikes references to Hooke from his {i:Principia}.",
+    "No authentic portrait of Hooke survives. The popular story that Newton had it destroyed is a myth with no evidence (and our art keeps Hooke's face in shadow for honesty, not drama)."
+   ],
+   "hook": "Mira: \"Two geniuses, one Society, zero chill.\""
+  },
+  {
+   "id": "sd-cold-cork",
+   "type": "COLD CASE",
+   "title": "The Cork Monk Rooms (Why Not Puck-Sized?)",
+   "unlock": "after I.2 · closes in Ch V",
+   "body": [
+    "Filed with Hooke's word \"cell\": folklore says he named them after monks' small rooms; his own comparison was a honeycomb. Folklore is cleared; the real case stays open.",
+    "Open question: why can't a single cell simply grow to the size of a hockey puck (7.6 cm across)? Folding fixes the skin problem (I.2). What it doesn't fix is the trip: food still has to travel from the skin to the centre.",
+    "Evidence on file: nearly all cells are 1–100 µm. Exceptions exist (BONUS: a bacterium found in 2022, {i:Thiomargarita magnifica}, reaches about 1 cm, mostly as a long thread with a huge water-filled sac inside).",
+    "Status: OPEN. Payoff in Chapter V (Too Big to Breathe), where diffusion time grows with the square of distance."
+   ],
+   "hook": "Avram: \"A puck-sized cell. Asking for a friend.\""
+  }
+ ],
+ "MIRA_ARC": [
+  [
+   "I.1 P01",
+   "deadpan",
+   "Sets the bar: the Organism is \"every useful molecule we own, currently relocating to the Pacific.\" Gatekeeper energy."
+  ],
+  [
+   "I.1 P03",
+   "eye-roll",
+   "Rejects \"they hate each other.\" Establishes the charter: mechanisms, not feelings."
+  ],
+  [
+   "I.1 P06",
+   "tick-of-approval",
+   "First approval, for deriving that a sheet with no edges is a bubble. Immediately undercut by Pip's keys."
+  ],
+  [
+   "I.1 P09",
+   "deadpan",
+   "\"It'll starve politely.\" Callback seed: doors, paid off in v1.3 and Chapter II."
+  ],
+  [
+   "I.2 P01",
+   "sceptic",
+   "\"Bigger goalies get tired too.\" Meets Avram on hockey turf, which tells him she listens."
+  ],
+  [
+   "I.2 P04",
+   "grudging",
+   "Concedes Pip's line (\"Annoyingly, that's exactly it\"). Shows she rewards correct, whoever says it."
+  ],
+  [
+   "I.3 P02–P03",
+   "stern → facepalm",
+   "Pip's wrong-side salt. One word (\"Pip.\") then the facepalm. No meanness; the backup restores the Organism."
+  ],
+  [
+   "I.3 P04",
+   "sceptic",
+   "Pushes Avram from \"water goes to salt\" to the real mechanism (net flow of free water)."
+  ],
+  [
+   "I.3 P08",
+   "half-smile",
+   "Rare chapter-end half-smile: \"...Alive. For now. Don't make it weird.\" The single full smile is saved for the Finale."
+  ],
+  [
+   "MIRA ASKS",
+   "examiner look",
+   "Home line: \"Alive is a low bar. Clear it.\" Cert line on Savanna: \"MEMBRANE: VIABLE. Don't let it go to your head. It doesn't have one yet.\""
+  ]
+ ],
+ "CALLBACKS": [
+  "\"Doors\" (I.1 P09) → the WONTFIX in v1.1 → pumps in I.3 → channels and the proton dam in Chapter II.",
+  "\"More outside per inside\" (Pip, I.2 P04) → Mira quotes it back in Chapter V when folds return as lungs and gills.",
+  "Pip's sticky notes → ROLLED BACK in v1.3 → a running label gag (blank notes, never text in the art).",
+  "The Leak sulking (I.1 P09, I.3 P08) → defeated, never destroyed; returns at skin in Chapter VI.",
+  "Hooke in shadow (I.1, I.3) → the RIVALRY FILE explains why.",
+  "\"The bailer runs on credit\" (v1.3 NEXT) → The Drain's first line in Chapter II."
+ ],
+ "OPEN_Q": [
+  [
+   "Card vault name: LIFE CODE (as in the master brief) instead of the M0 working label LAB CARDS?",
+   "LIFE CODE everywhere: tab, vault, ?from= links, review screens."
+  ],
+  [
+   "Lesson Toys as three modes of one engine (BUBBLE BUILDER · SELF-ASSEMBLY / SIZE LIMIT / WATER RUSH) rather than three separate toys?",
+   "Three modes of BUBBLE BUILDER (one engine, three hooks)."
+  ],
+  [
+   "Keep Chapter I at three lessons (as approved in M0), or add a STRETCH I.4 \"Doors and Gates\" (channels, carriers)?",
+   "Three lessons; doors are deferred to Chapter II (proton dam) and Chapter IX (gated channels)."
+  ],
+  [
+   "Pip's blunder: wrong-side salt in I.3 (pop, restored from backup) and his conceded line in I.2 P04?",
+   "Yes, as scripted."
+  ],
+  [
+   "Tardigrade placement: I.2 P05 (projected tide-pool drop, lower right)?",
+   "I.2 P05."
+  ],
+  [
+   "Mira's rare half-smile at I.3 P08 (chapter close)?",
+   "I.3 P08; full smile stays reserved for the Finale."
+  ],
+  [
+   "Hooke depiction: no authentic portrait exists, so draw a generic lean 1660s natural philosopher with the face in shadow?",
+   "Yes; the RIVALRY FILE explains it."
+  ],
+  [
+   "Units: real SI-prefixed units (nm, µm, fL, zmol, osmol/L, kPa, atm) rather than simplified game units?",
+   "Real units with a unit picker (distractors included)."
+  ],
+  [
+   "Chapter I checkride: full four-tier ladder with a 30-item pool (8/8/8/6), runs of 5/4/3/3, passes 4/3/2/2?",
+   "Full ladder as planned in ch1-checkride-plan."
+  ],
+  [
+   "STACK LINK citations: cite Build the Suit by chapter (II Galileo, III Pascal, IV.4 Crowd Physics, I Optics HUD) with self-contained bridge cards?",
+   "Yes; bridge cards are self-contained, so nothing depends on exact lesson numbers."
+  ],
+  [
+   "Field Trial game simplifications (linear packing mix in DETERGENT DRIFT; thread end caps ignored in THE PLANKTON GRANT) stated on each results screen?",
+   "Yes, one line each under LIMITS."
+  ],
+  [
+   "Art budget: 25 story panels (19 lab, 6 historical-only) in one generation pass after the model sheets, rerolls only for real defects?",
+   "Yes."
+  ]
+ ],
+ "TIERS": [
+  [
+   "tide",
+   "Tide Pool",
+   "0 m · 25 °C · shifting salinity",
+   "Recognition and direct application",
+   5,
+   4,
+   "Open once I.1–I.3 are done"
+  ],
+  [
+   "reef",
+   "Reef",
+   "30 m · ≈ 4 atm · cooler, dimmer",
+   "Combine two ideas or iterate",
+   4,
+   3,
+   "Clear Tide Pool"
+  ],
+  [
+   "savanna",
+   "Savanna",
+   "35 °C · dry air · strong sun",
+   "Creative construction plus limits",
+   3,
+   2,
+   "Clear Reef · certifies MEMBRANE VIABLE ✓"
+  ],
+  [
+   "vent",
+   "Deep Vent (CLOAKED)",
+   "2,500 m · 250 atm · 350 °C black smoker",
+   "Mira argues back: defend or concede",
+   3,
+   2,
+   "Perfect Savanna run"
+  ]
+ ],
+ "ITEMS": [
+  [
+   "C1T1",
+   "tide",
+   "tools",
+   "Skin per inside",
+   "SA:V of a sphere, A/V = 3/r",
+   "N",
+   "µm⁻¹ (distractors µm, µm², µm³)",
+   0,
+   "",
+   "Unit trap: answer must be per µm; the picker offers µm and µm².",
+   "sav"
+  ],
+  [
+   "C1T2",
+   "tide",
+   "tools",
+   "What will it build?",
+   "Packing parameter P = v/(a₀l_c) → shape band",
+   "N",
+   "no unit (dimensionless) + shape pick",
+   0,
+   "",
+   "Two-tail lipid with a very large head (a₀ ≈ 0.94 nm²) lands at P ≈ 0.45 (cylinder micelle, not bilayer): \"two tails\" alone doesn't guarantee a wall.",
+   "packing"
+  ],
+  [
+   "C1T3",
+   "tide",
+   "commit",
+   "Dropped in the pond",
+   "Osmosis direction + ideal equilibrium V₂/V₁ = C₁/C₂",
+   "N",
+   "× (volume factor)",
+   0,
+   "",
+   "Twist after the sim: ideal answer ×5, but the cell tears at ×1.06; follow-up asks which happens first.",
+   "osmosis, bvh, lysis"
+  ],
+  [
+   "C1T4",
+   "tide",
+   "tools",
+   "Pressure on the wall",
+   "Osmotic pressure Π = cRT",
+   "N",
+   "kPa or atm (distractors Pa·L, mol/L, J)",
+   1,
+   "Convert osmol/L → mol/m³ (×1000), T to kelvin, result ~10⁵–10⁶ Pa, then to atm; scientific notation.",
+   "Forgetting ×1000 gives an answer 1000 times too small; Mira: \"That cell would pop from a sneeze.\"",
+   "vanthoff"
+  ],
+  [
+   "C1T5",
+   "tide",
+   "bug",
+   "Pip orders the lipids",
+   "Lipids per vesicle N = 2·4πr²/a₀",
+   "N",
+   "lipids (count)",
+   1,
+   "Answer ~10⁴–10⁵; r in nm squared; factor 2 for two leaflets.",
+   "Pip's bug: he used (4/3)πr³, the volume, for the wall (his \"cubic area\").",
+   "bilayer"
+  ],
+  [
+   "C1T6",
+   "tide",
+   "commit",
+   "Double the radius",
+   "Supply ∝ r², demand ∝ r³: qualitative prediction",
+   "C",
+   "none",
+   0,
+   "",
+   "Commit before the sim: most guess \"same ratio, just bigger\"; the reveal shows the core greying.",
+   "sav, rmax"
+  ],
+  [
+   "C1T7",
+   "tide",
+   "plan",
+   "Rescue order",
+   "Order the rescue steps and size pumps n = ⌈Q/p⌉",
+   "N",
+   "pumps (count)",
+   0,
+   "",
+   "Decoy step \"add salt to the cell\" (can't cross the wall); rounding down leaves the cell short.",
+   "osmofix"
+  ],
+  [
+   "C1T8",
+   "tide",
+   "mc",
+   "Why a wall at all?",
+   "Hydrophobic effect vs folk repulsion",
+   "C",
+   "none",
+   0,
+   "",
+   "Four traps: \"water repels oil with a force\" (close-but-wrong, the DEPRECATED card); \"lipids are lighter than water\" (true but irrelevant); \"a protein blueprint assembles them\" (hidden assumption); \"lipids are shy\" (goofy, Mira-dismissed).",
+   "hydrophobic, dep-repel"
+  ],
+  [
+   "C1R1",
+   "reef",
+   "tools",
+   "Starvation radius",
+   "r_max = 3J/q (combine area supply and volume demand)",
+   "N",
+   "µm",
+   0,
+   "",
+   "Using A/V = 1/r (forgetting the 3) gives a third of the answer.",
+   "rmax, sav"
+  ],
+  [
+   "C1R2",
+   "reef",
+   "tools",
+   "How many daughters?",
+   "Divide to survive: n = ⌈(r/r_max)³⌉",
+   "N",
+   "daughters (count)",
+   1,
+   "Cube of a ratio, then round up; inverse check via cube root.",
+   "Splitting into r/r_max pieces (linear thinking) leaves daughters starving.",
+   "divide"
+  ],
+  [
+   "C1R3",
+   "reef",
+   "bug",
+   "Pip's thermometer",
+   "Π = cRT with T in kelvin",
+   "N",
+   "atm",
+   1,
+   "Scientific notation; conversion Pa → atm; temperature in K.",
+   "Pip's bug: T = 25 (°C) instead of 298 K, an answer about 12 times too small.",
+   "vanthoff"
+  ],
+  [
+   "C1R4",
+   "reef",
+   "plan",
+   "Fold or fail",
+   "Plan: find r_max, compare, fold factor f = r/r_max",
+   "N",
+   "no unit (fold factor)",
+   0,
+   "",
+   "Decoy step \"multiply the volume by f\"; folding changes area only.",
+   "fold, rmax"
+  ],
+  [
+   "C1R5",
+   "reef",
+   "tools",
+   "How fresh can it get?",
+   "Tear limit (1 + ε)^(3/2) + Boyle–van 't Hoff → minimum safe outside concentration",
+   "N",
+   "osmol/L",
+   1,
+   "Fractional exponent 3/2 (square root of a cube) and a two-step chain.",
+   "Applying the 4% strain to volume directly (C_min = C_in/1.04) is close-but-wrong.",
+   "lysis, bvh"
+  ],
+  [
+   "C1R6",
+   "reef",
+   "commit",
+   "Does depth crush it?",
+   "Pascal: water-filled cell vs gas bubble at 30 m",
+   "C",
+   "none",
+   0,
+   "",
+   "Commit: \"cell shrinks at 4 atm\"; the sim shows the gas bubble shrinking and the cell unchanged (pressure equal inside and out, water barely compresses).",
+   "vanthoff (STACK LINK Pascal)"
+  ],
+  [
+   "C1R7",
+   "reef",
+   "plan",
+   "Find the match",
+   "Isotonic point from one swelling measurement: C_iso = C_test·V_test/V₀",
+   "N",
+   "osmol/L",
+   0,
+   "",
+   "Decoy: average the two concentrations; the rule is inverse, not linear.",
+   "bvh"
+  ],
+  [
+   "C1R8",
+   "reef",
+   "bug",
+   "Pip's diagnosis",
+   "Why the big cell starved: geometry, not thin skin",
+   "C",
+   "none",
+   0,
+   "",
+   "Pip's bug line: \"the big cell's membrane is thinner\"; the real line is skin-per-inside.",
+   "sav, rmax"
+  ],
+  [
+   "C1S1",
+   "savanna",
+   "tools",
+   "Evaporating pool",
+   "Salt conserved: C₂ = C₁V₁/V₂; find the pool volume where cells hit −10%",
+   "N",
+   "L",
+   0,
+   "",
+   "BUILT STEP: the amount of salt is the hidden constant. Trap: assuming salinity rises linearly with time.",
+   "bvh"
+  ],
+  [
+   "C1S2",
+   "savanna",
+   "tools",
+   "Long and skinny",
+   "Thread cell: A/V ≈ 2/a → a_max = 2J/q; limit: ends ignored",
+   "N",
+   "µm",
+   0,
+   "",
+   "BUILT STEP: thread geometry. Follow-up limit: rule fails when length is not ≫ radius.",
+   "fold"
+  ],
+  [
+   "C1S3",
+   "savanna",
+   "commit",
+   "Wall's job",
+   "Turgor: wall must hold Π = ΔC·R·T at 308 K",
+   "N",
+   "kPa",
+   1,
+   "T = 35 °C → 308.15 K; result ~10³ kPa; scientific notation.",
+   "Commit: walled vs wall-less cell in rain; then size the wall. Using 25 °C is a near miss (−3%).",
+   "vanthoff, osmofix"
+  ],
+  [
+   "C1S4",
+   "savanna",
+   "plan",
+   "Pump budget",
+   "Inflow Q = k·A·ΔC, pumps vs wall decision",
+   "N",
+   "pumps (count)",
+   0,
+   "",
+   "Decoy: size pumps to the cell's volume instead of its area.",
+   "osmofix"
+  ],
+  [
+   "C1S5",
+   "savanna",
+   "bug",
+   "Gorter & Grendel redo",
+   "Lipid film area ÷ cell surface area = number of layers",
+   "N",
+   "no unit (layers)",
+   1,
+   "Areas in µm² summed over ~10⁹ cells; scientific notation; m² ↔ µm².",
+   "Pip divides the wrong way and \"discovers\" half a layer. BONUS history.",
+   "bilayer"
+  ],
+  [
+   "C1S6",
+   "savanna",
+   "mc",
+   "Just pump faster?",
+   "Limits: pumps live in the membrane, so pump capacity also scales with r²",
+   "C",
+   "none",
+   0,
+   "",
+   "Four traps: \"pumps can be stacked inside\" (hidden assumption); \"faster pumps use less energy\" (close-but-wrong); \"bigger cells have bigger pumps\" (special case); \"just believe harder\" (goofy).",
+   "rmax, osmofix"
+  ],
+  [
+   "C1S7",
+   "savanna",
+   "tools",
+   "How much is wall?",
+   "Thin shell: fraction ≈ 3t/r with t in nm, r in µm",
+   "N",
+   "%",
+   1,
+   "nm → µm conversion (÷1000) and thin-shell approximation.",
+   "BUILT STEP: thin-shell shortcut. Unit trap: mixing nm and µm gives 1,000× error.",
+   "sav, bilayer"
+  ],
+  [
+   "C1S8",
+   "savanna",
+   "plan",
+   "Storm then sun",
+   "Order a day's survival plan: brine, pumps, canopy, when each matters",
+   "C",
+   "none",
+   0,
+   "",
+   "Decoy: adding brine before the rain (overshoots and shrinks the cells).",
+   "osmofix, bvh"
+  ],
+  [
+   "C1D1",
+   "vent",
+   "argue",
+   "Thicker is better",
+   "Membrane thickness is set by tail length; trade-offs",
+   "C",
+   "none",
+   0,
+   "",
+   "Mira: \"Thicker wall, safer cell. Obviously.\" Hold: thickness fixed by l_c; thicker blocks traffic.",
+   "packing, amphiphile"
+  ],
+  [
+   "C1D2",
+   "vent",
+   "argue",
+   "250 atmospheres",
+   "Pressure acts on both sides; water barely compresses",
+   "C",
+   "none",
+   0,
+   "",
+   "Mira: \"250 atm. Squashed.\" Hold: no crushing; BONUS: real effect is stiffer lipid packing.",
+   "vanthoff (Pascal)"
+  ],
+  [
+   "C1D3",
+   "vent",
+   "argue",
+   "One guy, secret lenses",
+   "Replication as the test of a claim (Leeuwenhoek, Hooke 1677)",
+   "C",
+   "none",
+   0,
+   "",
+   "Mira: \"Secret method, one witness. Dust.\" Hold: witnesses plus independent replication.",
+   "animalcules"
+  ],
+  [
+   "C1D4",
+   "vent",
+   "argue",
+   "Fold forever",
+   "Folding fixes area, not distance to the centre (plants the Ch V cold case)",
+   "C",
+   "none",
+   0,
+   "",
+   "Mira: \"Fold enough and size is unlimited.\" Hold: the trip to the middle still grows.",
+   "fold, rmax"
+  ],
+  [
+   "C1D5",
+   "vent",
+   "commit",
+   "Hot water, same salt",
+   "Π ∝ T: compare 623 K and 298 K; limits of the ideal law",
+   "N",
+   "× (ratio) and atm",
+   1,
+   "Kelvin conversion at both temperatures; ratio ≈ 2.09; atm values ~50.",
+   "Using °C ratio (350/25 = 14) is the trap; follow-up: ideal law strains near 350 °C.",
+   "vanthoff"
+  ],
+  [
+   "C1D6",
+   "vent",
+   "tools",
+   "Exact lipid count",
+   "Two-leaflet count N = 4π[r² + (r − d)²]/a₀ vs thin-shell",
+   "N",
+   "lipids (count) and %",
+   1,
+   "Multi-step: two radii, squares, sum, ×4π, ÷a₀, then % difference; ~10⁴–10⁵.",
+   "Thin-shell answer is ~8% high at r = 50 nm; the item asks when the shortcut is good enough.",
+   "bilayer"
+  ]
+ ],
+ "SPLASH": [
+  [
+   "Tide Pool",
+   "0 m",
+   "1.0 atm",
+   "25 °C",
+   "100%",
+   "1 slow ring",
+   "Sunlit caustics on sand; salinity needle wobbles 0.9–1.1 osmol/L; bubble bobs ±4 px.",
+   "Warm amber sky, teal water"
+  ],
+  [
+   "Reef",
+   "30 m",
+   "≈ 4 atm",
+   "22 °C",
+   "60%",
+   "3 rings, tightening",
+   "Bubble keeps its size while a decoy gas bubble beside it shrinks to about a quarter of its volume (teaches C1R6).",
+   "Teal to deep teal, coral silhouettes"
+  ],
+  [
+   "Savanna",
+   "pool surface",
+   "1.0 atm",
+   "35 °C",
+   "120% (glare)",
+   "none",
+   "Bubble drops into a shallow sun-baked pan; heat shimmer; a white salt ring creeps inward as water evaporates.",
+   "Sunset amber, sand"
+  ],
+  [
+   "Deep Vent (CLOAKED)",
+   "2,500 m",
+   "250 atm",
+   "350 °C at plume",
+   "8% plus plume glow",
+   "6 rings, tight",
+   "Screen falls almost black; black-smoker plume billows up behind; bubble unchanged in size; gauge needle pins hot.",
+   "Slate #0F2937, ember orange"
+  ]
+ ],
+ "DECISIONS": [
+  [
+   "Chapter",
+   "I · {b:The Leaky Bubble} · unlock {b:MEMBRANE} (SYSTEM ONLINE organ card) · MUTATION LOG v1.x"
+  ],
+  [
+   "Lessons (M0, unchanged)",
+   "I.1 {b:Oil and Water} (Hooke) · I.2 {b:Bigger Is Not Better} (Leeuwenhoek) · I.3 {b:The Water Rush} (Leeuwenhoek, Hooke). No I.4: M0 lists three lessons for Chapter I and no STRETCH lesson."
+  ],
+  [
+   "Lesson tabs",
+   "STORY · TOY · LIFE CODE · FIELD TRIAL · MUTATION LOG (Field Trials from Chapter I, per approved M0 default 8)."
+  ],
+  [
+   "Card vault name",
+   "{b:LIFE CODE} replaces the M0 working label \"LAB CARDS\" everywhere (tab, vault, {c:?from=} return links, MIRA ASKS review screen). LITE and DEEP CODE toggles as in {i:Build the Suit}; calculus appears only in DEEP CODE."
+  ],
+  [
+   "Signature Toy",
+   "{b:BUBBLE BUILDER}, run in three lesson modes: {c:SELF-ASSEMBLY} (I.1), {c:SIZE LIMIT} (I.2), {c:WATER RUSH} (I.3). One engine, three hooks: {c:window.KIA_TOY_I1}, {c:KIA_TOY_I2}, {c:KIA_TOY_I3}."
+  ],
+  [
+   "Field Trials",
+   "I.1 {b:DETERGENT DRIFT} (reef intake) · I.2 {b:THE PLANKTON GRANT} (nursery bay) · I.3 {b:STORM, THEN SUN} (outer tide pools). Zero multiple choice, 3–5 min, star-scored, optional for completion but needed for 3 stars."
+  ],
+  [
+   "Lesson unlocks",
+   "I.1 → LIPID WALL sub-card · I.2 → SIZE GOVERNOR sub-card · I.3 → WATER BAILER sub-card, which completes {b:MEMBRANE · SYSTEM ONLINE} on THE TANK hub. Chapter done → MIRA ASKS Tide Pool opens."
+  ],
+  [
+   "STACK LINKs",
+   "I.1 → {i:Build the Suit} IV.4 {i:Crowd Physics} (molecules jostle at random) + Matter Kitchen polarity recap (self-contained). I.2 → {i:Build the Suit} Ch II (Galileo: scaling) and Ch I {i:Optics HUD} (single-lens magnifier). I.3 → {i:Build the Suit} Ch III (Pascal: pressure in a fluid)."
+  ],
+  [
+   "Troublemaker",
+   "{b:The Leak} only (smug equaliser). The Drain is teased in the v1.3 NEXT line; Spore and The Grinder do not appear."
+  ],
+  [
+   "Cast in Chapter I",
+   "Avram, Mira, Pip Osmo, The Leak; historical: Robert Hooke, Antonie van Leeuwenhoek, Delft witnesses, Royal Society fellows. {b:No Charlie} (debuts Ch III)."
+  ],
+  [
+   "Avram's tie-ins",
+   "Ice hockey principal (penalty-kill box, open net, goalie size, shift fatigue, rink boards vs ice, blue line, short shifts); volleyball and drums secondary; video games (Hollow Knight-style charm slots) in the Toy copy. Analogies bridge to the mechanism, never replace it."
+  ],
+  [
+   "Pip's blunder",
+   "I.3: swaps the sticky notes and puts the salty water on the wrong side of the membrane; the Organism swells and pops (calm, glitter-like burst; restored from backup). Pip's conceded line: I.2 P04."
+  ],
+  [
+   "Running gag",
+   "One hidden tardigrade: {b:I.2 P05} (lower-right of the projected tide-pool drop, half behind a diatom). Counts 1 of 9 toward the tardigrade BONUS: card."
+  ],
+  [
+   "Mira",
+   "Field jacket look in STORY; examiner look (glasses low, hair pinned up, clipboard) on MIRA ASKS only. Rare half-smile once: I.3 P08 (chapter close). Never romantic or flirty."
+  ],
+  [
+   "Bio-Lume Lab art notes",
+   "Every lab prompt ends with the LAB SUFFIX, every historical prompt with the HIST SUFFIX (both below). Microscale colour code: lipids amber, proteins teal, nucleic acids coral, water pale-teal beads, salt ions coral beads. The Organism in Ch I: a glossy amber-walled bubble with teal interior and coral specks."
+  ],
+  [
+   "Historical sheet separation rule",
+   "A panel is {b:Lab} or {b:Historical-only}, never both. Historical panels contain no Tidewell elements and no modern cast and never receive the Avram refs; lab panels contain no historical figures (no holograms until Ch III). Hooke has no authentic surviving portrait: draw a lean, slightly stooped man of about 30 with long brown hair, face in three-quarter shadow. Leeuwenhoek follows the 1686 Verkolje portrait (long curled wig, broad face, dark coat)."
+  ],
+  [
+   "Panels",
+   "25 story panels: I.1 = 9, I.2 = 8, I.3 = 8 (19 lab, 6 historical-only). Global IDs p01–p25 for art files ({c:assets/art/ch1/p01.webp} …)."
+  ],
+  [
+   "Units",
+   "Real SI-prefixed units only: nm, µm, µm², µm³ (= fL), zmol (10⁻²¹ mol), osmol/L, Pa, kPa, atm, K. No invented game units."
+  ],
+  [
+   "Copy cue",
+   "{c:BONUS:} marks material beyond the core lesson (internal cue; shown as a BONUS: tag)."
+  ]
+ ]
+}
