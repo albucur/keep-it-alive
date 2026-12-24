@@ -1,5 +1,14 @@
 # Keep It Alive · CHANGES
 
+## v2.1 · Chapter I key art + Margin Notes, real-iPad UI fixes (2026-12-24) · Milestones 2a + 2b
+- M2a: Chapter I Discovery Stories and Margin Notes synced to the finalized Master Script; new **MARGIN NOTES** tab on Shifts I.1 to I.3 (Discovery Stories + two Margin Notes per Shift, locked notes shown dashed).
+- M2a: new Tank Water Chapter I art, uncropped 4:3: opening hero, closing scene (shown once all three Shifts are ✓ STABLE) and Shift I.1 to I.3 thumbnails.
+- M2b · Demo Mode: the full-width Demo banner is gone. **TEST** in the top bar opens the passcode box; once active it becomes a gold **DEMO ON** button (tap to leave) with no text beside it. On Shifts and MIRA ASKS a compact **ANSWERS** button in the top bar opens the answer key. `--banner-h` stays 0.
+- M2b · Story panels: the ← / → buttons under the image are removed, so the progress dots sit on one centred row. Discreet translucent ‹ › chevrons sit on the left and right edges of the image (dimmed at the first and last panel). Swipe left/right on the image to move between panels.
+- M2b · Specimen Drawer records: in landscape the record uses the full stage width, art on the left and chip, title and 22 px text on the right; portrait keeps a vertical stack. The repeated "Record" page heading is hidden. Specimen Drawer thumbnails use `object-fit: contain`, so no art is cropped.
+- M2b · Stage fit uses `visualViewport` width and height (and its offsets), and refits on visualViewport resize/scroll and orientation change, to stop the right edge clipping on iPad Chrome.
+- Service-worker cache `kia-v2-1`, build `v2.1`.
+
 ## v2.0 · Tank Water UI rebuild, Chapter I polish, MIRA ASKS zone intros (2026-12-24) · Milestones 1 + 1.5
 - Tank Water UI rebuild: fixed 1180x820 stage in the Tank Water palette (top bar, control strip, two columns, Lab Board). Local fonts. 16 px text floor on every viewport.
 - THE TANK rebuilt: chapter list, Shift cards, five drawers, player name `{P}` (default Avi).

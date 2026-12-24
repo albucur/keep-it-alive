@@ -222,15 +222,16 @@ def functional(vp, browser, w, h, touch, shotdir):
     check(vp, 'checkride: console/page errors', not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
     check(vp, 'student: 0 external requests', not watch.external, str(watch.external[:3]))
     ctx.close()
-    # ---- Professor + Demo banners, --banner-h docking, SHOW ANSWERS + PLUG THEM IN ----
-    for mode, label in (('prof', 'PROFESSOR MODE'), ('demo', 'DEMO MODE')):
+    # ---- Professor + Demo: compact top-bar buttons (no banner), SHOW ANSWERS + PLUG THEM IN ----
+    for mode, label in (('prof', 'PROF ON'), ('demo', 'DEMO ON')):
         ctx = new_ctx(browser, w, h, touch, mode=mode); watch = Watch(ctx.new_page()); page = ctx.pages[0]; guard(ctx, watch)
         goto(page, 'chapters/ch1/f2/index.html#toy'); page.wait_for_timeout(300)
-        b = page.evaluate("""() => { const b = document.getElementById('kia-banner'); if (!b) return null; const bh = Math.ceil(b.getBoundingClientRect().height);
-            const v = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--banner-h')); const tb = document.querySelector('#stage').getBoundingClientRect().top;
-            return { text: b.innerText, bh: bh, v: v, tb: tb }; }""")
-        check(vp, '%s banner shown' % mode, b and label in b['text'], json.dumps(b))
-        if b: check(vp, '%s --banner-h docks topbar' % mode, b['bh'] > 0 and abs(b['v'] - b['bh']) <= 1 and b['tb'] >= b['bh'] - 2, json.dumps(b))
+        b = page.evaluate("""() => { const t = document.querySelector('#stage .sh-ctrl .c-test'); const a = document.querySelector('#stage .sh-ctrl [data-tool=answers]');
+            const v = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--banner-h')) || 0; const tb = document.querySelector('#stage').getBoundingClientRect().top;
+            return { banner: !!document.getElementById('kia-banner'), text: t ? t.textContent.trim() : null, on: t ? t.classList.contains('on') : false, answers: a ? a.textContent.trim() : null, v: v, tb: tb }; }""")
+        check(vp, '%s: no banner, top-bar %s button' % (mode, label), not b['banner'] and b['text'] == label and b['on'], json.dumps(b))
+        check(vp, '%s: stage starts at top (no banner height)' % mode, b['v'] == 0 and b['tb'] <= 1, json.dumps(b))
+        check(vp, '%s: compact ANSWERS button in top bar' % mode, b['answers'] == 'ANSWERS', json.dumps(b))
         page.wait_for_selector('[data-tool=answers]', timeout=4000); page.click('[data-tool=answers]')
         page.wait_for_selector('.prof-panel'); page.screenshot(path=os.path.join(shotdir, 'func-%s-answers.png' % mode), full_page=False)
         ov = page.evaluate(OVERFLOW_JS); check(vp, '%s answers panel overflow' % mode, not ov, json.dumps(ov[:3]))
@@ -268,6 +269,26 @@ def fit_checks(vp, browser, w, h, touch, shotdir):
             ov = page.evaluate(OVERFLOW_JS); check(vp, '%s-%s overflow' % (f, tab), not ov, json.dumps(ov[:3]))
             page.screenshot(path=os.path.join(shotdir, '%s-%s.png' % (f, tab)))
     check(vp, 'story fit: %d panels on screen, art uncropped' % n, not bad, '; '.join(bad[:4]))
+    # v2.1: story gallery navigation (chevrons on the image, swipe, single-row dots, no ←/→ under the image)
+    goto(page, 'chapters/ch1/f1/index.html#story'); page.wait_for_timeout(300)
+    g = page.evaluate("""() => { const nav = document.querySelector('.story-nav'); const fig = document.querySelector('.story-fig').getBoundingClientRect();
+        const dots = [...nav.querySelectorAll('.dots button')].map(b => Math.round(b.getBoundingClientRect().top));
+        const prev = document.querySelector('.story-fig .sg-prev'), next = document.querySelector('.story-fig .sg-next');
+        const inside = e => { const r = e.getBoundingClientRect(); return r.left >= fig.left - 1 && r.right <= fig.right + 1 && r.top >= fig.top - 1 && r.bottom <= fig.bottom + 1; };
+        return { arrowsBelow: nav.querySelectorAll('[data-prev],[data-next]').length, rows: new Set(dots).size, chevrons: !!(prev && next), inside: !!(prev && next && inside(prev) && inside(next)), prevDim: prev && prev.classList.contains('dim'), nextDim: next && next.classList.contains('dim') }; }""")
+    check(vp, 'story gallery: no ←/→ under the image, dots on one row', g['arrowsBelow'] == 0 and g['rows'] == 1, json.dumps(g))
+    check(vp, 'story gallery: chevrons inside image, left dimmed on panel 1', g['chevrons'] and g['inside'] and g['prevDim'] and not g['nextDim'], json.dumps(g))
+    page.click('.story-fig .sg-next'); page.wait_for_timeout(150)
+    p2 = page.evaluate("() => ({ pg: document.querySelector('#story-root .pg').textContent, prevDim: document.querySelector('.sg-prev').classList.contains('dim') })")
+    check(vp, 'story gallery: right chevron advances', p2['pg'].startswith('2 ') and not p2['prevDim'], json.dumps(p2))
+    page.click('.story-fig .sg-prev'); page.wait_for_timeout(150)
+    check(vp, 'story gallery: left chevron goes back', page.evaluate("() => document.querySelector('#story-root .pg').textContent").startswith('1 '))
+    box = page.locator('.story-fig').bounding_box(); cx, cy = box['x'] + box['width'] / 2, box['y'] + box['height'] / 2
+    def drag(dx, dy):
+        page.mouse.move(cx, cy); page.mouse.down(); page.mouse.move(cx + dx, cy + dy, steps=8); page.mouse.up(); page.wait_for_timeout(150)
+        return page.evaluate("() => document.querySelector('#story-root .pg').textContent")
+    r1 = drag(-120, 6); r2 = drag(120, -6); r3 = drag(-30, 0); r4 = drag(-60, 70)
+    check(vp, 'story gallery: swipe left advances, swipe right goes back, short/vertical drags ignored', r1.startswith('2 ') and r2.startswith('1 ') and r3.startswith('1 ') and r4.startswith('1 '), str([r1, r2, r3, r4]))
     goto(page, 'deck/index.html')
     nc = page.evaluate("() => document.querySelectorAll('.lc-card').length"); check(vp, '17 LIFE CODE cards', nc == 17, str(nc))
     ni = page.evaluate("async () => 0")
@@ -324,7 +345,7 @@ def static_checks():
     pre = json.loads(re.search(r'const PRE = (\[.*?\]);', sw, re.S).group(1))
     miss = [x for x in pre if x != './' and not os.path.exists(os.path.join(ROOT, x[2:]))]
     check('static', 'sw.js PRE paths all exist (%d)' % len(pre), not miss, str(miss[:5]))
-    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-0' and BUILD == 'v2.0' and '/video/' in sw and '/audio/' in sw)
+    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-1' and BUILD == 'v2.1' and '/video/' in sw and '/audio/' in sw)
     check('static', 'local fonts precached', sum(1 for x in pre if x.startswith('./assets/fonts/')) == 5)
     leak = [x for x in pre if x.endswith(('.js', '.html')) and 'Avram' in open(os.path.join(ROOT, x[2:] if x != './' else 'index.html'), encoding='utf-8').read()]
     check('static', 'no hardcoded name in shipped files', not leak, str(leak))
@@ -351,12 +372,12 @@ def demo_passcode(browser):
     def attempt(text):
         page.click('.c-test'); page.wait_for_selector('#kia-pass')
         page.fill('#kia-pass', text); page.click('.pass-box button[type=submit]'); page.wait_for_timeout(400)
-        return page.evaluate("() => ({ mode: sessionStorage.getItem('kia.mode'), banner: !!document.querySelector('#kia-banner.demo'), msg: (document.querySelector('.pass-msg') || {}).textContent || '' })")
-    r = attempt('definitely-wrong'); check(vp, 'wrong demo passcode rejected', not r['banner'] and r['mode'] != 'demo', str(r))
+        return page.evaluate("() => ({ mode: sessionStorage.getItem('kia.mode'), banner: !!document.querySelector('#kia-banner'), on: (document.querySelector('.sh-ctrl .c-test') || {}).textContent === 'DEMO ON', msg: (document.querySelector('.pass-msg') || {}).textContent || '' })")
+    r = attempt('definitely-wrong'); check(vp, 'wrong demo passcode rejected', not r['banner'] and not r['on'] and r['mode'] != 'demo', str(r))
     page.evaluate("() => { localStorage.removeItem('kia.lock'); document.querySelectorAll('.kia-modal').forEach(m => m.remove()); }")
     if pw:
         r = attempt('  ' + pw.strip().upper() + ' '); page.wait_for_timeout(300)
-        check(vp, 'chosen demo passcode unlocks DEMO MODE (case/space tolerant)', r['mode'] == 'demo' and r['banner'], str(r))
+        check(vp, 'chosen demo passcode unlocks DEMO MODE (case/space tolerant) and top bar shows DEMO ON, no banner', r['mode'] == 'demo' and r['on'] and not r['banner'], str(r))
         page.evaluate("() => { sessionStorage.removeItem('kia.mode'); }")
         goto(page, 'index.html?demo=' + pw.strip())
         check(vp, '?demo= magic link unlocks DEMO MODE', page.evaluate("() => sessionStorage.getItem('kia.mode')") == 'demo')

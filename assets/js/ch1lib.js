@@ -68,7 +68,8 @@
   function storyAt(i) {
     si = i; var p = SP[i], root = $('#story-root');
     var fig = $('.story-fig', root), cap = $('.story-cap', root);
-    fig.innerHTML = '<img src="' + p.img + '" alt="' + p.alt.replace(/"/g, '&quot;') + '" width="1024" height="768" decoding="async"><span class="chip set-tag ' + (p.set === 'LAB' ? 'teal' : 'amber') + '">' + p.id + ' · ' + p.set + '</span>';
+    var im = $('.story-img', fig); if (!im) { fig.insertAdjacentHTML('afterbegin', '<img class="story-img" alt="" width="1024" height="768" decoding="async"><span class="chip set-tag"></span>'); im = $('.story-img', fig); }
+    im.src = p.img; im.alt = p.alt; var tg = $('.set-tag', fig); tg.className = 'chip set-tag ' + (p.set === 'LAB' ? 'teal' : 'amber'); tg.textContent = p.id + ' · ' + p.set;
     var h = '';
     p.lines.forEach(function (l) {
       if (l.w === 'n') h += '<div class="cap-n">' + l.t + '</div>';
@@ -78,7 +79,7 @@
     cap.innerHTML = h;
     var go = cap.querySelector('[data-go]'); if (go) go.onclick = function (e) { e.preventDefault(); history.replaceState(history.state, '', '#toy'); show('toy'); };
     root.querySelectorAll('.dots button').forEach(function (b, k) { b.setAttribute('aria-current', k === i ? 'true' : 'false'); if (k <= Math.max(i, K.les(C.id).story)) b.classList.add('seen'); });
-    $('[data-prev]', root).disabled = i === 0; $('[data-next]', root).disabled = i === SP.length - 1;
+    [['[data-prev]', i === 0], ['[data-next]', i === SP.length - 1]].forEach(function (q) { var b = $(q[0], root); if (!b) return; b.disabled = q[1]; b.classList.toggle('dim', q[1]); b.setAttribute('aria-disabled', q[1] ? 'true' : 'false'); });
     $('.pg', root).textContent = (i + 1) + ' / ' + SP.length;
     K.storyAt(C.id, i, SP.length);
     var cr = $('.story-crisis', root); if (cr) cr.hidden = i !== 0;
@@ -88,14 +89,23 @@
   function mountStory(panels) {
     SP = panels; var root = $('#story-root');
     var crisis = '<div class="panel story-crisis"><span class="chip teal">' + C.code + ' · ' + C.anchor + '</span><p style="margin:.5rem 0 0"><b>Crisis:</b> ' + C.crisis + '</p></div>';
-    root.innerHTML = '<div class="story"><div class="story-figcol"><figure class="story-fig"></figure><div class="story-nav"><button class="btn ghost" data-prev aria-label="Previous panel">←</button><div class="dots" role="group" aria-label="Panels"></div><button class="btn" data-next aria-label="Next panel">→</button></div><div class="center muted pg mono"></div></div><div class="story-side"><div class="story-scroll">' + crisis + '<div class="story-cap" aria-live="polite"></div></div></div></div>';
+    root.innerHTML = '<div class="story"><div class="story-figcol"><figure class="story-fig"></figure><div class="story-nav"><div class="dots" role="group" aria-label="Panels"></div></div><div class="center muted pg mono"></div></div><div class="story-side"><div class="story-scroll">' + crisis + '<div class="story-cap" aria-live="polite"></div></div></div></div>';
     KIASH.scroller($('.story-scroll', root));
     var dots = $('.dots', root);
     panels.forEach(function (p, k) { var b = el('button'); b.type = 'button'; b.setAttribute('aria-label', 'Panel ' + (k + 1)); b.onclick = function () { storyAt(k); }; dots.appendChild(b); });
-    $('[data-prev]', root).onclick = function () { storyGo(-1); }; $('[data-next]', root).onclick = function () { storyGo(1); };
-    var fig = $('.story-fig', root), x0 = null;
-    fig.addEventListener('pointerdown', function (e) { x0 = e.clientX; });
-    fig.addEventListener('pointerup', function (e) { if (x0 == null) return; var dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 40) storyGo(dx < 0 ? 1 : -1); });
+    var fig = $('.story-fig', root);
+    fig.insertAdjacentHTML('beforeend', '<button type="button" class="sg-chev sg-prev" data-prev aria-label="Previous panel"><span aria-hidden="true">‹</span></button><button type="button" class="sg-chev sg-next" data-next aria-label="Next panel"><span aria-hidden="true">›</span></button>');
+    $('[data-prev]', fig).onclick = function () { storyGo(-1); }; $('[data-next]', fig).onclick = function () { storyGo(1); };
+    var x0 = null, y0 = null, pid = null;
+    fig.style.touchAction = 'pan-y';
+    fig.addEventListener('pointerdown', function (e) { if (e.target.closest('.sg-chev')) { x0 = null; return; } x0 = e.clientX; y0 = e.clientY; pid = e.pointerId;  });
+    fig.addEventListener('pointerup', function (e) {
+      if (x0 == null || e.pointerId !== pid) return;
+      var dx = e.clientX - x0, dy = e.clientY - y0; x0 = null; pid = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) { storyGo(dx < 0 ? 1 : -1); }
+    });
+    fig.addEventListener('pointercancel', function () { x0 = null; pid = null; });
+    fig.addEventListener('dragstart', function (e) { e.preventDefault(); });
     storyAt(0);
   }
   function fitStory() { }

@@ -49,35 +49,34 @@
   function lockInfo() { try { return JSON.parse(localStorage.getItem(LOCK)) || { fails: 0, until: 0 }; } catch (e) { return { fails: 0, until: 0 }; } }
   function lockSet(o) { try { localStorage.setItem(LOCK, JSON.stringify(o)); } catch (e) { } }
   function backoff(fails) { return Math.min(30, Math.pow(2, Math.max(1, fails))); }
-  /* ---------- banner + ribbon ---------- */
-  var banner = null, ribbonBox = null, tools = {};
-  function setBannerH() {
-    var h = banner && !banner.hidden ? Math.ceil(banner.getBoundingClientRect().height) : 0;
-    document.documentElement.style.setProperty('--banner-h', h + 'px');
-  }
+  /* ---------- top-bar mode controls (v2.1: no banner; DEMO ON / ANSWERS live in the top bar) ---------- */
+  var tools = {}, pending = [];
+  function setBannerH() { document.documentElement.style.setProperty('--banner-h', '0px'); }
+  function ctrl() { return document.querySelector('#stage .sh-ctrl'); }
+  function mkBtn(cls) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sh-btn ' + cls; return b; }
   function buildBanner() {
-    var m = mode();
-    if (!m) { document.documentElement.style.setProperty('--banner-h', '0px'); return; }
-    banner = document.createElement('div');
-    banner.id = 'kia-banner'; banner.className = 'kia-banner ' + m; banner.setAttribute('role', 'status');
-    var label = m === 'prof' ? 'PROFESSOR MODE' : 'DEMO MODE';
-    banner.innerHTML = '<span class="bn-label"><b>' + label + '</b> · everything unlocked · nothing is saved</span><span class="bn-ribbon"></span>' +
-      (m === 'prof' ? '<a class="bn-btn" href="' + root() + 'admin/index.html">CONSOLE</a>' : '') + '<button class="bn-btn" data-exit>EXIT</button>';
-    document.body.insertBefore(banner, document.body.firstChild);
-    document.body.classList.add('has-banner');
-    ribbonBox = banner.querySelector('.bn-ribbon');
-    banner.querySelector('[data-exit]').onclick = function () { setMode(''); location.reload(); };
-    if (window.ResizeObserver) new ResizeObserver(setBannerH).observe(banner);
-    window.addEventListener('resize', setBannerH);
     setBannerH();
+    var m = mode(), c = ctrl(); if (!m || !c) return;
+    if (m === 'prof' && !c.querySelector('.c-console')) {
+      var a = document.createElement('a'); a.className = 'sh-btn c-console'; a.href = root() + 'admin/index.html'; a.textContent = 'CONSOLE';
+      c.insertBefore(a, c.querySelector('.c-test'));
+    }
+    pending.splice(0).forEach(function (id) { place(id); });
     Object.keys(tools).forEach(function (id) { place(id); });
   }
   function place(id) {
-    var t = tools[id]; if (!ribbonBox) return;
-    var b = ribbonBox.querySelector('[data-tool="' + id + '"]');
-    if (!b) { b = document.createElement('button'); b.className = 'bn-btn tool'; b.setAttribute('data-tool', id); ribbonBox.appendChild(b); }
-    b.textContent = t.label; b.onclick = t.fn; b.hidden = !t.show;
-    setBannerH();
+    var t = tools[id], c = ctrl(); if (!t) return;
+    if (!c) { if (pending.indexOf(id) < 0) pending.push(id); return; }
+    var b = c.querySelector('[data-tool="' + id + '"]');
+    if (!b) {
+      b = mkBtn('c-answers'); b.setAttribute('data-tool', id);
+      c.insertBefore(b, c.querySelector('.c-test'));
+    }
+    b.textContent = 'ANSWERS';
+    b.setAttribute('aria-label', t.label);
+    b.setAttribute('aria-pressed', /^HIDE/.test(t.label) ? 'true' : 'false');
+    b.classList.toggle('on', /^HIDE/.test(t.label));
+    b.onclick = t.fn; b.hidden = !t.show;
   }
   function ribbon(id, label, fn, show) { tools[id] = { label: label, fn: fn || (tools[id] && tools[id].fn), show: show !== false }; place(id); }
   /* ---------- passcode prompt ---------- */

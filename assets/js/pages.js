@@ -81,7 +81,8 @@
     var id = new URL(location.href).searchParams.get('id'), r = (window.KIA_RECORDS || []).filter(function (x) { return x.id === id; })[0], host = document.getElementById('rec');
     if (!r) { host.innerHTML = '<p>That record is not in the drawer.</p>'; return; }
     if (!gateOpen(r)) { host.innerHTML = '<div class="panel"><h2>SEALED</h2><p>This file unlocks ' + r.unlock + '.</p></div>'; return; }
-    host.innerHTML = '<article class="panel record"><img src="' + R + r.thumb + '" alt="" class="rec-img" width="640" height="480"><span class="chip amber">' + r.type + '</span>' + (r.status ? ' <span class="chip coral">' + r.status + '</span>' : '') + '<h1 style="margin-top:.6rem">' + r.title + '</h1>' + r.body.map(function (p) { return '<p>' + p + '</p>'; }).join('') + '<p><i>' + r.hook + '</i></p></article>';
+    host.innerHTML = '<article class="panel record"><div class="rec-art"><img src="' + R + r.thumb + '" alt="" class="rec-img" width="640" height="480"></div><div class="rec-text"><div class="rec-chips"><span class="chip amber">' + r.type + '</span>' + (r.status ? ' <span class="chip coral">' + r.status + '</span>' : '') + '</div><h1>' + r.title + '</h1><div class="rec-body">' + r.body.map(function (p) { return '<p>' + p + '</p>'; }).join('') + '<p class="rec-hook"><i>' + r.hook + '</i></p></div></div></article>';
+    var ph = document.querySelector('main .page-head'); if (ph) ph.classList.add('rec-page-head');
     document.title = r.title.replace(/<[^>]+>/g, '') + ' · SPECIMEN DRAWER';
   }
   function retLink() {

@@ -3,7 +3,7 @@
   'use strict';
   var doc = document, html = doc.documentElement, W = window;
   var ROOT = html.getAttribute('data-root') || '';
-  var BUILD = 'v2.0';
+  var BUILD = 'v2.1';
   function $(s, r) { return (r || doc).querySelector(s); }
   function el(t, c, h) { var e = doc.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -137,14 +137,17 @@
   var stage, bannerH = -1;
   function fit() {
     if (!stage) return;
-    var vw = W.innerWidth, vh = W.innerHeight, b = $('#kia-banner'), bh = b ? Math.ceil(b.getBoundingClientRect().height) : 0; bannerH = bh; vh -= bh;
+    var vv = W.visualViewport;
+    var vw = Math.floor((vv && vv.width) || W.innerWidth), vh = Math.floor((vv && vv.height) || W.innerHeight);
+    var ox = vv ? vv.offsetLeft : 0, oy = vv ? vv.offsetTop : 0;
+    bannerH = 0;
     var portrait = vh > vw, sw, sh;
     if (portrait) { scale = 1; sw = vw; sh = vh; }
     else { scale = Math.min(vw / 1180, vh / 820); sw = Math.min(1310, Math.max(1180, vw / scale)); sh = Math.min(900, Math.max(820, vh / scale)); }
     stage.classList.toggle('portrait', portrait);
     stage.style.width = sw + 'px'; stage.style.height = sh + 'px';
     stage.style.transform = scale === 1 ? 'none' : 'scale(' + scale + ')';
-    var x = Math.max(0, (vw - sw * scale) / 2), y = bh + Math.max(0, (vh - sh * scale) / 2);
+    var x = ox + Math.max(0, (vw - sw * scale) / 2), y = oy + Math.max(0, (vh - sh * scale) / 2);
     stage.style.left = x + 'px'; stage.style.top = y + 'px';
     html.style.setProperty('--top-h', (y + 64 * scale) + 'px');
     html.style.setProperty('--bot-y', (y + (sh - 64) * scale) + 'px');
@@ -198,15 +201,17 @@
     var snd = el('button', 'sh-btn c-snd'); snd.type = 'button';
     function sndDraw() { snd.textContent = soundOn() ? '♪ ON' : '♪ OFF'; snd.setAttribute('aria-pressed', soundOn()); snd.setAttribute('aria-label', 'Sound ' + (soundOn() ? 'on' : 'off')); }
     snd.onclick = function () { ls('kia.sound', soundOn() ? 'off' : 'on'); sndDraw(); }; sndDraw(); ctrl.appendChild(snd);
-    var test = el('button', 'sh-btn c-test'); test.type = 'button';
-    test.textContent = ss('kia.mode') ? 'EXIT TEST' : 'TEST';
-    test.setAttribute('aria-label', ss('kia.mode') ? 'Leave test mode' : 'Demo / test mode');
+    var test = el('button', 'sh-btn c-test'), md = ss('kia.mode');
+    if (md) { test.textContent = md === 'prof' ? 'PROF ON' : 'DEMO ON'; test.classList.add('on'); test.setAttribute('aria-pressed', 'true'); }
+    else test.textContent = 'TEST';
+    test.setAttribute('aria-label', md ? 'Leave ' + (md === 'prof' ? 'professor' : 'demo') + ' mode' : 'Demo / test mode');
     test.onclick = function () { var A = W.KIA_ADMIN; if (!A) return; if (A.mode()) { A.setMode(''); location.reload(); } else A.prompt('demo'); };
     ctrl.appendChild(test);
 
     ui = { kicker: $('.sh-kicker', head), title: $('.sh-title', head), steps: $('.sh-steps', head), back: $('.sh-back', bot), board: $('.board', bot), bot: bot, text: $('.board-t', bot), main: main, prev: t.length > 1 ? t[t.length - 2] : null };
     W.addEventListener('resize', fit);
-    if (W.visualViewport) W.visualViewport.addEventListener('resize', fit);
+    if (W.visualViewport) { W.visualViewport.addEventListener('resize', fit); W.visualViewport.addEventListener('scroll', fit); }
+    W.addEventListener('orientationchange', function () { setTimeout(fit, 60); });
     fit();
   }
 
@@ -222,7 +227,7 @@
       var tab = W.KIACH.current();
       if (tab === 'story') {
         var pg = $('#story-root .pg'), m = pg && /(\d+)\s*\/\s*(\d+)/.exec(pg.textContent);
-        if (m) { var i = +m[1], n = +m[2]; o.steps = i + ' OF ' + n; o.dots = [i, n]; o.act = true; o.text = i < n ? 'Read, then tap ▶ for the next panel.' : 'Story read. Open the Wet Lab.'; if (i > 1) o.back = { label: '◂ BACK', go: click('[data-prev]') }; }
+        if (m) { var i = +m[1], n = +m[2]; o.steps = i + ' OF ' + n; o.dots = [i, n]; o.act = true; o.text = i < n ? 'Read, then tap › or swipe for the next panel.' : 'Story read. Open the Wet Lab.'; if (i > 1) o.back = { label: '◂ BACK', go: click('[data-prev]') }; }
       } else if (tab === 'toy') {
         var won = $('#toy-root .win-card:not([hidden])'), mt = $('#toy-root .m-title');
         o.act = true; o.text = won ? 'It holds. Decode the LIFE CODE, or take the Field Trial.' : 'Wet Lab ' + (mt ? mt.textContent : '') + ': set it up, then run it.';
@@ -263,7 +268,6 @@
     queued = false;
     [].forEach.call(doc.querySelectorAll('[data-x]:not(.sh-close)'), function (b) { b.classList.add('sh-close'); b.textContent = '✕ CLOSE'; });
     var t = $('body > .toast'); if (t && ui.bot) ui.bot.appendChild(t);
-    var b = $('#kia-banner'); if ((b ? Math.ceil(b.getBoundingClientRect().height) : 0) !== bannerH) fit();
     refresh(); arrows(); svgPass();
   }
   function queue() { if (!queued) { queued = true; requestAnimationFrame(sweep); } }
