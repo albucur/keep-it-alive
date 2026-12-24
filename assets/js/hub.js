@@ -10,9 +10,9 @@
     ['XII', 'Fast Signals', 'Nerves, senses, behaviour'], ['XIII', 'The Arms Race', 'Defences and infection'], ['Finale', 'The Living Web', 'Keep the whole tank alive']
   ];
   var SH = [
-    { id: 'f1', n: 1, title: 'Oil and Water', thumb: 'p1', sub: 'Robert Hooke (1665)' },
-    { id: 'f2', n: 2, title: 'Bigger Is Not Better', thumb: 'p10', sub: 'Antonie van Leeuwenhoek' },
-    { id: 'f3', n: 3, title: 'The Water Rush', thumb: 'p18', sub: 'Leeuwenhoek and Hooke' }
+    { id: 'f1', n: 1, title: 'Oil and Water', thumb: 'ch01-s1-thumb', sub: 'Robert Hooke (1665)' },
+    { id: 'f2', n: 2, title: 'Bigger Is Not Better', thumb: 'ch01-s2-thumb', sub: 'Antonie van Leeuwenhoek' },
+    { id: 'f3', n: 3, title: 'The Water Rush', thumb: 'ch01-s3-thumb', sub: 'Leeuwenhoek and Hooke' }
   ];
   var sel = 0;
   function $(s) { return document.querySelector(s); }
@@ -35,10 +35,10 @@
       h = '<div class="sh-kicker">' + (c[0] === 'Finale' ? 'FINALE' : 'CHAPTER ' + c[0]) + '</div><h2>' + c[1] + '</h2><p class="sh-muted">' + c[2] + '.</p><p class="sh-muted">Sealed. This part of Tidewell is still being built.</p>';
     } else {
       var nx = nextShift(), done = K.chapterDone();
-      h = '<div class="ch-hero"><img src="assets/art/ch1/p1.jpg" alt="Chapter I opening art" width="576" height="432"><div><div class="sh-kicker">CHAPTER I</div><h2>The Leaky Bubble</h2><p class="sh-muted">Build a wall that builds itself, keep it small enough to feed, and stop the water rush.</p>' + (done ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
+      h = '<div class="ch-hero"><img src="assets/art/ch01/' + (done ? 'ch01-close' : 'ch01-open') + '.webp" alt="' + (done ? 'Chapter I closing art: the Organism intact at dusk' : 'Chapter I opening art: dawn over the tide-pool tray') + '" width="1152" height="864"><div><div class="sh-kicker">CHAPTER I</div><h2>The Leaky Bubble</h2><p class="sh-muted">Build a wall that builds itself, keep it small enough to feed, and stop the water rush.</p>' + (done ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
         SH.map(function (s) {
           var open = K.lessonOpen(s.id), l = K.les(s.id), isNext = nx && nx.id === s.id;
-          return '<a class="shift-card' + (isNext ? ' is-next hub-next' : '') + (open ? '' : ' locked') + '" data-shift="' + s.id + '" data-board="Open Shift ' + s.n + ': ' + s.title + '."' + (open ? ' href="chapters/ch1/' + s.id + '/index.html?from=hub"' : ' aria-disabled="true"') + '><img src="assets/art/ch1/' + s.thumb + '.jpg" alt="" width="576" height="432"><span class="sh-kicker">SHIFT ' + s.n + '</span><b>' + s.title + '</b><span class="sh-muted">' + s.sub + '</span><span class="card-state">' + (K.lessonDone(s.id) ? '<span class="stable">✓ STABLE</span> ' : isNext ? '<span class="next-chip">NEXT</span> ' : open ? '' : 'SEALED ') + stars(l.toy.stars) + '</span></a>';
+          return '<a class="shift-card' + (isNext ? ' is-next hub-next' : '') + (open ? '' : ' locked') + '" data-shift="' + s.id + '" data-board="Open Shift ' + s.n + ': ' + s.title + '."' + (open ? ' href="chapters/ch1/' + s.id + '/index.html?from=hub"' : ' aria-disabled="true"') + '><img src="assets/art/ch01/' + s.thumb + '.webp" alt="" width="1152" height="864"><span class="sh-kicker">SHIFT ' + s.n + '</span><b>' + s.title + '</b><span class="sh-muted">' + s.sub + '</span><span class="card-state">' + (K.lessonDone(s.id) ? '<span class="stable">✓ STABLE</span> ' : isNext ? '<span class="next-chip">NEXT</span> ' : open ? '' : 'SEALED ') + stars(l.toy.stars) + '</span></a>';
         }).join('') + '</div><div class="hub-row"><a class="btn' + (done ? ' teal hub-next' : '') + '" data-board="Chapter Rounds: MIRA ASKS is open." href="chapters/ch1/ride.html?from=hub">MIRA ASKS · ROUNDS</a><a class="btn ghost" href="chapters/ch1/index.html?from=hub">CHAPTER I PAGE</a></div>';
     }
     host.innerHTML = h; host.scrollTop = 0; S.refresh();

@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var C = window.KIA_LESSON, K = window.KIA, A = window.KIA_ADMIN;
-  var TABS = ['story', 'toy', 'code', 'field', 'log'];
+  var TABS = ['story', 'toy', 'code', 'field', 'notes', 'log'];
   function $(s, r) { return (r || document).querySelector(s); }
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   function stars(n, max) { max = max || 3; var s = '<span class="stars" aria-label="' + n + ' of ' + max + ' stars">'; for (var i = 0; i < max; i++) s += i < n ? '★' : '<span class="off">★</span>'; return s + '</span>'; }
@@ -57,6 +57,9 @@
     KIASH.scroller($('#code-root')); KIASH.scroller($('#log-root'));
     renderLog();
     window.addEventListener('kia:lessondone', function (e) { if (e.detail === C.id) renderLog(); });
+    renderNotes();
+    KIASH.scroller($('#notes-root'));
+    window.addEventListener('kia:lessondone', function (e) { if (e.detail === C.id) renderNotes(); });
     document.addEventListener('keydown', function (e) { if (current === 'story' && !e.target.closest('input,textarea,select')) { if (e.key === 'ArrowRight') storyGo(1); if (e.key === 'ArrowLeft') storyGo(-1); } });
   }
   /* ---------- story ---------- */
@@ -189,6 +192,21 @@
     var best = refs.intro.querySelector('[data-best]'); if (best) best.innerHTML = stars(K.les(C.id).field.stars);
     if (window.KIA_MATH) KIA_MATH.render(refs.res);
     return n;
+  }
+  /* ---------- MARGIN NOTES (Discovery Stories + Margin Notes) ---------- */
+  function renderNotes() {
+    var root = $('#notes-root'), D = (window.KIA_NOTES || {})[C.id];
+    if (!root || !D) return;
+    var done = K.lessonDone(C.id) || K.preview();
+    var h = '<div class="notes-tab"><div class="lc-head"><h2 class="ico-h">' + (window.KIA_ICONS ? KIA_ICONS.get('notes') : '') + 'MARGIN NOTES · ' + C.code + ' · ' + C.title + '</h2></div>';
+    h += '<h3 class="notes-h">Discovery Stories</h3><div class="ds-list">' + D.stories.map(function (d, i) {
+      return '<article class="panel ds-card"><span class="chip amber">DISCOVERY STORY ' + (i + 1) + ' / ' + D.stories.length + '</span><h4>' + d.when + ' · ' + d.who + '</h4><p>' + d.t + '</p></article>';
+    }).join('') + '</div>';
+    h += '<h3 class="notes-h">Margin Notes' + (done ? '' : ' · locked') + '</h3>';
+    if (done) h += '<div class="mn-list">' + D.notes.map(function (n) { return '<article class="panel mn-card"><h4>' + n.title + '</h4><p>' + n.t + '</p></article>'; }).join('') + '</div>';
+    else h += '<div class="panel mn-locked"><p style="margin:0">The Margin Notes unlock when this Shift is <span class="stable">✓ STABLE</span>. Pass the Wet Lab first.</p></div>';
+    h += '</div>';
+    root.innerHTML = h;
   }
   /* ---------- MUTATION LOG ---------- */
   function renderLog() {

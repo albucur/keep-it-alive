@@ -227,6 +227,7 @@
         var won = $('#toy-root .win-card:not([hidden])'), mt = $('#toy-root .m-title');
         o.act = true; o.text = won ? 'It holds. Decode the LIFE CODE, or take the Field Trial.' : 'Wet Lab ' + (mt ? mt.textContent : '') + ': set it up, then run it.';
       } else if (tab === 'field') { o.act = true; o.text = $('#field-root .win-card:not([hidden])') ? 'Trial scored. Adjust and run again, or read the Mutation Log.' : 'Set up your rig, then run the Field Trial.'; }
+      else if (tab === 'notes') o.text = 'Margin Notes: Discovery Stories and the notes in the margin.';
       else if (tab === 'code') o.text = 'LIFE CODE: tap a symbol or a Measure to explain it.';
       else o.text = 'Mutation Log: what changed in the Organism.';
       if (tab !== 'story') o.back = { label: '◂ STORY', go: click('#tab-story') };

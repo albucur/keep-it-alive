@@ -51,10 +51,19 @@
       var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
       var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
       if (open) a.href = l.id + '/index.html'; else a.setAttribute('aria-disabled', 'true');
-      a.innerHTML = '<span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('story') + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">WET LAB ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
+      a.innerHTML = '<img class="shift-thumb" src="../../assets/art/ch01/ch01-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864" loading="lazy"><span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('story') + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">WET LAB ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
       host.appendChild(a);
     });
     rideTile(document.getElementById('ride'), '');
+    var hero = document.getElementById('ch-hero-art'), chDone = K.chapterDone();
+    if (hero) { hero.src = '../../assets/art/ch01/' + (chDone ? 'ch01-close' : 'ch01-open') + '.webp'; hero.alt = chDone ? 'Chapter I closing art: the Organism floats intact at dusk while The Leak sulks at the tray' : 'Chapter I opening art: dawn in THE TANK bay, the keepers lean over a tide-pool tray where a glowing cloud drifts apart'; }
+    var close = document.getElementById('ch-close');
+    if (close) {
+      close.hidden = false;
+      close.innerHTML = chDone
+        ? '<img src="../../assets/art/ch01/ch01-close.webp" alt="Chapter I closing art: at dusk the Organism floats intact as a glossy amber-walled bubble with a teal glow, pumps lit along its wall, while The Leak sulks at the edge of the tray" width="1152" height="864"><div><div class="sh-kicker">CHAPTER I · CLOSING</div><h2>Alive. For now.</h2><p class="muted">The Organism holds its wall, stays small enough to feed, and bails water nonstop. Mira allows a rare half-smile.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER I · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all three Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
     drawer(document.getElementById('drawer'), true);
   }
   function gateOpen(r) { return K.preview() || K.lessonDone(r.gate); }

@@ -213,3 +213,26 @@ sub,sup{font-size:max(var(--fs-min),.75em)}
 .shelled .col-r > .dock-bar .btn{min-height:48px}
 /* keep the scroll arrows inside the scrolling controls, above the docked action bar */
 .shelled .col-r:has(> .dock-bar) > .sc-wrap .sc-dn{bottom:2px}
+/* M2a · Chapter I framing art + MARGIN NOTES tab */
+.ch-hero img{background:var(--void,#030f14)}
+.shift-card img{background:var(--void,#030f14)}
+.ch-page-head{display:flex;gap:16px;align-items:center}
+.ch-page-head img{width:240px;height:180px;object-fit:contain;border-radius:10px;flex:none;background:#030f14}
+.stage.portrait .ch-page-head{flex-wrap:wrap}
+#lessons .tile .shift-thumb{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:8px;background:#030f14;margin-bottom:4px}
+#lessons .tile .t-badge{top:.9rem;z-index:1}
+.ch-close{display:flex;gap:16px;align-items:center;margin-top:1.4rem;padding:12px;border:1px solid var(--hair2);border-radius:12px;background:var(--panel)}
+.ch-close[hidden]{display:none}
+.ch-close img{width:320px;height:240px;object-fit:contain;border-radius:10px;flex:none;background:#030f14}
+.ch-close h2{margin:2px 0 6px}
+.stage.portrait .ch-close{flex-wrap:wrap}
+.notes-tab .notes-h{margin:1rem 0 .5rem;color:var(--sci, #3fe0cf)}
+.ds-list,.mn-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.ds-card h4,.mn-card h4{margin:.5rem 0 .35rem}
+.ds-card p,.mn-card p{margin:0}
+.mn-card{border-left:4px solid var(--gold,#f2b84b)}
+.mn-locked{border-style:dashed}
+.notes-tab .lc-head{margin-bottom:0}
+.notes-tab .notes-h{margin:.55rem 0 .4rem}
+.notes-tab .panel{padding:.7rem .9rem}
+.notes-tab h4{margin:.35rem 0 .25rem}
