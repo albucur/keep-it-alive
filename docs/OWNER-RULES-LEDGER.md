@@ -51,3 +51,7 @@
 ## Style
 - Bio-Lume Lab look: warm sunset amber, sandstone and coral against a bioluminescent teal/emerald tank; zero text in generated art.
 - Historical sheets generated strictly separate from the lab cast.
+
+## v2.2 to v2.3 rules (Alex, 2026-12-24)
+20. **Wet Lab spatial rule (all 13 chapters):** maximise the usable workspace. Design every Wet Lab around the real iPad landscape space so all live controls sit visible beside the live canvas, and moving a control shows its change live, with zero scrolling. No duplicate in-workspace back rows (the top bar already has them). A floating or overlaid controls panel is a last resort, only when a lab truly cannot fit otherwise.
+21. **Hollywood day-for-night lighting:** never crush dark or night interiors or exteriors into unreadable black. Use luminous cool slate-blue or moonlight ambient fill and rim lighting so every background wall, shelf, instrument, framed painting and prop has clear readable midtone detail, paired with warm golden practical key lights (lamps, candles, prisms, bioluminescence) for rich cinematic contrast without washing out. Do not fix darkness by washing the image out with brightness.

@@ -54,7 +54,7 @@ for li, L in enumerate(D['LESSONS']):
     panels = []
     for i, p in enumerate(L['panels']):
         pn += 1
-        panels.append({'n': pn, 'id': 'I.%d P%02d' % (li + 1, i + 1), 'img': '../../../assets/art/ch1/p%d.jpg' % pn,
+        panels.append({'n': pn, 'id': 'I.%d P%02d' % (li + 1, i + 1), 'img': ('../../../assets/art/ch01/ch01-s1-p%02d.webp' % pn) if pn <= 9 else '../../../assets/art/ch1/p%d.jpg' % pn,
                        'set': 'HISTORICAL' if p['set'].startswith('Hist') else 'LAB', 'alt': p['alt'],
                        'lines': [{'w': w, 'who': WHO.get(w, w.upper()), 'x': x or '', 't': mk(t)} for w, x, t in p['lines']]})
     os.makedirs(os.path.join(ROOT, CH, lid), exist_ok=True)

@@ -1,5 +1,13 @@
 # Keep It Alive · CHANGES
 
+## v2.3 · Hollywood day-for-night lighting, Shift I.1 story panels (2026-12-24)
+- New standing art rule (Alex): Hollywood **day for night** lighting for night and dim scenes. Dark interiors and exteriors are never crushed into unreadable black; cool slate-blue moonlight ambient fill and rim light keep walls, shelves, instruments, framed paintings and props readable, with warm golden practical key lights (lamps, candles, prisms) for contrast without washout.
+- Specimen Drawer `ch01-sd2` *Hooke vs. Newton* repainted: moonlit Royal Society study, readable shelves, flasks, chart and portraits; Newton lit in three-quarter view; Hooke seen from behind, face honestly obscured, curly hair and coat rim-lit.
+- Specimen Drawer `ch01-sd1` *The Draper's Secret Lens* repainted in the same lighting (its background and drawer were mostly crushed dark). `ch01-sd3` *The Cork Monk Rooms* was already well lit and is unchanged.
+- All nine Shift I.1 story panels regenerated fresh as single 4:3 1152×864 WebP paintings, uncropped (`object-fit: contain`), no text: `assets/art/ch01/ch01-s1-p01.webp` … `ch01-s1-p09.webp`. Fixes carried over from the art plan: no ghost figure in p04, The Leak rising out of the tray in p02, Pip holding his keys in p06, The Leak as a dripping water figure (not a cartoon baby) in p09, and the night Hooke panels p07 and p08 in day-for-night lighting.
+- The WATCH INTRO slides that used `ch1/p1.jpg`, `p2.jpg` and `p9.jpg` now use the new I.1 panels. The old 576×432 `assets/art/ch1/p1.jpg` … `p9.jpg` are removed. `tools/gen_data.py` writes the new I.1 paths.
+- Service-worker cache `kia-v2-3`, build `v2.3`.
+
 ## v2.2 · Wet Lab fit, no duplicate back rows, Chapter I Specimen Drawer plates (2026-12-24)
 - Duplicate in-workspace return rows (`← THE TANK`, `← SPECIMEN DRAWER`, `← WET LABS & FIELD TRIALS`, etc.) are no longer drawn inside the workspace on any page. The top bar's **◂ BACK** and **◂ THE TANK** cover them; **◂ BACK** now honours a `?from=` origin (including the saved Shift tab for LIFE CODE vault links) and appears even on a direct open.
 - Wet Labs I.1 to I.3, new layout: the static lab title and `WET LAB` chip and the bulky BRIEFING accordion are gone from the right column. One slim bar under the live canvas holds the `M1` to `M4 · APEX` pills, an `i GOAL` button and a `? BRIEFING` button. The mission goal opens in a dismissible popover, without the spoiler rubric text ("Expected discovery…", "Pass:…"); the bottom Lab Board still names the active mission. `? BRIEFING` opens the full briefing, including the "what if it fails" explanation.

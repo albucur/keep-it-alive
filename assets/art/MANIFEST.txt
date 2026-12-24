@@ -1,13 +1,4 @@
 Keep It Alive v1 - expected art files (JPEG). Story panels p1-p25 and Specimen Drawer thumbnails a1-a3 are 4:3 (576x432, real art from tools/sheets); cast portraits are square.
-assets/art/ch1/p1.jpg  576x432
-assets/art/ch1/p2.jpg  576x432
-assets/art/ch1/p3.jpg  576x432
-assets/art/ch1/p4.jpg  576x432
-assets/art/ch1/p5.jpg  576x432
-assets/art/ch1/p6.jpg  576x432
-assets/art/ch1/p7.jpg  576x432
-assets/art/ch1/p8.jpg  576x432
-assets/art/ch1/p9.jpg  576x432
 assets/art/ch1/p10.jpg  576x432
 assets/art/ch1/p11.jpg  576x432
 assets/art/ch1/p12.jpg  576x432
@@ -32,3 +23,20 @@ assets/art/cast/mira-examiner.jpg  480x480
 assets/art/cast/pip.jpg  480x480
 assets/art/cast/leak.jpg  480x480
 assets/art/cast/avram.jpg  480x480
+assets/art/ch01/ch01-close.webp  1152x864
+assets/art/ch01/ch01-open.webp  1152x864
+assets/art/ch01/ch01-s1-p01.webp  1152x864
+assets/art/ch01/ch01-s1-p02.webp  1152x864
+assets/art/ch01/ch01-s1-p03.webp  1152x864
+assets/art/ch01/ch01-s1-p04.webp  1152x864
+assets/art/ch01/ch01-s1-p05.webp  1152x864
+assets/art/ch01/ch01-s1-p06.webp  1152x864
+assets/art/ch01/ch01-s1-p07.webp  1152x864
+assets/art/ch01/ch01-s1-p08.webp  1152x864
+assets/art/ch01/ch01-s1-p09.webp  1152x864
+assets/art/ch01/ch01-s1-thumb.webp  1152x864
+assets/art/ch01/ch01-s2-thumb.webp  1152x864
+assets/art/ch01/ch01-s3-thumb.webp  1152x864
+assets/art/ch01/ch01-sd1.webp  1152x864
+assets/art/ch01/ch01-sd2.webp  1152x864
+assets/art/ch01/ch01-sd3.webp  1152x864
