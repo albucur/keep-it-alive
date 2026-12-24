@@ -270,6 +270,5 @@
     moveStep: moveStep, splash: function (k, cb) { return KIA_SPLASH.play(k, cb || function () { }); }
   };
   window.KIA_RIDE = api;
-  var rl = A.returnLink(); if (rl) { var slot = document.getElementById('ret-slot'); if (slot) { var a = el('a', 'ret-link', rl.label); a.href = rl.href; slot.appendChild(a); } }
   home();
 })();

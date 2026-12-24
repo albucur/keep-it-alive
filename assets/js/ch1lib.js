@@ -45,7 +45,7 @@
     });
     window.addEventListener('hashchange', function () { show(location.hash.slice(1)); });
     var rl = A.returnLink();
-    if (rl) { var a = el('a', 'ret-link', rl.label); a.href = rl.href; $('#ret-slot').appendChild(a); }
+    /* v2.2: no in-workspace return row; the top bar's ◂ BACK / ◂ THE TANK handle it (shell.js honours ?from=). */
     if (!K.lessonOpen(C.id)) {
       var lk = el('div', 'panel', '<h2>' + C.code + ' is still sealed</h2><p class="muted">Finish ' + (C.prev ? 'the Shift before this one (Wet Lab)' : 'the Shift before this one') + ' first. The Organism goes in order: wall, then size, then water.</p><a class="btn" href="../index.html">← CHAPTER I</a>');
       $('#main').insertBefore(lk, $('#story'));
@@ -109,63 +109,86 @@
     storyAt(0);
   }
   function fitStory() { }
-  /* ---------- Toy shell ---------- */
+  /* ---------- Toy shell (v2.2 layout) ----------
+     Right column: lab header (title + ? BRIEFING popover) and the live controls only, actions docked at the bottom.
+     Left column: live canvas, a slim mission bar (pills + crisp one-line goal), the one-line console.
+     The briefing opens in a popover; the long "what if it fails" explanation lives inside the briefing. */
+  function shortGoal(g) {
+    var t = String(g || '');
+    t = t.replace(/\s*(Expected discovery:|Pass:|Mira:|Par:|Copy:|Video-game framing)[\s\S]*$/, '');
+    t = t.replace(/\s*Pumps needed[\s\S]*$/, '').replace(/\s*Π\s*=[\s\S]*$/, '');
+    return t.trim();
+  }
   function toyShell(o) {
     var T = C.toy, root = $('#toy-root');
     root.innerHTML = '';
+    root.classList.add('wetlab');
     var two = el('div', 'two'), left = el('div', 'col-l'), right = el('div', 'col-r'), side = el('div', 'side'); two.appendChild(left); two.appendChild(right); right.appendChild(side); root.appendChild(two);
-    var head = el('div', 'lc-head', '<h2 class="ico-h">' + KIA_ICONS.get('toy') + T.name + '</h2><span class="chip amber">WET LAB</span>');
-    side.appendChild(head);
-    var brief = el('details', 'panel');
-    brief.innerHTML = '<summary style="min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:800">BRIEFING · goal, controls, rules</summary><p><b>Goal.</b> ' + T.goal + '</p><p><b>Fail.</b> ' + T.fail + '</p><p><b>Controls.</b> ' + T.controls + '</p><p><b>Rules.</b> ' + T.constraints + '</p><p><b>Stars.</b> ' + T.par + '</p>';
-    side.appendChild(brief);
     var stage = el('div', 'toy-stage'); left.appendChild(stage);
     var ctrl = el('div', 'toy-ctrl'); side.appendChild(ctrl);
     KIASH.scroller(side);
-    var ms = el('div', 'panel mission-card');
-    ms.innerHTML = '<div class="missions" role="group" aria-label="Missions"></div><h3 class="m-title" style="margin-top:.6rem"></h3><p class="goal m-goal"></p>';
-    ctrl.appendChild(ms);
+    var ms = el('div', 'mission-bar');
+    ms.innerHTML = '<div class="missions" role="group" aria-label="Missions"></div><button type="button" class="btn ghost wl-info" aria-haspopup="dialog" aria-label="Show this mission\'s goal">i GOAL</button><span class="wl-sr m-title"></span><span class="wl-sr goal m-goal"></span>';
+    left.appendChild(ms);
+    var bb = el('button', 'btn ghost wl-brief', '? BRIEFING'); bb.type = 'button'; bb.setAttribute('aria-haspopup', 'dialog');
+    bb.onclick = function () {
+      KIASH.popup({ kicker: 'WET LAB · ' + C.code, title: T.name, html: '<p><b>Goal.</b> ' + T.goal + '</p><p><b>Fail.</b> ' + T.fail + '</p><p><b>Controls.</b> ' + T.controls + '</p><p><b>Rules.</b> ' + T.constraints + '</p><p><b>Stars.</b> ' + T.par + '</p><p><b>What if it fails? ' + T.breakrule.name + '.</b> ' + T.breakrule.what + '</p>' });
+    };
+    ms.appendChild(bb);
     var mb = $('.missions', ms), refs = { root: root, stage: stage, ctrl: ctrl, missionBtns: {} };
     T.missions.forEach(function (m) {
       var b = el('button', '', m.label); b.type = 'button'; b.setAttribute('data-mission', m.id);
       if (K.les(C.id).toy.m[m.id]) b.classList.add('passed');
-      b.onclick = function () { pick(m.id); }; mb.appendChild(b); refs.missionBtns[m.id] = b;
+      b.onclick = function () { var again = refs.mission === m.id; pick(m.id); if (again) showGoal(); }; mb.appendChild(b); refs.missionBtns[m.id] = b;
     });
-    var controls = el('div', 'panel'); ctrl.appendChild(controls); refs.controls = controls;
+    var controls = el('div', 'panel wl-controls'); ctrl.appendChild(controls); refs.controls = controls;
     var cons = el('div', 'console', '&gt; ready.'); cons.setAttribute('aria-live', 'polite'); left.appendChild(cons);
-    var sw = el('label', 'switch', '<input type="checkbox" data-break> <span>WHAT IF IT FAILS? ' + T.breakrule.name + '</span>');
+    var sw = el('label', 'switch wl-break', '<input type="checkbox" data-break> <span>WHAT IF IT FAILS? ' + T.breakrule.name + '</span>');
     ctrl.appendChild(sw);
-    var swInfo = el('p', 'muted', T.breakrule.what); swInfo.className = 'muted'; ctrl.appendChild(swInfo);
-    var win = el('div', ''); win.hidden = true; side.insertBefore(win, side.firstChild); refs.win = win;
+    var win = el('div', 'wl-win'); win.hidden = true; refs.win = win; stage.appendChild(win); /* win card floats over the canvas: no layout shift */
     stage.appendChild(KIA_DECK.tools.button(o.fx || 'pow'));
     refs.console = function (msg, cls) { cons.innerHTML = '<span class="' + (cls || '') + '">&gt; ' + msg + '</span>'; };
     refs.breakInput = $('[data-break]', sw);
     refs.breakInput.addEventListener('change', function () { if (o.onBreak) o.onBreak(refs.breakInput.checked); });
+    function showGoal() {
+      KIASH.popup({ kicker: 'MISSION · ' + C.code, title: refs.missionTitle || '', html: '<p>' + (refs.missionGoal || '') + '</p><p class="muted">Tap the lit mission pill again to reopen this goal.</p>' });
+    }
     function pick(id) {
       Object.keys(refs.missionBtns).forEach(function (k) { refs.missionBtns[k].setAttribute('aria-pressed', k === id ? 'true' : 'false'); });
       var m = T.missions.filter(function (x) { return x.id === id; })[0];
-      $('.m-title', ms).textContent = m.label + ' · ' + m.title; $('.m-goal', ms).innerHTML = m.goal;
+      $('.m-title', ms).textContent = m.label.replace(' · APEX', '') + ' · ' + m.title; $('.m-goal', ms).innerHTML = shortGoal(m.goal);
+      refs.missionTitle = m.label.replace(' · APEX', '') + ' · ' + m.title; refs.missionGoal = shortGoal(m.goal);
       refs.mission = id; if (o.onMission) o.onMission(id);
       if (window.KIA_MATH) KIA_MATH.render(ms);
+      setTimeout(dockActions, 0);
     }
     refs.pick = pick;
     refs.pass = function (id) { refs.missionBtns[id].classList.add('passed'); K.toyMission(C.id, id, true); };
     refs.passed = function (id) { return !!K.les(C.id).toy.m[id]; };
+    $('.wl-info', ms).onclick = showGoal;
     window.addEventListener('pagehide', function () { refs.breakInput.checked = false; });
     return refs;
   }
-  /* Wet Lab action bar: move the RUN / CLEAR TRAY row (Shift I.1) out of the scrolling controls
-     and dock it below the scroll region, so it never overlaps the controls behind it. */
-  function dockRunBar() {
-    var run = $('#toy-root [data-run]'), col = $('#toy-root .col-r');
-    if (!run || !col) return;
-    var row = run.closest('.ctrl-row'), wrap = col.querySelector(':scope > .sc-wrap');
-    if (!row || !wrap || row.classList.contains('dock-bar')) return;
-    row.classList.add('dock-bar');
-    col.appendChild(row);
+  /* Wet Lab actions (v2.2): each mission's action row (RUN / CLEAR TRAY, LOCK IN, WATCH ...) is docked
+     at the bottom of the right-hand control column, and hidden together with its mission block. */
+  function dockActions() {
+    var col = $('#toy-root .col-r'), side = $('#toy-root .side'); if (!col || !side) return;
+    var bar = col.querySelector(':scope > .wl-actions');
+    if (!bar) { bar = el('div', 'wl-actions'); col.appendChild(bar); }
+    var btns = [].filter.call(side.querySelectorAll('[data-run],[data-run2],[data-run3],[data-lock],[data-lock2],[data-lock4],[data-watch]'), function (b) { return !bar.contains(b); });
+    btns.forEach(function (b) {
+      var row = b.closest('.ctrl-row'); if (!row || row.classList.contains('dock-bar')) return;
+      row.classList.add('dock-bar'); row._host = row.parentNode;
+      bar.appendChild(row);
+    });
+    [].forEach.call(bar.querySelectorAll('.ctrl-row'), function (r) {
+      var h = r._host, hid = false; while (h && h !== side) { if (h.hidden) { hid = true; break; } h = h.parentNode; }
+      if (!hid) { var kids = [].filter.call(r.children, function (k) { return k.getClientRects().length || !k.hidden; }); hid = kids.length > 0 && kids.every(function (k) { return k.hidden; }); }
+      r.hidden = hid;
+    });
+    bar.hidden = ![].some.call(bar.querySelectorAll('.ctrl-row'), function (r) { return !r.hidden; });
     if (window.KIASH && KIASH.refresh) KIASH.refresh();
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dockRunBar); else dockRunBar();
   /* ---------- win flow ---------- */
   function win(n, refs, note) {
     n = Math.max(1, Math.min(3, n | 0));

@@ -289,7 +289,14 @@
     if (!W.KIA_LESSON && !isHub() && ui.main) scroller(ui.main);
     textPass(doc.body); fit(); queue();
   }
-  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', late); else late();
+  function fromBack() {
+    var rl = null; try { rl = W.KIA_ADMIN && KIA_ADMIN.returnLink ? KIA_ADMIN.returnLink() : null; } catch (e) { rl = null; }
+    var back = $('.sh-ctrl .c-back'); if (!rl || !back) return;
+    back.setAttribute('aria-label', 'Back to ' + rl.label.replace(/^←\s*/, '')); back.title = rl.label.replace('←', 'Back to');
+    back.onclick = function () { location.href = rl.href; };
+    var ctrl = $('.sh-ctrl'); if (back.parentNode !== ctrl) ctrl.insertBefore(back, ctrl.firstChild);
+  }
+  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', function () { late(); fromBack(); }); else { late(); fromBack(); }
   W.addEventListener('load', function () { fit(); queue(); });
   if (doc.fonts) doc.fonts.ready.then(function () { fit(); queue(); W.dispatchEvent(new Event('kia:fonts')); });
 })();

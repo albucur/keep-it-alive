@@ -271,3 +271,50 @@ sub,sup{font-size:max(var(--fs-min),.75em)}
 .stage.portrait .record{display:flex;flex-direction:column;gap:14px}
 .stage.portrait .record .rec-art{flex:none}
 .stage.portrait .record .rec-img{height:auto;aspect-ratio:4/3}
+
+/* v2.2 · Wet Lab: right column = live controls only; mission pills + ? BRIEFING in one slim bar under the canvas */
+.shelled #toy-root.wetlab .col-l{gap:8px}
+.shelled #toy-root.wetlab .mission-bar{flex:none;display:flex;align-items:center;gap:8px;min-height:48px;padding:4px 8px;border:1px solid var(--hair);border-radius:12px;background:var(--panel)}
+.shelled #toy-root.wetlab .mission-bar .missions{flex:1 1 auto;gap:6px;flex-wrap:nowrap}
+.shelled #toy-root.wetlab .mission-bar .missions button{min-height:44px;padding:4px 14px}
+.shelled #toy-root.wetlab .wl-info,.shelled #toy-root.wetlab .wl-brief{flex:none;min-height:44px;padding:4px 12px;font-size:max(var(--fs-min),16px);white-space:nowrap}
+.shelled #toy-root.wetlab .wl-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.shelled #toy-root.wetlab .console{flex:none;min-height:0;padding:6px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shelled #toy-root.wetlab .toy-stage{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:12px}
+.shelled #toy-root.wetlab .toy-stage canvas{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.shelled #toy-root.wetlab .col-r{gap:8px}
+.shelled #toy-root.wetlab .col-r > .sc-wrap{flex:1 1 auto;min-height:0}
+.shelled #toy-root.wetlab .side{gap:8px}
+.shelled #toy-root.wetlab .wl-controls{margin:0;padding:10px 14px;display:flex;flex-direction:column;gap:6px}
+.shelled #toy-root.wetlab .ctrl-row{margin:0;gap:4px 10px;min-height:48px}
+.shelled #toy-root.wetlab .ctrl-row.readout{min-height:0;line-height:1.3}
+.shelled #toy-root.wetlab .ctrl-lbl{margin:0!important}
+.shelled #toy-root.wetlab .wl-break{margin:0;padding:2px 6px}
+.shelled #toy-root.wetlab .col-r > .wl-actions{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 10px;background:var(--raised);border:1px solid var(--hair2);border-radius:10px}
+.shelled #toy-root.wetlab .col-r > .wl-actions[hidden]{display:none}
+.shelled #toy-root.wetlab .wl-actions .ctrl-row{position:static!important;background:none!important;border:0!important;padding:0!important;margin:0!important;box-shadow:none!important;display:flex;gap:10px}
+.shelled #toy-root.wetlab .wl-actions .ctrl-row[hidden]{display:none}
+.shelled #toy-root.wetlab .wl-win{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;width:min(88%,520px);margin:0!important;box-shadow:0 10px 40px rgba(0,0,0,.55)}
+.shelled #toy-root.wetlab .wl-win[hidden]{display:none}
+.stage.portrait #toy-root.wetlab .toy-stage{flex:none}
+.stage.portrait #toy-root.wetlab .toy-stage canvas{width:100%;max-height:none}
+/* v2.2 · compact slider rows: label · slider · value on one line */
+.shelled #toy-root.wetlab .col-r .sc-box{padding-right:0}
+.shelled #toy-root.wetlab .col-r .sc-btn{display:none!important}
+.shelled #toy-root.wetlab .ctrl-row:has(> input[type=range]){flex-wrap:nowrap}
+.shelled #toy-root.wetlab .ctrl-row > input[type=range]{flex:1 1 0;width:auto;min-width:80px}
+.shelled #toy-root.wetlab .ctrl-row > label{min-width:4.6rem}
+.shelled #toy-root.wetlab .ctrl-row > output{flex:none;white-space:nowrap;min-width:4.5rem;text-align:right}
+.shelled #toy-root.wetlab .wl-controls{gap:2px;padding:8px 14px}
+/* v2.2 · portrait stays usable: canvas, mission bar, console, then controls (the portrait stage may scroll) */
+.stage.portrait #toy-root.wetlab .two{grid-template-rows:auto auto;overflow-y:auto}
+.stage.portrait #toy-root.wetlab .col-l{max-height:none;overflow:visible}
+.stage.portrait #toy-root.wetlab .col-r{min-height:auto}
+.stage.portrait #toy-root.wetlab .col-r > .sc-wrap{flex:none}
+.stage.portrait #toy-root.wetlab .col-r .sc-box{overflow:visible}
+.stage.portrait #toy-root.wetlab .toy-stage{flex:none;aspect-ratio:640/440;width:100%}
+.stage.portrait #toy-root.wetlab .toy-stage canvas{width:100%;height:100%;max-height:none}
+.stage.portrait #toy-root.wetlab .col-l{flex:none}
+.stage.portrait #toy-root.wetlab .mission-bar{flex-wrap:wrap}
+.stage.portrait #toy-root.wetlab .col-l{height:auto;align-self:start}
+.stage.portrait #toy-root.wetlab .two{grid-template-rows:max-content max-content;align-content:start}

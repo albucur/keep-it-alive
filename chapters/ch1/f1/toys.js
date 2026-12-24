@@ -46,7 +46,7 @@
     '<div class="ctrl-row stepper"><button type="button" class="btn ghost small" data-d="-1000">−1k</button><button type="button" class="btn ghost small" data-d="-100">−100</button><button type="button" class="btn ghost small" data-d="100">+100</button><button type="button" class="btn ghost small" data-d="1000">+1k</button></div></div>' +
     '<div class="ctrl-row readout" data-tray></div>' +
     '<div class="ctrl-row"><button type="button" class="btn teal" data-run>RUN 60 s</button><button type="button" class="btn ghost" data-clear>CLEAR TRAY</button></div>';
-  var $ = function (s) { return c.querySelector(s); };
+  var $ = function (s) { return c.querySelector(s) || document.querySelector('#toy-root ' + s); };
   ui.n = $('#i1-n'); ui.a = $('#i1-a'); ui.b = $('#i1-b'); ui.x = $('#i1-x');
   c.querySelectorAll('[data-tails] button').forEach(function (b) { b.onclick = function () { API.setLipid({ tails: +b.getAttribute('data-v') }); }; });
   ui.n.oninput = function () { API.setLipid({ n: +ui.n.value }); };

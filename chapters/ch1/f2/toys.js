@@ -39,7 +39,7 @@
     '<div class="ctrl-row" data-nrow><label>DIVIDE n</label><span class="stepper"><button type="button" class="btn ghost small" data-n="-1" aria-label="Fewer daughters">−</button><output data-o="n">1</output><button type="button" class="btn ghost small" data-n="1" aria-label="More daughters">+</button></span><button type="button" class="btn amber" data-divide>DIVIDE</button></div>' +
     '<div class="ctrl-row readout" data-sd></div><div class="meter" data-meter><i></i><span class="mark" style="left:50%"></span></div>' +
     '<div class="ctrl-row" style="margin-top:.5rem"><button type="button" class="btn teal" data-lock>LOCK IN</button></div>';
-  var $ = function (s) { return c.querySelector(s); };
+  var $ = function (s) { return c.querySelector(s) || document.querySelector('#toy-root ' + s); };
   ui.r = $('#i2-r'); ui.f = $('#i2-f'); ui.a = $('#i2-a'); ui.L = $('#i2-l'); ui.nOut = $('[data-o="n"]');
   var pendingN = 1;
   c.querySelectorAll('[data-s]').forEach(function (b) { b.onclick = function () { E.shape = b.getAttribute('data-s'); E.n = 1; constrain(); sync(); }; });
@@ -66,7 +66,7 @@
     $('[data-arow]').hidden = !(E.shape === 'thread');
     $('[data-lrow]').hidden = !(E.shape === 'thread' && m === 'M4');
     $('[data-nrow]').hidden = m !== 'M3';
-    $('[data-lock]').hidden = m === 'M3';
+    var lk = document.querySelector('#toy-root [data-lock]'); if (lk) lk.hidden = m === 'M3';
     ui.f.max = m === 'M4' ? 2 : 3; ui.L.max = m === 'M4' ? 250 : 300;
   }
   function sync() {

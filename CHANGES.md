@@ -1,5 +1,13 @@
 # Keep It Alive · CHANGES
 
+## v2.2 · Wet Lab fit, no duplicate back rows, Chapter I Specimen Drawer plates (2026-12-24)
+- Duplicate in-workspace return rows (`← THE TANK`, `← SPECIMEN DRAWER`, `← WET LABS & FIELD TRIALS`, etc.) are no longer drawn inside the workspace on any page. The top bar's **◂ BACK** and **◂ THE TANK** cover them; **◂ BACK** now honours a `?from=` origin (including the saved Shift tab for LIFE CODE vault links) and appears even on a direct open.
+- Wet Labs I.1 to I.3, new layout: the static lab title and `WET LAB` chip and the bulky BRIEFING accordion are gone from the right column. One slim bar under the live canvas holds the `M1` to `M4 · APEX` pills, an `i GOAL` button and a `? BRIEFING` button. The mission goal opens in a dismissible popover, without the spoiler rubric text ("Expected discovery…", "Pass:…"); the bottom Lab Board still names the active mission. `? BRIEFING` opens the full briefing, including the "what if it fails" explanation.
+- The right column holds only the live controls, with each mission's action row (`RUN 60 S` / `CLEAR TRAY`, `LOCK IN`, `WATCH`) docked at the bottom. Slider rows put label, slider and value on one line. Every mission of all three Wet Labs fits with zero vertical scrolling and no `▼ MORE` pill on every landscape viewport. Portrait stacks canvas, mission bar and controls and scrolls as a whole without overlap.
+- New `tools/test_v2.py` checks: Wet Lab zero-scroll fit for every mission (and with "what if it fails" on) at all landscape viewports, and `?from=` return through the top bar.
+- Three new Chapter I Specimen Drawer plates, Tank Water 4:3 (1152×864 WebP, no text): `ch01-sd1` The Draper's Secret Lens, `ch01-sd2` Hooke vs. Newton (both faces in shadow), `ch01-sd3` The Cork Monk Rooms. Shown with `object-fit: contain`. The old 576×432 `ch1/a1–a3.jpg` are removed.
+- Service-worker cache `kia-v2-2`, build `v2.2`.
+
 ## v2.1 · Chapter I key art + Margin Notes, real-iPad UI fixes (2026-12-24) · Milestones 2a + 2b
 - M2a: Chapter I Discovery Stories and Margin Notes synced to the finalized Master Script; new **MARGIN NOTES** tab on Shifts I.1 to I.3 (Discovery Stories + two Margin Notes per Shift, locked notes shown dashed).
 - M2a: new Tank Water Chapter I art, uncropped 4:3: opening hero, closing scene (shown once all three Shifts are ✓ STABLE) and Shift I.1 to I.3 thumbnails.

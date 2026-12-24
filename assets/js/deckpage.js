@@ -33,7 +33,6 @@
     var c = document.getElementById('card-' + id); if (!c) return;
     setTimeout(function () { c.scrollIntoView({ block: 'start' }); c.classList.add('flash'); }, 80);
   }
-  var rl = A.returnLink(); if (rl) { var a = document.createElement('a'); a.className = 'ret-link'; a.href = rl.href; a.textContent = rl.label; document.getElementById('ret-slot').appendChild(a); }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && rl && !document.querySelector('.fx-drawer:not([hidden])')) location.href = rl.href; });
   window.addEventListener('hashchange', focusHash);
   render();

@@ -162,16 +162,16 @@ def functional(vp, browser, w, h, touch, shotdir):
         lg = page.evaluate("() => document.querySelector('#log-root').innerText")
         check(vp, '%s mutation log unlocked' % f, 'SYSTEM ONLINE' in lg or 'ONLINE' in lg.upper(), lg[:80].replace('\n', ' '))
     check(vp, 'student toys/fields: console/page errors', not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
-    # ---- ?from= return navigation ----
+    # ---- ?from= return navigation (v2.2: no in-workspace return row; the top bar ◂ BACK honours ?from=) ----
     goto(page, 'chapters/ch1/f1/index.html?from=toys#toy')
-    href = page.evaluate("() => { const a = document.querySelector('#ret-slot a.ret-link'); return a ? a.getAttribute('href') : null; }")
-    check(vp, '?from=toys return link', href and href.endswith('toys.html'), str(href))
-    if href:
-        page.click('#ret-slot a.ret-link'); page.wait_for_load_state('load')
-        check(vp, '?from=toys navigates back', page.url.split('?')[0].endswith('/toys.html'), page.url)
+    rl = page.evaluate("() => ({ rows: document.querySelectorAll('.ret-link').length, back: !!document.querySelector('.sh-ctrl .c-back'), label: (document.querySelector('.sh-ctrl .c-back') || {}).getAttribute ? document.querySelector('.sh-ctrl .c-back').getAttribute('aria-label') : null })")
+    check(vp, '?from=toys: no in-workspace return row, top bar BACK present', rl['rows'] == 0 and rl['back'], json.dumps(rl))
+    if rl['back']:
+        page.click('.sh-ctrl .c-back'); page.wait_for_load_state('load')
+        check(vp, '?from=toys BACK navigates back', page.url.split('?')[0].endswith('/toys.html'), page.url)
     goto(page, 'chapters/ch1/ride.html?from=checkrides')
-    href = page.evaluate("() => { const a = document.querySelector('#ret-slot a.ret-link'); return a ? a.getAttribute('href') : null; }")
-    check(vp, '?from=checkrides return link', href and href.endswith('checkrides.html'), str(href))
+    rl = page.evaluate("() => ({ rows: document.querySelectorAll('.ret-link').length, back: !!document.querySelector('.sh-ctrl .c-back') })")
+    check(vp, '?from=checkrides: no in-workspace return row, top bar BACK present', rl['rows'] == 0 and rl['back'], json.dumps(rl))
     # ---- checkride: 4 tiers, splash skip, cloaked Deep Vent ----
     goto(page, 'chapters/ch1/ride.html')
     cl = page.evaluate("() => { const b = document.querySelector('.tier-btn[data-tier=vent]'); return { txt: b.innerText, locked: b.classList.contains('locked') }; }")
@@ -251,6 +251,35 @@ def functional(vp, browser, w, h, touch, shotdir):
         check(vp, '%s: console/page errors' % mode, not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
         check(vp, '%s: 0 external requests' % mode, not watch.external, str(watch.external[:3]))
         ctx.close()
+
+WETLAB_JS = """() => { const bad = []; const root = document.querySelector('#toy-root');
+  if (document.querySelectorAll('.ret-link').length) bad.push('in-workspace return row');
+  if (root.querySelector('.wl-head, details, .mission-card')) bad.push('old title/briefing/mission card in column');
+  const boxes = [document.querySelector('main'), root, root.querySelector('.two'), root.querySelector('.col-l'), root.querySelector('.col-r'), ...root.querySelectorAll('.sc-box')];
+  boxes.forEach(e => { if (e && (e.scrollHeight > e.clientHeight + 1 || e.scrollWidth > e.clientWidth + 1)) bad.push((e.id || e.className) + ' ' + e.scrollHeight + '/' + e.clientHeight); });
+  [...root.querySelectorAll('.sc-btn')].forEach(b => { if (!b.hidden && b.getClientRects().length) bad.push('MORE pill visible'); });
+  const col = root.querySelector('.col-r').getBoundingClientRect();
+  root.querySelectorAll('.col-r button, .col-r input, .col-r select, .col-r [data-jar], .wl-actions button, .mission-bar button').forEach(b => { if (!b.getClientRects().length) return; const r = b.getBoundingClientRect();
+    if (r.bottom > col.bottom + 1 && b.closest('.col-r')) bad.push('clipped ' + (b.textContent || b.id).trim().slice(0, 16)); });
+  const acts = [...root.querySelectorAll('.wl-actions button')].filter(b => b.getClientRects().length);
+  if (!acts.length && [...root.querySelectorAll('[data-divide]')].some(b => b.getClientRects().length)) { /* I.2 M3 acts with DIVIDE in its control row */ } else if (!acts.length) bad.push('no docked action button');
+  return bad; }"""
+def wetlab_checks(vp, browser, w, h, touch):
+    """v2.2: Chapter I Wet Lab control column fits with zero vertical overflow on landscape viewports."""
+    if h > w: return
+    ctx = new_ctx(browser, w, h, touch, mode='demo'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
+    for f in ('f1', 'f2', 'f3'):
+        goto(page, 'chapters/ch1/%s/index.html?from=hub#toy' % f); page.wait_for_timeout(400)
+        for m in page.evaluate("() => KIA_QZ.toy.missions.map(m => m.id)"):
+            page.evaluate("m => { const b = [...document.querySelectorAll('#toy-root [data-mission]')].find(x => x.getAttribute('data-mission') === m); if (b.getAttribute('aria-pressed') !== 'true') b.click(); }", m)
+            page.wait_for_timeout(250)
+            bad = page.evaluate(WETLAB_JS)
+            check(vp, 'wet lab %s %s: controls fit with zero scroll, no MORE pill, no return row' % (f, m), not bad, '; '.join(bad[:4]))
+        page.evaluate("() => { const c = document.querySelector('#toy-root [data-break]'); c.click(); }"); page.wait_for_timeout(300)
+        bad = page.evaluate(WETLAB_JS)
+        check(vp, 'wet lab %s what-if-it-fails on: zero scroll' % f, not bad, '; '.join(bad[:4]))
+    check(vp, 'wet labs: console/page errors', not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
+    ctx.close()
 
 def fit_checks(vp, browser, w, h, touch, shotdir):
     ctx = new_ctx(browser, w, h, touch, mode='demo'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
@@ -345,7 +374,7 @@ def static_checks():
     pre = json.loads(re.search(r'const PRE = (\[.*?\]);', sw, re.S).group(1))
     miss = [x for x in pre if x != './' and not os.path.exists(os.path.join(ROOT, x[2:]))]
     check('static', 'sw.js PRE paths all exist (%d)' % len(pre), not miss, str(miss[:5]))
-    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-1' and BUILD == 'v2.1' and '/video/' in sw and '/audio/' in sw)
+    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-2' and BUILD == 'v2.2' and '/video/' in sw and '/audio/' in sw)
     check('static', 'local fonts precached', sum(1 for x in pre if x.startswith('./assets/fonts/')) == 5)
     leak = [x for x in pre if x.endswith(('.js', '.html')) and 'Avram' in open(os.path.join(ROOT, x[2:] if x != './' else 'index.html'), encoding='utf-8').read()]
     check('static', 'no hardcoded name in shipped files', not leak, str(leak))
@@ -407,6 +436,7 @@ def main():
             check(vp, 'pages: 0 external requests', not watch.external and not watch2.external, str((watch.external + watch2.external)[:3]))
             functional(vp, browser, w, h, touch, shotdir)
             fit_checks(vp, browser, w, h, touch, shotdir)
+            wetlab_checks(vp, browser, w, h, touch)
             offline(vp, browser, w, h, touch, shotdir)
         demo_passcode(browser)
         browser.close()

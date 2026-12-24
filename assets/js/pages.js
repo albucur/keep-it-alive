@@ -87,7 +87,6 @@
   }
   function retLink() {
     var rl = A.returnLink(), slot = document.getElementById('ret-slot');
-    if (rl && slot) { var a = el('a', 'ret-link', rl.label); a.href = rl.href; slot.appendChild(a); }
   }
   var page = document.body.getAttribute('data-page');
   retLink();
