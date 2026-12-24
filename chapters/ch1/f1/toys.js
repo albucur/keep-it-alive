@@ -31,7 +31,7 @@
   };
   /* ---------------- UI ---------------- */
   var ui = {}, refs, anim = null, frameT = 0, mission = 'M1';
-  refs = KIACH.toyShell({ fx: 'exp', onMission: function (id) { mission = id; E.apex = id === 'M4'; E.m3runs = 0; API.clear(); layout(); }, onBreak: function (on) { API.breakRule(on); if (on) { refs.console('RULE BROKEN: water no longer cares. Neither does your wall.', 'bad'); } else refs.console('Rule restored. Water cares again.', 'good'); draw(); } });
+  refs = KIACH.toyShell({ fx: 'exp', onMission: function (id) { mission = id; E.apex = id === 'M4'; E.m3runs = 0; API.clear(); layout(); }, onBreak: function (on) { API.breakRule(on); if (on) { refs.console('SOLVENT IN THE TRAY: tails are comfortable anywhere now. So the wall lets go.', 'bad'); } else refs.console('Tray rinsed. Clean seawater: the tails hide again.', 'good'); draw(); } });
   ui.sw = refs.breakInput;
   var cv = KIACH.canvas(refs.stage, 640, 440, 'Tide-pool tray: lipids assemble around the Organism\u2019s cargo while The Leak tries to spread it');
   var c = refs.controls;
@@ -81,7 +81,7 @@
   }
   function evaluate() {
     var st = API.state(), s = E.last || structure(), pct = (st.retained * 100).toFixed(1) + '%';
-    if (E.broken) { refs.console('RULE BROKEN: water no longer cares. Neither does your wall. Retention ' + pct + ' (never counts).', 'bad'); return st; }
+    if (E.broken) { refs.console('SOLVENT IN THE TRAY: tails are comfortable anywhere now. So the wall lets go. Retention ' + pct + ' (never counts).', 'bad'); return st; }
     var msg = { micelle: 'Micelles: tails hidden, but no room inside. Cargo kept: ' + pct + '.', cylinder: 'Rod micelles: tails hidden, still no cargo space. Kept: ' + pct + '.', sheet: 'A sheet. With edges. Edges are where water touches tails. Kept: ' + pct + ' (needs ≈ ' + Math.ceil(need(E.apex ? APEX_R : CARGO_R, E.a0)).toLocaleString('en-US') + ' lipids to close).', vesicle: 'Closed vesicle. No edges, no leak. Kept: ' + pct + '.', inverted: 'Inverted: heads hide inside. Wrong way round for a wall in water. Kept: ' + pct + '.', none: 'No wall. The Leak says thanks. Kept: ' + pct + '.' }[s.kind];
     var ok = false;
     if (mission === 'M1') ok = s.kind === 'micelle' || s.kind === 'cylinder' || s.kind === 'sheet' || s.kind === 'vesicle';
@@ -109,13 +109,13 @@
     frameT += 0.016; f = f == null ? 0 : f;
     Dr.water(x, W, H, frameT, E.broken);
     x.strokeStyle = 'rgba(251,248,241,.5)'; x.lineWidth = 3; x.beginPath(); x.ellipse(cx, H - 48, 250, 22, 0, 0, Math.PI); x.stroke();
-    var lost = 1 - E.retained, mood = s.kind === 'vesicle' && !E.broken ? 'sulk' : 'smug';
-    Dr.leak(x, 572, 190 - lost * 20, 1 + lost * 0.4, frameT, mood);
+    var lost = 1 - E.retained;
+    Dr.leak(x, 566, 200, 1, frameT, lost); /* outward diffusion plume + gradient arrows */
     // cargo specks
     for (var i = 0; i < 40; i++) {
       var a = i * 2.39996, rr = 62 * Math.sqrt((i + 0.5) / 40), px = cx + Math.cos(a) * rr, py = cy + Math.sin(a) * rr;
       var escaped = (i / 40) < lost; if (escaped) { var k = Math.min(1, lost * 1.3); px = px + (560 - px) * k * (0.6 + (i % 5) * 0.08); py = py + (Math.sin(i) * 120) * k; }
-      x.fillStyle = i % 3 === 0 ? '#E8735A' : i % 3 === 1 ? '#5EEAD4' : '#FBBF24'; x.globalAlpha = escaped ? 0.55 : 1; x.beginPath(); x.arc(px, py, 4, 0, 6.3); x.fill();
+      x.fillStyle = i % 3 === 0 ? '#E8735A' : i % 3 === 1 ? '#3fe0cf' : '#FBBF24'; x.globalAlpha = escaped ? 0.55 : 1; x.beginPath(); x.arc(px, py, 4, 0, 6.3); x.fill();
     }
     x.globalAlpha = 1;
     var tails = E.tails, len = 9 + (E.n - 12) * 0.6, head = 3 + (E.a0 - 0.5) * 6, asm = Math.min(1, (f || 0) / 0.3 + (anim ? 0 : 1));
@@ -143,14 +143,14 @@
           Dr.lipid(x, cx + Math.cos(an) * ro, cy + Math.sin(an) * ro, an + Math.PI, 10, tails, head);
           Dr.lipid(x, cx + Math.cos(an) * ri, cy + Math.sin(an) * ri, an, 10, tails, head);
         }
-        if (!s.closed) { x.strokeStyle = '#fca5a5'; x.lineWidth = 3; x.setLineDash([5, 4]); x.beginPath(); x.arc(cx, cy, R, -Math.PI / 2 - gap, -Math.PI / 2 + gap); x.stroke(); x.setLineDash([]); Dr.label(x, 'EDGES LEAK', cx, cy - R - 26, '#fca5a5', 'center'); }
+        if (!s.closed) { x.strokeStyle = '#ff8a85'; x.lineWidth = 3; x.setLineDash([5, 4]); x.beginPath(); x.arc(cx, cy, R, -Math.PI / 2 - gap, -Math.PI / 2 + gap); x.stroke(); x.setLineDash([]); Dr.label(x, 'EDGES LEAK', cx, cy - R - 26, '#ff8a85', 'center'); }
       }
     }
     // HUD
-    Dr.label(x, 't = ' + E.t.toFixed(1) + ' s', 16, 26); Dr.label(x, 'KEPT ' + (E.retained * 100).toFixed(1) + '%', 16, 46, E.retained >= 0.9 ? '#6ee7b7' : '#fca5a5');
-    Dr.bar(x, 16, 56, 170, 10, E.retained, E.retained >= 0.9 ? '#10B981' : '#E8735A', 0.9);
-    Dr.label(x, (E.broken ? 'RULE BROKEN' : (s.kind === 'none' ? 'NO WALL' : s.kind.toUpperCase())), W - 16, 26, E.broken ? '#fca5a5' : '#5EEAD4', 'right');
-    if (E.broken) { x.fillStyle = 'rgba(194,65,12,.85)'; x.fillRect(0, H - 26, W, 26); Dr.label(x, 'RULE BROKEN: water no longer cares. Neither does your wall.', W / 2, H - 9, '#fff', 'center'); }
+    Dr.label(x, 't = ' + E.t.toFixed(1) + ' s', 16, 26); Dr.label(x, 'KEPT ' + (E.retained * 100).toFixed(1) + '%', 16, 46, E.retained >= 0.9 ? '#6fdc9e' : '#ff8a85');
+    Dr.bar(x, 16, 56, 170, 10, E.retained, E.retained >= 0.9 ? '#6fdc9e' : '#E8735A', 0.9);
+    Dr.label(x, (E.broken ? 'FAULT' : (s.kind === 'none' ? 'NO WALL' : s.kind.toUpperCase())), W - 16, 26, E.broken ? '#ff8a85' : '#3fe0cf', 'right');
+    if (E.broken) { x.fillStyle = 'rgba(194,65,12,.85)'; x.fillRect(0, H - 26, W, 26); Dr.label(x, 'SOLVENT IN THE TRAY: tails are comfortable anywhere now. So the wall lets go.', W / 2, H - 9, '#eaf4f4', 'center'); }
   }
   window.addEventListener('kia:tab', function (e) { if (e.detail !== 'toy' && E.broken) { API.breakRule(false); refs.console('Rule switch reset.'); draw(); } });
   window.addEventListener('resize', function () { draw(); });

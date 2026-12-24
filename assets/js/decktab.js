@@ -1,7 +1,7 @@
 /* Keep It Alive · decktab.js · the lesson LIFE CODE tab: encrypted until the lesson completes, then decrypts with a Mira hologram + FILE IT */
 (function () {
   'use strict';
-  var LINES = ['Decrypted. File these before Pip sticks a note on them.', 'Decrypted. These are the rules your Toy was obeying the whole time.', 'Decrypted. Read them. The checkride will.'];
+  var LINES = ['Decoded. File these before Pip sticks a note on them.', 'Decoded. These are the rules your Wet Lab was obeying the whole time.', 'Decoded. Read them. MIRA ASKS will.'];
   function mount(lessonId, root, ids, opts) {
     opts = opts || {};
     var K = window.KIA, DK = window.KIA_DECK, R = K.root();
@@ -19,7 +19,7 @@
         holo.innerHTML = '<img src="' + R + 'assets/art/cast/mira.jpg" alt="Mira, as a hologram"><p>MIRA: ' + LINES[(cards.length + lessonId.charCodeAt(1)) % LINES.length] + '</p>';
         root.appendChild(holo);
       } else if (!open) {
-        var p = document.createElement('p'); p.className = 'muted'; p.textContent = 'Encrypted. Pass the Toy (★) to decrypt this lesson\u2019s ' + cards.length + ' cards.'; root.appendChild(p);
+        var p = document.createElement('p'); p.className = 'muted'; p.textContent = 'Sealed. Pass the Wet Lab (★) to decode this Shift\u2019s ' + cards.length + ' cards.'; root.appendChild(p);
       }
       var list = document.createElement('div'); list.className = 'lc-list'; root.appendChild(list);
       cards.forEach(function (c, i) {

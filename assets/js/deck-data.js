@@ -273,7 +273,7 @@ window.KIA_DECK_DATA = {
      "u": "µm"
     }
    ],
-   "who": "Derived in the Toy; idea popularised by J. B. S. Haldane's essay \"On Being the Right Size\"",
+   "who": "Derived in the Wet Lab; idea popularised by J. B. S. Haldane's essay \"On Being the Right Size\"",
    "when": "1926",
    "limits": "Assumes uniform demand and a fixed J; ignores how long food takes to reach the centre (that's Chapter V).",
    "stack": "Build the Suit Ch II · Galileo",
@@ -565,8 +565,8 @@ window.KIA_DECK_DATA = {
    ],
    "who": "Contractile vacuoles were among the first cell structures seen under 18th-century microscopes",
    "when": "1700s",
-   "limits": "Initial inflow only: as the cell swells ΔC shrinks, so the Toy steps it forward in time.",
-   "stack": "Build the Suit IV (every pump is an engine that needs fuel)",
+   "limits": "Initial inflow only: as the cell swells ΔC shrinks, so the Wet Lab steps it forward in time.",
+   "stack": "Build the Suit IV (every pump is an engine that needs an energy supply)",
    "bonus": "<span class=\"bonus-tag\">BONUS:</span> A pumping vacuole in a pond protist can fill and empty every few seconds.",
    "deep": "Water flux J_w = L_p(ΔΠ − ΔP); a wall supplies ΔP so flux stops when ΔP = ΔΠ (turgor).",
    "badge": "SCALAR",

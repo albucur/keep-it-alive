@@ -169,7 +169,7 @@
     insight: 'Evaporation concentrates; the salt count doesn\u2019t change.', wrong: 'Conserve osmoles.', hint: 'Salt doesn\u2019t evaporate. How many osmoles are in the pool?', snark: 'Accounting. With sunburn.' },
   { id: 'C1S2', tier: 'savanna', fmt: 'tools', title: 'Long and skinny', cards: ['fold'], heavy: 0, built: 'Model a long thread as a cylinder with ends ignored: A/V = 2/a.',
     gen: function (R) { return { J: R.step(20, 60, 5), q: R.step(15, 45, 5) }; },
-    text: function (p) { return 'Avram wants a long, skinny cell, like a stick not a puck (J = ' + p.J + ', q = ' + p.q + '). Treat it as a long cylinder. What is the largest radius a it can have and stay fed, however long it is?'; },
+    text: function (p) { return '{P} wants a long, skinny cell, like a stick not a puck (J = ' + p.J + ', q = ' + p.q + '). Treat it as a long cylinder. What is the largest radius a it can have and stay fed, however long it is?'; },
     mira: 'No formula on a card for this. Build it.',
     ask: { q: 'Largest thread radius a_max:', val: function (p) { return 2 * p.J / p.q; }, units: U.um, wrong: function (p) { return [{ v: 3 * p.J / p.q, why: 'That is the sphere result. A cylinder has A/V = 2/a.' }, { v: p.J / p.q, why: 'Lost the 2 from 2πaL ÷ πa²L.' }]; } },
     follow: { q: 'When does this rule fail?', opts: [{ t: 'When the length is not much longer than the radius (ends matter)', ok: 1 }, { t: 'When the thread is very long' }, { t: 'Never' }], why: 'Ignoring the end caps only works for L ≫ a.' },
@@ -283,7 +283,7 @@
     ch: 1, part: 'MEMBRANE', items: items,
     homeLine: 'Alive is a low bar. Clear it.',
     certLine: 'MEMBRANE: VIABLE. Don\u2019t let it go to your head. It doesn\u2019t have one yet.',
-    perfectLine: 'Perfect run. Something deep just showed up on the sonar.',
+    perfectLine: 'Savanna Deck passed. Something deep just showed up on the sonar.',
     topLine: 'Cleared the Deep Vent. There is nothing deeper on this planet. Take the bow; just don\u2019t expect me to clap.',
     pipLine: 'Pip Osmo: lab coat, waders, sticky notes. His maths is enthusiastic. Find his mistakes before they find the Organism.'
   };

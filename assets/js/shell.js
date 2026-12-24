@@ -1,0 +1,290 @@
+/* Keep It Alive · shell.js · fixed 1180×820 stage, top bar, control strip, Lab Board, Measures, player name, back trail */
+(function () {
+  'use strict';
+  var doc = document, html = doc.documentElement, W = window;
+  var ROOT = html.getAttribute('data-root') || '';
+  var BUILD = 'v2.0';
+  function $(s, r) { return (r || doc).querySelector(s); }
+  function el(t, c, h) { var e = doc.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+  function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* ---------- player name ---------- */
+  function cleanName(s) { return String(s || '').replace(/[<>&"{}\\]/g, '').trim().slice(0, 14); }
+  function player() { return cleanName(ls('kia.player')) || 'Avi'; }
+  function fill(s) { return String(s).indexOf('{P}') < 0 ? s : String(s).split('{P}').join(player()); }
+
+  /* ---------- Measures (units) ---------- */
+  var MEASURES = {
+    'µm': ['micrometre', 'length', 'One millionth of a metre.', 'A typical animal cell is 10 to 30 µm across.'],
+    'µm²': ['square micrometre', 'area', 'A square 1 µm on each side.', 'A cell 10 µm wide has about 300 µm² of skin.'],
+    'µm³': ['cubic micrometre', 'volume', 'A cube 1 µm on each side. 1 µm³ = 1 fL.', 'A red blood cell holds about 90 µm³.'],
+    'nm': ['nanometre', 'length', 'One billionth of a metre.', 'A lipid wall is about 4 to 5 nm thick.'],
+    'nm²': ['square nanometre', 'area', 'A square 1 nm on each side.', 'One lipid head covers roughly 0.5 to 0.9 nm².'],
+    'nm³': ['cubic nanometre', 'volume', 'A cube 1 nm on each side.', 'One lipid tail takes up less than half of this.'],
+    'mm': ['millimetre', 'length', 'One thousandth of a metre.', 'A grain of sand is about 0.5 mm.'],
+    'cm': ['centimetre', 'length', 'One hundredth of a metre.', 'A hockey puck is 7.6 cm across.'],
+    'kPa': ['kilopascal', 'pressure', 'A thousand newtons on every thousand square metres.', 'Air at sea level presses with about 101 kPa.'],
+    'atm': ['atmosphere', 'pressure', '101,325 Pa: ordinary air pressure.', 'Every 10 m of water adds about one more.'],
+    'mOsm/L': ['milliosmoles per litre', 'dissolved particles', 'Thousandths of a mole of particles in each litre.', 'Your blood sits near 300 mOsm/L.'],
+    'osmol/L': ['osmoles per litre', 'dissolved particles', 'Moles of dissolved particles in each litre.', 'Seawater is about 1 osmol/L.'],
+    'fL': ['femtolitre', 'volume', '10⁻¹⁵ litre, the same as 1 µm³.', 'A red blood cell holds about 90 fL.'],
+    '°C': ['degree Celsius', 'temperature', 'Water freezes at 0 and boils at 100 at sea level.', 'Your body runs at about 37 °C.']
+  };
+  var UNIT_RE = /(\d[\d.,]*(?:\s?×\s?10[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+)?[\s\u00a0]?)(µm³|µm²|µm|nm²|nm³|nm|mm|cm|kPa|atm|mOsm\/L|osmol\/L|fL|°C)(?![A-Za-z²³\/])/g;
+  var PROSE = '.cap-n,.cap-s,p,li,dd,.lc-plain,.lc-eqp,.q-text,.m-goal';
+  var SKIP = 'button,a,summary,label,.katex,select,option,input,textarea,canvas,svg,script,style,.unit,.sh-nom';
+
+  function textPass(root) {
+    if (!root) return;
+    var w = doc.createTreeWalker(root, NodeFilter.SHOW_TEXT), n, list = [];
+    if (root.nodeType === 3) list.push(root); else while ((n = w.nextNode())) list.push(n);
+    list.forEach(function (t) {
+      var p = t.parentElement; if (!p || /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.tagName)) return;
+      if (t.nodeValue.indexOf('{P}') >= 0) t.nodeValue = fill(t.nodeValue);
+      if (!p.closest(PROSE) || p.closest(SKIP)) return;
+      var s = t.nodeValue; UNIT_RE.lastIndex = 0; if (!UNIT_RE.test(s)) return;
+      UNIT_RE.lastIndex = 0; var f = doc.createDocumentFragment(), last = 0, m;
+      while ((m = UNIT_RE.exec(s))) {
+        var at = m.index + m[1].length;
+        f.appendChild(doc.createTextNode(s.slice(last, at)));
+        var u = el('span', 'unit'); u.textContent = m[2]; u.setAttribute('role', 'button'); u.tabIndex = 0; u.setAttribute('aria-label', 'Measure: ' + MEASURES[m[2]][0]); f.appendChild(u);
+        last = at + m[2].length;
+      }
+      f.appendChild(doc.createTextNode(s.slice(last))); t.parentNode.replaceChild(f, t);
+    });
+    var scope = root.nodeType === 1 ? root : root.parentElement; if (!scope) return;
+    [scope].concat([].slice.call(scope.querySelectorAll('[alt],[aria-label],[title]'))).forEach(function (e) {
+      ['alt', 'aria-label', 'title'].forEach(function (a) { var v = e.getAttribute && e.getAttribute(a); if (v && v.indexOf('{P}') >= 0) e.setAttribute(a, fill(v)); });
+    });
+  }
+
+  /* ---------- 16 px floor for canvas and SVG lettering (measured in rendered pixels) ---------- */
+  var scale = 1;
+  W.__kiaCanvasMin = 999;
+  (function patchCanvas() {
+    var P = W.CanvasRenderingContext2D && CanvasRenderingContext2D.prototype; if (!P) return;
+    var d = Object.getOwnPropertyDescriptor(P, 'font');
+    Object.defineProperty(P, 'font', { configurable: true, get: d.get, set: function (v) {
+      var cv = this.canvas, lw = cv._kw || (parseFloat(cv.getAttribute('width')) || 300), rw = cv.getBoundingClientRect().width;
+      var ratio = rw ? rw / lw : scale;
+      v = String(v).replace(/ui-monospace, Menlo, monospace|ui-monospace,\s?monospace/g, '"Plex Mono", monospace').replace(/(\d*\.?\d+)px/, function (m, n) {
+        var px = Math.max(+n, Math.ceil(16 / ratio * 10) / 10); W.__kiaCanvasMin = Math.min(W.__kiaCanvasMin, px * ratio); return px + 'px';
+      });
+      d.set.call(this, v);
+    } });
+    var ft = P.fillText; P.fillText = function (s, x, y, m) { s = fill(s); return m === undefined ? ft.call(this, s, x, y) : ft.call(this, s, x, y, m); };
+  })();
+  function svgPass() {
+    [].forEach.call(doc.querySelectorAll('svg text'), function (t) {
+      if (t.closest('.katex')) return;
+      var m = t.getScreenCTM && t.getScreenCTM(); if (!m) return; var k = Math.hypot(m.a, m.b); if (!k) return;
+      if (parseFloat(getComputedStyle(t).fontSize) * k < 15.99) t.style.fontSize = (16.05 / k) + 'px';
+    });
+  }
+
+  /* ---------- pop-up standard ---------- */
+  function popup(o) {
+    var ov = el('div', 'kia-modal sh-pop'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', fill(o.title));
+    var box = el('div', 'kia-modal-box'); ov.appendChild(box);
+    box.innerHTML = '<button type="button" class="sh-close" data-x>✕ CLOSE</button><div class="sh-kicker">' + (o.kicker || '') + '</div><h2>' + o.title + '</h2><div class="sh-pop-body">' + (o.html || '') + '</div>';
+    function close() { ov.remove(); doc.removeEventListener('keydown', key); }
+    function key(e) { if (e.key === 'Escape') close(); }
+    ov.addEventListener('click', function (e) { if (e.target === ov || e.target.closest('[data-x]')) close(); });
+    doc.addEventListener('keydown', key); doc.body.appendChild(ov); textPass(ov);
+    return { el: ov, body: box.querySelector('.sh-pop-body'), close: close };
+  }
+  function measure(sym) {
+    var m = MEASURES[sym]; if (!m) return;
+    popup({ kicker: 'MEASURE · ' + m[1].toUpperCase(), title: '<span class="sh-nom">' + sym + '</span> · ' + m[0], html: '<p class="sh-nom">' + m[2] + '</p><p class="sh-nom sh-muted">Feel for size: ' + m[3] + '</p>' });
+  }
+  doc.addEventListener('click', function (e) { var u = e.target.closest && e.target.closest('.unit'); if (u) { e.preventDefault(); e.stopPropagation(); measure(u.textContent); } }, true);
+  doc.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('unit')) { e.preventDefault(); measure(e.target.textContent); }
+    if (e.key === 'Escape') { var x = [].slice.call(doc.querySelectorAll('.kia-modal:not(.sh-pop) [data-x]')).pop(); if (x) x.click(); }
+  });
+  doc.addEventListener('click', function (e) { if (e.target.classList && e.target.classList.contains('kia-modal') && !e.target.classList.contains('sh-pop')) { var x = e.target.querySelector('[data-x]'); if (x) x.click(); } });
+
+  /* ---------- sound ---------- */
+  var ac = null;
+  function soundOn() { return ls('kia.sound') !== 'off'; }
+  function tick() {
+    if (!soundOn()) return;
+    try { ac = ac || new (W.AudioContext || W.webkitAudioContext)(); var o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = 660; g.gain.setValueAtTime(0.025, ac.currentTime); g.gain.exponentialRampToValueAtTime(0.001, ac.currentTime + 0.06); o.connect(g); g.connect(ac.destination); o.start(); o.stop(ac.currentTime + 0.07); } catch (e) { }
+  }
+  doc.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('button,.btn,[role=tab]')) tick(); }, true);
+
+  /* ---------- scroll panels with ▲ and ▼ MORE ---------- */
+  var scrollers = [];
+  function scroller(box) {
+    if (!box || box._sc) return; box._sc = true;
+    var wrap = el('div', 'sc-wrap'); box.parentNode.insertBefore(wrap, box); wrap.appendChild(box); box.classList.add('sc-box');
+    var up = el('button', 'sc-btn sc-up', '▲'), dn = el('button', 'sc-btn sc-dn', '▼ MORE'); up.type = dn.type = 'button'; up.setAttribute('aria-label', 'Scroll up'); wrap.appendChild(up); wrap.appendChild(dn);
+    up.onclick = function () { box.scrollBy({ top: -box.clientHeight * 0.7, behavior: 'smooth' }); };
+    dn.onclick = function () { box.scrollBy({ top: box.clientHeight * 0.7, behavior: 'smooth' }); };
+    box.addEventListener('scroll', arrows); scrollers.push({ box: box, wrap: wrap, up: up, dn: dn }); arrows();
+  }
+  function arrows() {
+    scrollers.forEach(function (s) {
+      var more = s.box.scrollHeight - s.box.clientHeight - s.box.scrollTop > 4, less = s.box.scrollTop > 4;
+      if (s.up.hidden === less) s.up.hidden = !less; if (s.dn.hidden === more) s.dn.hidden = !more;
+      s.wrap.classList.toggle('more', more);
+    });
+  }
+  function top() { [].forEach.call(doc.querySelectorAll('.sc-box'), function (b) { b.scrollTop = 0; }); }
+
+  /* ---------- stage fit ---------- */
+  var stage, bannerH = -1;
+  function fit() {
+    if (!stage) return;
+    var vw = W.innerWidth, vh = W.innerHeight, b = $('#kia-banner'), bh = b ? Math.ceil(b.getBoundingClientRect().height) : 0; bannerH = bh; vh -= bh;
+    var portrait = vh > vw, sw, sh;
+    if (portrait) { scale = 1; sw = vw; sh = vh; }
+    else { scale = Math.min(vw / 1180, vh / 820); sw = Math.min(1310, Math.max(1180, vw / scale)); sh = Math.min(900, Math.max(820, vh / scale)); }
+    stage.classList.toggle('portrait', portrait);
+    stage.style.width = sw + 'px'; stage.style.height = sh + 'px';
+    stage.style.transform = scale === 1 ? 'none' : 'scale(' + scale + ')';
+    var x = Math.max(0, (vw - sw * scale) / 2), y = bh + Math.max(0, (vh - sh * scale) / 2);
+    stage.style.left = x + 'px'; stage.style.top = y + 'px';
+    html.style.setProperty('--top-h', (y + 64 * scale) + 'px');
+    html.style.setProperty('--bot-y', (y + (sh - 64) * scale) + 'px');
+    stage.style.setProperty('--tap', Math.max(48, Math.ceil(44.4 / Math.min(1, scale))) + 'px');
+    stage.style.setProperty('--fs-min', (Math.ceil(16 / Math.min(1, scale) * 10) / 10) + 'px');
+    W.__kiaScale = scale;
+    arrows(); svgPass();
+  }
+
+  /* ---------- back trail ---------- */
+  function hereLabel() {
+    var p = location.pathname;
+    var m = /ch1\/f(\d)\//.exec(p); if (m) return 'SHIFT ' + m[1];
+    if (/ride\.html/.test(p)) return 'MIRA ASKS'; if (/ch1\/(index\.html)?$/.test(p)) return 'CHAPTER I';
+    if (/deck\//.test(p)) return 'LIFE CODE'; if (/archive\//.test(p)) return 'SPECIMEN DRAWER';
+    if (/toys\.html/.test(p)) return 'WET LABS'; if (/checkrides\.html/.test(p)) return 'MIRA ASKS';
+    return 'THE TANK';
+  }
+  function isHub() { return !!(doc.body && doc.body.classList.contains('hub-page')); }
+  function trail() {
+    var t; try { t = JSON.parse(ss('kia.trail') || '[]'); } catch (e) { t = []; }
+    var cur = { p: location.pathname, u: location.pathname + location.search + location.hash, l: hereLabel() };
+    if (isHub()) t = [cur];
+    else { var i = t.map(function (x) { return x.p; }).lastIndexOf(cur.p); if (i >= 0) t = t.slice(0, i); t.push(cur); }
+    ss('kia.trail', JSON.stringify(t.slice(-12)));
+    return t;
+  }
+
+  /* ---------- shell DOM ---------- */
+  var ui = {};
+  function build() {
+    var body = doc.body, main = $('main'); if (!main) return;
+    var tb = $('.topbar .tb-title'), kicker = 'TIDEWELL BIODOME', title = 'THE TANK';
+    if (tb) { var sm = $('small', tb); if (sm) { kicker = sm.textContent; sm.remove(); } title = tb.textContent.trim(); }
+    var hdr = $('.topbar'), tabs = $('.ltabs'), at = $('.apptabs');
+    stage = el('div', 'stage'); stage.id = 'stage';
+    var head = el('header', 'sh-top', '<span class="led" aria-hidden="true"></span><div class="sh-titles"><div class="sh-kicker"></div><div class="sh-title"></div></div><div class="sh-steps" aria-live="polite"></div><div class="sh-mira"><span class="led rose" aria-hidden="true"></span>MIRA</div><nav class="sh-ctrl" aria-label="Controls"></nav>');
+    $('.sh-kicker', head).textContent = fill(kicker); $('.sh-title', head).textContent = fill(title);
+    var mid = el('div', 'sh-body'), bot = el('footer', 'sh-bot', '<button type="button" class="sh-back">◂ BACK</button><div class="board" role="status"><svg class="go" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#f2b84b" stroke-opacity=".45" stroke-width="2"/><circle cx="20" cy="20" r="13" fill="#f2b84b"/><path d="M16 13.5 27 20 16 26.5Z" fill="#081318"/></svg><span class="board-t"></span></div>');
+    stage.appendChild(head); stage.appendChild(mid); stage.appendChild(bot);
+    body.insertBefore(stage, body.firstChild);
+    if (tabs) mid.appendChild(tabs);
+    mid.appendChild(main);
+    if (hdr) hdr.remove(); if (at) at.remove();
+    body.classList.add('shelled');
+
+    var t = trail(), ctrl = $('.sh-ctrl', head);
+    var back = el('button', 'sh-btn c-back', '◂ BACK'); back.type = 'button';
+    if (t.length > 1) { var prev = t[t.length - 2]; back.setAttribute('aria-label', 'Back to ' + prev.l); back.title = 'Back to ' + prev.l; back.onclick = function () { location.href = prev.u; }; ctrl.appendChild(back); }
+    var tank = el('a', 'sh-btn c-tank', '◂ THE TANK'); tank.href = ROOT + 'index.html'; ctrl.appendChild(tank);
+    var snd = el('button', 'sh-btn c-snd'); snd.type = 'button';
+    function sndDraw() { snd.textContent = soundOn() ? '♪ ON' : '♪ OFF'; snd.setAttribute('aria-pressed', soundOn()); snd.setAttribute('aria-label', 'Sound ' + (soundOn() ? 'on' : 'off')); }
+    snd.onclick = function () { ls('kia.sound', soundOn() ? 'off' : 'on'); sndDraw(); }; sndDraw(); ctrl.appendChild(snd);
+    var test = el('button', 'sh-btn c-test'); test.type = 'button';
+    test.textContent = ss('kia.mode') ? 'EXIT TEST' : 'TEST';
+    test.setAttribute('aria-label', ss('kia.mode') ? 'Leave test mode' : 'Demo / test mode');
+    test.onclick = function () { var A = W.KIA_ADMIN; if (!A) return; if (A.mode()) { A.setMode(''); location.reload(); } else A.prompt('demo'); };
+    ctrl.appendChild(test);
+
+    ui = { kicker: $('.sh-kicker', head), title: $('.sh-title', head), steps: $('.sh-steps', head), back: $('.sh-back', bot), board: $('.board', bot), bot: bot, text: $('.board-t', bot), main: main, prev: t.length > 1 ? t[t.length - 2] : null };
+    W.addEventListener('resize', fit);
+    if (W.visualViewport) W.visualViewport.addEventListener('resize', fit);
+    fit();
+  }
+
+  /* ---------- Lab Board: what the player should do now ---------- */
+  var override = null;
+  function visible(s) { var e = $(s); return !!(e && e.getClientRects().length); }
+  function click(s) { return function () { var e = $(s); if (e) e.click(); }; }
+  function state() {
+    var up = ui.prev ? { label: '◂ ' + ui.prev.l, go: function () { location.href = ui.prev.u; } } : null;
+    var o = { act: false, text: '', back: up, steps: '' };
+    if (isHub()) { var nx = $('.hub-next'); o.act = !!nx; o.text = nx ? nx.getAttribute('data-board') : 'Pick a chapter or open a drawer.'; return o; }
+    if (W.KIA_LESSON && W.KIACH) {
+      var tab = W.KIACH.current();
+      if (tab === 'story') {
+        var pg = $('#story-root .pg'), m = pg && /(\d+)\s*\/\s*(\d+)/.exec(pg.textContent);
+        if (m) { var i = +m[1], n = +m[2]; o.steps = i + ' OF ' + n; o.dots = [i, n]; o.act = true; o.text = i < n ? 'Read, then tap ▶ for the next panel.' : 'Story read. Open the Wet Lab.'; if (i > 1) o.back = { label: '◂ BACK', go: click('[data-prev]') }; }
+      } else if (tab === 'toy') {
+        var won = $('#toy-root .win-card:not([hidden])'), mt = $('#toy-root .m-title');
+        o.act = true; o.text = won ? 'It holds. Decode the LIFE CODE, or take the Field Trial.' : 'Wet Lab ' + (mt ? mt.textContent : '') + ': set it up, then run it.';
+      } else if (tab === 'field') { o.act = true; o.text = $('#field-root .win-card:not([hidden])') ? 'Trial scored. Adjust and run again, or read the Mutation Log.' : 'Set up your rig, then run the Field Trial.'; }
+      else if (tab === 'code') o.text = 'LIFE CODE: tap a symbol or a Measure to explain it.';
+      else o.text = 'Mutation Log: what changed in the Organism.';
+      if (tab !== 'story') o.back = { label: '◂ STORY', go: click('#tab-story') };
+      return o;
+    }
+    var rq = $('#ride-root');
+    if (rq) {
+      var q = $('.run-q', rq);
+      if (q) { o.steps = q.textContent; o.act = true; o.text = visible('[data-next-q]') || visible('.q-fb [data-next]') ? 'Read Mira’s note, then tap NEXT.' : 'Answer with units, then LOCK IT IN.'; }
+      else if ($('.zone-intro', rq)) { o.act = true; o.text = 'Tap BEGIN ROUNDS when you are ready.'; o.back = { label: '◂ DEPTHS', go: click('[data-zone-back]') }; }
+      else if ($('.tier-grid', rq)) { o.act = true; o.text = 'MIRA ASKS: pick a depth for your rounds.'; }
+      else o.text = 'Rounds complete.';
+      return o;
+    }
+    var pg2 = doc.body.getAttribute('data-page');
+    o.text = { toys: 'Pick a Wet Lab or a Field Trial. Sealed ones open in order.', checkrides: 'Choose a chapter’s rounds.', deck: 'LIFE CODE: cards are decoded as you pass each Wet Lab.', archive: 'Specimen Drawer: open a record.', record: 'Specimen record.', ch1: 'Open a Shift.' }[pg2] || '';
+    if (pg2 === 'ch1') o.act = true;
+    return o;
+  }
+  function refresh() {
+    if (!ui.text) return;
+    var o = state(); if (override) o = { act: override.act, text: override.text, back: o.back, steps: o.steps, dots: o.dots };
+    var t = fill(o.text); if (ui.text.textContent !== t) ui.text.textContent = t;
+    ui.board.classList.toggle('act', !!o.act);
+    var h = o.dots ? '<span class="dotrow" aria-hidden="true">' + Array.apply(null, Array(o.dots[1])).map(function (_, k) { return '<i' + (k < o.dots[0] ? ' class="on"' : '') + '></i>'; }).join('') + '</span><span>' + o.steps + '</span>' : '<span>' + o.steps + '</span>';
+    if (ui.steps._h !== h) { ui.steps._h = h; ui.steps.innerHTML = h; }
+    ui.back.hidden = !o.back;
+    if (o.back) { if (ui.back.textContent !== o.back.label) ui.back.textContent = o.back.label; ui.back.onclick = o.back.go; }
+  }
+
+  var queued = false;
+  function sweep() {
+    queued = false;
+    [].forEach.call(doc.querySelectorAll('[data-x]:not(.sh-close)'), function (b) { b.classList.add('sh-close'); b.textContent = '✕ CLOSE'; });
+    var t = $('body > .toast'); if (t && ui.bot) ui.bot.appendChild(t);
+    var b = $('#kia-banner'); if ((b ? Math.ceil(b.getBoundingClientRect().height) : 0) !== bannerH) fit();
+    refresh(); arrows(); svgPass();
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(sweep); } }
+
+  W.KIASH = { player: player, fill: fill, setPlayer: function (n) { n = cleanName(n); ls('kia.player', n || 'Avi'); }, popup: popup, scroller: scroller, top: top, refresh: queue, measure: measure, build: BUILD };
+
+  build();
+  new MutationObserver(function (list) {
+    list.forEach(function (m) {
+      if (m.type === 'characterData') { textPass(m.target); return; }
+      [].forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1 || n.nodeType === 3) textPass(n); });
+    });
+    queue();
+  }).observe(html, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['hidden', 'aria-selected', 'class'] });
+  textPass(doc.body);
+  if (document.title.indexOf('{P}') >= 0) document.title = fill(document.title);
+  function late() {
+    var page = doc.body.getAttribute('data-page');
+    if (!W.KIA_LESSON && !isHub() && ui.main) scroller(ui.main);
+    textPass(doc.body); fit(); queue();
+  }
+  if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', late); else late();
+  W.addEventListener('load', function () { fit(); queue(); });
+  if (doc.fonts) doc.fonts.ready.then(function () { fit(); queue(); W.dispatchEvent(new Event('kia:fonts')); });
+})();

@@ -1,4 +1,4 @@
-/* Keep It Alive · pages.js · shortcut pages: ALL TOYS & FIELD TRIALS, ALL CHECKRIDES, Chapter I picker, SPECIMEN DRAWER list + record */
+/* Keep It Alive · pages.js · shortcut pages: WET LABS & FIELD TRIALS, ALL MIRA ASKS, Chapter I picker, SPECIMEN DRAWER list + record */
 (function () {
   'use strict';
   var K = window.KIA, A = window.KIA_ADMIN, R = K.root();
@@ -19,9 +19,9 @@
       var s = st[x[0]].cleared ? ' ✓' : K.tierOpen(x[0]) ? '' : ' · sealed';
       return '<span class="chip ' + (st[x[0]].cleared ? 'teal' : '') + '">' + (cloaked ? '? · CLOAKED' : x[1] + s) + '</span>';
     }).join(' ');
-    t.innerHTML = '<span class="t-badge">' + (K.state.viable ? 'VIABLE ✓' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('ride') + 'MIRA ASKS · CHECKRIDE</span><span class="t-title">Chapter I · The Leaky Bubble</span>' +
+    t.innerHTML = '<span class="t-badge">' + (K.state.viable ? 'VIABLE ✓' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('ride') + 'MIRA ASKS</span><span class="t-title">Chapter I · The Leaky Bubble</span>' +
       '<span class="t-sub">Tide Pool, then Reef, then Savanna. Think from first principles.</span><div class="row gap" style="margin:.3rem 0">' + chips + '</div>' +
-      (open ? '<a class="btn amber" href="' + R + 'chapters/ch1/ride.html' + (from ? '?from=' + from : '') + '">START CHECKRIDE</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> (all three lessons)</p>');
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch1/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> (all three Shifts)</p>');
     host.appendChild(t);
   }
   function toys() {
@@ -30,7 +30,7 @@
       var open = K.lessonOpen(l.id), s = K.les(l.id);
       var sec = el('section', ''); sec.innerHTML = '<h2 style="margin-top:1.2rem">' + l.code + ' · ' + l.title + '</h2>';
       var g = el('div', 'grid');
-      [['toy', 'TOY', l.toy, s.toy.stars], ['field', 'FIELD TRIAL', l.field, s.field.stars]].forEach(function (x) {
+      [['toy', 'WET LAB', l.toy, s.toy.stars], ['field', 'FIELD TRIAL', l.field, s.field.stars]].forEach(function (x) {
         var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (x[3] ? ' done' : ''));
         if (open) a.href = R + 'chapters/ch1/' + l.id + '/index.html?from=toys#' + x[0]; else a.setAttribute('aria-disabled', 'true');
         a.innerHTML = '<span class="t-badge">' + (open ? x[1] : 'SEALED') + '</span><span class="t-code">' + ico(x[0]) + l.code + ' · ' + x[1] + '</span><span class="t-title">' + x[2] + '</span>' + stars(x[3]);
@@ -51,7 +51,7 @@
       var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
       var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
       if (open) a.href = l.id + '/index.html'; else a.setAttribute('aria-disabled', 'true');
-      a.innerHTML = '<span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('story') + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">TOY ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
+      a.innerHTML = '<span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('story') + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">WET LAB ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
       host.appendChild(a);
     });
     rideTile(document.getElementById('ride'), '');

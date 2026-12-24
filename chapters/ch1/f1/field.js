@@ -56,14 +56,14 @@
     Dr.water(x, W, H, t);
     x.fillStyle = '#6b7f87'; x.fillRect(0, 150, 360, 34); x.fillStyle = '#90a4ab'; x.fillRect(0, 150, 360, 6);
     for (var i = 0; i < 3; i++) for (var k = 0; k < S.filters[i]; k++) { x.fillStyle = '#FBBF24'; x.fillRect(60 + i * 100 + k * 12, 144, 9, 46); }
-    for (var j = 0; j < 3; j++) Dr.label(x, 'W' + (j + 1), 72 + j * 100, 140, '#cfe9e4');
+    for (var j = 0; j < 3; j++) Dr.label(x, 'W' + (j + 1), 72 + j * 100, 140, '#cfe9ea');
     var live = S.wave >= 0 && S.wave < 3 ? S.wave : (S.ran ? 2 : -1);
     var P = live >= 0 ? pmix(live) : (S.feed ? FEEDS[S.feed].P : 0.6), ok = P > LIMIT;
     if (live >= 0) for (var d = 0; d < 26; d++) { var px = ((t * 120 + d * 37) % 360), py = 158 + (d % 4) * 6; Dr.lipid(x, px, py, 0, 8, 1, 2.6); }
     var cx = 500, cy = 190;
-    for (var q = 0; q < 7; q++) { var a = q * 0.9, rr = q ? 70 : 0; Dr.organism(x, cx + Math.cos(a) * rr, cy + Math.sin(a) * rr, 30, { wallColor: ok ? '#D97706' : '#fca5a5', grey: !ok && S.wave >= 0, t: t, n: 6 }); }
-    Dr.label(x, 'WALL METER', 380, 330); Dr.bar(x, 380, 340, 240, 14, (P - 0.2) / 0.7, ok ? '#10B981' : '#E8735A', (LIMIT - 0.2) / 0.7);
-    Dr.label(x, 'P = ' + P.toFixed(3) + (ok ? '  SHEET' : '  MICELLE'), 380, 376, ok ? '#6ee7b7' : '#fca5a5');
+    for (var q = 0; q < 7; q++) { var a = q * 0.9, rr = q ? 70 : 0; Dr.organism(x, cx + Math.cos(a) * rr, cy + Math.sin(a) * rr, 30, { wallColor: ok ? '#D97706' : '#ff8a85', grey: !ok && S.wave >= 0, t: t, n: 6 }); }
+    Dr.label(x, 'WALL METER', 380, 330); Dr.bar(x, 380, 340, 240, 14, (P - 0.2) / 0.7, ok ? '#6fdc9e' : '#E8735A', (LIMIT - 0.2) / 0.7);
+    Dr.label(x, 'P = ' + P.toFixed(3) + (ok ? '  SHEET' : '  MICELLE'), 380, 376, ok ? '#6fdc9e' : '#ff8a85');
     Dr.label(x, 'FEED: ' + (S.feed ? FEEDS[S.feed].name : '—'), 16, 26);
     if (S.wave >= 0 && S.wave < 3) Dr.label(x, 'WAVE ' + (S.wave + 1) + ' · ' + Math.round(WAVES[S.wave] * 100) + '% DETERGENT', 16, 46, '#FBBF24');
   }

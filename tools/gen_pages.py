@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+raise SystemExit('Retired at build v2.0: the shipped pages and data are now edited directly. Running this would overwrite them with the v1.2 versions.')
 """Keep It Alive v1 - writes the shell HTML pages (hub, shortcut pages, vault, archive, admin, checkride).
 Re-run after editing: python3 tools/gen_pages.py"""
 import os

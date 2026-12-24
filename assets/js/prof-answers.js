@@ -15,7 +15,7 @@
     } else {
       var Q = window.KIA_QZ || {};
       if (Q.toy) {
-        h += '<p><b>TOY</b> (' + esc(Q.toy.hook) + ')</p>';
+        h += '<p><b>WET LAB</b> (' + esc(Q.toy.hook) + ')</p>';
         Q.toy.missions.forEach(function (m) { h += '<div class="ans"><b>' + m.id + '</b> ' + esc(m.answer) + '<div class="row gap" style="margin-top:.3rem"><button class="btn amber small" data-plug="' + m.id + '">PLUG ' + m.id + '</button></div></div>'; });
         h += '<div class="row gap"><button class="btn small" data-plug-all>PLUG ALL MISSIONS</button></div>';
       }

@@ -5,7 +5,7 @@ window.KIA_STORY = [
   "id": "I.1 P01",
   "img": "../../../assets/art/ch1/p1.jpg",
   "set": "LAB",
-  "alt": "Avram, Mira and Pip lean over a tide-pool tray where a faint cloud of glowing specks is drifting apart.",
+  "alt": "{P}, Mira and Pip lean over a tide-pool tray where a faint cloud of glowing specks is drifting apart.",
   "lines": [
    {
     "w": "n",
@@ -15,7 +15,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "That's the Organism? It looks like someone sneezed in a puddle."
    },
@@ -54,7 +54,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Okay. So we need a wall."
    }
@@ -65,11 +65,11 @@ window.KIA_STORY = [
   "id": "I.1 P03",
   "img": "../../../assets/art/ch1/p3.jpg",
   "set": "LAB",
-  "alt": "Avram holds up a vial of oil beading in water while Mira raises a sceptical eyebrow.",
+  "alt": "{P} holds up a vial of oil beading in water while Mira raises a sceptical eyebrow.",
   "lines": [
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Walls in water. Wood rots, metal rusts. Oil, though. Oil never mixes. Because they hate each other."
    },
@@ -102,7 +102,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "So water isn't shoving oil away. Water's just freer when the grease huddles up."
    }
@@ -117,7 +117,7 @@ window.KIA_STORY = [
   "lines": [
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Heads face the water, tails hide in the middle. Two rows, backs together, everybody facing out. It's a penalty-kill box."
    },
@@ -144,7 +144,7 @@ window.KIA_STORY = [
   "lines": [
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "The edges leak. Tails touching water, like an open net. So it closes?"
    },
@@ -215,7 +215,7 @@ window.KIA_STORY = [
   "id": "I.1 P09",
   "img": "../../../assets/art/ch1/p9.jpg",
   "set": "LAB",
-  "alt": "The new bubble floats intact in THE TANK while The Leak sulks; Avram and Pip fist-bump and Mira looks unimpressed.",
+  "alt": "The new bubble floats intact in THE TANK while The Leak sulks; {P} and Pip fist-bump and Mira looks unimpressed.",
   "lines": [
    {
     "w": "n",
@@ -225,7 +225,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Wall: online. Leak: sulking."
    },
@@ -237,7 +237,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Cool. Cool cool cool."
    }

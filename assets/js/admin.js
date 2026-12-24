@@ -2,7 +2,7 @@
    Passcodes are compared as SHA-256 hashes only. */
 (function () {
   'use strict';
-  var ADMIN_HASH = '67ff798ce9caab2f869f30a0e986d834586b32973abac3b209c6fcfc754ef1b6';
+  var ADMIN_HASH = '04efaf080f5a3e74e1c29d1ca6a48569382cbbcd324e8d59d2b83ef21c039f00';
   var DEMO_HASH = '04efaf080f5a3e74e1c29d1ca6a48569382cbbcd324e8d59d2b83ef21c039f00';
   var LOCK = 'kia.lock';
   function sha256(str) {
@@ -86,7 +86,7 @@
     var ov = document.createElement('div'); ov.className = 'kia-modal'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
     ov.innerHTML = '<form class="kia-modal-box pass-box"><button type="button" class="btn-x" aria-label="Close" data-x>✕</button>' +
       '<h2>' + (kind === 'prof' ? 'PROFESSOR MODE' : 'DEMO MODE') + '</h2>' +
-      '<p class="muted">' + (kind === 'prof' ? 'For the professor only. Opens every lesson, tier and answer key; nothing is written to the student save.' : 'A read-only tour: everything unlocked, nothing saved.') + '</p>' +
+      '<p class="muted">' + (kind === 'prof' ? 'For the professor only. Opens every Shift, depth and answer key; nothing is written to the student save.' : 'A read-only tour: everything unlocked, nothing saved.') + '</p>' +
       '<label class="lbl" for="kia-pass">PASSCODE</label><input id="kia-pass" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" class="inp">' +
       '<div class="row gap"><button class="btn" type="submit">ENTER</button><button class="btn ghost" type="button" data-x>CANCEL</button></div><p class="pass-msg" aria-live="polite"></p></form>';
     document.body.appendChild(ov);
@@ -126,8 +126,8 @@
   function returnLink(f) {
     f = f || from(); var r = root(), m;
     if (!f) return null;
-    if (f === 'toys') return { href: r + 'toys.html', label: '← ALL TOYS & FIELD TRIALS' };
-    if (f === 'checkrides') return { href: r + 'checkrides.html', label: '← ALL CHECKRIDES' };
+    if (f === 'toys') return { href: r + 'toys.html', label: '← WET LABS & FIELD TRIALS' };
+    if (f === 'checkrides') return { href: r + 'checkrides.html', label: '← MIRA ASKS' };
     if (f === 'deck') return { href: r + 'deck/index.html', label: '← LIFE CODE' };
     if (f === 'archive') return { href: r + 'archive/index.html', label: '← SPECIMEN DRAWER' };
     if (f === 'hub') return { href: r + 'index.html', label: '← THE TANK' };

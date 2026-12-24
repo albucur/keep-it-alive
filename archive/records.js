@@ -12,7 +12,7 @@ window.KIA_RECORDS = [
    "Modern scans of surviving lenses suggest some were ground and polished, and some may have been made from blown or melted glass beads. The question was argued for three centuries.",
    "He also never fully explained how he lit his specimens. A cloth merchant with no university training kept a better-guarded secret than most labs."
   ],
-  "hook": "Avram: \"He's the guy who won't share his stick-taping method. And keeps scoring.\"",
+  "hook": "{P}: \"He's the guy who won't share his stick-taping method. And keeps scoring.\"",
   "status": ""
  },
  {
@@ -44,7 +44,7 @@ window.KIA_RECORDS = [
    "Evidence on file: nearly all cells are 1–100 µm. Exceptions exist (<span class=\"bonus-tag\">BONUS:</span> a bacterium found in 2022, <i>Thiomargarita magnifica</i>, reaches about 1 cm, mostly as a long thread with a huge water-filled sac inside).",
    "Status: OPEN. Payoff in Chapter V (Too Big to Breathe), where diffusion time grows with the square of distance."
   ],
-  "hook": "Avram: \"A puck-sized cell. Asking for a friend.\"",
+  "hook": "{P}: \"A puck-sized cell. Asking for a friend.\"",
   "status": "OPEN · closes in Chapter V"
  }
 ];

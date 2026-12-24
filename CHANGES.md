@@ -1,5 +1,15 @@
 # Keep It Alive · CHANGES
 
+## v2.0 · Tank Water UI rebuild, Chapter I polish, MIRA ASKS zone intros (2026-12-24) · Milestones 1 + 1.5
+- Tank Water UI rebuild: fixed 1180x820 stage in the Tank Water palette (top bar, control strip, two columns, Lab Board). Local fonts. 16 px text floor on every viewport.
+- THE TANK rebuilt: chapter list, Shift cards, five drawers, player name `{P}` (default Avi).
+- In-world naming: Shift, Wet Lab, Chapter Rounds.
+- Chapter I Wet Lab polish: the cartoon sad-face droplet in BUBBLE BUILDER is replaced by biological diffusion visuals; the Wet Lab action bar (`RUN 60 S` / `CLEAR TRAY`) is docked below the scroll box so it no longer overlaps controls; Shift 2's leftover rule switch is replaced by a real biological fault (detergent and solvent spill).
+- MIRA ASKS: four full-bleed painted zone intros (Tide Pool, Reef, Savanna Deck, Deep Vent), shown uncropped at every viewport. Deep Vent opens after PASSING Savanna Deck.
+- Portrait layout clip fixed.
+- Service-worker cache bumped to `kia-v2-0` (`KIA_BUILD = 'v2.0'`) so returning iPads drop the old `kia-v1-2` cache; new art, fonts, CSS and `shell.js` are precached (140 PRE entries).
+- QA: tools/test_v2.py (replaces test_v1.py). Page and data generators retired.
+
 ## v1.2.1 · Zero-start handover (2026-12-13) · docs and non-shipped files only
 - App behaviour is identical to v1.2. No shipped file changed: cache name stays `kia-v1-2`, `KIA_BUILD = 'v1.2'`, 128 PRE entries.
 - New root docs: `START-HERE.md` (what the app is, owner, learner, state, reading order, repo map, setup) and `WORKFLOW-RULES.md` (20 numbered non-negotiable rules; the same list is at the top of START-HERE).

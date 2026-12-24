@@ -75,7 +75,7 @@
       if (t === 'tide') return KIA.chapterDone();
       if (t === 'reef') return !!state.ride.tide.cleared;
       if (t === 'savanna') return !!state.ride.reef.cleared;
-      if (t === 'vent') return !!state.ride.savanna.perfect;
+      if (t === 'vent') return !!state.ride.savanna.cleared;
       return false;
     },
     replace: function (s) { state = fix(s); save(); },

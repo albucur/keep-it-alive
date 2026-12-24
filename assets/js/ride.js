@@ -76,24 +76,36 @@
   function home() {
     RUN = null; ribbon();
     var st = K.state.ride;
-    var h = '<div class="ride-home"><div class="ride-hero">' + portrait('mira-examiner') + '<div><span class="chip amber">MIRA ASKS · CHAPTER I</span><h1>Checkride</h1><p class="mira-line">“' + D.homeLine + '”</p></div></div>' +
-      '<div class="panel stem"><b>' + CFG.stem + '</b><ul>' + CFG.checklist.map(function (c) { return '<li>' + c + '</li>'; }).join('') + '</ul><p class="muted">Right answers add depth; wrong ones spike the pressure but the dive goes on. One hint per question costs ' + CFG.hintCost + ' fuel and caps that question at half credit. No timer.</p><p class="muted">' + D.pipLine + '</p></div><div class="tier-grid">';
+    var h = '<div class="ride-home"><div class="ride-hero">' + portrait('mira-examiner') + '<div><span class="chip amber">MIRA ASKS · CHAPTER I</span><h1>Rounds</h1><p class="mira-line">“' + D.homeLine + '”</p></div></div>' +
+      '<div class="tier-grid">';
     CFG.tiers.forEach(function (t) {
       var open = K.tierOpen(t.key), cloaked = t.cloaked && !open, s = st[t.key];
       h += '<button type="button" class="tier-btn' + (open ? '' : ' locked') + (s.cleared ? ' cleared' : '') + '" data-tier="' + t.key + '"' + (open ? '' : ' aria-disabled="true"') + '>' +
-        '<span class="tb-name">' + (cloaked ? '? · CLOAKED' : t.name + (t.cloaked ? ' (CLOAKED)' : '')) + '</span><span class="tb-zone">' + (cloaked ? 'Unlocks on a perfect Savanna run' : t.zone) + '</span>' +
+        '<span class="tb-name">' + (cloaked ? '? · CLOAKED' : t.name + (t.cloaked ? ' (CLOAKED)' : '')) + '</span><span class="tb-zone">' + (cloaked ? 'Unlocks when you pass Savanna Deck' : t.zone) + '</span>' +
         '<span class="tb-rule">' + (cloaked ? '' : t.draw + ' questions · pass ' + t.pass + ' · ' + t.tests) + '</span><span class="tb-state">' + (s.cleared ? 'CLEARED ✓' + (s.perfect ? ' · PERFECT' : '') : open ? 'OPEN' : 'SEALED · ' + t.unlock) + '</span></button>';
     });
-    h += '</div>' + (K.state.viable ? '<p class="viable-stamp">MEMBRANE · VIABLE ✓</p>' : '') + '</div>';
+    h += '</div>' + '<div class="panel stem"><b>' + CFG.stem + '</b><ul>' + CFG.checklist.map(function (c) { return '<li>' + c + '</li>'; }).join('') + '</ul><p class="muted">Right answers add depth; wrong ones spike the pressure but the dive goes on. One hint per question costs ' + CFG.hintCost + ' reserves and caps that question at half credit. No timer.</p><p class="muted">' + D.pipLine + '</p></div>' + (K.state.viable ? '<p class="viable-stamp">MEMBRANE · VIABLE ✓</p>' : '') + '</div>';
     root.innerHTML = h;
     root.querySelectorAll('.tier-btn').forEach(function (b) { b.onclick = function () { var k = b.getAttribute('data-tier'); if (!K.tierOpen(k)) { toast(k === 'tide' ? 'Mira: “Finish the files. Then we\u2019ll see.”' : 'Sealed. ' + tierCfg(k).unlock + '.'); return; } begin(k); }; });
     if (!K.chapterDone() && !K.preview()) root.querySelector('.tier-grid').insertAdjacentHTML('beforebegin', '<p class="panel"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> Complete I.1, I.2 and I.3 to open the Tide Pool.</p>');
   }
-  function toast(m) { var t = el('div', 'toast', m); document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2600); }
+  function toast(m) { var t = el('div', 'toast', m); document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3500); }
+  /* one painted 1280x720 (16:9) establishing frame per depth, set as tier.art in ride-config.js.
+     Layout: the art fills the stage as large as the 16:9 ratio allows (height-limited), shown with
+     object-fit: contain on a #030f14 void, never cropped; the round info sits in a panel beside it
+     (below it in portrait). The Canvas splash still plays on top after BEGIN ROUNDS. */
+  function zoneIntro(key, cont) {
+    var t = tierCfg(key);
+    root.innerHTML = '<div class="zone-intro' + (t.art ? ' has-art' : '') + '"><div class="zone-art art-slot" data-art-slot="zone-' + key + '">' + (t.art ? '<img src="' + R + t.art + '" alt="' + t.name + ': establishing view" width="1280" height="720" decoding="async">' : '<span class="zone-ph">' + t.name + '</span>') + '</div>' +
+      '<div class="zone-card"><span class="chip amber">MIRA ASKS · CHAPTER I</span><h2>' + t.name + '</h2><p class="muted zone-meta">' + t.zone + '</p><p>' + t.tests + '.</p><p class="zone-rule"><b>' + t.draw + '</b> questions · pass <b>' + t.pass + '</b>' + (t.certifies ? ' · certifies the chapter' : '') + '</p><p class="muted">' + CFG.stem + '</p><p class="zone-btns"><button type="button" class="btn teal" data-begin>BEGIN ROUNDS</button> <button type="button" class="btn ghost" data-zone-back>OTHER DEPTHS</button></p></div></div>';
+    root.querySelector('[data-begin]').onclick = cont;
+    root.querySelector('[data-zone-back]').onclick = home;
+    KIASH.refresh();
+  }
   function begin(key, seed, ids, noSplash) {
     seed = seed || ((Date.now() % 100000) + 1);
     var go = function () { start(key, seed, ids); };
-    if (noSplash) go(); else KIA_SPLASH.play(key, go);
+    if (noSplash) go(); else zoneIntro(key, function () { KIA_SPLASH.play(key, go); });
   }
   function start(key, seed, ids) {
     var t = tierCfg(key), its = draw(key, seed, ids);
@@ -108,11 +120,11 @@
   function renderQ() {
     var Q = RUN.q, it = Q.it, t = RUN.cfg;
     var depth = RUN.credits.reduce(function (a, b) { return a + b; }, 0);
-    root.innerHTML = '<div class="ride-run"><div class="run-bar"><span class="chip amber">' + t.name.toUpperCase() + '</span><span class="mono">Q ' + (RUN.i + 1) + ' / ' + RUN.items.length + '</span>' +
-      '<span class="fuel" aria-label="Fuel ' + RUN.fuel + '"><i style="width:' + RUN.fuel + '%"></i></span><span class="mono">FUEL ' + RUN.fuel + '</span><span class="mono">DEPTH ' + depth + ' / need ' + t.pass + '</span></div>' +
+    root.innerHTML = '<div class="ride-run"><div class="run-bar"><span class="chip amber">' + t.name.toUpperCase() + '</span><span class="mono run-q">Q ' + (RUN.i + 1) + ' / ' + RUN.items.length + '</span>' +
+      '<span class="fuel" aria-label="Reserves ' + RUN.fuel + '"><i style="width:' + RUN.fuel + '%"></i></span><span class="mono">RESERVES ' + RUN.fuel + '</span><span class="mono">DEPTH ' + depth + ' / need ' + t.pass + '</span></div>' +
       '<p class="stem-mini">' + CFG.stem + '</p>' +
       '<article class="q-card panel" data-item="' + it.id + '"><div class="q-head">' + portrait(it.fmt === 'bug' ? 'pip' : 'mira-examiner') + '<div><span class="chip">' + fmtName(it.fmt) + '</span><h2>' + esc(it.title) + '</h2><p class="mira-line">Mira: “' + esc(it.mira) + '”</p></div></div>' +
-      '<p class="q-text">' + esc(it.text(Q.p)) + '</p><div class="q-stage"></div><div class="q-actions"><button type="button" class="btn ghost" data-hint>HINT · −' + CFG.hintCost + ' FUEL</button></div><div class="q-hint" hidden></div></article><div class="q-fb" aria-live="polite"></div></div>';
+      '<p class="q-text">' + esc(it.text(Q.p)) + '</p><div class="q-side"><div class="q-stage"></div><div class="q-actions"><button type="button" class="btn ghost" data-hint>HINT · −' + CFG.hintCost + ' RESERVES</button></div><div class="q-hint" hidden></div><div class="q-fb" aria-live="polite"></div></div></article></div>';
     var hb = root.querySelector('[data-hint]'); hb.disabled = Q.hint || RUN.fuel < CFG.hintCost;
     hb.onclick = function () { if (Q.hint || RUN.fuel < CFG.hintCost) return; Q.hint = true; RUN.fuel -= CFG.hintCost; var hh = root.querySelector('.q-hint'); hh.hidden = false; hh.innerHTML = '<b>HINT</b> ' + esc(it.hint) + '<br><i>Mira: “' + esc(it.snark) + '”</i>'; hb.disabled = true; root.querySelector('.fuel i').style.width = RUN.fuel + '%'; };
     stage();
@@ -216,14 +228,14 @@
   function sim(name, reveal, cb) {
     var box = root.querySelector('.q-stage'); box.innerHTML = '<div class="sim"><canvas width="560" height="220" aria-hidden="true"></canvas><p class="reveal" aria-live="polite"></p></div>';
     var cv = box.querySelector('canvas'), x = cv.getContext('2d'), t0 = performance.now(), dur = 1600;
-    function ball(cx, cy, r, col) { x.fillStyle = col || '#0D9488'; x.beginPath(); x.arc(cx, cy, Math.max(1, r), 0, 7); x.fill(); x.strokeStyle = '#D97706'; x.lineWidth = 4; x.stroke(); }
+    function ball(cx, cy, r, col) { x.fillStyle = col || '#178f86'; x.beginPath(); x.arc(cx, cy, Math.max(1, r), 0, 7); x.fill(); x.strokeStyle = '#D97706'; x.lineWidth = 4; x.stroke(); }
     function fr(now) {
-      var f = Math.min(1, (now - t0) / dur); x.fillStyle = '#0f2937'; x.fillRect(0, 0, 560, 220);
-      if (name === 'pond') { if (f < 0.8) ball(280, 110, 50 * Math.cbrt(1 + f * 0.08)); else for (var i = 0; i < 20; i++) { x.fillStyle = i % 2 ? '#FBBF24' : '#5EEAD4'; x.beginPath(); x.arc(280 + Math.cos(i) * 90 * (f - 0.6), 110 + Math.sin(i) * 90 * (f - 0.6), 4, 0, 7); x.fill(); } }
-      else if (name === 'double') { ball(150, 110, 35, '#0D9488'); ball(390, 110, 70, f > 0.4 ? 'rgb(' + Math.round(13 + 140 * f) + ',' + Math.round(148 - 60 * f) + ',136)' : '#0D9488'); }
+      var f = Math.min(1, (now - t0) / dur); x.fillStyle = '#0c2630'; x.fillRect(0, 0, 560, 220);
+      if (name === 'pond') { if (f < 0.8) ball(280, 110, 50 * Math.cbrt(1 + f * 0.08)); else for (var i = 0; i < 20; i++) { x.fillStyle = i % 2 ? '#FBBF24' : '#3fe0cf'; x.beginPath(); x.arc(280 + Math.cos(i) * 90 * (f - 0.6), 110 + Math.sin(i) * 90 * (f - 0.6), 4, 0, 7); x.fill(); } }
+      else if (name === 'double') { ball(150, 110, 35, '#178f86'); ball(390, 110, 70, f > 0.4 ? 'rgb(' + Math.round(13 + 140 * f) + ',' + Math.round(148 - 60 * f) + ',136)' : '#178f86'); }
       else if (name === 'depth') { x.fillStyle = 'rgba(255,255,255,' + (0.1 + f * 0.2) + ')'; ball(200, 110, 50); x.fillStyle = 'rgba(255,255,255,.7)'; x.beginPath(); x.arc(400, 110, 40 * Math.cbrt(1 - 0.75 * f), 0, 7); x.fill(); }
       else if (name === 'rain') { ball(170, 120, 40 + f * 4); x.strokeStyle = '#a3e635'; x.lineWidth = 6; x.strokeRect(122, 72, 96, 96); if (f < 0.75) ball(400, 120, 40 * (1 + f * 0.1)); else { x.fillStyle = '#FBBF24'; for (var j = 0; j < 14; j++) { x.beginPath(); x.arc(400 + Math.cos(j) * 70 * f, 120 + Math.sin(j) * 70 * f, 4, 0, 7); x.fill(); } } }
-      else { var g1 = 60, g2 = 60 * (1 + 1.09 * f); x.fillStyle = '#5EEAD4'; x.fillRect(150, 200 - g1, 50, g1); x.fillStyle = '#EA580C'; x.fillRect(360, 200 - g2, 50, g2); }
+      else { var g1 = 60, g2 = 60 * (1 + 1.09 * f); x.fillStyle = '#3fe0cf'; x.fillRect(150, 200 - g1, 50, g1); x.fillStyle = '#EA580C'; x.fillRect(360, 200 - g2, 50, g2); }
       if (f < 1) requestAnimationFrame(fr); else { box.querySelector('.reveal').textContent = reveal; setTimeout(cb, 500); }
     }
     requestAnimationFrame(fr);
@@ -236,7 +248,7 @@
     var missed = []; RUN.items.forEach(function (it, i) { if (RUN.credits[i] < 1) it.cards.forEach(function (c) { if (missed.indexOf(c) < 0) missed.push(c); }); });
     var h = '<div class="ride-results panel"><h1>' + (cleared ? 'SURFACED · CLEARED' : 'NOT TODAY') + '</h1><p class="score">' + score + ' / ' + RUN.items.length + ' depth · needed ' + t.pass + ' in the ' + t.name + (RUN.skipped ? ' · ' + RUN.skipped + ' skipped' : '') + '</p>';
     if (cleared && t.certifies) h += '<p class="viable-stamp">MEMBRANE · VIABLE ✓</p>' + (!wasViable ? '<p class="mira-line">Mira (half-smile): “' + D.certLine + '”</p>' : '');
-    if (perfect && t.key === 'savanna' && !wasVent) h += '<p class="mira-line">“' + D.perfectLine + '”</p>';
+    if (cleared && t.key === 'savanna' && !wasVent) h += '<p class="mira-line">“' + D.perfectLine + '”</p>';
     if (cleared && t.key === 'vent') h += '<p class="mira-line">“' + D.topLine + '”</p>';
     if (missed.length) h += '<h3>REVIEW THESE LIFE CODE CARDS</h3><div class="row gap">' + missed.map(function (c) { var cd = KIA_DECK.byId[c]; return cd ? '<a class="btn ghost small" href="' + R + 'deck/index.html?from=ride#' + c + '">' + cd.title.replace(/<[^>]+>/g, '') + '</a>' : ''; }).join('') + '</div>';
     h += '<div class="row gap" style="margin-top:1rem"><button type="button" class="btn" data-home>ALL TIERS</button><button type="button" class="btn teal" data-again>DIVE AGAIN</button></div></div>';
@@ -252,7 +264,7 @@
         if (s === 'deck') w = []; else if (s === 'num') w = { v: c.v * 3.7 + 1, u: c.u }; else if (s === 'order') w = it.decoys(Q.p).slice(); else if (s === 'line') w = (c + 1) % it.lines(Q.p).length; else w = c === 0 ? 1 : 0;
         if (s === 'deck') { Q.parts.push(false); Q.si++; if (Q.si >= Q.stages.length) finishQ(); else stage(); continue; } submit(w); } return true; },
     hint: function () { var b = root.querySelector('[data-hint]'); if (b) b.click(); },
-    next: function () { if (!RUN) return; if (!RUN.q.done) return; if (RUN.i < RUN.items.length - 1) { RUN.i++; question(); window.scrollTo(0, 0); } else results(); },
+    next: function () { if (!RUN) return; if (!RUN.q.done) return; if (RUN.i < RUN.items.length - 1) { RUN.i++; question(); KIASH.top(); } else results(); },
     skip: function () { if (!RUN || RUN.over) return; if (!RUN.q.done) finishQ(true); api.next(); },
     key: function () { return RUN && !RUN.over ? keyFor(RUN.q.it, RUN.seed) : null; },
     moveStep: moveStep, splash: function (k, cb) { return KIA_SPLASH.play(k, cb || function () { }); }

@@ -5,7 +5,7 @@ window.KIA_STORY = [
   "id": "I.3 P01",
   "img": "../../../assets/art/ch1/p18.jpg",
   "set": "LAB",
-  "alt": "Pip carries the Organism toward two basins whose sticky notes are swapped while Avram raises a hand in warning.",
+  "alt": "Pip carries the Organism toward two basins whose sticky notes are swapped while {P} raises a hand in warning.",
   "lines": [
    {
     "w": "n",
@@ -21,7 +21,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Pip. Your sticky notes are on the wrong buckets."
    },
@@ -81,7 +81,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "So it drank the bath until it popped."
    }
@@ -92,11 +92,11 @@ window.KIA_STORY = [
   "id": "I.3 P04",
   "img": "../../../assets/art/ch1/p21.jpg",
   "set": "LAB",
-  "alt": "A hologram shows water passing through the membrane toward the salty side while salt ions are blocked; Avram explains to a sceptical Mira.",
+  "alt": "A hologram shows water passing through the membrane toward the salty side while salt ions are blocked; {P} explains to a sceptical Mira.",
   "lines": [
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "The wall's a blue line. Water's onside both ways, salt never crosses."
    },
@@ -108,7 +108,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Fresh side has more free water hitting the wall. More crosses in than out. Net flood."
    }
@@ -119,7 +119,7 @@ window.KIA_STORY = [
   "id": "I.3 P05",
   "img": "../../../assets/art/ch1/p22.jpg",
   "set": "LAB",
-  "alt": "Avram presses a piston on the salty side of a U-tube to stop water rising while Mira watches.",
+  "alt": "{P} presses a piston on the salty side of a U-tube to stop water rising while Mira watches.",
   "lines": [
    {
     "w": "n",
@@ -129,7 +129,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Push back hard enough and the flood stops. That push is the osmotic pressure."
    },
@@ -188,11 +188,11 @@ window.KIA_STORY = [
   "id": "I.3 P08",
   "img": "../../../assets/art/ch1/p25.jpg",
   "set": "LAB",
-  "alt": "The intact Organism pulses a tiny water pump while Avram gestures proudly and Mira allows a rare half-smile.",
+  "alt": "The intact Organism pulses a tiny water pump while {P} gestures proudly and Mira allows a rare half-smile.",
   "lines": [
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Three fixes: armour wall, match the salt, or bail nonstop. We bail. Penalty kill forever."
    },

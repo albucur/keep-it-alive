@@ -5,13 +5,13 @@ window.KIA_STORY = [
   "id": "I.2 P01",
   "img": "../../../assets/art/ch1/p10.jpg",
   "set": "LAB",
-  "alt": "Avram turns a dial and the bubble in THE TANK swells to the size of a beach ball while Mira looks sceptical.",
+  "alt": "{P} turns a dial and the bubble in THE TANK swells to the size of a beach ball while Mira looks sceptical.",
   "lines": [
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
-    "t": "Bigger bubble, bigger fuel tank. Like a bigger goalie: covers more net."
+    "t": "Bigger bubble, bigger pantry. Like a bigger goalie: covers more net."
    },
    {
     "w": "v",
@@ -23,7 +23,7 @@ window.KIA_STORY = [
     "w": "n",
     "who": "NARRATOR",
     "x": "",
-    "t": "RADIUS ×10 · CORE FUEL: DROPPING."
+    "t": "RADIUS ×10 · CORE SUPPLY: DROPPING."
    }
   ]
  },
@@ -42,7 +42,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Edge is fine, middle's gassed. That's a third-period shift. Why?"
    },
@@ -54,7 +54,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Everything inside."
    }
@@ -69,7 +69,7 @@ window.KIA_STORY = [
   "lines": [
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Rink math. Make the rink twice as wide: boards double, ice goes ×4. In 3D, skin ×4, insides ×8."
    },
@@ -86,7 +86,7 @@ window.KIA_STORY = [
   "id": "I.2 P04",
   "img": "../../../assets/art/ch1/p13.jpg",
   "set": "LAB",
-  "alt": "Pip proudly holds up a pleated paper bag; Mira looks grudgingly convinced and Avram grins.",
+  "alt": "Pip proudly holds up a pleated paper bag; Mira looks grudgingly convinced and {P} grins.",
   "lines": [
    {
     "w": "f",
@@ -102,7 +102,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Pip scores. Somebody mark the date."
    }
@@ -123,7 +123,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "They all stayed small. Everybody got the memo but us."
    },
@@ -182,7 +182,7 @@ window.KIA_STORY = [
   "id": "I.2 P08",
   "img": "../../../assets/art/ch1/p17.jpg",
   "set": "LAB",
-  "alt": "Several small healthy bubbles glow in THE TANK; Avram relaxes while Mira glances at Pip carrying two buckets.",
+  "alt": "Several small healthy bubbles glow in THE TANK; {P} relaxes while Mira glances at Pip carrying two buckets.",
   "lines": [
    {
     "w": "n",
@@ -192,7 +192,7 @@ window.KIA_STORY = [
    },
    {
     "w": "a",
-    "who": "AVRAM",
+    "who": "{P}",
     "x": "",
     "t": "Small and fed beats big and gassed. Short shifts win games."
    },

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+raise SystemExit('Retired at build v2.0: the shipped pages and data are now edited directly. Running this would overwrite them with the v1.2 versions.')
 """Generate Keep It Alive Chapter I data files from the approved plan (ch1_content.py -> tools/ch1_content.json).
 Writes: assets/js/deck-data.js, chapters/ch1/f*/story.js, chapters/ch1/f*/index.html, archive/records.js.
 Re-run after editing the plan:  python3 tools/gen_data.py   (reads tools/ch1_content.json)."""

@@ -62,20 +62,20 @@
     var x = cv.ctx, W = cv.W, H = cv.H, d = S.d[S.cur], k = check(S.cur), t = performance.now() / 1000;
     Dr.water(x, W, H, t);
     x.strokeStyle = 'rgba(251,248,241,.6)'; x.setLineDash([8, 6]); x.lineWidth = 2; x.strokeRect(40, 60, 560, 300); x.setLineDash([]);
-    Dr.label(x, 'DISPLAY PORT · 250 µm', 44, 54, '#cfe9e4');
+    Dr.label(x, 'DISPLAY PORT · 250 µm', 44, 54, '#cfe9ea');
     if (d.shape === 'sphere') {
-      var R = d.r * 18; Dr.organism(x, 300, 210, R, { core: k.fed ? '#0D9488' : '#991b1b', t: t });
+      var R = d.r * 18; Dr.organism(x, 300, 210, R, { core: k.fed ? '#178f86' : '#991b1b', t: t });
       if (d.f > 1) { var pl = Math.round(10 + d.f * 10); x.strokeStyle = '#D97706'; x.lineWidth = 2.5; x.beginPath(); for (var i = 0; i <= 360; i++) { var an = i / 360 * 2 * PI, rr = R + Math.sin(an * pl) * (d.f - 1) * 6; i ? x.lineTo(300 + Math.cos(an) * rr, 210 + Math.sin(an) * rr) : x.moveTo(300 + rr, 210); } x.stroke(); }
       H0 = { x: 300 + R, y: 210 }; H1 = { x: 560, y: 380 - (d.f - 1) * 120 };
-      x.strokeStyle = 'rgba(255,255,255,.4)'; x.beginPath(); x.moveTo(560, 380); x.lineTo(560, 260); x.stroke(); Dr.label(x, 'FOLD', 572, 380 - (d.f - 1) * 120 + 4, '#cfe9e4');
+      x.strokeStyle = 'rgba(255,255,255,.4)'; x.beginPath(); x.moveTo(560, 380); x.lineTo(560, 260); x.stroke(); Dr.label(x, 'FOLD', 572, 380 - (d.f - 1) * 120 + 4, '#cfe9ea');
     } else {
       var sc = Math.min(18, 520 / Math.max(d.L, 40)), len = d.L * sc, rad = Math.max(3, d.a * Math.max(sc * 2, 8));
-      x.fillStyle = k.fed ? '#0D9488' : '#991b1b'; x.strokeStyle = '#D97706'; x.lineWidth = 3; x.beginPath(); x.rect(60, 210 - rad, len, rad * 2); x.fill(); x.stroke();
+      x.fillStyle = k.fed ? '#178f86' : '#991b1b'; x.strokeStyle = '#D97706'; x.lineWidth = 3; x.beginPath(); x.rect(60, 210 - rad, len, rad * 2); x.fill(); x.stroke();
       H0 = { x: 60 + len / 2, y: 210 - rad }; H1 = { x: 60 + len, y: 210 };
-      if (sc < 18) Dr.label(x, 'thickness exaggerated for view', 60, 390, '#cfe9e4');
+      if (sc < 18) Dr.label(x, 'thickness exaggerated for view', 60, 390, '#cfe9ea');
     }
-    [H0, H1].forEach(function (h) { x.fillStyle = '#D97706'; x.strokeStyle = '#fff'; x.lineWidth = 3; x.beginPath(); x.arc(h.x, h.y, 12, 0, 7); x.fill(); x.stroke(); });
-    Dr.label(x, 'BRIEF ' + BRIEFS[S.cur].id + ' · ' + (k.ok ? 'MEETS BRIEF' : k.why.toUpperCase()), 16, 26, k.ok ? '#6ee7b7' : '#fca5a5');
+    [H0, H1].forEach(function (h) { x.fillStyle = '#D97706'; x.strokeStyle = '#eaf4f4'; x.lineWidth = 3; x.beginPath(); x.arc(h.x, h.y, 12, 0, 7); x.fill(); x.stroke(); });
+    Dr.label(x, 'BRIEF ' + BRIEFS[S.cur].id + ' · ' + (k.ok ? 'MEETS BRIEF' : k.why.toUpperCase()), 16, 26, k.ok ? '#6fdc9e' : '#ff8a85');
   }
   function finish() {
     var r = result();

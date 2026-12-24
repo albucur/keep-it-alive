@@ -3,21 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#070C22">
+<meta name="theme-color" content="#061820">
 <title>I.2 Bigger Is Not Better · Keep It Alive</title>
 <link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="../../../assets/css/shared.css">
 <link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
 </head>
 <body class="lesson ch1 f2">
 <header class="topbar"><div class="wrap">
 <a href="../index.html" id="back-link">← CHAPTER I</a>
 <div class="tb-title"><small>I.2 · CHAPTER I · THE LEAKY BUBBLE</small>Bigger Is Not Better</div>
-<span class="build-tag">build v1.2</span>
 </div></header>
 <nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
 <a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
-<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">TOY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
 <a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
 <a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
 <a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
@@ -31,6 +32,7 @@
 <section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
 </main>
 <script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
 <script src="../../../assets/js/admin.js"></script>
 <script src="../../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
@@ -47,7 +49,7 @@ window.KIA_LESSON = {
  "code": "I.2",
  "title": "Bigger Is Not Better",
  "anchor": "Antonie van Leeuwenhoek (1674–1676)",
- "crisis": "Avram inflates the bubble to store more fuel; the rim thrives but the core starves.",
+ "crisis": "{P} inflates the bubble to store more food; the rim thrives but the core starves.",
  "mechanism": "Surface-to-volume: supply enters through the skin (∝ r²) but demand comes from the insides (∝ r³), so there is a largest viable radius r_max = 3J/q; fixes are stay small, divide, fold or stretch.",
  "unlock": "SIZE GOVERNOR (sub-card of MEMBRANE)",
  "stack": "<b>STACK LINK · Build the Suit Ch II · Galileo</b>: double every length and areas grow ×4 while volumes grow ×8 (why giants can't just be scaled up). Plus <b>Build the Suit Ch I · Optics HUD</b>: a single lens of short focal length is a powerful magnifier (how Leeuwenhoek saw cells).",
@@ -58,7 +60,7 @@ window.KIA_LESSON = {
   "name": "BUBBLE BUILDER · SIZE LIMIT",
   "hook": "window.KIA_TOY_I2",
   "goal": "Grow the Organism as large as possible while every part of it stays fed (supply through the membrane ≥ demand from the volume).",
-  "fail": "The core flashes red (supply &lt; demand) and the creature loses fuel; three red flashes end the attempt.",
+  "fail": "The core flashes red (supply &lt; demand) and the creature loses reserves; three red flashes end the attempt.",
   "controls": "Radius slider (0.5–12 µm), shape picker (sphere, thread, folded sphere), fold factor f (1.0–3.0), DIVIDE button (split into n equal daughters). Mission sets uptake J (20–90 zmol µm⁻² s⁻¹) and demand q (15–60 zmol µm⁻³ s⁻¹).",
   "constraints": "J is fixed by the membrane (per µm² of skin); q is fixed by the chemistry (per µm³ of insides). Volume is conserved on division.",
   "missions": [
@@ -89,8 +91,8 @@ window.KIA_LESSON = {
   ],
   "par": "★ M1–M3 passed · ★★ each passed on the first lock-in · ★★★ ★★ plus M4 total volume ≥ 4,000 µm³.",
   "breakrule": {
-   "name": "MAKE SKIN GROW LIKE INSIDES",
-   "what": "Area is forced to scale as r³ instead of r². Supply now rises as fast as demand, so the core never goes red at any size: the bubble swells until it hits the tank glass in about 8 s. Banner: \"THIS UNIVERSE DOES NOT EXIST.\" Mira: \"Congratulations. You broke geometry.\" Never counts toward missions or stars."
+   "name": "THICKENED MEMBRANE · DIFFUSION BARRIER",
+   "what": "A real biological stress: the membrane thickens (as in walled or armoured cells, or a mucus coat) and becomes a diffusion barrier. Food crosses four times more slowly, so supply = J·A drops to a quarter and falls behind the core\u2019s demand: even a bubble that was fed now shows a red, starving core, and the largest fed radius shrinks from 3J/q to 3J/4q. Console: \"THICKENED MEMBRANE: food crosses too slowly. Supply falls behind demand.\" Switch resets on exit; it never counts toward missions or stars."
   }
  },
  "field": {
@@ -99,7 +101,7 @@ window.KIA_LESSON = {
   "goal": "Design three cells (briefs A, B, C) at J = 40, q = 30 that meet a minimum volume and pass the supply test.",
   "controls": "Drag-build each cell: sphere radius handle, thread radius and length handles, fold-factor dial (max 2.0). A live supply-vs-demand bar fills as you drag.",
   "scoring": "★ all three briefs met · ★★ least total membrane area within 15% of par · ★★★ within 5% of par.",
-  "lines": "Mira: \"Biggest single cell. Fed. In a 250-micron port. Show me.\" Avram: \"Long and skinny. Like a stick, not a puck.\"",
+  "lines": "Mira: \"Biggest single cell. Fed. In a 250-micron port. Show me.\" {P}: \"Long and skinny. Like a stick, not a puck.\"",
   "time": "4–5 min"
  },
  "log": {

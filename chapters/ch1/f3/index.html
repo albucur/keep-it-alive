@@ -3,21 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#070C22">
+<meta name="theme-color" content="#061820">
 <title>I.3 The Water Rush · Keep It Alive</title>
 <link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="../../../assets/css/shared.css">
 <link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
 </head>
 <body class="lesson ch1 f3">
 <header class="topbar"><div class="wrap">
 <a href="../index.html" id="back-link">← CHAPTER I</a>
 <div class="tb-title"><small>I.3 · CHAPTER I · THE LEAKY BUBBLE</small>The Water Rush</div>
-<span class="build-tag">build v1.2</span>
 </div></header>
 <nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
 <a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
-<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">TOY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
 <a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
 <a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
 <a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
@@ -31,6 +32,7 @@
 <section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
 </main>
 <script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
 <script src="../../../assets/js/admin.js"></script>
 <script src="../../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
@@ -53,13 +55,13 @@ window.KIA_LESSON = {
  "stack": "<b>STACK LINK · Build the Suit Ch III · Pascal</b>: pressure in a fluid pushes equally in every direction, and it takes a real push (force per area) to stop a flow. Osmotic pressure is that push.",
  "prev": "../f2/index.html",
  "next": "../ride.html",
- "nextLabel": "MIRA ASKS · CHECKRIDE",
+ "nextLabel": "MIRA ASKS",
  "toy": {
   "name": "BUBBLE BUILDER · WATER RUSH",
   "hook": "window.KIA_TOY_I3",
   "goal": "Keep the cell intact for 60 s while the outside salinity swings; par: fewest pumps.",
   "fail": "Volume above +6% (membrane tears; area strain over 4%) or below −10% (cell shrivels and stalls).",
-  "controls": "Outside salinity follows the mission's schedule; Avram places pumps (each removes 1.5 fL/s of water, i.e. 1.5 µm³/s), toggles a wall (holds up to a set pressure), or adds trapped solute to match. Rhythm cue: each pump pulses on a steady eighth-note beat (drum tie-in, sound optional).",
+  "controls": "Outside salinity follows the mission's schedule; {P} places pumps (each removes 1.5 fL/s of water, i.e. 1.5 µm³/s), toggles a wall (holds up to a set pressure), or adds trapped solute to match. Rhythm cue: each pump pulses on a steady eighth-note beat (drum tie-in, sound optional).",
   "constraints": "Cell radius 5.0 µm (V₀ = 523.6 fL), inside 1.00 osmol/L, water permeability k = 0.02 fL µm⁻² s⁻¹ per osmol/L, membrane tears at 4% area strain.",
   "missions": [
    {
@@ -89,7 +91,7 @@ window.KIA_LESSON = {
   ],
   "par": "★ M1–M3 passed · ★★ M3 at par (no extra pumps) · ★★★ ★★ plus M4 within ±3%.",
   "breakrule": {
-   "name": "LET SALT THROUGH THE MEMBRANE",
+   "name": "DAMAGED MEMBRANE, SALT LEAKS THROUGH",
    "what": "The membrane becomes leaky to solutes. Salt crosses until inside equals outside, so osmotic swelling never happens; but every useful molecule leaks out too and the Organism's contents match the sea within about 10 s (The Leak wins on points). Console: \"No more water rush. Also no more you.\" Never counts toward missions or stars."
   }
  },

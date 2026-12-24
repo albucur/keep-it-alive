@@ -134,26 +134,26 @@
         var bx = 110 + i * 210, by = 230; x.strokeStyle = 'rgba(251,248,241,.7)'; x.lineWidth = 3; x.strokeRect(bx - 80, by - 120, 160, 220);
         for (var s = 0; s < b.c * 14; s++) { x.fillStyle = '#E8735A'; x.beginPath(); x.arc(bx - 70 + (s * 37) % 140, by - 100 + (s * 53) % 190, 3.2, 0, 7); x.fill(); }
         var k = E.watched && beakT >= 0 ? beakT : 0, ratio = 1 + k * (i === 0 ? 0.06 : i === 2 ? -0.1 : 0);
-        Dr.organism(x, bx, by, 46 * Math.cbrt(ratio), { t: tt, n: 8 }); Dr.label(x, b.name, bx, by + 120, '#FBF8F1', 'center');
+        Dr.organism(x, bx, by, 46 * Math.cbrt(ratio), { t: tt, n: 8 }); Dr.label(x, b.name, bx, by + 120, '#eaf4f4', 'center');
         if (E.pred[i]) Dr.label(x, 'YOU: ' + E.pred[i].toUpperCase(), bx, by - 128, '#FBBF24', 'center');
       });
       return;
     }
     for (var s2 = 0; s2 < Math.round(E.Cout * 30); s2++) { x.fillStyle = '#E8735A'; x.beginPath(); x.arc(30 + (s2 * 71) % 560, 30 + (s2 * 43) % 360, 3.2, 0, 7); x.fill(); }
     var ratio = E.V / V0, R = 120 * Math.cbrt(Math.min(ratio, 1.2)), cx = 270, cy = 215;
-    if (E.torn) { for (var g = 0; g < 40; g++) { var an = g * 0.7; x.fillStyle = g % 2 ? '#FBBF24' : '#5EEAD4'; x.beginPath(); x.arc(cx + Math.cos(an) * (R + g * 3), cy + Math.sin(an) * (R + g * 3), 3, 0, 7); x.fill(); } Dr.label(x, 'POP. (restored from backup)', cx, cy, '#fca5a5', 'center'); }
-    else Dr.organism(x, cx, cy, R, { t: tt, grey: E.broken && E.leak > 0.5, wallColor: ratio > 1.04 ? '#fca5a5' : '#D97706' });
+    if (E.torn) { for (var g = 0; g < 40; g++) { var an = g * 0.7; x.fillStyle = g % 2 ? '#FBBF24' : '#3fe0cf'; x.beginPath(); x.arc(cx + Math.cos(an) * (R + g * 3), cy + Math.sin(an) * (R + g * 3), 3, 0, 7); x.fill(); } Dr.label(x, 'POP. (restored from backup)', cx, cy, '#ff8a85', 'center'); }
+    else Dr.organism(x, cx, cy, R, { t: tt, grey: E.broken && E.leak > 0.5, wallColor: ratio > 1.04 ? '#ff8a85' : '#D97706' });
     var Q = API.inflow(E.Cout, E.V);
     if (!E.torn && Math.abs(Q) > 0.05) for (var a = 0; a < 8; a++) { var ang = a * PI / 4 + 0.3, dir = Q > 0 ? -1 : 1, rr = R + 26 + ((tt * 40 * dir) % 20 + 20) % 20; x.strokeStyle = '#a5f3fc'; x.lineWidth = 2; x.beginPath(); x.moveTo(cx + Math.cos(ang) * rr, cy + Math.sin(ang) * rr); x.lineTo(cx + Math.cos(ang) * (rr - 12 * -dir), cy + Math.sin(ang) * (rr - 12 * -dir)); x.stroke(); }
     beat = Math.max(0, beat - 0.12);
     for (var p = 0; p < E.pumps; p++) { var pa = -PI / 2 + p * (2 * PI / Math.max(E.pumps, 1)); x.fillStyle = 'rgba(16,185,129,' + (0.6 + beat * 0.4) + ')'; x.beginPath(); x.arc(cx + Math.cos(pa) * R, cy + Math.sin(pa) * R, 9 + beat * 5, 0, 7); x.fill(); }
     var gx = 560, gy0 = 60, gh = 320; x.fillStyle = 'rgba(255,255,255,.12)'; x.fillRect(gx, gy0, 30, gh);
     var map = function (r) { return gy0 + gh - (r - 0.85) / 0.25 * gh; };
-    x.fillStyle = ratio > TEAR || ratio < SHRIVEL ? '#ef4444' : '#10B981'; var yv = map(Math.max(0.85, Math.min(1.1, ratio))); x.fillRect(gx, yv, 30, gy0 + gh - yv);
-    x.fillStyle = '#fca5a5'; x.fillRect(gx - 6, map(TEAR), 42, 3); x.fillRect(gx - 6, map(SHRIVEL), 42, 3); x.fillStyle = '#FBF8F1'; x.fillRect(gx - 6, map(1), 42, 2);
-    Dr.label(x, '+6% TEAR', gx + 15, map(TEAR) - 6, '#fca5a5', 'center'); Dr.label(x, '−10%', gx + 15, map(SHRIVEL) + 16, '#fca5a5', 'center');
+    x.fillStyle = ratio > TEAR || ratio < SHRIVEL ? '#ef4444' : '#6fdc9e'; var yv = map(Math.max(0.85, Math.min(1.1, ratio))); x.fillRect(gx, yv, 30, gy0 + gh - yv);
+    x.fillStyle = '#ff8a85'; x.fillRect(gx - 6, map(TEAR), 42, 3); x.fillRect(gx - 6, map(SHRIVEL), 42, 3); x.fillStyle = '#eaf4f4'; x.fillRect(gx - 6, map(1), 42, 2);
+    Dr.label(x, '+6% TEAR', gx + 15, map(TEAR) - 6, '#ff8a85', 'center'); Dr.label(x, '−10%', gx + 15, map(SHRIVEL) + 16, '#ff8a85', 'center');
     Dr.label(x, 't = ' + E.t.toFixed(1) + ' s', 16, 26); Dr.label(x, 'V/V₀ = ' + ratio.toFixed(3), 16, 46);
-    if (E.broken) { x.fillStyle = 'rgba(194,65,12,.85)'; x.fillRect(0, H - 26, W, 26); Dr.label(x, 'SALT LEAKS THROUGH · contents match the sea in ~10 s', W / 2, H - 9, '#fff', 'center'); }
+    if (E.broken) { x.fillStyle = 'rgba(194,65,12,.85)'; x.fillRect(0, H - 26, W, 26); Dr.label(x, 'SALT LEAKS THROUGH · contents match the sea in ~10 s', W / 2, H - 9, '#eaf4f4', 'center'); }
   }
   window.addEventListener('kia:tab', function (e) { if (e.detail !== 'toy' && E.broken) API.breakRule(false); });
   API.mission = function (id) { refs.pick(id); return E.mission; };

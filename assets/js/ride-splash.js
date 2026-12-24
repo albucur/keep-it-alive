@@ -23,12 +23,12 @@
       if (key === 'savanna') { x.fillStyle = '#d9c08f'; x.fillRect(0, H * 0.72, W, H * 0.28); x.strokeStyle = 'rgba(255,255,255,.85)'; x.lineWidth = 6; x.beginPath(); x.ellipse(cx, H * 0.78, lerp(W * 0.4, r * 1.6, f), 18, 0, 0, 7); x.stroke(); }
       for (var q = 0; q < S.rings; q++) { var rr = r * (1.6 + q * 0.5) * lerp(1.3, 1, f); x.strokeStyle = 'rgba(255,255,255,' + (0.35 - q * 0.04) + ')'; x.lineWidth = 2; x.beginPath(); x.arc(cx, cy, rr, 0, 7); x.stroke(); }
       if (key === 'reef') { var gr = r * 0.6 * Math.cbrt(lerp(1, 0.25, f)); x.fillStyle = 'rgba(255,255,255,.55)'; x.beginPath(); x.arc(cx + r * 2.4, cy, gr, 0, 7); x.fill(); }
-      var og = x.createRadialGradient(cx - r * 0.3, cy - r * 0.3, r * 0.1, cx, cy, r); og.addColorStop(0, '#7ff0dd'); og.addColorStop(0.7, '#0D9488'); og.addColorStop(1, '#0b5f58');
+      var og = x.createRadialGradient(cx - r * 0.3, cy - r * 0.3, r * 0.1, cx, cy, r); og.addColorStop(0, '#7ff0dd'); og.addColorStop(0.7, '#178f86'); og.addColorStop(1, '#0b5f58');
       x.fillStyle = og; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.fill(); x.lineWidth = r * 0.08; x.strokeStyle = '#D97706'; x.stroke();
       for (var s = 0; s < 9; s++) { var a = s * 2.4, rad = r * 0.6 * Math.sqrt((s + 0.5) / 9); x.fillStyle = ['#E8735A', '#FBBF24', '#a7f3d0'][s % 3]; x.beginPath(); x.arc(cx + Math.cos(a) * rad, cy + Math.sin(a) * rad, r * 0.06, 0, 7); x.fill(); }
       var gx = W - 46, gy = 40, gh = Math.min(220, H * 0.4), temp = lerp(15, S.temp, f), frac = Math.min(1, (temp - 0) / 360);
       x.fillStyle = 'rgba(255,255,255,.2)'; x.fillRect(gx, gy, 16, gh); x.fillStyle = S.temp > 100 ? '#EA580C' : '#FBBF24'; x.fillRect(gx, gy + gh * (1 - frac), 16, gh * frac);
-      x.font = '700 12px ui-monospace,monospace'; x.fillStyle = '#fff'; x.textAlign = 'right'; x.fillText(Math.round(temp) + ' °C', gx - 6, gy + gh * (1 - frac) + 4); x.textAlign = 'left';
+      x.font = '700 12px ui-monospace,monospace'; x.fillStyle = '#eaf4f4'; x.textAlign = 'right'; x.fillText(Math.round(temp) + ' °C', gx - 6, gy + gh * (1 - frac) + 4); x.textAlign = 'left';
     }
     function end() { if (ended) return; ended = true; cancelAnimationFrame(raf); ov.remove(); document.removeEventListener('keydown', onKey); if (done) done(); }
     function onKey(e) { if (e.key === ' ' || e.key === 'Enter' || e.key === 'Escape') { e.preventDefault(); end(); } }

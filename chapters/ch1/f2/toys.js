@@ -3,13 +3,15 @@
   'use strict';
   var C = KIACH.cfg, K = KIA, Dr = KIA_DRAW, el = KIACH.el, PI = Math.PI;
   var E = { J: 40, q: 30, shape: 'sphere', r: 2, a: 2, L: 50, f: 1, n: 1, broken: false, red: 0, mission: 'M1', vol: null, rLock: null, misses: {}, swell: 0 };
-  function A() { if (E.shape === 'thread') return 2 * PI * E.a * E.L; var base = 4 * PI * E.r * E.r * (E.shape === 'fold' ? E.f : 1); return E.broken ? 4 * PI * Math.pow(E.r, 3) : base; }
+  function A() { if (E.shape === 'thread') return 2 * PI * E.a * E.L; var base = 4 * PI * E.r * E.r * (E.shape === 'fold' ? E.f : 1); return base; }
   function V() { return E.shape === 'thread' ? PI * E.a * E.a * E.L : 4 / 3 * PI * Math.pow(E.r, 3); }
   function dr() { return E.n > 1 ? E.r / Math.cbrt(E.n) : E.r; }
-  function supplyOne() { if (E.n > 1) { var r = dr(); return E.J * 4 * PI * r * r; } return E.J * A(); }
+  var BARRIER = 0.25; /* thickened membrane: diffusion barrier cuts the food flux to a quarter */
+  function supplyOne() { var k = E.broken ? BARRIER : 1; if (E.n > 1) { var r = dr(); return k * E.J * 4 * PI * r * r; } return k * E.J * A(); }
   function demandOne() { if (E.n > 1) { var r = dr(); return E.q * 4 / 3 * PI * r * r * r; } return E.q * V(); }
   function fed() { return supplyOne() >= demandOne() * (1 - 1e-9); }
   function rmax() { return 3 * E.J / E.q; }
+  function rmaxShown() { return (E.broken ? BARRIER : 1) * 3 * E.J / E.q; }
   var API = {
     seed: function () { return 1; },
     setParams: function (o) { if (o.J != null) E.J = +o.J; if (o.q != null) E.q = +o.q; sync(); return { J: E.J, q: E.q, rmax: rmax(), amax: 2 * E.J / E.q }; },
@@ -24,7 +26,7 @@
     if (E.mission === 'M3') { E.shape = 'sphere'; E.r = 6; }
     if (E.mission === 'M4') { E.f = Math.min(E.f, 2); E.L = Math.min(E.L, 250); }
   }
-  var ui = {}, refs = KIACH.toyShell({ fx: 'pow', onMission: function (id) { setMission(id); }, onBreak: function (on) { API.breakRule(on); if (on) refs.console('THIS UNIVERSE DOES NOT EXIST. Mira: “Congratulations. You broke geometry.”', 'bad'); else refs.console('Geometry restored. Skin grows as r² again.', 'good'); } });
+  var ui = {}, refs = KIACH.toyShell({ fx: 'pow', onMission: function (id) { setMission(id); }, onBreak: function (on) { API.breakRule(on); if (on) refs.console('THICKENED MEMBRANE: food crosses too slowly. Supply falls behind demand; the largest fed radius drops to 3J/4q = ' + rmaxShown().toFixed(2) + ' µm.', 'bad'); else refs.console('Membrane healthy again. Food crosses at the normal rate.', 'good'); } });
   ui.sw = refs.breakInput;
   var cv = KIACH.canvas(refs.stage, 640, 440, 'THE TANK: the Organism grows; its rim glows where food enters and its core goes red when supply falls short');
   var c = refs.controls;
@@ -85,7 +87,7 @@
     else refs.console(msg + '  (red flash ' + E.red + '/3)', 'bad');
   }
   function lockIn() {
-    if (E.broken) { refs.console('Rule broken: nothing counts in a universe that does not exist.', 'warn'); return API.state(); }
+    if (E.broken) { refs.console('The thickened-membrane fault is on: lock-ins do not count until the membrane is healthy again.', 'warn'); return API.state(); }
     var m = E.mission, ok = false, st = API.state();
     if (!fed()) { miss('Core red: supply ' + Math.round(st.supply) + ' < demand ' + Math.round(st.demand) + '. The middle is starving.'); return API.state(); }
     if (m === 'M1') { ok = E.shape === 'sphere' && E.r >= 0.97 * rmax(); if (!ok) refs.console('Fed, but there is room to grow. Find the edge (within 3% of it).', 'warn'); }
@@ -109,23 +111,24 @@
     var x = cv.ctx, W = cv.W, H = cv.H; t += 0.016; Dr.water(x, W, H, t);
     x.strokeStyle = 'rgba(251,248,241,.55)'; x.lineWidth = 6; x.strokeRect(14, 14, W - 28, H - 28);
     var st = API.state(), ok = st.fed, sc = 15, cx = 300, cy = 215;
-    if (E.broken) { E.swell = Math.min(1, E.swell + 0.016 / 8); var rr = 40 + E.swell * 280; Dr.organism(x, cx, cy, rr, { t: t }); x.fillStyle = 'rgba(194,65,12,.85)'; x.fillRect(0, H - 30, W, 30); Dr.label(x, 'THIS UNIVERSE DOES NOT EXIST.', W / 2, H - 10, '#fff', 'center'); if (E.swell < 1) req(); return; }
+    if (E.broken) { x.fillStyle = 'rgba(194,65,12,.85)'; x.fillRect(0, 0, W, 30); Dr.label(x, 'THICKENED MEMBRANE · supply falls behind demand', W / 2, 20, '#eaf4f4', 'center'); }
     if (E.n > 1) {
       var r = dr() * sc, cols = Math.ceil(Math.sqrt(E.n)), gap = r * 2.3;
-      for (var i = 0; i < E.n; i++) { var px = cx - (cols - 1) * gap / 2 + (i % cols) * gap, py = cy - (Math.ceil(E.n / cols) - 1) * gap / 2 + Math.floor(i / cols) * gap; Dr.organism(x, px, py, r, { core: ok ? '#0D9488' : '#b91c1c', t: t, n: 6 }); }
+      for (var i = 0; i < E.n; i++) { var px = cx - (cols - 1) * gap / 2 + (i % cols) * gap, py = cy - (Math.ceil(E.n / cols) - 1) * gap / 2 + Math.floor(i / cols) * gap; Dr.organism(x, px, py, r, { core: ok ? '#178f86' : '#b91c1c', t: t, n: 6 }); }
     } else if (E.shape === 'thread') {
       var s2 = Math.min(sc, 560 / Math.max(E.L, 1)), len = E.L * s2, rad = Math.max(3, E.a * Math.min(sc, s2 * 4));
-      var g = x.createLinearGradient(0, cy - rad, 0, cy + rad); g.addColorStop(0, ok ? '#7ff0dd' : '#fca5a5'); g.addColorStop(0.5, ok ? '#0D9488' : '#b91c1c'); g.addColorStop(1, '#0b5f58');
+      var g = x.createLinearGradient(0, cy - rad, 0, cy + rad); g.addColorStop(0, ok ? '#7ff0dd' : '#ff8a85'); g.addColorStop(0.5, ok ? '#178f86' : '#b91c1c'); g.addColorStop(1, '#0b5f58');
       x.fillStyle = g; x.strokeStyle = '#D97706'; x.lineWidth = 3; x.beginPath(); x.moveTo(cx - len / 2, cy - rad); x.lineTo(cx + len / 2, cy - rad); x.arc(cx + len / 2, cy, rad, -PI / 2, PI / 2); x.lineTo(cx - len / 2, cy + rad); x.arc(cx - len / 2, cy, rad, PI / 2, 3 * PI / 2); x.fill(); x.stroke();
-      Dr.label(x, 'L = ' + E.L.toFixed(1) + ' µm' + (s2 < sc ? ' (scaled)' : ''), cx, cy + rad + 22, '#cfe9e4', 'center');
+      Dr.label(x, 'L = ' + E.L.toFixed(1) + ' µm' + (s2 < sc ? ' (scaled)' : ''), cx, cy + rad + 22, '#cfe9ea', 'center');
     } else {
-      var R = Math.min(190, E.r * sc), core = ok ? '#0D9488' : (flash > 0 ? '#ef4444' : '#991b1b');
+      var R = Math.min(190, E.r * sc), core = ok ? '#178f86' : (flash > 0 ? '#ef4444' : '#991b1b');
       Dr.organism(x, cx, cy, R, { core: core, t: t, wall: E.shape !== 'fold' });
+      if (E.broken) { x.save(); x.strokeStyle = 'rgba(217,119,6,.55)'; x.lineWidth = Math.max(8, R * 0.16); x.beginPath(); x.arc(cx, cy, R + Math.max(4, R * 0.08), 0, 2 * PI); x.stroke(); x.strokeStyle = 'rgba(251,248,241,.35)'; x.lineWidth = 2; x.setLineDash([3, 5]); x.beginPath(); x.arc(cx, cy, R + Math.max(8, R * 0.17), 0, 2 * PI); x.stroke(); x.restore(); }
       if (E.shape === 'fold') { var pleats = Math.round(10 + E.f * 10); x.strokeStyle = '#D97706'; x.lineWidth = 3; x.beginPath(); for (var k = 0; k <= 360; k++) { var an = k / 360 * 2 * PI, rr2 = R + Math.sin(an * pleats) * (E.f - 1) * 6; var px2 = cx + Math.cos(an) * rr2, py2 = cy + Math.sin(an) * rr2; k ? x.lineTo(px2, py2) : x.moveTo(px2, py2); } x.stroke(); }
-      if (E.mission === 'M1' || E.mission === 'M4') { x.setLineDash([6, 6]); x.strokeStyle = 'rgba(251,191,36,.7)'; x.lineWidth = 2; x.beginPath(); x.arc(cx, cy, rmax() * sc, 0, 2 * PI); x.stroke(); x.setLineDash([]); }
+      if (E.mission === 'M1' || E.mission === 'M4') { x.setLineDash([6, 6]); x.strokeStyle = 'rgba(251,191,36,.7)'; x.lineWidth = 2; x.beginPath(); x.arc(cx, cy, rmaxShown() * sc, 0, 2 * PI); x.stroke(); x.setLineDash([]); }
     }
-    Dr.label(x, ok ? 'FED' : 'STARVING', 30, 40, ok ? '#6ee7b7' : '#fca5a5');
-    Dr.label(x, 'SUPPLY', 30, 64); Dr.bar(x, 100, 54, 180, 10, st.supply / Math.max(st.supply, st.demand), '#10B981');
+    Dr.label(x, ok ? 'FED' : 'STARVING', 30, 40, ok ? '#6fdc9e' : '#ff8a85');
+    Dr.label(x, 'SUPPLY', 30, 64); Dr.bar(x, 100, 54, 180, 10, st.supply / Math.max(st.supply, st.demand), '#6fdc9e');
     Dr.label(x, 'DEMAND', 30, 84); Dr.bar(x, 100, 74, 180, 10, st.demand / Math.max(st.supply, st.demand), '#E8735A');
     if (flash > 0) { x.fillStyle = 'rgba(239,68,68,' + (flash * 0.35) + ')'; x.fillRect(0, 0, W, H); flash = Math.max(0, flash - 0.08); req(); }
   }

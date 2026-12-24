@@ -3,43 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#070C22">
+<meta name="theme-color" content="#061820">
 <title>Keep It Alive · The Tank</title>
 <link rel="stylesheet" href="assets/css/shared.css">
 <link rel="stylesheet" href="assets/css/intro.css">
 <link rel="stylesheet" href="assets/css/admin.css">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/css/deck.css">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/tank.css">
 </head>
 <body class="hub-page">
-<main class="wrap hub" id="main">
-<section class="hub-hero">
-<p class="kicker">BIOLOGY · AN INTERACTIVE CASEBOOK</p>
-<h1 class="hub-title">Keep It Alive</h1>
-<p class="muted">You are the life-support officer for one fragile bubble of life. Every chapter, the tank gets harder. Keep it alive.</p>
-</section>
-<div class="tank-wrap"><div id="tank" aria-label="The Tank: zones I to IX"></div></div>
-<div class="statusbar" id="status"></div>
-<nav class="hub-buttons" aria-label="Shortcuts">
-<a class="btn" href="chapters/ch1/index.html?from=hub" data-icon="chapter">CHAPTER I</a>
-<a class="btn" href="toys.html?from=hub" data-icon="toy">ALL TOYS &amp; FIELD TRIALS</a>
-<a class="btn" href="checkrides.html?from=hub" data-icon="ride">ALL CHECKRIDES</a>
-<a class="btn" href="deck/index.html?from=hub" data-icon="code">LIFE CODE</a>
-<a class="btn" href="archive/index.html?from=hub" data-icon="drawer">SPECIMEN DRAWER</a>
-<button type="button" class="btn ghost" data-act="save" data-icon="save">SAVE / RESTORE</button>
-<button type="button" class="btn ghost" data-act="intro" data-icon="play">WATCH INTRO</button>
-<button type="button" class="btn ghost" data-act="demo" data-icon="eye">DEMO MODE</button>
-</nav>
-<h2>Chapters</h2>
-<div class="ch-tiles" id="chapters"></div>
-<p class="foot muted">Works offline once loaded. Progress stays on this device; use SAVE / RESTORE to move it.</p>
+<main id="main" class="hub">
+<nav class="hub-tabs" aria-label="Sections"><span class="hub-tab on" aria-current="page">CHAPTERS</span><a class="hub-tab" href="toys.html?from=hub">WET LABS</a><a class="hub-tab" href="checkrides.html?from=hub">MIRA ASKS</a><button type="button" class="hub-tab" data-act="intro">WATCH INTRO</button><button type="button" class="hub-tab" data-act="save">SAVE / RESTORE</button><span class="hub-mark">TIDEWELL BIODOME</span></nav>
+<div class="hub-cols"><div class="hub-col"><div id="hub-list"></div></div><div class="hub-col"><div id="hub-detail"></div></div></div>
+<div id="hub-drawers"></div>
 </main>
-<div class="corner-build" id="build-corner" aria-hidden="true">build v1.2</div>
 <script src="assets/js/store.js"></script>
+<script src="assets/js/shell.js"></script>
 <script src="assets/js/save.js"></script>
 <script src="assets/js/savepanel.js"></script>
 <script src="assets/js/admin.js"></script>
 <script src="assets/js/icons.js"></script>
 <script src="assets/js/intro.js"></script>
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/js/math.js"></script>
+<script src="assets/js/deck-data.js"></script>
+<script src="assets/js/deck.js"></script>
+<script src="archive/records.js"></script>
 <script src="assets/js/hub.js"></script>
 </body>
 </html>

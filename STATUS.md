@@ -2,20 +2,26 @@
 
 > Taking over? Read `START-HERE.md` then `WORKFLOW-RULES.md` first (repo root).
 
-**Updated:** 2026-12-13 (America/New_York, publish run) · **Build:** `v1.2.1` handover is live (zero-start docs; app identical to v1.2: Demo passcode · DEEP CODE landscape fit · win toast, on top of v1.1 Navy theme · iPad fit · tab icons) · service-worker cache `kia-v1-2`.
-**Live:** https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root). `START-HERE.md`, `index.html`, and `sw.js` all HTTP 200; live `sw.js` contains `kia-v1-2`.
-**Handover (v1.2.1):** the zero-start handover is in place: `START-HERE.md`, `WORKFLOW-RULES.md`, rewritten `docs/HANDOVER.md`, and the non-shipped `handover/` folder (art sources, plans, scripts, previews, `ONBOARDING-PROMPT.md`). App behaviour is identical to v1.2; the cache name stays `kia-v1-2`.
-**Release archive:** `site-v1.2.1-handover.tar.gz` SHA-256 `c2f905b4677f8f5db7230b7afbdf96a72a6fce10e707e806e3daf31aec90cccb` (owner bot store `backups/keep-it-alive/v1.2.1-handover/`).
-**Publish commit:** `b8bed33176f4c7950b93dec2fc30d83b4abe8d84` · **backup branch:** `backup/main-e8f7485`.
-**Next:** Chapter II · Power Plant (script and checkride plan for Alex's approval first). Waiting on Alex: the questions below.
+**Updated:** 2026-12-24 (America/New_York, publish run) · **Build:** `v2.0` (Milestones 1 + 1.5): Tank Water UI rebuild · 16 px text floor · Chapter I · MIRA ASKS four painted zone intros · Wet Lab polish · service-worker cache `kia-v2-0`.
+**Live:** https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root).
+**Previous live build:** `v1.2.1` handover (cache `kia-v1-2`), archived as rollback snapshot `v1.2.1.tar.gz` in the owner bot store `backups/keep-it-alive/`.
+**Release archive:** `v2.0.tar.gz` in the owner bot store `backups/keep-it-alive/` (last two backups kept: `v1.2.1.tar.gz`, `v2.0.tar.gz`). Tag `v2.0`.
+**Next:** Milestone 2 onward: build the remaining chapters from the finalized Master Script (Alex: work through milestones without per-chapter approval).
 
+## QA results (v2.0 M1.5 build, on the bot's computer, 2026-12-24)
+| Gate | Result |
+|---|---|
+| `python3 tools/test_v2.py` | **PASS** · 3,993 checks, 0 failed, across 6 viewports (1180×820, 1180×740, 1024×768, 1024×690, 768×1024, 1440×900) + demo unlock |
+| Minimum rendered text | 16.0 px DOM/canvas; smallest KaTeX 20.8 px |
+| Offline reload | all PRE entries cached in `kia-v2-0`; 0 external requests |
+| `python3 tools/secret_scan.py` | **clean** |
 
 ## ★ ALEX: PLEASE TEST ON iPAD (landscape)
-1. Open the live link. If it does not look like v1.2, close and reopen the app once (the offline cache updates to `kia-v1-2`).
-2. On THE TANK tap **DEMO MODE** and enter the Demo passcode you chose. DEMO MODE should open (capitals and extra spaces are fine). Everything unlocks and nothing is saved.
-3. LIFE CODE vault and each lesson's LIFE CODE tab: switch to **DEEP CODE** and scroll through the cards in landscape. Each card should sit fully on screen under the top bar, with the heading visible. The longest cards may scroll inside their own box.
-4. Finish a Toy: the "complete · LIFE CODE decrypted" message now appears top-left over the simulation, not over the controls, and taps pass through it.
-5. Story panels, toys and Field Trials should still fit as in v1.1.
+1. Open the live link. If it still looks like the old Navy v1.2, close and reopen the app once (the offline cache updates to `kia-v2-0`).
+2. THE TANK should show the Tank Water palette, the chapter list and Shift cards, and the player name (default Avi). All text should be comfortably readable (16 px minimum).
+3. Chapter I Wet Lab: BUBBLE BUILDER shows biological diffusion visuals (no cartoon droplet face); the `RUN 60 S` / `CLEAR TRAY` bar sits below the scroll box; Shift 2 uses the detergent and solvent spill fault.
+4. MIRA ASKS: each depth (Tide Pool, Reef, Savanna Deck, Deep Vent) opens with its painted zone intro, uncropped. Deep Vent stays locked until Savanna Deck is passed.
+5. On THE TANK tap **DEMO MODE** and enter the Demo passcode you chose. Everything unlocks and nothing is saved.
 6. Airplane Mode after one full visit, then reload: everything still works offline.
 
 ## ★ OPEN QUESTIONS FOR ALEX
@@ -38,10 +44,10 @@
 | Secret grep | **Clean.** The plaintext Demo passcode is not written anywhere as a passcode. The ordinary English word appears only in unrelated text ("four tiers", "four views") |
 
 ## What's live
-v1.2.1 handover is on `main` and served at https://albucur.github.io/keep-it-alive/. App behaviour matches v1.2; cache `kia-v1-2`. `START-HERE.md` HTTP 200.
+v2.0 (Tank Water UI rebuild, Chapter I, MIRA ASKS zone intros) is on `main`, tag `v2.0`, served at https://albucur.github.io/keep-it-alive/. Cache `kia-v2-0`.
 
 ## What's waiting on Alex
 - The iPad test pass, and the open questions.
 
 ## Next
-- Milestone 2: Chapter II · Power Plant (script and checkride plan for Alex's approval first).
+- Milestone 2 onward: next chapters from the finalized Master Script.

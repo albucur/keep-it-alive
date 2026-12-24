@@ -24,7 +24,7 @@
       cards.forEach(function (c) { if (open) unlocked++; list.appendChild(DK.renderCard(c, { locked: !open })); });
       host.appendChild(sec);
     });
-    document.getElementById('count').textContent = DK.cards.filter(function (c) { return K.unlockedCards(c.lesson); }).length + ' / ' + DK.cards.length + ' decrypted';
+    document.getElementById('count').textContent = DK.cards.filter(function (c) { return K.unlockedCards(c.lesson); }).length + ' / ' + DK.cards.length + ' decoded';
     if (window.KIA_MATH) KIA_MATH.render(host);
     focusHash();
   }

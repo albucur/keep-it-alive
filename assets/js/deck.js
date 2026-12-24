@@ -19,9 +19,9 @@
     art.id = (o.idPrefix || 'card-') + c.id; art.setAttribute('data-card', c.id);
     if (o.locked) {
       var seed = hashStr(c.id);
-      art.innerHTML = '<div class="lc-top"><span class="chip">' + esc(c.kind === 'DEPRECATED' ? 'DEPRECATED' : 'ENCRYPTED') + '</span><span class="chip">' + lessonLabel(c) + '</span></div>' +
-        '<h3 class="lc-title" aria-label="Encrypted card">' + scramble(18 + (seed % 10), seed) + '</h3><p class="lc-plain" aria-hidden="true">' + scramble(90, seed + 3) + '</p>' +
-        '<div class="lock-note">' + (window.KIA_ICONS ? KIA_ICONS.get('lock') : '') + 'ENCRYPTED · finish the ' + c.code + ' Toy to decrypt</div>';
+      art.innerHTML = '<div class="lc-top"><span class="chip">' + esc(c.kind === 'DEPRECATED' ? 'DEPRECATED' : 'SEALED') + '</span><span class="chip">' + lessonLabel(c) + '</span></div>' +
+        '<h3 class="lc-title" aria-label="Sealed card">' + scramble(18 + (seed % 10), seed) + '</h3><p class="lc-plain" aria-hidden="true">' + scramble(90, seed + 3) + '</p>' +
+        '<div class="lock-note">' + (window.KIA_ICONS ? KIA_ICONS.get('lock') : '') + 'SEALED · pass the ' + c.code + ' Wet Lab to decode</div>';
       return art;
     }
     var h = '<div class="lc-top"><span class="chip ' + (c.kind === 'LAW' ? 'amber' : c.kind === 'DEPRECATED' ? 'coral' : 'teal') + '">' + esc(c.kind) + '</span><span class="chip">' + lessonLabel(c) + '</span></div>' +
@@ -66,7 +66,7 @@
   /* ---------------- visual math tools ---------------- */
   var drawer = null, current = 'exp', cv = null, ctx = null, read = null, cap = null, st = { exp: 0.7, log: 7, pow: 4, diff: 2 };
   var TOOLS = {
-    exp: { label: 'e / ln', cap: 'Drag along the curve. Retention in the Toy is 0.5^(t/t½) = e^(−t·ln2/t½): every exponential is e with a stretched x.' },
+    exp: { label: 'e / ln', cap: 'Drag along the curve. Retention in the Wet Lab is 0.5^(t/t½) = e^(−t·ln2/t½): every exponential is e with a stretched x.' },
     log: { label: 'log / pH', cap: 'Drag the marker. Each step left is ten times more acid; pH just counts the zeros.' },
     pow: { label: 'r² vs r³', cap: 'Log-log axes turn power laws into straight lines: area climbs with slope 2, volume with slope 3. Drag r.' },
     diff: { label: '√ diffusion', cap: 'Diffusion time grows with distance squared: t = x²/(2D), D ≈ 10⁻⁹ m²/s for a small molecule in water. Drag x.' }
@@ -77,23 +77,23 @@
   function draw() {
     if (!cv) return; var S = sizeCanvas(), w = S.w, h = S.h, pad = 30; ctx.clearRect(0, 0, w, h);
     ctx.strokeStyle = 'rgba(255,255,255,.25)'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(pad, h - pad); ctx.lineTo(w - 8, h - pad); ctx.moveTo(pad, 8); ctx.lineTo(pad, h - pad); ctx.stroke();
-    ctx.font = '11px ui-monospace, monospace'; ctx.fillStyle = '#9fc7c0';
+    ctx.font = '11px ui-monospace, monospace'; ctx.fillStyle = '#93aeb6';
     var X, Y, hx, hy, k = current;
     if (k === 'exp') {
       X = function (x) { return pad + (x + 3) / 6 * (w - pad - 10); }; Y = function (y) { return h - pad - y / 20 * (h - pad - 10); };
-      ctx.strokeStyle = '#5EEAD4'; ctx.lineWidth = 2.5; ctx.beginPath(); for (var x = -3; x <= 3.001; x += 0.05) { var yy = Math.min(Math.exp(x), 21); x === -3 ? ctx.moveTo(X(x), Y(yy)) : ctx.lineTo(X(x), Y(yy)); } ctx.stroke();
+      ctx.strokeStyle = '#3fe0cf'; ctx.lineWidth = 2.5; ctx.beginPath(); for (var x = -3; x <= 3.001; x += 0.05) { var yy = Math.min(Math.exp(x), 21); x === -3 ? ctx.moveTo(X(x), Y(yy)) : ctx.lineTo(X(x), Y(yy)); } ctx.stroke();
       ctx.fillText('y = eˣ', w - 60, 20); hx = X(st.exp); hy = Y(Math.min(Math.exp(st.exp), 20));
       read.innerHTML = tex('x = ' + st.exp.toFixed(2) + ',\\quad e^{x} = ' + Math.exp(st.exp).toFixed(3) + ',\\quad \\ln(' + Math.exp(st.exp).toFixed(3) + ') = ' + st.exp.toFixed(2));
     } else if (k === 'log') {
       X = function (p) { return pad + p / 14 * (w - pad - 10); };
-      var grd = ctx.createLinearGradient(pad, 0, w - 10, 0); grd.addColorStop(0, '#E8735A'); grd.addColorStop(0.5, '#10B981'); grd.addColorStop(1, '#3b82f6');
-      ctx.fillStyle = grd; ctx.fillRect(pad, h / 2 - 12, w - pad - 10, 24); ctx.fillStyle = '#9fc7c0';
+      var grd = ctx.createLinearGradient(pad, 0, w - 10, 0); grd.addColorStop(0, '#E8735A'); grd.addColorStop(0.5, '#6fdc9e'); grd.addColorStop(1, '#3b82f6');
+      ctx.fillStyle = grd; ctx.fillRect(pad, h / 2 - 12, w - pad - 10, 24); ctx.fillStyle = '#93aeb6';
       for (var p = 0; p <= 14; p += 2) ctx.fillText(String(p), X(p) - 4, h / 2 + 30);
       ctx.fillText('pH', pad, h / 2 + 46); hx = X(st.log); hy = h / 2;
       read.innerHTML = tex('[\\mathrm{H^+}] = 10^{-' + st.log.toFixed(1) + '}\\,\\text{mol/L},\\quad \\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}] = ' + st.log.toFixed(1));
     } else if (k === 'pow') {
       X = function (lr) { return pad + (lr + 1) / 3 * (w - pad - 10); }; Y = function (ly) { return h - pad - (ly + 1) / 8 * (h - pad - 10); };
-      [[2, '#5EEAD4', 'A = 4πr²'], [3, '#FBBF24', 'V = 4/3·πr³']].forEach(function (L) {
+      [[2, '#3fe0cf', 'A = 4πr²'], [3, '#FBBF24', 'V = 4/3·πr³']].forEach(function (L) {
         ctx.strokeStyle = L[1]; ctx.lineWidth = 2.5; ctx.beginPath();
         for (var lr = -1; lr <= 2.001; lr += 0.05) { var r = Math.pow(10, lr), val = L[0] === 2 ? 4 * Math.PI * r * r : 4 / 3 * Math.PI * r * r * r; var ly = Math.log10(val); lr === -1 ? ctx.moveTo(X(lr), Y(ly)) : ctx.lineTo(X(lr), Y(ly)); }
         ctx.stroke(); ctx.fillStyle = L[1]; ctx.fillText(L[2] + ' (slope ' + L[0] + ')', pad + 6, L[0] === 2 ? 18 : 32);
@@ -104,13 +104,13 @@
       read.innerHTML = tex('r = ' + fmt(st.pow, 2) + '\\,\\mu m:\\; A = ' + fmt(A, 1) + '\\,\\mu m^2,\\; V = ' + fmt(V, 1) + '\\,\\mu m^3,\\; A/V = 3/r = ' + fmt(3 / st.pow, 3) + '\\,\\mu m^{-1}');
     } else {
       X = function (lx) { return pad + (lx + 6) / 4 * (w - pad - 10); }; Y = function (lt) { return h - pad - (lt + 4) / 10 * (h - pad - 10); };
-      ctx.strokeStyle = '#5EEAD4'; ctx.lineWidth = 2.5; ctx.beginPath();
+      ctx.strokeStyle = '#3fe0cf'; ctx.lineWidth = 2.5; ctx.beginPath();
       for (var lx = -6; lx <= -1.999; lx += 0.05) { var xm = Math.pow(10, lx), t = xm * xm / 2e-9; lx === -6 ? ctx.moveTo(X(lx), Y(Math.log10(t))) : ctx.lineTo(X(lx), Y(Math.log10(t))); }
-      ctx.stroke(); ctx.fillStyle = '#9fc7c0'; ctx.fillText('1 µm', X(-6), h - 12); ctx.fillText('1 mm', X(-3) - 12, h - 12); ctx.fillText('1 cm', X(-2) - 30, h - 12);
+      ctx.stroke(); ctx.fillStyle = '#93aeb6'; ctx.fillText('1 µm', X(-6), h - 12); ctx.fillText('1 mm', X(-3) - 12, h - 12); ctx.fillText('1 cm', X(-2) - 30, h - 12);
       var xmH = st.diff * 1e-6, tH = xmH * xmH / 2e-9; hx = X(Math.log10(xmH)); hy = Y(Math.log10(tH));
       read.innerHTML = tex('x = ' + fmt(st.diff, 1) + '\\,\\mu m \\Rightarrow t = \\frac{x^2}{2D} \\approx \\text{' + human(tH) + '};\\quad x = \\sqrt{2Dt}');
     }
-    ctx.fillStyle = '#D97706'; ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(hx, hy, 11, 0, 7); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#D97706'; ctx.strokeStyle = '#eaf4f4'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(hx, hy, 11, 0, 7); ctx.fill(); ctx.stroke();
     cap.textContent = TOOLS[k].cap;
     cv._map = { pad: pad, w: w, h: h };
   }
