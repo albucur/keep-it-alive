@@ -1,5 +1,14 @@
 # Keep It Alive · CHANGES
 
+## v2.4 · Chapter I complete: Shift I.2 and I.3 story panels (2026-12-24)
+- All 16 remaining Chapter I story panels regenerated fresh as single 4:3 1152×864 WebP paintings, uncropped (`object-fit: contain`), no text: `assets/art/ch01/ch01-s2-p01.webp` … `ch01-s2-p08.webp` and `ch01-s3-p01.webp` … `ch01-s3-p08.webp`. Chapter I now runs entirely on Tank Water art (I.1, I.2 and I.3 story panels, Specimen Drawer plates, opening/closing art and Shift thumbnails).
+- Shift I.2: the dial shows ticks only; the cutaway hologram keeps a glowing rim and a grey starved centre; the cube-sphere comparison; Pip's pleated paper bag; the microscope drop with a small tardigrade at the lower right; Leeuwenhoek with his flat brass paddle microscope; Leeuwenhoek astonished beside lake water and sealed letters; small healthy bubbles with Pip carrying two buckets.
+- Shift I.3: Pip and the swapped blank sticky notes; the swollen Organism; the pop as a spray of glittering specks with no face in the spray; the membrane hologram; the U-tube piston, with the boy in the sand field vest; Delft witnesses; Hooke from behind showing the Royal Society a microscope; the intact Organism pulsing its water pump, boy in the sand vest.
+- Hollywood day-for-night: the Royal Society panel `ch01-s3-p07` came out with crushed shadows, so its shadows were lifted (highlights left alone, slight cool fill) until the shelves, portraits and panelling read clearly while the scene stays an evening meeting.
+- Wired into `chapters/ch1/f2/story.js`, `chapters/ch1/f3/story.js`, the WATCH INTRO "YOUR JOB" slide (`assets/js/intro.js`), `tools/gen_data.py` and `assets/art/MANIFEST.txt`. The legacy `assets/art/ch1/p10.jpg` … `p25.jpg` are removed, and the empty `assets/art/ch1/` folder is gone. Historical plan documents still name the old planned paths; they are not loaded by the app.
+- Service-worker cache `kia-v2-4`, build `v2.4`. Chapter II is not started; waiting for feedback.
+
+
 ## v2.3 · Hollywood day-for-night lighting, Shift I.1 story panels (2026-12-24)
 - New standing art rule (Alex): Hollywood **day for night** lighting for night and dim scenes. Dark interiors and exteriors are never crushed into unreadable black; cool slate-blue moonlight ambient fill and rim light keep walls, shelves, instruments, framed paintings and props readable, with warm golden practical key lights (lamps, candles, prisms) for contrast without washout.
 - Specimen Drawer `ch01-sd2` *Hooke vs. Newton* repainted: moonlit Royal Society study, readable shelves, flasks, chart and portraits; Newton lit in three-quarter view; Hooke seen from behind, face honestly obscured, curly hair and coat rim-lit.

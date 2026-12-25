@@ -5,7 +5,7 @@
     { img: 'assets/art/ch01/ch01-s1-p01.webp', k: 'TIDEWELL BIODOME', t: 'A glass dome on a warm coast. Sand, coral, sunset light. And one tall tank with brass bands: THE TANK.' },
     { img: 'assets/art/ch01/ch01-s1-p02.webp', k: 'THE ORGANISM', t: 'Inside it, every useful molecule the lab owns. Not alive yet. Not even a bag. Just soup.' },
     { img: 'assets/art/ch01/ch01-s1-p09.webp', k: 'THE LEAK', t: 'Physics wants it spread across the Pacific. The Leak is happy to help.' },
-    { img: 'assets/art/ch1/p25.jpg', k: 'YOUR JOB', t: 'Build it one system at a time: a wall, power, a recipe, plumbing, a frame, a thermostat, defences, nerves.' },
+    { img: 'assets/art/ch01/ch01-s3-p08.webp', k: 'YOUR JOB', t: 'Build it one system at a time: a wall, power, a recipe, plumbing, a frame, a thermostat, defences, nerves.' },
     { img: 'assets/art/cast/mira-examiner.jpg', k: 'MIRA ASKS', t: '“Alive is a low bar. Clear it.”' }
   ];
   var ov = null, i = 0, timer = null;
