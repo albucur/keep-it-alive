@@ -1,11 +1,11 @@
-/* Keep It Alive · II.4 story panels (v2.5). Art: temporary Chapter II key art / Shift thumbnail; individual panels painted in v2.6. */
+/* Keep It Alive · II.4 story panels. Art: assets/art/ch02/ch02-s4-p01.webp … ch02-s4-p08.webp (v2.7, Tank Water 4:3 1152x864) */
 window.KIA_STORY = [
  {
   "n": 1,
   "id": "II.4 P01",
-  "img": "../../../assets/art/ch02/ch02-s4-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s4-p01.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Doors and Gates, panel 1 (temporary Chapter II key art until the panel is painted)",
+  "alt": "At night under a moonlit dome, {P}, Mira and Pip look down at a dim golden Organism in a shallow tray, with amber specks scattered around it.",
   "lines": [
    {
     "w": "n",
@@ -30,9 +30,9 @@ window.KIA_STORY = [
  {
   "n": 2,
   "id": "II.4 P02",
-  "img": "../../../assets/art/ch02/ch02-s4-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s4-p02.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Doors and Gates, panel 2 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Three beakers hold dark beetroot: the cold water stays clear, the heated middle beaker steams and turns deep red, and the right beaker has turned pink as pigment leaks out, while Pip shrugs and Mira gestures.",
   "lines": [
    {
     "w": "f",
@@ -57,9 +57,9 @@ window.KIA_STORY = [
  {
   "n": 3,
   "id": "II.4 P03",
-  "img": "../../../assets/art/ch02/ch02-s4-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s4-p03.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Doors and Gates, panel 3 (temporary Chapter II key art until the panel is painted)",
+  "alt": "A glowing teal hologram shows a membrane torn open, with red contents and small molecules leaking out, as Mira points and {P} and Pip watch.",
   "lines": [
    {
     "w": "v",
@@ -78,9 +78,9 @@ window.KIA_STORY = [
  {
   "n": 4,
   "id": "II.4 P04",
-  "img": "../../../assets/art/ch02/ch02-s4-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s4-p04.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Doors and Gates, panel 4 (temporary Chapter II key art until the panel is painted)",
+  "alt": "A glowing hologram shows a lipid bilayer with protein structures set through it, as Mira explains to {P} and Pip.",
   "lines": [
    {
     "w": "n",
@@ -105,9 +105,9 @@ window.KIA_STORY = [
  {
   "n": 5,
   "id": "II.4 P05",
-  "img": "../../../assets/art/ch02/ch02-s4-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s4-p05.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: Doors and Gates, panel 5 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Hugh Davson and James Danielli, in white lab coats, study a model of a membrane as a pale slab coated on both sides with rows of small beads.",
   "lines": [
    {
     "w": "n",
@@ -126,9 +126,9 @@ window.KIA_STORY = [
  {
   "n": 6,
   "id": "II.4 P06",
-  "img": "../../../assets/art/ch02/ch02-s4-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s4-p06.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: Doors and Gates, panel 6 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Seymour Jonathan Singer and Garth Nicolson examine a layered model of blue membranes studded with pale protein clusters, with micrograph prints laid on the bench.",
   "lines": [
    {
     "w": "n",
@@ -147,9 +147,9 @@ window.KIA_STORY = [
  {
   "n": 7,
   "id": "II.4 P07",
-  "img": "../../../assets/art/ch02/ch02-s4-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s4-p07.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: Doors and Gates, panel 7 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Peter Agre works with a rack of tubes of red blood cells beside a glowing model of a membrane protein with a channel through it.",
   "lines": [
    {
     "w": "n",
@@ -168,9 +168,9 @@ window.KIA_STORY = [
  {
   "n": 8,
   "id": "II.4 P08",
-  "img": "../../../assets/art/ch02/ch02-close.webp",
+  "img": "../../../assets/art/ch02/ch02-s4-p08.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Doors and Gates, panel 8 (temporary Chapter II key art until the panel is painted)",
+  "alt": "{P} grins and Mira looks thoughtful beside the brightly glowing golden Organism in its tray, under a hologram of a curved membrane with golden passages through it.",
   "lines": [
    {
     "w": "n",

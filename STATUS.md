@@ -2,11 +2,20 @@
 
 > Taking over? Read `START-HERE.md` then `WORKFLOW-RULES.md` first (repo root).
 
-**Updated:** 2026-12-29 (America/New_York) · **Build:** v2.6 (Chapter II story panels for Shift II.1 The Strange Liquid and Shift II.2 Four Kinds of Brick) · previous v2.5 (Chapter II core build) · service-worker cache kia-v2-6.
+**Updated:** 2026-12-29 (America/New_York) · **Build:** v2.7 (Chapter II complete: story panels for Shift II.3 The Catalyst Bench and Shift II.4 Doors and Gates) · previous v2.6 (Shift II.1 and II.2 story panels) · service-worker cache kia-v2-7.
 **Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
-**Previous live build:** v2.5 (cache kia-v2-5).
-**Release archive:** v2.6.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.5.tar.gz, v2.6.tar.gz). Tag v2.6.
-**Next:** v2.7 paints the individual story panels for Shift II.3 (The Catalyst Bench) and Shift II.4 (Doors and Gates), which still show the Chapter II key art or their Shift thumbnail. Chapter I re-roll candidates queued for Alex's review: I.2 p05, I.3 p02, I.3 p04, I.3 p05. Chapter II panels to eyeball: II.1 p01 and II.2 p01 (the Organism sits in a shallow tray rather than in the tank), II.1 p07 (Cavendish is the dimmest panel, though shelves and glassware read), II.2 p06 (Fischer has many dishes of sugar crystals).
+**Previous live build:** v2.6 (cache kia-v2-6).
+**Release archive:** v2.7.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.6.tar.gz, v2.7.tar.gz). Tag v2.7.
+**Next:** Hold for Alex's feedback. Chapter II is 100% complete. Chapter I re-roll candidates queued for Alex's review: I.2 p05, I.3 p02, I.3 p04, I.3 p05. Chapter II panels to eyeball: II.1 p01 and II.2 p01 (the Organism sits in a shallow tray rather than in the tank), II.1 p07 (Cavendish is the dimmest panel, though shelves and glassware read), II.2 p06 (Fischer has many dishes of sugar crystals). New v2.7 panels to eyeball: II.3 p05 (the three enzyme states sit inside glass hologram cards), II.3 p08 (Fischer holds a literal padlock and key), II.4 p04 (bilayer proteins read as small molecular trees rather than clear channels, carriers and pumps), II.4 p06 (the fluid mosaic model is stacked wavy layers rather than one fluid bilayer), II.4 p08 (the membrane hologram is a stylized curved band), II.3 p01 and II.4 p01 (the Organism sits in a shallow tray, same as II.1 p01 and II.2 p01).
+
+## QA results (v2.7 build, on the bot's computer, 2026-12-29)
+| Gate | Result |
+|---|---|
+| tools/test_v2.py | **PASS** · 6,733 checks, 0 failed, across 6 viewports + demo unlock |
+| tests/verify_answers.py | **PASS** · 52,876 checks, 0 failed |
+| Minimum rendered text | 16.0 px DOM/canvas |
+| tools/secret_scan.py | **clean** |
+| New story art | 17 panels (II.3 p01–p09, II.4 p01–p08), each 1152×864 WebP, shown uncropped (object-fit: contain) |
 
 ## QA results (v2.6 build, on the bot's computer, 2026-12-29)
 | Gate | Result |
@@ -34,7 +43,7 @@
 | `python3 tools/secret_scan.py` | **clean** |
 
 ## ★ ALEX: PLEASE TEST ON iPAD (landscape)
-1. Open the live link. If it still looks like the old Navy v1.2, close and reopen the app once (the offline cache updates to `kia-v2-4`).
+1. Open the live link. If it still looks like the old Navy v1.2, close and reopen the app once (the offline cache updates to `kia-v2-7`).
 2. THE TANK should show the Tank Water palette, the chapter list and Shift cards, and the player name (default Avi). All text should be comfortably readable (16 px minimum).
 3. Chapter I Wet Labs I.1 to I.3: no `← THE TANK` line under the tabs; the right column holds only the live controls with `RUN / CLEAR` docked at the bottom, all visible without scrolling. Under the live canvas sits one slim bar with `M1` to `M4 · APEX`, `i GOAL` and `? BRIEFING`. Tap `i GOAL` (or the lit mission pill again) to read the mission goal; tap `? BRIEFING` for the briefing.
 4. MIRA ASKS: each depth (Tide Pool, Reef, Savanna Deck, Deep Vent) opens with its painted zone intro, uncropped. Deep Vent stays locked until Savanna Deck is passed.
@@ -43,7 +52,8 @@
 5c. Specimen Drawer records fill the landscape width with the art on the left and 22 px text on the right. Nothing should be cut off at the right edge. The three Chapter I records have new Tank Water plates, and there is no `← SPECIMEN DRAWER` line above them.
 5d. Specimen Drawer *Hooke vs. Newton* and *The Draper's Secret Lens* are repainted in Hollywood day-for-night lighting: the walls, shelves, flasks, charts and portraits behind the figures should be clearly readable, not black.
 5e. Shift I.1 STORY panels 1 to 9 are new Tank Water 4:3 paintings (uncropped), including the night Hooke panels 7 and 8 with readable backgrounds. The WATCH INTRO slides now use the new I.1 panels 1, 2 and 9.
-5g. Shift II.1 STORY panels 1 to 9 and Shift II.2 STORY panels 1 to 8 are new Tank Water 4:3 paintings (uncropped). Shifts II.3 and II.4 still show placeholder key art until the next build.
+5g. Shift II.1 STORY panels 1 to 9 and Shift II.2 STORY panels 1 to 8 are new Tank Water 4:3 paintings (uncropped).
+5h. Shift II.3 STORY panels 1 to 9 and Shift II.4 STORY panels 1 to 8 are new Tank Water 4:3 paintings (uncropped). Chapter II art is now complete. Night lab panels should keep readable dome, walls and glassware, not black.
 5f. Shift I.2 and Shift I.3 STORY panels are new Tank Water 4:3 paintings (uncropped). Chapter I art is now complete. The Royal Society panel in I.3 (panel 7) should show readable shelves and portraits behind the gentlemen, not black.
 6. Airplane Mode after one full visit, then reload: everything still works offline.
 

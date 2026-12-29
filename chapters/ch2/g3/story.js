@@ -1,11 +1,11 @@
-/* Keep It Alive · II.3 story panels (v2.5). Art: temporary Chapter II key art / Shift thumbnail; individual panels painted in v2.6. */
+/* Keep It Alive · II.3 story panels. Art: assets/art/ch02/ch02-s3-p01.webp … ch02-s3-p09.webp (v2.7, Tank Water 4:3 1152x864) */
 window.KIA_STORY = [
  {
   "n": 1,
   "id": "II.3 P01",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p01.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Catalyst Bench, panel 1 (temporary Chapter II key art until the panel is painted)",
+  "alt": "At night under a moonlit dome, {P}, Mira and Pip look down at the small golden Organism in its tray beside a brass hourglass.",
   "lines": [
    {
     "w": "n",
@@ -30,9 +30,9 @@ window.KIA_STORY = [
  {
   "n": 2,
   "id": "II.3 P02",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p02.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Catalyst Bench, panel 2 (temporary Chapter II key art until the panel is painted)",
+  "alt": "At night, a piece of potato in a tall cylinder of hydrogen peroxide throws up a tall column of white foam, while {P} points, Pip gestures and Mira watches with folded arms.",
   "lines": [
    {
     "w": "n",
@@ -57,9 +57,9 @@ window.KIA_STORY = [
  {
   "n": 3,
   "id": "II.3 P03",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p03.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Catalyst Bench, panel 3 (temporary Chapter II key art until the panel is painted)",
+  "alt": "At night, the left cylinder with a raw potato still foams, while the right cylinder holds a boiled grey potato in still, clear liquid; Pip scratches his head and Mira points at the still cylinder.",
   "lines": [
    {
     "w": "n",
@@ -84,9 +84,9 @@ window.KIA_STORY = [
  {
   "n": 4,
   "id": "II.3 P04",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p04.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Catalyst Bench, panel 4 (temporary Chapter II key art until the panel is painted)",
+  "alt": "A glowing teal hologram shows a folded enzyme with an amber substrate molecule settled into its pocket, as Mira explains to {P} and Pip.",
   "lines": [
    {
     "w": "n",
@@ -111,9 +111,9 @@ window.KIA_STORY = [
  {
   "n": 5,
   "id": "II.3 P05",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p05.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Catalyst Bench, panel 5 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Three glowing hologram cards show a folded enzyme holding an amber molecule, the same enzyme shaken apart by heat into a tangle, and a folded enzyme with a warped shape, while {P} and Mira point along the row.",
   "lines": [
    {
     "w": "v",
@@ -132,9 +132,9 @@ window.KIA_STORY = [
  {
   "n": 6,
   "id": "II.3 P06",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p06.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: The Catalyst Bench, panel 6 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Eduard Buchner, grey-haired and bearded, grinds yeast in a stone mortar beside a press that squeezes out cloudy juice, in a warm 1890s laboratory.",
   "lines": [
    {
     "w": "n",
@@ -153,9 +153,9 @@ window.KIA_STORY = [
  {
   "n": 7,
   "id": "II.3 P07",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p07.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: The Catalyst Bench, panel 7 (temporary Chapter II key art until the panel is painted)",
+  "alt": "James Sumner, in a white lab coat, examines a dish of white crystals, with needle-like crystals on a glass plate and a bowl of crystals on the bench.",
   "lines": [
    {
     "w": "n",
@@ -174,9 +174,9 @@ window.KIA_STORY = [
  {
   "n": 8,
   "id": "II.3 P08",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p08.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: The Catalyst Bench, panel 8 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Emil Fischer, bearded and bespectacled, fits a brass key into a padlock, with ball-and-stick molecular models on the bench in his laboratory.",
   "lines": [
    {
     "w": "n",
@@ -195,9 +195,9 @@ window.KIA_STORY = [
  {
   "n": 9,
   "id": "II.3 P09",
-  "img": "../../../assets/art/ch02/ch02-s3-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s3-p09.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Catalyst Bench, panel 9 (temporary Chapter II key art until the panel is painted)",
+  "alt": "{P} smiles and holds up a brass key beside a small glowing hologram of an enzyme with an amber molecule in its pocket, while Mira raises a finger to correct him; a boiled potato sits still in a glass cylinder.",
   "lines": [
    {
     "w": "n",
