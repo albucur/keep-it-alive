@@ -318,3 +318,8 @@ sub,sup{font-size:max(var(--fs-min),.75em)}
 .stage.portrait #toy-root.wetlab .mission-bar{flex-wrap:wrap}
 .stage.portrait #toy-root.wetlab .col-l{height:auto;align-self:start}
 .stage.portrait #toy-root.wetlab .two{grid-template-rows:max-content max-content;align-content:start}
+
+/* v2.5 · Chapter II Wet Labs: tighter segment padding so option rows stay on one line beside the live canvas */
+body.ch2 .shelled #toy-root.wetlab .seg button, body.ch2.shelled #toy-root.wetlab .seg button{padding-left:.5rem;padding-right:.5rem}
+body.ch2.g2.shelled #toy-root.wetlab .seg button{padding-left:.4rem;padding-right:.4rem;letter-spacing:.02em}
+body.ch2.g2.shelled #toy-root.wetlab .ctrl-row > label{min-width:0}

@@ -1,5 +1,15 @@
 # Keep It Alive · CHANGES
 
+## v2.5 · Chapter II · The Chemical Workshop — core build (2026-12-29)
+- New chapters/ch2/: chapter page, four Shifts (II.1 The Strange Liquid · WATER BENCH, II.2 Four Kinds of Brick · FOOD TEST BENCH, II.3 The Catalyst Bench · ENZYME RATE RIG, II.4 Doors and Gates · MEMBRANE PERMEABILITY RIG), each with Story, a live Wet Lab (M1–M4, mission pills + i GOAL + ? BRIEFING under the canvas, controls update the canvas live), LIFE CODE, Field Trial (RINK CHECK, PANTRY AUDIT, FEVER IN THE KELP BAY, SUGAR-POOR POOL), MARGIN NOTES (Discovery Stories + two Margin Notes) and MUTATION LOG.
+- Chapter II story panels temporarily show the Chapter II key art and Shift thumbnails until v2.6 paints each panel.
+- Wet Lab fit: II.1 and II.2 show only the controls each mission needs, and II.2 option labels are shorter, so the control column fits with zero scrolling on every landscape viewport.
+- MIRA ASKS for Chapter II: 28 items across Tide Pool, Reef, Savanna Deck and Deep Vent (Deep Vent unlocks right after Savanna Deck is passed). Chapter II progress is stored separately from Chapter I.
+- 16 new LIFE CODE cards (33 total) and 3 Specimen Drawer records (Water Is a Compound, the life force / Wöhler, aquaporin), 6 records total.
+- THE TANK: Chapter II opens after Chapter I is finished, and immediately in Demo Mode. Discovery Files, Lab Notes and star totals now count both chapters.
+- Art: assets/art/ch02/ — ch02-open, ch02-close, ch02-s1-thumb … ch02-s4-thumb, ch02-sd1 … ch02-sd3, all 1152×864 WebP, uncropped, no text.
+- QA: tests/verify_answers.py covers Chapter II; tools/test_v2.py covers Chapter II pages, labs, notes, drawer and MIRA ASKS. Service-worker cache kia-v2-5.
+
 ## v2.4 · Chapter I complete: Shift I.2 and I.3 story panels (2026-12-24)
 - All 16 remaining Chapter I story panels regenerated fresh as single 4:3 1152×864 WebP paintings, uncropped (`object-fit: contain`), no text: `assets/art/ch01/ch01-s2-p01.webp` … `ch01-s2-p08.webp` and `ch01-s3-p01.webp` … `ch01-s3-p08.webp`. Chapter I now runs entirely on Tank Water art (I.1, I.2 and I.3 story panels, Specimen Drawer plates, opening/closing art and Shift thumbnails).
 - Shift I.2: the dial shows ticks only; the cutaway hologram keeps a glowing rim and a grey starved centre; the cube-sphere comparison; Pip's pleated paper bag; the microscope drop with a small tardigrade at the lower right; Leeuwenhoek with his flat brass paddle microscope; Leeuwenhoek astonished beside lake water and sealed letters; small healthy bubbles with Pip carrying two buckets.

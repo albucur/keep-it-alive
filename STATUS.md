@@ -2,11 +2,19 @@
 
 > Taking over? Read `START-HERE.md` then `WORKFLOW-RULES.md` first (repo root).
 
-**Updated:** 2026-12-24 (America/New_York, publish run) · **Build:** `v2.4` (Chapter I complete: Shift I.2 and I.3 story panels in Tank Water 4:3) · previous `v2.3` (Hollywood day-for-night Specimen Drawer plates, new Shift I.1 story panels in Tank Water) · previous `v2.2` (Wet Lab fit, no duplicate back rows, new Chapter I Specimen Drawer plates) · earlier `v2.1` (Milestones 2a + 2b): Chapter I Tank Water key art + MARGIN NOTES tab (Discovery Stories + Margin Notes) · service-worker cache `kia-v2-4`.
-**Live:** https://albucur.github.io/keep-it-alive/ (repo `albucur/keep-it-alive`, GitHub Pages from `main` root).
-**Previous live build:** `v2.3` (cache `kia-v2-3`), archived as rollback snapshot `v2.3.tar.gz` in the owner bot store `backups/keep-it-alive/`.
-**Release archive:** `v2.4.tar.gz` in the owner bot store `backups/keep-it-alive/` (last two backups kept: `v2.3.tar.gz`, `v2.4.tar.gz`). Tag `v2.4`.
-**Next:** Paused after `v2.4` for Alex's feedback on the finished Chapter I art. Do not start Chapter II until he says so.
+**Updated:** 2026-12-29 (America/New_York) · **Build:** v2.5 (Chapter II · The Chemical Workshop — core build, Wet Labs, MIRA ASKS and key art) · previous v2.4 (Chapter I complete) · service-worker cache kia-v2-5.
+**Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
+**Previous live build:** v2.4 (cache kia-v2-4).
+**Release archive:** v2.5.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.4.tar.gz, v2.5.tar.gz). Tag v2.5.
+**Next:** v2.6 paints the individual Chapter II story panels. Until then every Chapter II story panel shows the Chapter II opening art, closing art or its Shift thumbnail, so no image is missing. Chapter I re-roll candidates are queued for Alex's review: I.2 p05, I.3 p02, I.3 p04, I.3 p05.
+
+## QA results (v2.5 build, on the bot's computer, 2026-12-29)
+| Gate | Result |
+|---|---|
+| tools/test_v2.py | **PASS** · 6,733 checks, 0 failed, across 6 viewports + demo unlock, including Chapter II pages, zero-scroll Wet Labs for II.1–II.4 on every landscape viewport, and the Chapter II MIRA ASKS ladder |
+| tests/verify_answers.py | **PASS** · 52,876 checks, 0 failed (Chapter I + Chapter II MIRA ASKS, Wet Lab models) |
+| Minimum rendered text | 16.0 px DOM/canvas |
+| tools/secret_scan.py | **clean** |
 
 ## QA results (v2.4 build, on the bot's computer, 2026-12-24)
 | Gate | Result |

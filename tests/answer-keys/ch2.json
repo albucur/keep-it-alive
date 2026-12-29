@@ -1,0 +1,351 @@
+{
+ "C2T1": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "macromol"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Starch, an energy store"
+ },
+ "C2T2": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "macromol"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Benedict’s needs heat; without it the tube stays blue even with sugar"
+ },
+ "C2T3": {
+  "tier": "tide",
+  "fmt": "tools",
+  "cards": [
+   "ph"
+  ],
+  "seed1_params": {
+   "a": 4,
+   "b": 7
+  },
+  "seed1_answer": 1000,
+  "unit": "× (no unit)",
+  "key_html": "cards: ph<br><b>1000 × (no unit)</b>"
+ },
+ "C2T4": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "hbonds",
+   "polarity"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Water molecules cohere to each other more strongly than they are attracted to wax"
+ },
+ "C2T5": {
+  "tier": "tide",
+  "fmt": "tools",
+  "cards": [
+   "condhyd"
+  ],
+  "seed1_params": {
+   "n": 27
+  },
+  "seed1_answer": 26,
+  "unit": "water molecules",
+  "key_html": "cards: condhyd<br><b>26 water molecules</b>"
+ },
+ "C2T6": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "denature"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: The optimum temperature, where faster collisions and denaturation balance"
+ },
+ "C2T7": {
+  "tier": "tide",
+  "fmt": "commit",
+  "cards": [
+   "selective"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "predict: Straight through the bilayer<br>follow: Sodium ions"
+ },
+ "C2T8": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "macromol"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: One tail and a large head: the molecules are cone-shaped and pack into a sphere"
+ },
+ "C2R1": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "ph"
+  ],
+  "seed1_params": {
+   "p": 2
+  },
+  "seed1_answer": 0.01,
+  "unit": "mol/L",
+  "key_html": "cards: ph<br><b>0.01 mol/L</b>"
+ },
+ "C2R2": {
+  "tier": "reef",
+  "fmt": "bug",
+  "cards": [
+   "denature"
+  ],
+  "seed1_params": {
+   "t": 74
+  },
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "bad line 3<br>why: Heat denatured the enzyme: its fold and active site were lost"
+ },
+ "C2R3": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "selective"
+  ],
+  "seed1_params": {
+   "T": 50,
+   "m": 10
+  },
+  "seed1_answer": 20.585699110506066,
+  "unit": "%",
+  "key_html": "cards: selective<br><b>20.59 %</b>"
+ },
+ "C2R4": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "activation"
+  ],
+  "seed1_params": {
+   "v": 10,
+   "t": 60
+  },
+  "seed1_answer": 10,
+  "unit": "cm³/min",
+  "key_html": "cards: activation<br><b>10 cm³/min</b>"
+ },
+ "C2R5": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "condhyd"
+  ],
+  "seed1_params": {
+   "n": 10
+  },
+  "seed1_answer": 9,
+  "unit": "water molecules",
+  "key_html": "cards: condhyd<br><b>9 water molecules</b>"
+ },
+ "C2R6": {
+  "tier": "reef",
+  "fmt": "mc",
+  "cards": [
+   "hydrophobic"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Tails huddling frees caged water; the water’s gain in freedom drives assembly"
+ },
+ "C2R7": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "denature"
+  ],
+  "seed1_params": {
+   "T": 20,
+   "S": 40
+  },
+  "seed1_answer": 18.854163789974923,
+  "unit": "cm³/min",
+  "key_html": "cards: denature<br><b>18.85 cm³/min</b>"
+ },
+ "C2R8": {
+  "tier": "reef",
+  "fmt": "plan",
+  "cards": [
+   "macromol"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "plan: 1) Split the sample into separate portions 2) Test one portion with iodine for starch 3) Test one portion with Benedict’s and heat for reducing sugar 4) Test one portion with Biuret for protein 5) Test one portion with ethanol, then water, for lipid"
+ },
+ "C2S1": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "active"
+  ],
+  "seed1_params": {
+   "d": 12,
+   "per": 3
+  },
+  "seed1_answer": 4,
+  "unit": "pumps",
+  "key_html": "cards: active<br><b>4 pumps</b>"
+ },
+ "C2S2": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "active"
+  ],
+  "seed1_params": {
+   "n": 4,
+   "m": 10
+  },
+  "seed1_answer": 40,
+  "unit": "ATP",
+  "key_html": "cards: active<br><b>40 ATP</b>"
+ },
+ "C2S3": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "macromol"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Missing heat: Benedict’s needs a hot water bath"
+ },
+ "C2S4": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "selective",
+   "active"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Membranes become leaky, so gradients collapse and pumps cannot hold them"
+ },
+ "C2S5": {
+  "tier": "savanna",
+  "fmt": "bug",
+  "cards": [
+   "selective"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "bad line 2<br>why: Unrinsed cylinders carry pigment released by cutting, so every reading starts high"
+ },
+ "C2S6": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "ph"
+  ],
+  "seed1_params": {
+   "a": 5,
+   "b": 9
+  },
+  "seed1_answer": 10000,
+  "unit": "× (no unit)",
+  "key_html": "cards: ph<br><b>10000 × (no unit)</b>"
+ },
+ "C2D1": {
+  "tier": "vent",
+  "fmt": "argue",
+  "cards": [
+   "lockkey",
+   "activation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "stance: Disagree: specificity and inhibition let cells control which reactions run, and when<br>hold: Hold: specificity and inhibition control reactions"
+ },
+ "C2D2": {
+  "tier": "vent",
+  "fmt": "argue",
+  "cards": [
+   "active",
+   "facilitated"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "stance: Disagree: active transport moves cargo against its gradient and costs ATP<br>hold: Hold: against the gradient, using ATP"
+ },
+ "C2D3": {
+  "tier": "vent",
+  "fmt": "argue",
+  "cards": [
+   "dep-filler",
+   "hbonds"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "stance: Disagree: polarity and hydrogen bonds make water a solvent, a temperature buffer, and ice floats<br>hold: Hold: water’s properties come from its hydrogen bonds"
+ },
+ "C2D4": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "dep-alive",
+   "denature"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Heat denatured catalase; the active site is gone"
+ },
+ "C2D5": {
+  "tier": "vent",
+  "fmt": "tools",
+  "cards": [
+   "ph"
+  ],
+  "seed1_params": {
+   "a": 5,
+   "b": 8.5
+  },
+  "seed1_answer": 3.5,
+  "unit": "pH units",
+  "key_html": "cards: ph<br><b>3.5 pH units</b>"
+ },
+ "C2D6": {
+  "tier": "vent",
+  "fmt": "tools",
+  "cards": [
+   "condhyd"
+  ],
+  "seed1_params": {
+   "a": 19,
+   "b": 14
+  },
+  "seed1_answer": 31,
+  "unit": "water molecules",
+  "key_html": "cards: condhyd<br><b>31 water molecules</b>"
+ }
+}

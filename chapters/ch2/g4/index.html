@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>II.4 Doors and Gates · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch2 g4">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER II</a>
+<div class="tb-title"><small>II.4 · CHAPTER II · THE CHEMICAL WORKSHOP</small>Doors and Gates</div>
+</div></header>
+<nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "g4",
+ "idx": 4,
+ "ch": 2,
+ "code": "II.4",
+ "title": "Doors and Gates",
+ "anchor": "Singer and Nicolson (1972)",
+ "crisis": "Callback to I.1: the wall has no doors. Sugar waits outside; waste waits inside.",
+ "prev": "../g3/index.html",
+ "next": "../ride.html",
+ "nextLabel": "MIRA ASKS · Chapter II",
+ "toy": {
+  "name": "MEMBRANE PERMEABILITY RIG",
+  "goal": "Link rising pigment leakage to membrane damage, and route each cargo through the right door.",
+  "fail": "Unrinsed beetroot gives high readings at every temperature and the bench flags it; a pump without ATP stops and cargo drifts back down its gradient.",
+  "controls": "Rinse step; temperature slider; alcohol concentration slider; time slider; colorimeter read; hologram door toggles (channel, carrier, pump) with an ATP budget.",
+  "constraints": "Beetroot cylinders of equal size. Absorbance rises with pigment released.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Rinse first",
+    "goal": "Rinse the beetroot, then read the cold bath. Pass: rinsed and low reading."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Heat damage",
+    "goal": "Show that leakage rises sharply as temperature passes about 50 °C. Pass: readings at a cool and a hot temperature recorded."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Alcohol damage",
+    "goal": "Show that leakage rises with alcohol concentration. Pass: low and high alcohol readings recorded."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Right door, right cargo",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Route oxygen, water, glucose and an ion through the right door, and move cargo against its gradient with a pump. Pass: every cargo routed correctly and the pump runs on ATP."
+   }
+  ],
+  "par": "★ M1–M2 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "UNRINSED BEETROOT",
+   "what": "Cutting releases pigment from damaged cells on the surface. If the cylinders are not rinsed, every reading is high, even in the cold, and the bench flags it."
+  }
+ },
+ "field": {
+  "name": "SUGAR-POOR POOL",
+  "setting": "The Organism sits in a sugar-poor pool. Sugar outside is scarce; sugar inside is higher.",
+  "goal": "Choose the doors and pumps that feed the Organism, and count the ATP the pumps spend.",
+  "controls": "Toggle channels, carriers and pumps; set the ATP budget; RUN.",
+  "scoring": "★ sugar enters · ★★ with the right pump count · ★★★ plus least ATP.",
+  "lines": "Pip: “Just open holes.” Mira: “Holes leak both ways. It needs pumps.”",
+  "time": "4 min"
+ },
+ "log": {
+  "version": "v2.4",
+  "title": "Doors Installed. Bill Pending.",
+  "entries": [
+   {
+    "tag": "NEW FEATURE",
+    "t": "Selective permeability: channels, carriers, pumps and aquaporins."
+   },
+   {
+    "tag": "HARDWARE",
+    "t": "Fluid mosaic membrane: proteins in and through a fluid bilayer."
+   },
+   {
+    "tag": "THE NUMBERS",
+    "t": "Beetroot leakage rises sharply above about 50 °C as membranes lose order."
+   },
+   {
+    "tag": "WONTFIX",
+    "t": "Pumps cost ATP. Ticket reassigned to Chapter III."
+   },
+   {
+    "tag": "LEDGER",
+    "t": "Davson and Danielli (1935). Singer and Nicolson (1972). Agre (1992)."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Chapter III · Power Plant: someone has to pay for all of it."
+   }
+  ],
+  "online": {
+   "card": "MEMBRANE DOORS · ONLINE",
+   "on": "Sugar in, waste out, water through aquaporins.",
+   "off": "An energy supply for the pumps.",
+   "next": "Chapter II · MIRA ASKS"
+  }
+ },
+ "cards": [
+  "selective",
+  "facilitated",
+  "active",
+  "hist-mosaic"
+ ]
+};
+</script>
+<script src="../notes-data.js"></script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

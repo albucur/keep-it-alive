@@ -131,7 +131,13 @@
     if (f === 'archive') return { href: r + 'archive/index.html', label: '← SPECIMEN DRAWER' };
     if (f === 'hub') return { href: r + 'index.html', label: '← THE TANK' };
     if (f === 'ch1') return { href: r + 'chapters/ch1/index.html', label: '← CHAPTER I' };
+    if (f === 'ch2') return { href: r + 'chapters/ch2/index.html', label: '← CHAPTER II' };
+    if (f === 'ride-ch2') return { href: r + 'chapters/ch2/ride.html?resume=1', label: '← BACK TO MIRA ASKS' };
     if (f === 'ride' || f === 'ride-ch1') return { href: r + 'chapters/ch1/ride.html?resume=1', label: '← BACK TO MIRA ASKS' };
+    if ((m = /^ch2g([1-4])$/.exec(f))) {
+      var saved2 = null; try { saved2 = JSON.parse(ss('kia.ret.' + f) || 'null'); } catch (e) { }
+      return { href: r + 'chapters/ch2/g' + m[1] + '/index.html' + (saved2 && saved2.tab ? saved2.tab : ''), label: '← BACK TO II.' + m[1], key: f };
+    }
     if ((m = /^ch1f([1-3])$/.exec(f))) {
       var saved = null; try { saved = JSON.parse(ss('kia.ret.' + f) || 'null'); } catch (e) { }
       return { href: r + 'chapters/ch1/f' + m[1] + '/index.html' + (saved && saved.tab ? saved.tab : ''), label: '← BACK TO I.' + m[1], key: f };

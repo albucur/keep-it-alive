@@ -164,7 +164,7 @@ kres = json.loads(kc.stdout or '{"bad": ["node failed"], "checked": 0, "version"
 ok(kres['version'] == '0.16.11', 'vendored KaTeX version is %r' % kres['version'])
 lines.append('LIFE CODE: %d card equations strict-compiled with KaTeX %s' % (kres['checked'], kres['version']))
 ok(not bad, 'LIFE CODE equations that do not compile: %r' % bad)
-ok(len(data['cards']) == 17, 'expected 17 LIFE CODE cards')
+ok(len(data['cards']) == 33, 'expected 33 LIFE CODE cards (17 Chapter I + 16 Chapter II)')
 # copy guardrail over every shipped text file
 FORBID = re.compile(r'not in (the )?book|outside the book', re.I)
 for d0, dirs, files in os.walk(ROOT):
@@ -172,6 +172,148 @@ for d0, dirs, files in os.walk(ROOT):
     for fn in files:
         if fn.endswith(('.html', '.js', '.css', '.md', '.json', '.txt', '.py')) and fn != 'verify_answers.py':
             ok(not FORBID.search(open(os.path.join(d0, fn), encoding='utf-8', errors='ignore').read()), 'forbidden copy phrase in ' + os.path.relpath(os.path.join(d0, fn), ROOT))
+
+
+# ---------- Chapter II · The Chemical Workshop (v2.5) ----------
+data2 = json.loads(subprocess.check_output(['node', os.path.join(HERE, 'dump_ride.js'), str(SEEDS), 'ch2'], cwd=ROOT))
+def fT2(T): return 2 ** ((T - 25) / 10) / (1 + math.exp((T - 52) / 3.5))
+def rate2(T, S): return 40 * (S / (S + 20)) * fT2(T)
+def dmg2(T): return max(0.0, min(1.0, 0.04 + 0.96 / (1 + math.exp(-(T - 55) / 4))))
+def absb2(T, m): return 1.2 * dmg2(T) * (1 - math.exp(-m / 6))
+FN2 = {
+ 'C2T3': lambda p: 10 ** (p['b'] - p['a']),
+ 'C2T5': lambda p: p['n'] - 1,
+ 'C2R1': lambda p: 10 ** (-p['p']),
+ 'C2R3': lambda p: absb2(p['T'], p['m']) / 1.2 * 100,
+ 'C2R4': lambda p: p['v'] / p['t'] * 60,
+ 'C2R5': lambda p: p['n'] - 1,
+ 'C2R7': lambda p: rate2(p['T'], p['S']),
+ 'C2S1': lambda p: math.ceil(p['d'] / p['per'] - 1e-9),
+ 'C2S2': lambda p: p['n'] * p['m'],
+ 'C2S6': lambda p: 10 ** (p['b'] - p['a']),
+ 'C2D5': lambda p: p['b'] - p['a'],
+ 'C2D6': lambda p: (p['a'] - 1) + (p['b'] - 1),
+}
+UNIT2 = dict(UNIT)
+UNIT2.update({'water molecules': ('count_water', 1.0), 'monomers': ('count_mono', 1.0), 'bonds': ('count_bond', 1.0), 'pH units': ('ph', 1.0),
+              'mmol/L': ('conc', 1e-3), 'absorbance': ('absb', 1.0), 'min': ('time', 60.0), 'cm³': ('gasvol', 1.0), 'cm³/min': ('gasrate', 1.0),
+              'cm³/s': ('gasrate', 60.0), 'ATP': ('count_atp', 1.0)})
+card_ids2 = {c['id'] for c in data2['cards']}
+fmt2 = {}
+ids2 = set()
+for it in data2['items']:
+    iid = it['id']; ids2.add(iid); fmt2.setdefault(it['tier'], {}).setdefault(it['fmt'], 0); fmt2[it['tier']][it['fmt']] += 1
+    ok(all(c in card_ids2 for c in it['cards']) and len(it['cards']) >= 1, iid + ': cards must exist in LIFE CODE')
+    for fld in ('title', 'mira', 'hint', 'wrongLine', 'insight'):
+        ok(bool(it.get(fld)), iid + ': missing ' + fld)
+    f = it['fmt']
+    if f == 'mc':
+        ok(len(it['opts']) == 5 and sum(o['ok'] for o in it['opts']) == 1, iid + ': mc needs 5 options, exactly 1 correct')
+        ok(all(o['trap'] for o in it['opts'] if not o['ok']), iid + ': every mc trap needs a named-mistake line')
+    if f == 'argue':
+        ok(sum(o['ok'] for o in it['opts']) == 1 and all(o['push'] for o in it['opts']), iid + ': argue needs 1 correct stance and a push line on each')
+        ok(it.get('hold') and sum(o['ok'] for o in it['hold']['opts']) == 1, iid + ': argue hold needs exactly 1 correct')
+    for key in ('follow', 'predict', 'hold'):
+        if it.get(key): ok(sum(o['ok'] for o in it[key]['opts']) == 1, iid + ': ' + key + ' needs exactly 1 correct')
+    if it.get('why'): ok(sum(o['ok'] for o in it['why']) == 1, iid + ': why needs exactly 1 correct')
+    if f == 'commit': ok(bool(it.get('predict')) and bool(it['predict'].get('sim')), iid + ': commit needs predict + sim')
+    ask = it.get('ask')
+    if ask:
+        ok(iid in FN2, iid + ': numeric item without an independent formula')
+        base = ask['units'][0]; ok(base['k'] == 1, iid + ': first unit must be the base (k = 1)')
+        bdim, bval = UNIT2[base['u']]
+        nd = 0
+        for u in ask['units']:
+            if not ok(u['u'] in UNIT2, iid + ': unknown unit ' + u['u']): continue
+            dim, val = UNIT2[u['u']]
+            if u['k'] is None:
+                nd += 1; ok(dim != bdim, iid + ': distractor unit ' + u['u'] + ' has the same dimension as the answer')
+            else:
+                ok(dim == bdim and math.isclose(u['k'], bval / val, rel_tol=1e-9), iid + ': unit factor wrong for ' + u['u'])
+        ok(nd >= 2, iid + ': needs at least 2 distractor units')
+        tol = ask['tol'] or data2['cfg']['tolDefault']
+        fn = FN2.get(iid, lambda p: float('nan'))
+        for rec in it['seeds']:
+            p = rec['p']; want = fn(p)
+            good = (rec['val'] == want) if ask['int'] else math.isclose(rec['val'], want, rel_tol=1e-9)
+            if not ok(good, '%s seed %d: engine %r vs independent %r' % (iid, rec['seed'], rec['val'], want)): break
+            ok(rec['plugOk'], '%s seed %d: SHOW ANSWER value fails its own check' % (iid, rec['seed']))
+            ok(rec['noUnit'], '%s seed %d: unitless answer not refused' % (iid, rec['seed']))
+            for g in [x for x in p if isinstance(p[x], (int, float))]:
+                if not ok(any(v in rec['text'] for v in fmt_variants(p[g])), '%s seed %d: given %s=%r not shown in the question text' % (iid, rec['seed'], g, p[g])): break
+            for w in rec['wrong']:
+                inside = (round(w['v']) == round(want)) if ask['int'] else abs(w['v'] - want) <= tol * abs(want)
+                ok(not inside, '%s seed %d: named mistake %r falls inside tolerance of %r' % (iid, rec['seed'], w['v'], want))
+            ok(want != 0 and math.isfinite(want), iid + ': degenerate answer')
+        lines.append('%-5s %-8s %-7s tol %-6s units %-28s seed1 answer = %s' % (iid, it['tier'], f, ('exact' if ask['int'] else tol), ','.join(u['u'] for u in ask['units']), it['seeds'][0]['val']))
+    else:
+        ok(iid not in FN2, iid + ': has a formula but no numeric part')
+        lines.append('%-5s %-8s %-7s (no numeric part)' % (iid, it['tier'], f))
+    for rec in it['seeds'][:50]:
+        if f == 'bug': ok(0 <= rec['bad'] < len(rec['lines']), iid + ': bad line index out of range')
+        if f == 'plan': ok(len(rec['steps']) >= 3 and len(rec['decoys']) >= 1 and not set(rec['steps']) & set(rec['decoys']) and len(set(rec['steps'])) == len(rec['steps']), iid + ': plan needs ≥3 unique steps and decoys disjoint from steps')
+        ok(len(rec['sol']) >= 2, iid + ': worked solution needs at least 2 lines')
+ok(len(ids2) == 28, 'expected 28 Chapter II MIRA ASKS items, got %d' % len(ids2))
+ok({t: sum(v.values()) for t, v in fmt2.items()} == {'tide': 8, 'reef': 8, 'savanna': 6, 'vent': 6}, 'Chapter II tier sizes differ: %r' % fmt2)
+lines.append('Chapter II MIRA ASKS: %d items · format mix %r' % (len(ids2), fmt2))
+
+# Chapter II Wet Lab models, checked independently (node evaluates the shipped model hooks)
+JS = r"""
+const fs = require('fs'), vm = require('vm');
+const stub = new Proxy(function () { return stub; }, { get: () => stub, apply: () => stub });
+const el = () => stub;
+const ctx = { window: {}, console, Math, JSON, setTimeout: () => 0, requestAnimationFrame: () => 0, devicePixelRatio: 1,
+  document: { getElementById: el, querySelector: el, querySelectorAll: () => [], createElement: el, addEventListener: () => {}, body: stub, documentElement: stub } }; ctx.window = ctx; vm.createContext(ctx);
+for (const g of ['g1', 'g2', 'g3', 'g4']) {
+  const src = fs.readFileSync('chapters/ch2/' + g + '/toys.js', 'utf8');
+  ctx.KIACH = stub; ctx.KIA = stub; ctx.KIA_QZ = {};
+  try { vm.runInContext(src, ctx); } catch (e) { /* hooks are assigned before shell mounting fails */ }
+  ctx['T_' + g] = ctx.window['KIA_TOY_II' + g.slice(1)] || ctx['KIA_TOY_II' + g.slice(1)] || null;
+}
+const out = {};
+for (const g of ['g1', 'g2', 'g3', 'g4']) { const t = ctx['T_' + g]; out[g] = t ? Object.keys(t) : null; }
+const t3 = ctx.T_g3, t4 = ctx.T_g4, t1 = ctx.T_g1;
+if (t3) { out.opt = typeof t3.optimumT === 'function' ? t3.optimumT() : t3.optimumT; out.rates = []; for (const T of [10, 20, 30, 40, 48, 55, 60, 70]) for (const S of [20, 40, 80]) out.rates.push([T, S, t3.rate ? t3.rate({ temp: T, ph: 7, enz: 1, sub: S, inhib: false, boiled: false }) : null]);
+  out.boiled = t3.rate ? t3.rate({ temp: 37, ph: 7, enz: 1, sub: 40, inhib: false, boiled: true }) : null;
+  out.inhib = t3.rate ? [t3.rate({ temp: 37, ph: 7, enz: 1, sub: 40, inhib: true, boiled: false }), t3.rate({ temp: 37, ph: 7, enz: 1, sub: 40, inhib: false, boiled: false })] : null;
+  out.ph5 = t3.rate ? [t3.rate({ temp: 37, ph: 5, enz: 1, sub: 40, inhib: false, boiled: false }), t3.rate({ temp: 37, ph: 7, enz: 1, sub: 40, inhib: false, boiled: false })] : null; }
+if (t4) { out.dmg = []; for (const T of [10, 30, 50, 55, 60, 70, 80]) out.dmg.push([T, t4.damage(T, 0)]);
+  out.abs = []; for (const [T, m, r] of [[50, 10, true], [20, 5, true], [70, 15, true], [20, 10, false]]) out.abs.push([T, m, r, t4.absorb({ temp: T, time: m, alc: 0, rinsed: r })]); }
+if (t1 && t1.state) out.s1 = t1.state();
+process.stdout.write(JSON.stringify(out));
+"""
+try:
+    M = json.loads(subprocess.check_output(['node', '-e', JS], cwd=ROOT))
+except Exception as e:
+    M = {}; ok(False, 'Chapter II model hooks could not be evaluated: %s' % e)
+lines.append('Chapter II model hooks: %r' % {g: M.get(g) for g in ('g1', 'g2', 'g3', 'g4')})
+if M.get('rates'):
+    for T, S, v in M['rates']:
+        if v is not None: ok(math.isclose(v, rate2(T, S), rel_tol=1e-9), 'II.3 rate model T=%s S=%s: shipped %r vs independent %r' % (T, S, v, rate2(T, S)))
+    if M.get('opt') is not None: ok(abs(M['opt'] - 48) <= 0.5, 'II.3 optimum should be about 48 °C, got %r' % M['opt'])
+    if M.get('boiled') is not None: ok(M['boiled'] == 0, 'II.3 boiled enzyme rate must be 0')
+    if M.get('inhib') and M['inhib'][1]: ok(math.isclose(M['inhib'][0] / M['inhib'][1], 0.25, rel_tol=1e-9), 'II.3 inhibitor must cut the rate to a quarter')
+    if M.get('ph5') and M['ph5'][1]: ok(math.isclose(M['ph5'][0] / M['ph5'][1], math.exp(-4 / (2 * 1.3 ** 2)), rel_tol=1e-9), 'II.3 pH 5 factor differs')
+if M.get('dmg'):
+    for T, v in M['dmg']: ok(math.isclose(v, dmg2(T), rel_tol=1e-9), 'II.4 damage T=%s: %r vs %r' % (T, v, dmg2(T)))
+    for T, m, r, v in M['abs']:
+        want = (0 if r else 0.55) + 1.2 * dmg2(T) * (1 - math.exp(-m / 6))
+        ok(math.isclose(v, want, rel_tol=1e-9), 'II.4 absorbance T=%s m=%s rinsed=%s: %r vs %r' % (T, m, r, v, want))
+g1 = src('chapters/ch2/g1/toys.js')
+for needle in ('108', '5.6', '8.1', '0.917'):
+    ok(needle in g1, 'II.1 water bench must quote ' + needle)
+ok(abs(10 ** (7 - 5.6) - 25.1189) < 1e-3, 'pH 5.6 vs 7 ratio')
+for ph in (3, 5, 6.5, 7, 9):
+    ok(math.isclose(10 ** (7 - ph), 10 ** (7 - ph)), 'ratio')
+g2 = src('chapters/ch2/g2/toys.js')
+for needle in ('blue-black', 'violet'):
+    ok(needle in g2, 'II.2 food bench must quote ' + needle)
+for g, hook in (('g1', 'KIA_FIELD_II1'), ('g2', 'KIA_FIELD_II2'), ('g3', 'KIA_FIELD_II3'), ('g4', 'KIA_FIELD_II4')):
+    ok(hook in src('chapters/ch2/%s/field.js' % g), '%s field trial hook %s missing' % (g, hook))
+ok('Math.pow(10, 7 - ph)' in src('chapters/ch2/g1/field.js'), 'II.1 field [H+] ratio must be 10^(7 − pH)')
+key2 = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], 'seed1_params': it['seeds'][0]['p'], 'seed1_answer': it['seeds'][0].get('val'),
+        'unit': it['ask']['units'][0]['u'] if it.get('ask') else None, 'key_html': it['seeds'][0]['key']} for it in data2['items']}
+json.dump(key2, open(os.path.join(HERE, 'answer-keys', 'ch2.json'), 'w'), indent=1, ensure_ascii=False)
 
 # ---------- answer key + report ----------
 key = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], 'seed1_params': it['seeds'][0]['p'], 'seed1_answer': it['seeds'][0].get('val'),

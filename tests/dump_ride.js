@@ -1,9 +1,9 @@
 // tests/dump_ride.js - loads the shipped checkride files in a stub window and dumps params/answers for N seeds as JSON.
 const path = require('path'), fs = require('fs'), vm = require('vm');
-const root = path.join(__dirname, '..'), N = +(process.argv[2] || 200);
+const root = path.join(__dirname, '..'), N = +(process.argv[2] || 200), CH = process.argv[3] === 'ch2' ? 'ch2' : 'ch1';
 const ctx = { window: {}, document: { getElementById: () => null }, console, Math, JSON, Date, performance: { now: () => 0 } };
 ctx.window = ctx; vm.createContext(ctx);
-['assets/js/ride-config.js', 'chapters/ch1/ride-data.js', 'assets/js/ride.js'].forEach(f => vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, { filename: f }));
+['assets/js/ride-config.js', 'chapters/' + CH + '/ride-data.js', 'assets/js/ride.js'].forEach(f => vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, { filename: f }));
 const D = ctx.KIA_RIDE_DATA, E = ctx.KIA_RIDE_ENGINE, CFG = ctx.KIA_RIDE_CFG;
 const out = { cfg: { tiers: CFG.tiers.map(t => ({ key: t.key, draw: t.draw, pass: t.pass })), fuelStart: CFG.fuelStart, hintCost: CFG.hintCost, hintCredit: CFG.hintCredit, tolDefault: CFG.tolDefault, stem: CFG.stem }, items: [] };
 for (const it of D.items) {

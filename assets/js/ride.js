@@ -62,7 +62,10 @@
   }
   window.KIA_RIDE_ENGINE = { rng: rng, draw: draw, params: params, stagesFor: stagesFor, checkNum: checkNum, correctFor: correctFor, keyFor: keyFor, parseNum: parseNum, hash: hash };
   var root = document.getElementById('ride-root');
+  /* v2.5: one engine serves every chapter; the page's data-ride names the chapter (ch1 default). */
+  var CHL = CHN === 2 ? 'CHAPTER II' : 'CHAPTER I';
   if (!root) return;
+  var CHN = document.documentElement && document.documentElement.getAttribute('data-ride') === 'ch2' ? 2 : 1;
   /* ---------------- page UI ---------------- */
   var R = K.root(), RUN = null;
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
@@ -75,19 +78,19 @@
   }
   function home() {
     RUN = null; ribbon();
-    var st = K.state.ride;
-    var h = '<div class="ride-home"><div class="ride-hero">' + portrait('mira-examiner') + '<div><span class="chip amber">MIRA ASKS · CHAPTER I</span><h1>Rounds</h1><p class="mira-line">“' + D.homeLine + '”</p></div></div>' +
+    var st = K.rideOf(CHN);
+    var h = '<div class="ride-home"><div class="ride-hero">' + portrait('mira-examiner') + '<div><span class="chip amber">MIRA ASKS · ' + CHL + '</span><h1>Rounds</h1><p class="mira-line">“' + D.homeLine + '”</p></div></div>' +
       '<div class="tier-grid">';
     CFG.tiers.forEach(function (t) {
-      var open = K.tierOpen(t.key), cloaked = t.cloaked && !open, s = st[t.key];
+      var open = K.tierOpen(t.key, CHN), cloaked = t.cloaked && !open, s = st[t.key];
       h += '<button type="button" class="tier-btn' + (open ? '' : ' locked') + (s.cleared ? ' cleared' : '') + '" data-tier="' + t.key + '"' + (open ? '' : ' aria-disabled="true"') + '>' +
         '<span class="tb-name">' + (cloaked ? '? · CLOAKED' : t.name + (t.cloaked ? ' (CLOAKED)' : '')) + '</span><span class="tb-zone">' + (cloaked ? 'Unlocks when you pass Savanna Deck' : t.zone) + '</span>' +
         '<span class="tb-rule">' + (cloaked ? '' : t.draw + ' questions · pass ' + t.pass + ' · ' + t.tests) + '</span><span class="tb-state">' + (s.cleared ? 'CLEARED ✓' + (s.perfect ? ' · PERFECT' : '') : open ? 'OPEN' : 'SEALED · ' + t.unlock) + '</span></button>';
     });
-    h += '</div>' + '<div class="panel stem"><b>' + CFG.stem + '</b><ul>' + CFG.checklist.map(function (c) { return '<li>' + c + '</li>'; }).join('') + '</ul><p class="muted">Right answers add depth; wrong ones spike the pressure but the dive goes on. One hint per question costs ' + CFG.hintCost + ' reserves and caps that question at half credit. No timer.</p><p class="muted">' + D.pipLine + '</p></div>' + (K.state.viable ? '<p class="viable-stamp">MEMBRANE · VIABLE ✓</p>' : '') + '</div>';
+    h += '</div>' + '<div class="panel stem"><b>' + CFG.stem + '</b><ul>' + CFG.checklist.map(function (c) { return '<li>' + c + '</li>'; }).join('') + '</ul><p class="muted">Right answers add depth; wrong ones spike the pressure but the dive goes on. One hint per question costs ' + CFG.hintCost + ' reserves and caps that question at half credit. No timer.</p><p class="muted">' + D.pipLine + '</p></div>' + (K.viableOf(CHN) ? '<p class="viable-stamp">' + (CHN === 2 ? 'CHEMISTRY · STABLE ✓' : 'MEMBRANE · VIABLE ✓') + '</p>' : '') + '</div>';
     root.innerHTML = h;
-    root.querySelectorAll('.tier-btn').forEach(function (b) { b.onclick = function () { var k = b.getAttribute('data-tier'); if (!K.tierOpen(k)) { toast(k === 'tide' ? 'Mira: “Finish the files. Then we\u2019ll see.”' : 'Sealed. ' + tierCfg(k).unlock + '.'); return; } begin(k); }; });
-    if (!K.chapterDone() && !K.preview()) root.querySelector('.tier-grid').insertAdjacentHTML('beforebegin', '<p class="panel"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> Complete I.1, I.2 and I.3 to open the Tide Pool.</p>');
+    root.querySelectorAll('.tier-btn').forEach(function (b) { b.onclick = function () { var k = b.getAttribute('data-tier'); if (!K.tierOpen(k, CHN)) { toast(k === 'tide' ? 'Mira: “Finish the files. Then we\u2019ll see.”' : 'Sealed. ' + tierCfg(k).unlock + '.'); return; } begin(k); }; });
+    if (!(CHN === 2 ? K.chapter2Done() : K.chapterDone()) && !K.preview()) root.querySelector('.tier-grid').insertAdjacentHTML('beforebegin', '<p class="panel"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> ' + (CHN === 2 ? 'Complete II.1, II.2, II.3 and II.4 to open the Tide Pool.' : 'Complete I.1, I.2 and I.3 to open the Tide Pool.') + '</p>');
   }
   function toast(m) { var t = el('div', 'toast', m); document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3500); }
   /* one painted 1280x720 (16:9) establishing frame per depth, set as tier.art in ride-config.js.
@@ -97,7 +100,7 @@
   function zoneIntro(key, cont) {
     var t = tierCfg(key);
     root.innerHTML = '<div class="zone-intro' + (t.art ? ' has-art' : '') + '"><div class="zone-art art-slot" data-art-slot="zone-' + key + '">' + (t.art ? '<img src="' + R + t.art + '" alt="' + t.name + ': establishing view" width="1280" height="720" decoding="async">' : '<span class="zone-ph">' + t.name + '</span>') + '</div>' +
-      '<div class="zone-card"><span class="chip amber">MIRA ASKS · CHAPTER I</span><h2>' + t.name + '</h2><p class="muted zone-meta">' + t.zone + '</p><p>' + t.tests + '.</p><p class="zone-rule"><b>' + t.draw + '</b> questions · pass <b>' + t.pass + '</b>' + (t.certifies ? ' · certifies the chapter' : '') + '</p><p class="muted">' + CFG.stem + '</p><p class="zone-btns"><button type="button" class="btn teal" data-begin>BEGIN ROUNDS</button> <button type="button" class="btn ghost" data-zone-back>OTHER DEPTHS</button></p></div></div>';
+      '<div class="zone-card"><span class="chip amber">MIRA ASKS · ' + CHL + '</span><h2>' + t.name + '</h2><p class="muted zone-meta">' + t.zone + '</p><p>' + t.tests + '.</p><p class="zone-rule"><b>' + t.draw + '</b> questions · pass <b>' + t.pass + '</b>' + (t.certifies ? ' · certifies the chapter' : '') + '</p><p class="muted">' + CFG.stem + '</p><p class="zone-btns"><button type="button" class="btn teal" data-begin>BEGIN ROUNDS</button> <button type="button" class="btn ghost" data-zone-back>OTHER DEPTHS</button></p></div></div>';
     root.querySelector('[data-begin]').onclick = cont;
     root.querySelector('[data-zone-back]').onclick = home;
     KIASH.refresh();
@@ -243,14 +246,14 @@
   function results() {
     RUN.over = true; ribbon();
     var t = RUN.cfg, score = RUN.credits.reduce(function (a, b) { return a + b; }, 0), cleared = score >= t.pass, perfect = score === RUN.items.length && RUN.skipped === 0;
-    var wasViable = !!K.state.viable, wasVent = K.tierOpen('vent');
-    K.rideResult(t.key, score, cleared, perfect);
+    var wasViable = K.viableOf(CHN), wasVent = K.tierOpen('vent', CHN);
+    K.rideResult(t.key, score, cleared, perfect, CHN);
     var missed = []; RUN.items.forEach(function (it, i) { if (RUN.credits[i] < 1) it.cards.forEach(function (c) { if (missed.indexOf(c) < 0) missed.push(c); }); });
     var h = '<div class="ride-results panel"><h1>' + (cleared ? 'SURFACED · CLEARED' : 'NOT TODAY') + '</h1><p class="score">' + score + ' / ' + RUN.items.length + ' depth · needed ' + t.pass + ' in the ' + t.name + (RUN.skipped ? ' · ' + RUN.skipped + ' skipped' : '') + '</p>';
-    if (cleared && t.certifies) h += '<p class="viable-stamp">MEMBRANE · VIABLE ✓</p>' + (!wasViable ? '<p class="mira-line">Mira (half-smile): “' + D.certLine + '”</p>' : '');
+    if (cleared && t.certifies) h += '<p class="viable-stamp">' + (CHN === 2 ? 'CHEMISTRY · STABLE ✓' : 'MEMBRANE · VIABLE ✓') + '</p>' + (!wasViable ? '<p class="mira-line">Mira (half-smile): “' + D.certLine + '”</p>' : '');
     if (cleared && t.key === 'savanna' && !wasVent) h += '<p class="mira-line">“' + D.perfectLine + '”</p>';
     if (cleared && t.key === 'vent') h += '<p class="mira-line">“' + D.topLine + '”</p>';
-    if (missed.length) h += '<h3>REVIEW THESE LIFE CODE CARDS</h3><div class="row gap">' + missed.map(function (c) { var cd = KIA_DECK.byId[c]; return cd ? '<a class="btn ghost small" href="' + R + 'deck/index.html?from=ride#' + c + '">' + cd.title.replace(/<[^>]+>/g, '') + '</a>' : ''; }).join('') + '</div>';
+    if (missed.length) h += '<h3>REVIEW THESE LIFE CODE CARDS</h3><div class="row gap">' + missed.map(function (c) { var cd = KIA_DECK.byId[c]; return cd ? '<a class="btn ghost small" href="' + R + 'deck/index.html?from=' + (CHN === 2 ? 'ride-ch2' : 'ride') + '#' + c + '">' + cd.title.replace(/<[^>]+>/g, '') + '</a>' : ''; }).join('') + '</div>';
     h += '<div class="row gap" style="margin-top:1rem"><button type="button" class="btn" data-home>ALL TIERS</button><button type="button" class="btn teal" data-again>DIVE AGAIN</button></div></div>';
     root.innerHTML = h;
     root.querySelector('[data-home]').onclick = home; root.querySelector('[data-again]').onclick = function () { begin(t.key); };

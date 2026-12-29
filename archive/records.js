@@ -46,5 +46,50 @@ window.KIA_RECORDS = [
   ],
   "hook": "{P}: \"A puck-sized cell. Asking for a friend.\"",
   "status": "OPEN · closes in Chapter V"
+ },
+ {
+  "id": "sd-water-compound",
+  "type": "FIELD NOTE",
+  "title": "Water, the Retired Element",
+  "unlock": "after II.1",
+  "gate": "g1",
+  "thumb": "assets/art/ch02/ch02-sd1.webp",
+  "body": [
+   "For most of history water was counted as one of the four elements, with earth, air and fire.",
+   "Cavendish burned “inflammable air” and found dew on the glass. He first thought the water had been released from the air.",
+   "Lavoisier repeated the experiment in 1783 and argued that water was made, not released: a compound of hydrogen and oxygen. He named hydrogen “water-former”."
+  ],
+  "hook": "Mira: “Four elements. Then someone lit one of them.”",
+  "status": ""
+ },
+ {
+  "id": "sd-life-force",
+  "type": "RIVALRY FILE",
+  "title": "The Life Force on Trial",
+  "unlock": "after II.2",
+  "gate": "g2",
+  "thumb": "assets/art/ch02/ch02-sd2.webp",
+  "body": [
+   "Many chemists believed living things made their substances with a special vital force that no laboratory could copy.",
+   "In 1828 Friedrich Wöhler heated ammonium cyanate and got urea, a compound from urine. The starting salt was made from inorganic material.",
+   "The belief did not vanish overnight. But a substance made by living things had been made in a flask, and chemistry never quite went back."
+  ],
+  "hook": "{P}: “The life force lost, and nobody rang a bell.”",
+  "status": ""
+ },
+ {
+  "id": "sd-aquaporin",
+  "type": "FIELD NOTE",
+  "title": "The Contaminant That Opened the Door",
+  "unlock": "after II.4",
+  "gate": "g4",
+  "thumb": "assets/art/ch02/ch02-sd3.webp",
+  "body": [
+   "Peter Agre’s team was studying proteins of the red blood cell when a protein kept showing up that they were not looking for.",
+   "The unwanted protein turned out to let water through membranes: the first aquaporin, reported in 1992.",
+   "It explained how water crosses membranes faster than the bilayer alone allows. Nobel Prize in Chemistry, 2003."
+  ],
+  "hook": "Mira: “They were looking for something else. Lucky for every cell.”",
+  "status": ""
  }
 ];

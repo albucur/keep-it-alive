@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>II.2 Four Kinds of Brick · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch2 g2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER II</a>
+<div class="tb-title"><small>II.2 · CHAPTER II · THE CHEMICAL WORKSHOP</small>Four Kinds of Brick</div>
+</div></header>
+<nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "g2",
+ "idx": 2,
+ "ch": 2,
+ "code": "II.2",
+ "title": "Four Kinds of Brick",
+ "anchor": "Emil Fischer (1890s–1906)",
+ "crisis": "The Organism needs energy stores, structures and information carriers, and has none of them built.",
+ "prev": "../g1/index.html",
+ "next": "../g3/index.html",
+ "nextLabel": "II.3 · The Catalyst Bench",
+ "toy": {
+  "name": "FOOD TEST BENCH",
+  "goal": "Identify each sample from its colour change and link it to a job in the cell.",
+  "fail": "Benedict’s without heating stays blue even with sugar present, and the log explains. A wrong call is corrected by the bench log with the colour side by side.",
+  "controls": "Pick a sample (pondweed, seed oil, egg white, glucose solution, mystery tube), pick a reagent (iodine, Benedict’s, Biuret, ethanol), toggle heat and run the timer; use the hologram SNAP / PULL tool to join or split chains.",
+  "constraints": "Each reagent tests one kind of molecule. Benedict’s needs heat.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Find the starch",
+    "goal": "Use iodine to find which sample stores starch. Pass: pondweed turns blue-black."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Find the sugar",
+    "goal": "Use Benedict’s with heat to find the reducing sugar. Pass: glucose turns brick-red after heating."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Protein and fat",
+    "goal": "Identify egg white with Biuret and seed oil with the ethanol emulsion test. Pass: violet protein, cloudy white emulsion."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "The mystery tube",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Identify the mystery tube with the right tests and name its job. Pass: correct molecule and job."
+   }
+  ],
+  "par": "★ M1–M3 passed · ★★ plus M4 · ★★★ plus no wrong calls.",
+  "breakrule": {
+   "name": "BENEDICT’S WITHOUT HEAT",
+   "what": "Benedict’s reagent needs heat. Without it the tube stays blue even when sugar is present, a false negative. The log explains."
+  }
+ },
+ "field": {
+  "name": "PANTRY AUDIT",
+  "setting": "The stores bay. Four unlabelled jars came back from the reef: the crew must know what each one holds before it goes into the Organism.",
+  "goal": "Identify all four jars from colour tests and match each to its job.",
+  "controls": "Pick a jar and a test; record the result; assign the molecule and its job.",
+  "scoring": "★ 2 jars right · ★★ 3 jars · ★★★ all 4 jars with jobs.",
+  "lines": "Pip: “They all look like soup.” Mira: “Soup has a recipe. Find it.”",
+  "time": "4 min"
+ },
+ "log": {
+  "version": "v2.2",
+  "title": "Four Bricks. No Bricklayer.",
+  "entries": [
+   {
+    "tag": "NEW FEATURE",
+    "t": "Monomers joined by condensation; chains split by hydrolysis."
+   },
+   {
+    "tag": "HARDWARE",
+    "t": "Sugars, lipids, proteins, nucleic acids."
+   },
+   {
+    "tag": "THE NUMBERS",
+    "t": "Fischer’s peptides: about 18 units by 1906. Cells: thousands of links in seconds."
+   },
+   {
+    "tag": "DEPRECATED",
+    "t": "“Food is food.” Four kinds of molecule, four kinds of job."
+   },
+   {
+    "tag": "LEDGER",
+    "t": "Wöhler (1828) for urea without a life force. Fischer (1902) for chains."
+   },
+   {
+    "tag": "NEXT",
+    "t": "v2.3: speed up the chemistry."
+   }
+  ],
+  "online": {
+   "card": "BUILDING BLOCKS · ONLINE",
+   "on": "Stores, structures and sequences built from small units.",
+   "off": "Fast reactions. Doors.",
+   "next": "II.3 · The Catalyst Bench"
+  }
+ },
+ "cards": [
+  "macromol",
+  "condhyd"
+ ]
+};
+</script>
+<script src="../notes-data.js"></script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>II.3 The Catalyst Bench · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch2 g3">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER II</a>
+<div class="tb-title"><small>II.3 · CHAPTER II · THE CHEMICAL WORKSHOP</small>The Catalyst Bench</div>
+</div></header>
+<nav class="ltabs" aria-label="Lesson sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "g3",
+ "idx": 3,
+ "ch": 2,
+ "code": "II.3",
+ "title": "The Catalyst Bench",
+ "anchor": "Eduard Buchner (1897)",
+ "crisis": "Reactions the Organism needs would take years unaided.",
+ "prev": "../g2/index.html",
+ "next": "../g4/index.html",
+ "nextLabel": "II.4 · Doors and Gates",
+ "toy": {
+  "name": "ENZYME RATE RIG",
+  "goal": "Find the optimum temperature and pH of catalase and explain the fall-off on both sides.",
+  "fail": "Boiled enzyme gives no foam (log: fold lost, pocket gone); an inhibitor flattens the curve even at the optimum.",
+  "controls": "Temperature slider (0–80 °C); pH slider; enzyme amount; substrate concentration; inhibitor drop; boil button; RUN records a point on the live rate graph.",
+  "constraints": "Catalase from potato in hydrogen peroxide. Rate is measured from the oxygen foam collected in 60 s.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Find the optimum",
+    "goal": "Find the temperature where the rate is highest. Pass: a recorded run within 3 °C of the optimum."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Both sides fall",
+    "goal": "Record one run well below and one well above the optimum, both slower. Pass: both recorded."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "pH optimum",
+    "goal": "Find the pH where the rate is highest. Pass: a recorded run within 0.5 of the pH optimum."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Substrate saturation",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Raise substrate until the rate stops rising, then add the inhibitor. Pass: saturation reached and the inhibitor flattens the curve."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "BOILED ENZYME",
+   "what": "Boiling denatures catalase: the fold is lost and the active-site pocket is gone, so no foam forms at any temperature."
+  }
+ },
+ "field": {
+  "name": "FEVER IN THE KELP BAY",
+  "setting": "The kelp bay heater jammed and the water climbed. Enzyme activity in the bay samples dropped.",
+  "goal": "Diagnose why the rate fell and set the bay back to the optimum temperature and pH.",
+  "controls": "Temperature and pH sliders; sample the rate; LOCK IN.",
+  "scoring": "★ correct diagnosis · ★★ plus optimum reset · ★★★ plus no wasted samples.",
+  "lines": "Pip: “It ran out of substrate.” Mira: “Check the fold before you blame the food.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v2.3",
+  "title": "Catalysts Online. Fold Is Fragile.",
+  "entries": [
+   {
+    "tag": "NEW FEATURE",
+    "t": "Enzymes: folded proteins whose active sites lower activation energy."
+   },
+   {
+    "tag": "HARDWARE",
+    "t": "Catalase, from potato. 2 H₂O₂ → 2 H₂O + O₂."
+   },
+   {
+    "tag": "THE NUMBERS",
+    "t": "Optimum near 37 °C and pH 7; denatured above about 60 °C."
+   },
+   {
+    "tag": "DEPRECATED",
+    "t": "“Enzymes are alive.” Buchner’s cell-free juice fermented sugar."
+   },
+   {
+    "tag": "LEDGER",
+    "t": "Fischer (1894) lock and key. Buchner (1897). Sumner (1926). Koshland (1958) induced fit."
+   },
+   {
+    "tag": "NEXT",
+    "t": "v2.4: open the doors."
+   }
+  ],
+  "online": {
+   "card": "ENZYMES · ONLINE",
+   "on": "Reactions run fast enough to keep the Organism alive.",
+   "off": "Doors.",
+   "next": "II.4 · Doors and Gates"
+  }
+ },
+ "cards": [
+  "activation",
+  "lockkey",
+  "denature",
+  "hist-buchner",
+  "dep-alive"
+ ]
+};
+</script>
+<script src="../notes-data.js"></script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

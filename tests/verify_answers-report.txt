@@ -1,5 +1,5 @@
 Keep It Alive v1 · verify_answers report
-seeds per item: 200 · items: 30 · checks passed: 34027 · failed: 0 · warnings: 2
+seeds per item: 200 · items: 30 · checks passed: 52876 · failed: 0 · warnings: 2
 
 C1T1  tide     tools   tol 0.02   units µm⁻¹,µm,µm²,µm³              seed1 answer = 2
 C1T2  tide     tools   tol 0.02   units no unit,nm,nm²,nm³           seed1 answer = 0.43813985771299674
@@ -31,7 +31,37 @@ C1D3  vent     argue   (no numeric part)
 C1D4  vent     argue   (no numeric part)
 C1D5  vent     commit  tol 0.02   units × (no unit),fL,osmol/L,µm³   seed1 answer = 2.033037061881603
 C1D6  vent     tools   tol 0.01   units lipids,nm²,nm³,mol           seed1 answer = 141555.67698125096
-LIFE CODE: 17 card equations strict-compiled with KaTeX 0.16.11
+LIFE CODE: 24 card equations strict-compiled with KaTeX 0.16.11
+C2T1  tide     mc      (no numeric part)
+C2T2  tide     mc      (no numeric part)
+C2T3  tide     tools   tol 0.02   units × (no unit),mol/L,pH units,nm seed1 answer = 1000
+C2T4  tide     mc      (no numeric part)
+C2T5  tide     tools   tol exact  units water molecules,monomers,nm,bonds seed1 answer = 26
+C2T6  tide     mc      (no numeric part)
+C2T7  tide     commit  (no numeric part)
+C2T8  tide     mc      (no numeric part)
+C2R1  reef     tools   tol 0.02   units mol/L,mmol/L,pH units,s      seed1 answer = 0.01
+C2R2  reef     bug     (no numeric part)
+C2R3  reef     tools   tol 0.02   units %,absorbance,°C,min          seed1 answer = 20.585699110506066
+C2R4  reef     tools   tol 0.02   units cm³/min,cm³,min,cm³/s        seed1 answer = 10
+C2R5  reef     tools   tol exact  units water molecules,monomers,nm,bonds seed1 answer = 9
+C2R6  reef     mc      (no numeric part)
+C2R7  reef     tools   tol 0.03   units cm³/min,cm³,min,cm³/s        seed1 answer = 18.854163789974923
+C2R8  reef     plan    (no numeric part)
+C2S1  savanna  tools   tol exact  units pumps,ATP,mmol/L,s           seed1 answer = 4
+C2S2  savanna  tools   tol exact  units ATP,pumps,mmol/L,s           seed1 answer = 40
+C2S3  savanna  mc      (no numeric part)
+C2S4  savanna  mc      (no numeric part)
+C2S5  savanna  bug     (no numeric part)
+C2S6  savanna  tools   tol 0.02   units × (no unit),mol/L,pH units,nm seed1 answer = 10000
+C2D1  vent     argue   (no numeric part)
+C2D2  vent     argue   (no numeric part)
+C2D3  vent     argue   (no numeric part)
+C2D4  vent     mc      (no numeric part)
+C2D5  vent     tools   tol 0.02   units pH units,mol/L,× (no unit),s seed1 answer = 3.5
+C2D6  vent     tools   tol exact  units water molecules,monomers,nm,bonds seed1 answer = 31
+Chapter II MIRA ASKS: 28 items · format mix {'tide': {'mc': 5, 'tools': 2, 'commit': 1}, 'reef': {'tools': 5, 'bug': 1, 'mc': 1, 'plan': 1}, 'savanna': {'tools': 3, 'mc': 2, 'bug': 1}, 'vent': {'argue': 3, 'mc': 1, 'tools': 2}}
+Chapter II model hooks: {'g1': ['state', 'set', 'drop', 'solve'], 'g2': ['result', 'state', 'solve'], 'g3': ['rate', 'optimumT', 'model', 'state', 'solve'], 'g4': ['absorb', 'damage', 'model', 'state', 'solve']}
 
 WARN C1T7: a named-mistake value equals the integer answer in 62 of 200 seeds (harmless: the right answer is checked first, so the student is marked right)
 WARN C1S4: a named-mistake value equals the integer answer in 22 of 200 seeds (harmless: the right answer is checked first, so the student is marked right)

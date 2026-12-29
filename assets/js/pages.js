@@ -38,11 +38,23 @@
       });
       sec.appendChild(g); host.appendChild(sec);
     });
+    LES2.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id);
+      var sec = el('section', ''); sec.innerHTML = '<h2 style="margin-top:1.2rem">' + l.code + ' · ' + l.title + '</h2>';
+      var g = el('div', 'grid');
+      [['toy', 'WET LAB', l.toy, s.toy.stars], ['field', 'FIELD TRIAL', l.field, s.field.stars]].forEach(function (x) {
+        var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (x[3] ? ' done' : ''));
+        if (open) a.href = R + 'chapters/ch2/' + l.id + '/index.html?from=toys#' + x[0]; else a.setAttribute('aria-disabled', 'true');
+        a.innerHTML = '<span class="t-badge">' + (open ? x[1] : 'SEALED') + '</span><span class="t-code">' + ico(x[0]) + l.code + ' · ' + x[1] + '</span><span class="t-title">' + x[2] + '</span>' + stars(x[3]);
+        g.appendChild(a);
+      });
+      sec.appendChild(g); host.appendChild(sec);
+    });
   }
   function checkrides() {
-    var host = document.getElementById('list'); rideTile(host, 'checkrides');
+    var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['II · Power Plant', 'III · The Recipe and the Editor', 'IV · The Merger', 'V · Too Big to Breathe', 'VI · Crawling Out', 'VII · Running Hot', 'VIII · The Arms Race', 'IX · Thinking Meat'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    [ 'III · The Recipe and the Editor', 'IV · The Merger', 'V · Too Big to Breathe', 'VI · Crawling Out', 'VII · Running Hot', 'VIII · The Arms Race', 'IX · Thinking Meat'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -66,10 +78,52 @@
     }
     drawer(document.getElementById('drawer'), true);
   }
+
+  var LES2 = [
+    { id: 'g1', code: 'II.1', title: 'The Strange Liquid', anchor: 'Cavendish and Lavoisier (1766–1783)', toy: 'WATER BENCH', field: 'RINK CHECK', blurb: 'Why water is the liquid life runs on.' },
+    { id: 'g2', code: 'II.2', title: 'Four Kinds of Brick', anchor: 'Emil Fischer (1890s–1906)', toy: 'FOOD TEST BENCH', field: 'PANTRY AUDIT', blurb: 'Small units, long chains, four kinds of job.' },
+    { id: 'g3', code: 'II.3', title: 'The Catalyst Bench', anchor: 'Eduard Buchner (1897)', toy: 'ENZYME RATE RIG', field: 'FEVER IN THE KELP BAY', blurb: 'A folded pocket that lowers the hill.' },
+    { id: 'g4', code: 'II.4', title: 'Doors and Gates', anchor: 'Singer and Nicolson (1972)', toy: 'MEMBRANE PERMEABILITY RIG', field: 'SUGAR-POOR POOL', blurb: 'What crosses alone, what needs a door, what costs ATP.' }
+  ];
+  function rideTile2(host, from) {
+    var open = K.tierOpen('tide', 2), st = K.state.ride2 || {};
+    var t = el('div', 'tile' + (open ? '' : ' locked') + (K.state.viable2 ? ' done' : ''));
+    var chips = TIERS.map(function (x) {
+      var s = st[x[0]] || {};
+      var cloaked = x[0] === 'vent' && !K.tierOpen('vent', 2);
+      var lab = s.cleared ? ' ✓' : K.tierOpen(x[0], 2) ? '' : ' · sealed';
+      return '<span class="chip ' + (s.cleared ? 'teal' : '') + '">' + (cloaked ? '? · CLOAKED' : x[1] + lab) + '</span>';
+    }).join(' ');
+    t.innerHTML = '<span class="t-badge">' + (K.state.viable2 ? 'STABLE ✓' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('ride') + 'MIRA ASKS</span><span class="t-title">Chapter II · The Chemical Workshop</span>' +
+      '<span class="t-sub">Tide Pool, then Reef, then Savanna Deck. Deep Vent opens once Savanna Deck is passed.</span><div class="row gap" style="margin:.3rem 0">' + chips + '</div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch2/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all four Shifts)</p>');
+    host.appendChild(t);
+  }
+  function ch2() {
+    var host = document.getElementById('lessons');
+    LES2.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="shift-thumb" src="../../assets/art/ch02/ch02-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864" loading="lazy"><span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('story') + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">WET LAB ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
+      host.appendChild(a);
+    });
+    rideTile2(document.getElementById('ride'), '');
+    var hero = document.getElementById('ch-hero-art'), chDone = K.chapter2Done();
+    if (hero) { hero.src = '../../assets/art/ch02/' + (chDone ? 'ch02-close' : 'ch02-open') + '.webp'; hero.alt = chDone ? 'Chapter II closing art: the night bench with finished colour tests and the Organism’s wall studded with teal doors' : 'Chapter II opening art: the sunlit wet-lab bench with the keepers and a protein hologram'; }
+    var close = document.getElementById('ch-close');
+    if (close) {
+      close.hidden = false;
+      close.innerHTML = chDone
+        ? '<img src="../../assets/art/ch02/ch02-close.webp" alt="Chapter II closing art: night bench under warm lamps, finished colour tests, the Organism’s amber wall studded with tiny teal doors" width="1152" height="864"><div><div class="sh-kicker">CHAPTER II · CLOSING</div><h2>Doors, enzymes, bricks.</h2><p class="muted">The Organism can eat, build and react. Mira: “Next, someone has to pay for all of it.”</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER II · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), true);
+  }
   function gateOpen(r) { return K.preview() || K.lessonDone(r.gate); }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? '&from=ch1' : '';
+      var open = gateOpen(r), from = half ? (/^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -90,6 +144,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

@@ -47,10 +47,11 @@
     var rl = A.returnLink();
     /* v2.2: no in-workspace return row; the top bar's ◂ BACK / ◂ THE TANK handle it (shell.js honours ?from=). */
     if (!K.lessonOpen(C.id)) {
-      var lk = el('div', 'panel', '<h2>' + C.code + ' is still sealed</h2><p class="muted">Finish ' + (C.prev ? 'the Shift before this one (Wet Lab)' : 'the Shift before this one') + ' first. The Organism goes in order: wall, then size, then water.</p><a class="btn" href="../index.html">← CHAPTER I</a>');
+      var ch2 = C.ch === 2;
+      var lk = el('div', 'panel', '<h2>' + C.code + ' is still sealed</h2><p class="muted">' + (ch2 && !C.prev ? 'Finish Chapter I first (all three Shifts). The Organism goes in order: wall, size, water, then chemistry.' : 'Finish the Shift before this one (Wet Lab) first. ' + (ch2 ? 'The Organism goes in order: water, then bricks, then enzymes, then doors.' : 'The Organism goes in order: wall, then size, then water.')) + '</p><a class="btn" href="../index.html">← CHAPTER ' + (ch2 ? 'II' : 'I') + '</a>');
       $('#main').insertBefore(lk, $('#story'));
     }
-    var saved = A.restore('ch1' + C.id);
+    var saved = A.restore((C.ch === 2 ? 'ch2' : 'ch1') + C.id);
     var start = (location.hash || '').slice(1) || (saved && saved.tab ? saved.tab.slice(1) : 'story');
     show(start, true);
     KIA_DECKTAB.mount(C.id, $('#code-root'), C.cards);
