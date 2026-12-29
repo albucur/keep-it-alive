@@ -1,5 +1,11 @@
 # Keep It Alive · CHANGES
 
+## v2.8 handover · Zero-start docs (2026-12-29, docs only, app unchanged)
+- Added `docs/plans/keep-it-alive-master-script.md` and `docs/plans/keep-it-alive-art-plan.md` (with their PDFs): the complete 13-chapter + Finale Master Script and Master Art Plan, so a bot cloning only this repo has the full plan. One wording change in the Art Plan copy replaces a personal-detail term the secret scan forbids.
+- `README.md` now opens with a "START HERE — Zero-Start Bot Orientation" section and the current course map.
+- `START-HERE.md`, `WORKFLOW-RULES.md` (new "Current rules (v2)" section), `docs/HANDOVER.md` (fresh-computer setup, token push, architecture map, procedure, next milestones) and `docs/OWNER-RULES-LEDGER.md` (v2 rules 22–39) updated to v2.8.
+- `STATUS.md` and `PATCH-LIST.md` record the chapter-by-chapter state and the queued review list. Service worker stays `kia-v2-8`.
+
 ## v2.8 · Chapter III · Power Plant — core build & key art (2026-12-29)
 - New `chapters/ch3/`: chapter hub page, four Shifts (III.1 *Slow Fire* · CALORIMETER REPLAY, III.2 *The Energy Coin* · ATP GLOW TEST, III.3 *The Proton Dam* · PROTON DAM, III.4 *Running on Empty* · YEAST RESPIROMETER), each with Story (temporarily reusing Chapter III key art until v2.9 paints dedicated story panels), zero-scroll live Wet Lab (M1–M4 + `i GOAL` / `? BRIEFING` slim bar), LIFE CODE, Field Trial (NIGHT WATCH LEDGER, PAY THE PUMP, PLUG THE LEAK, CHASE WITHOUT AIR), MARGIN NOTES (Discovery Stories + Margin Notes per Master Script), and MUTATION LOG.
 - Chapter III MIRA ASKS: 28 seeded/conceptual items across Tide Pool (8), Reef (8), Savanna Deck (6), and Deep Vent (6, unlocking right after passing Savanna Deck), stored separately from Chapters I and II.

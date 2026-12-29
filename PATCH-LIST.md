@@ -1,5 +1,14 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.8 status (2026-12-29)
+- [ ] **Queued for Alex's review (re-roll only if Alex asks):**
+  - Chapter I: I.2 p05 (tardigrade a bit cute / easy to spot), I.3 p02 (swollen Organism on a shallow tray rather than submerged), I.3 p04 (stylized membrane hologram), I.3 p05 (salty side slightly ambiguous, extra beaker).
+  - Chapter II: II.1 p01 and II.2 p01 (Organism in a shallow tray), II.1 p07 (Cavendish panel readable but slightly dimmer than the lab scenes), II.2 p06 (Fischer with many crystal dishes), II.3 p01, II.3 p05, II.3 p08, II.4 p01, II.4 p04, II.4 p06, II.4 p08 (minor notes; eyeball on iPad).
+- [ ] **Chapter III story panels:** dedicated panels for III.1–III.2 (v2.9) and III.3–III.4 (v2.10). Until then Chapter III stories reuse Chapter III key art.
+- [x] v1 kept art flaws below refer to the old 576×432 Chapter I JPEGs, which were replaced by the v2.3/v2.4 Tank Water panels. Only the tardigrade note carries over (as I.2 p05 above).
+- [x] v1 "Demo banner" fit notes are obsolete: Demo Mode is now a top-bar `DEMO ON` button.
+
+
 ## Open: needs Alex
 - [ ] **Professor mode** is parked on its placeholder hash (`ADMIN_HASH` in `assets/js/admin.js`). Alex will set a passcode when there are saved games and scores to watch. Never store the plaintext. (The Demo passcode is set, as a hash only.)
 - [ ] Kept art flaws below: reroll or keep?

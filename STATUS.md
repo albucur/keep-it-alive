@@ -1,12 +1,21 @@
 # Keep It Alive · STATUS
 
-> Taking over? Read `START-HERE.md` then `WORKFLOW-RULES.md` first (repo root).
+> Taking over with no context? Start at `README.md` (START HERE section), then `START-HERE.md`, `WORKFLOW-RULES.md`, `docs/HANDOVER.md`, `docs/OWNER-RULES-LEDGER.md`, and the Master Script and Art Plan in `docs/plans/`.
 
 **Updated:** 2026-12-29 (America/New_York) · **Build:** v2.8 (Chapter III · Power Plant — core Shifts III.1–III.4, zero-scroll Wet Labs, MIRA ASKS, Specimen Drawer, and key art) · previous v2.7 (Chapter II complete) · service-worker cache kia-v2-8.
 **Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
 **Previous live build:** v2.7 (cache kia-v2-7).
 **Release archive:** v2.8.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.7.tar.gz, v2.8.tar.gz). Tag v2.8.
-**Next:** Paint dedicated Chapter III story panels (v2.9+) and continue queued Chapter I/II review items when Alex weighs in. Queued for Alex's review — Chapter I: I.2 p05, I.3 p02, I.3 p04, I.3 p05; Chapter II: II.1 p01, II.1 p07, II.2 p01, II.2 p06, II.3 p01, II.3 p05, II.3 p08, II.4 p01, II.4 p04, II.4 p06, II.4 p08.
+**Handover (2026-12-29):** zero-start handover docs refreshed for a new bot on another account; `docs/plans/keep-it-alive-master-script.md` and `docs/plans/keep-it-alive-art-plan.md` (plus PDFs) added to the repo. App unchanged from v2.8 (cache `kia-v2-8`).
+**State by chapter:**
+| Part | State |
+|---|---|
+| Chapter I · The Leaky Bubble | 100% complete (story panels, Wet Labs, Margin Notes, Specimen Drawer, MIRA ASKS) |
+| Chapter II · The Chemical Workshop | 100% complete (story panels, Wet Labs, Margin Notes, Specimen Drawer, MIRA ASKS) |
+| Chapter III · Power Plant | Core complete in v2.8 (4 Shifts, zero-scroll Wet Labs, MIRA ASKS, Margin Notes, Specimen records, 9 key art/Specimen plates); dedicated story panels queued for v2.9 (III.1–III.2) and v2.10 (III.3–III.4) |
+| Chapters IV–XIII + Finale · The Living Web | Planned in `docs/plans/keep-it-alive-master-script.md` and `docs/plans/keep-it-alive-art-plan.md`; build milestone by milestone |
+
+**Next:** v2.9 = Chapter III story panels for Shifts III.1 and III.2; v2.10 = Shifts III.3 and III.4; then Chapter IV · Catching Light. Fold in queued Chapter I/II review items when Alex weighs in. Queued for Alex's review — Chapter I: I.2 p05, I.3 p02, I.3 p04, I.3 p05; Chapter II: II.1 p01, II.1 p07, II.2 p01, II.2 p06, II.3 p01, II.3 p05, II.3 p08, II.4 p01, II.4 p04, II.4 p06, II.4 p08.
 
 ## QA results (v2.8 build, on the bot's computer, 2026-12-29)
 | Gate | Result |
@@ -52,7 +61,7 @@
 | `python3 tools/secret_scan.py` | **clean** |
 
 ## ★ ALEX: PLEASE TEST ON iPAD (landscape)
-1. Open the live link. If it still looks like the old Navy v1.2, close and reopen the app once (the offline cache updates to `kia-v2-7`).
+1. Open the live link. If it still looks like the old Navy v1.2, close and reopen the app once (the offline cache updates to `kia-v2-8`).
 2. THE TANK should show the Tank Water palette, the chapter list and Shift cards, and the player name (default Avi). All text should be comfortably readable (16 px minimum).
 3. Chapter I Wet Labs I.1 to I.3: no `← THE TANK` line under the tabs; the right column holds only the live controls with `RUN / CLEAR` docked at the bottom, all visible without scrolling. Under the live canvas sits one slim bar with `M1` to `M4 · APEX`, `i GOAL` and `? BRIEFING`. Tap `i GOAL` (or the lit mission pill again) to read the mission goal; tap `? BRIEFING` for the briefing.
 4. MIRA ASKS: each depth (Tide Pool, Reef, Savanna Deck, Deep Vent) opens with its painted zone intro, uncropped. Deep Vent stays locked until Savanna Deck is passed.
@@ -64,6 +73,9 @@
 5g. Shift II.1 STORY panels 1 to 9 and Shift II.2 STORY panels 1 to 8 are new Tank Water 4:3 paintings (uncropped).
 5h. Shift II.3 STORY panels 1 to 9 and Shift II.4 STORY panels 1 to 8 are new Tank Water 4:3 paintings (uncropped). Chapter II art is now complete. Night lab panels should keep readable dome, walls and glassware, not black.
 5f. Shift I.2 and Shift I.3 STORY panels are new Tank Water 4:3 paintings (uncropped). Chapter I art is now complete. The Royal Society panel in I.3 (panel 7) should show readable shelves and portraits behind the gentlemen, not black.
+5i. THE TANK: Chapter III · Power Plant is unlocked in Demo Mode, with four Shift cards (III.1 Slow Fire, III.2 The Energy Coin, III.3 The Proton Dam, III.4 Running on Empty).
+5j. Chapter III Wet Labs (Calorimeter Replay, ATP Glow Test, Proton Dam, Yeast Respirometer): all controls visible beside the live canvas with no scrolling; changes show live.
+5k. Chapter III story panels temporarily reuse Chapter III key art until v2.9–v2.10. Check the 9 Chapter III key art and Specimen plates at your iPad brightness.
 6. Airplane Mode after one full visit, then reload: everything still works offline.
 
 ## ★ OPEN QUESTIONS FOR ALEX

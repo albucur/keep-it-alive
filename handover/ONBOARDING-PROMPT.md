@@ -1,5 +1,7 @@
 # Onboarding prompt (Alex pastes this into the new bot's first message)
 
+> Historical (v1.2.1). For the current v2.8 zero-start handover, start the new bot at `README.md` → "START HERE — Zero-Start Bot Orientation". The reading list below is superseded by that section.
+
 Copy everything between the lines:
 
 ---

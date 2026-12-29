@@ -1,5 +1,38 @@
 # Keep It Alive · WORKFLOW RULES (non-negotiable)
 
+> ★ **NON-NEGOTIABLE.** These rules are Alex's. If one is unclear, ask Alex; never drop one. Updated 2026-12-29 for the v2.8 zero-start handover.
+
+## Current rules (v2, locked 2026-12-24 → 2026-12-29) — these win over the v1 list further down
+
+1. **Work on your own computer.** Clone, code, generate art, test, screenshot and review locally. Never develop in a cloud agent.
+2. **Push directly to GitHub with the token Alex gives you**, saved as the environment secret `KEEP_IT_ALIVE_GITHUB_TOKEN`. Push to `origin main` with the token supplied at push time only (for example a one-shot credential helper that reads the variable). Never write the token into `.git/config`, a remote URL, a file, or any output. Commit as `albucur <albucur@users.noreply.github.com>`.
+3. **Autonomous milestones.** Alex approved building from the Master Script (`docs/plans/keep-it-alive-master-script.md`) and the Art Plan (`docs/plans/keep-it-alive-art-plan.md`) without waiting for per-chapter approval. Build in right-sized, self-contained milestones; finish, QA, publish and back up each one so nothing is left half-done. Then continue, unless Alex asks you to pause for feedback.
+4. **Backups: keep the last two.** After each published milestone save a `vX.Y.tar.gz` of the repo in your own persistent store and keep only the two newest.
+5. **Gates before every publish:** `python3 tools/gen_sw.py` (bump `CACHE`/`KIA_BUILD` when shipped files change), `python3 tests/verify_answers.py` (exit 0), `python3 tools/secret_scan.py` (clean), `KIA_DEMO_PW=<passcode> python tools/test_v2.py` (all checks pass, 6 viewports). Look at key screenshots.
+6. **Zero secrets.** Passcodes exist only as SHA-256 hashes. The Demo/Professor passcode plaintext never goes into any file, comment, test or doc. QA reads it from `KIA_DEMO_PW` in the shell only.
+7. **No personal details** (where Avram studies or lives) in the public repo.
+8. **Reports to Alex are clean:** what is live, what changed, the live link, what to test on the iPad, and a "For Alex's Review" list. Leave out commit SHAs, branch names and hashes unless something failed. Long documents, plans and review packs go to Alex as **PDF**, not Markdown.
+9. **Living docs stay current** after every milestone: `README.md`, `START-HERE.md`, `STATUS.md`, `CHANGES.md`, `PATCH-LIST.md`, `docs/HANDOVER.md`, `docs/OWNER-RULES-LEDGER.md`.
+10. **Palette B · Tank Water** is the only theme. **16.0 px hard font floor** for all rendered text.
+11. **Landscape iPad first; everything fits one screen.** Use the whole landscape; no wasted rows.
+12. **Wet Lab spatial rule** (all chapters): all live controls visible beside the live canvas with zero scrolling, so changes show live as controls move. No duplicate in-workspace back links, no static lab title, no "WET LAB" chip, no bulky Briefing accordion. One slim bar under the canvas holds `M1–M4 · APEX`, `i GOAL` and `? BRIEFING`, with mission text in pop-ups and no spoiler rubric. A floating/overlay control panel is a last resort only.
+13. **Demo Mode** is a compact gold `DEMO ON` button in the top bar (no banner, no explanation text), with a compact `ANSWERS` button beside it on Shifts and MIRA ASKS.
+14. **Story panels** navigate gallery-style: discreet `‹` `›` chevrons on the image edges, horizontal touch swipe, progress dots on a single row.
+15. **Specimen Drawer / record pages** are full-landscape two-column: art left (`object-fit: contain`), 22 px text right, no scrolling.
+16. **Art:** never crop generated art (`object-fit: contain`); generate each image for its slot. Faithful to the character guide; never mix characters up; **only Avi has blue hair/streaks**. **Never cartoonish.** Zero text, labels, logos or watermarks inside images.
+17. **Hollywood "day for night" lighting** for every night or dim scene: luminous cool moonlight/ambient fill and rim light so walls, shelves and props stay readable, plus warm practical key lights. Never crushed black; never fixed by washing out brightness.
+18. **MIRA ASKS** is the name of the end-of-chapter check (never "quiz" or "checkride" in the UI). Four rounds: Tide Pool, Reef, Savanna Deck, Deep Vent; Deep Vent unlocks right after passing Savanna Deck.
+19. **Player name** uses `{P}`, default `Avi`; never hardcode "Avram". Never use the word "lesson" as a label.
+20. **Offline and self-contained:** no CDN, every shipped file in `sw.js` `PRE`.
+21. **On takeover:** confirm the rules, summarise the state, ask for the token and Demo passcode, and wait for Alex's go.
+
+---
+
+## v1 rules (2026-12-13, kept for history)
+
+Where a v1 rule conflicts with the current rules above, the current rule wins (v1 rules 1–2 cloud-agent publishing, 16 Navy palette, 19 per-chapter approval).
+
+
 > ★ **NON-NEGOTIABLE.** These rules are Alex's. They were set over several sessions. If one is unclear, ask Alex; never drop one. The same list is at the top of `START-HERE.md`.
 
 ### 1. LOCAL-ONLY BUILD AND TEST; THE CLOUD AGENT ONLY PUBLISHES

@@ -1,6 +1,6 @@
 # Keep It Alive · OWNER RULES LEDGER
 
-> The current non-negotiable list is `WORKFLOW-RULES.md` (repo root). This ledger is the dated history behind it.
+> The current non-negotiable list is `WORKFLOW-RULES.md` (repo root; the **Current rules (v2)** section wins over older rules). This ledger is the dated history behind it. Updated 2026-12-29 for the v2.8 zero-start handover.
 
 ## Standing rules (Alex, 2026-12-13)
 1. **Build on the bot's own computer**, not in the Cursor agent: working copy, coding, tests, typechecks, builds, screenshots and screenshot review all happen there.
@@ -55,3 +55,27 @@
 ## v2.2 to v2.3 rules (Alex, 2026-12-24)
 20. **Wet Lab spatial rule (all 13 chapters):** maximise the usable workspace. Design every Wet Lab around the real iPad landscape space so all live controls sit visible beside the live canvas, and moving a control shows its change live, with zero scrolling. No duplicate in-workspace back rows (the top bar already has them). A floating or overlaid controls panel is a last resort, only when a lab truly cannot fit otherwise.
 21. **Hollywood day-for-night lighting:** never crush dark or night interiors or exteriors into unreadable black. Use luminous cool slate-blue or moonlight ambient fill and rim lighting so every background wall, shelf, instrument, framed painting and prop has clear readable midtone detail, paired with warm golden practical key lights (lamps, candles, prisms, bioluminescence) for rich cinematic contrast without washing out. Do not fix darkness by washing the image out with brightness.
+
+## v2 direction (Alex, 2026-12-24)
+22. **Palette B · Tank Water** replaces the Navy theme. UI layout and interaction follow the sister app Get Home as a framework only, never its colours or names; colours suit Tidewell Biodome. In-world names throughout; no aviation jargon ("checkride", "all-up test").
+23. **16.0 px hard font floor** for all rendered text, everywhere.
+24. **Use the whole landscape**; avoid wasted space and scrolling. Record pages (Specimen Drawer, Discovery Files) keep the art on the left and the text on the right.
+25. **Demo Mode is a top-bar button, not a banner.** Once on, it reads only `DEMO ON` (compact, gold), with a compact `ANSWERS` button beside it on Shifts and MIRA ASKS.
+26. **Player name:** never hardwire "Avram". Use `{P}`, default **Avi**; the player can set their own name.
+27. **Never use the word "lesson"** as a label in the game; the unit is a **Shift**, the hands-on simulation a **Wet Lab**.
+28. **MIRA ASKS** (never "quiz"): four rounds Tide Pool, Reef, Savanna Deck, Deep Vent. **Deep Vent unlocks right after passing Savanna Deck**, not only after a perfect run. Each round opens with an engaging painted zone intro (Savanna Deck drawn in full).
+29. **Presentation philosophy:** build for a curious teen with no real biology lab, microscope or dissection. Every chapter gets opening and closing art and proper Shift thumbnails; cells, organs and lab elements get visuals. Teach from first principles with memorable historical Discovery Stories.
+30. **Art fidelity:** never crop generated art; generate each panel for its slot at the right resolution. Stay faithful to the character guide and never mix characters up. **Only Avi has blue hair/streaks.** **Never cartoonish**; if something cannot be rendered convincingly, do not use it. Zero text, labels or watermarks inside images.
+31. **Autonomous milestones:** do not wait for chapter-by-chapter approval. Build from the Master Script (work plan) and the separate Art Plan in right-sized milestones. Push periodically to GitHub with version control. **Keep the last two backups.**
+32. **Long documents** (scripts, plans, review packs) go to Alex as **PDF**.
+
+## v2.1 to v2.4 rules (Alex, 2026-12-24)
+33. **Remove duplicate in-workspace back links** (for example the in-workspace "← THE TANK" row): they waste a line, and the top bar already has that control. The freed vertical space goes to the toy controls.
+34. **Story panels:** gallery-style navigation with discreet left/right chevrons on the image and touch swipe; progress dots on one row.
+35. **Main toy page:** all controls that change the toy live must be reachable and visible beside the live canvas. Design each toy around the available space and maximise it. If one truly cannot fit, a floating/overlaid control panel is allowed only as the exception / last resort. Static title lines can appear before the toy opens; M1–M4 can live elsewhere with pop-up text (implemented in v2.2 as the slim bar under the canvas).
+36. **Finish Chapter I, publish, then wait for feedback** (2026-12-24). Afterwards Alex said: queue the "for Alex review" items in the next report, and go ahead with Chapter II (2026-12-29).
+
+## v2.8 handover (Alex, 2026-12-29)
+37. **Zero-start handover:** after v2.8, prepare a handover for a bot on another account with no context and no files: everything pushed to GitHub, README / STATUS / handover docs current, the full Master Script and Art Plan in the repo, a refreshed cumulative review PDF (assuming nothing since v2.0 has been reviewed yet), and a ready-to-paste prompt for the new bot.
+38. **Hashed passcodes only:** the Demo/Professor passcode exists in the repo only as a SHA-256 hash, never plaintext in any file, comment, test or doc.
+39. **Clean success reports:** omit commit SHAs and branch names unless something failed.
