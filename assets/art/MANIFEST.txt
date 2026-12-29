@@ -1,4 +1,4 @@
-Keep It Alive - expected art files. Chapter I story panels, Specimen Drawer plates, key art and Shift thumbnails are Tank Water 4:3 (1152x864 WebP, assets/art/ch01/); Chapter II key art, Shift thumbnails and Specimen Drawer plates are Tank Water 4:3 (1152x864 WebP, assets/art/ch02/, v2.5); cast portraits are square.
+Keep It Alive - expected art files. Chapter I story panels, Specimen Drawer plates, key art and Shift thumbnails are Tank Water 4:3 (1152x864 WebP, assets/art/ch01/); Chapter II key art, Shift thumbnails, Specimen Drawer plates and the Shift II.1 and II.2 story panels are Tank Water 4:3 (1152x864 WebP, assets/art/ch02/, v2.5-v2.6); cast portraits are square.
 assets/art/cast/mira.jpg  480x480
 assets/art/cast/mira-examiner.jpg  480x480
 assets/art/cast/pip.jpg  480x480
@@ -39,7 +39,24 @@ assets/art/ch01/ch01-sd2.webp  1152x864
 assets/art/ch01/ch01-sd3.webp  1152x864
 assets/art/ch02/ch02-close.webp  1152x864
 assets/art/ch02/ch02-open.webp  1152x864
+assets/art/ch02/ch02-s1-p01.webp  1152x864
+assets/art/ch02/ch02-s1-p02.webp  1152x864
+assets/art/ch02/ch02-s1-p03.webp  1152x864
+assets/art/ch02/ch02-s1-p04.webp  1152x864
+assets/art/ch02/ch02-s1-p05.webp  1152x864
+assets/art/ch02/ch02-s1-p06.webp  1152x864
+assets/art/ch02/ch02-s1-p07.webp  1152x864
+assets/art/ch02/ch02-s1-p08.webp  1152x864
+assets/art/ch02/ch02-s1-p09.webp  1152x864
 assets/art/ch02/ch02-s1-thumb.webp  1152x864
+assets/art/ch02/ch02-s2-p01.webp  1152x864
+assets/art/ch02/ch02-s2-p02.webp  1152x864
+assets/art/ch02/ch02-s2-p03.webp  1152x864
+assets/art/ch02/ch02-s2-p04.webp  1152x864
+assets/art/ch02/ch02-s2-p05.webp  1152x864
+assets/art/ch02/ch02-s2-p06.webp  1152x864
+assets/art/ch02/ch02-s2-p07.webp  1152x864
+assets/art/ch02/ch02-s2-p08.webp  1152x864
 assets/art/ch02/ch02-s2-thumb.webp  1152x864
 assets/art/ch02/ch02-s3-thumb.webp  1152x864
 assets/art/ch02/ch02-s4-thumb.webp  1152x864

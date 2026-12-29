@@ -1,11 +1,11 @@
-/* Keep It Alive · II.1 story panels (v2.5). Art: temporary Chapter II key art / Shift thumbnail; individual panels painted in v2.6. */
+/* Keep It Alive · II.1 story panels. Art: assets/art/ch02/ch02-s1-p01.webp … ch02-s1-p09.webp (v2.6, Tank Water 4:3 1152x864) */
 window.KIA_STORY = [
  {
   "n": 1,
   "id": "II.1 P01",
-  "img": "../../../assets/art/ch02/ch02-open.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p01.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Strange Liquid, panel 1 (temporary Chapter II key art until the panel is painted)",
+  "alt": "{P} and Mira lean over a shallow glass tray holding a small, dim golden Organism, with the great tank glowing behind them.",
   "lines": [
    {
     "w": "n",
@@ -30,9 +30,9 @@ window.KIA_STORY = [
  {
   "n": 2,
   "id": "II.1 P02",
-  "img": "../../../assets/art/ch02/ch02-s1-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p02.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Strange Liquid, panel 2 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Pip shrugs while Mira points down at a steel needle resting on top of the water in a glass dish, and {P} watches closely.",
   "lines": [
    {
     "w": "f",
@@ -57,9 +57,9 @@ window.KIA_STORY = [
  {
   "n": 3,
   "id": "II.1 P03",
-  "img": "../../../assets/art/ch02/ch02-s1-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p03.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Strange Liquid, panel 3 (temporary Chapter II key art until the panel is painted)",
+  "alt": "{P}, Mira and Pip look at ice floating in a beaker, water drops beading on waxed paper, spreading on a glass slide and sitting round on a leaf.",
   "lines": [
    {
     "w": "n",
@@ -84,9 +84,9 @@ window.KIA_STORY = [
  {
   "n": 4,
   "id": "II.1 P04",
-  "img": "../../../assets/art/ch02/ch02-s1-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p04.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Strange Liquid, panel 4 (temporary Chapter II key art until the panel is painted)",
+  "alt": "A hologram of bent water molecules, each with one large oxygen end and two small hydrogen ends, rises from the bench between {P} and Mira.",
   "lines": [
    {
     "w": "n",
@@ -111,9 +111,9 @@ window.KIA_STORY = [
  {
   "n": 5,
   "id": "II.1 P05",
-  "img": "../../../assets/art/ch02/ch02-s1-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p05.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Strange Liquid, panel 5 (temporary Chapter II key art until the panel is painted)",
+  "alt": "{P} points excitedly at a hologram of water molecules linked into a flickering network, while a needle lies on the water in a dish and Mira looks on.",
   "lines": [
    {
     "w": "v",
@@ -138,9 +138,9 @@ window.KIA_STORY = [
  {
   "n": 6,
   "id": "II.1 P06",
-  "img": "../../../assets/art/ch02/ch02-s1-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p06.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Strange Liquid, panel 6 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Mira and {P} study a tank where a slab of ice floats on top, sheltering plants and small fish below, beside a glass of swirling water.",
   "lines": [
    {
     "w": "v",
@@ -165,9 +165,9 @@ window.KIA_STORY = [
  {
   "n": 7,
   "id": "II.1 P07",
-  "img": "../../../assets/art/ch02/ch02-s1-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p07.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: The Strange Liquid, panel 7 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Henry Cavendish, in an eighteenth-century London laboratory, lowers a glass jar over a small flame above a water trough, shelves of glassware behind him.",
   "lines": [
    {
     "w": "n",
@@ -186,9 +186,9 @@ window.KIA_STORY = [
  {
   "n": 8,
   "id": "II.1 P08",
-  "img": "../../../assets/art/ch02/ch02-s1-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p08.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: The Strange Liquid, panel 8 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Antoine Lavoisier, in a blue coat in his Paris laboratory, holds up a flask of water beaded with droplets beside burning candles and glass apparatus.",
   "lines": [
    {
     "w": "n",
@@ -207,9 +207,9 @@ window.KIA_STORY = [
  {
   "n": 9,
   "id": "II.1 P09",
-  "img": "../../../assets/art/ch02/ch02-s1-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s1-p09.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: The Strange Liquid, panel 9 (temporary Chapter II key art until the panel is painted)",
+  "alt": "{P} smiles and Mira gives a small smile beside a tank where ice floats above two softly glowing organisms.",
   "lines": [
    {
     "w": "n",

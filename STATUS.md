@@ -2,11 +2,20 @@
 
 > Taking over? Read `START-HERE.md` then `WORKFLOW-RULES.md` first (repo root).
 
-**Updated:** 2026-12-29 (America/New_York) · **Build:** v2.5 (Chapter II · The Chemical Workshop — core build, Wet Labs, MIRA ASKS and key art) · previous v2.4 (Chapter I complete) · service-worker cache kia-v2-5.
+**Updated:** 2026-12-29 (America/New_York) · **Build:** v2.6 (Chapter II story panels for Shift II.1 The Strange Liquid and Shift II.2 Four Kinds of Brick) · previous v2.5 (Chapter II core build) · service-worker cache kia-v2-6.
 **Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
-**Previous live build:** v2.4 (cache kia-v2-4).
-**Release archive:** v2.5.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.4.tar.gz, v2.5.tar.gz). Tag v2.5.
-**Next:** v2.6 paints the individual Chapter II story panels. Until then every Chapter II story panel shows the Chapter II opening art, closing art or its Shift thumbnail, so no image is missing. Chapter I re-roll candidates are queued for Alex's review: I.2 p05, I.3 p02, I.3 p04, I.3 p05.
+**Previous live build:** v2.5 (cache kia-v2-5).
+**Release archive:** v2.6.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.5.tar.gz, v2.6.tar.gz). Tag v2.6.
+**Next:** v2.7 paints the individual story panels for Shift II.3 (The Catalyst Bench) and Shift II.4 (Doors and Gates), which still show the Chapter II key art or their Shift thumbnail. Chapter I re-roll candidates queued for Alex's review: I.2 p05, I.3 p02, I.3 p04, I.3 p05. Chapter II panels to eyeball: II.1 p01 and II.2 p01 (the Organism sits in a shallow tray rather than in the tank), II.1 p07 (Cavendish is the dimmest panel, though shelves and glassware read), II.2 p06 (Fischer has many dishes of sugar crystals).
+
+## QA results (v2.6 build, on the bot's computer, 2026-12-29)
+| Gate | Result |
+|---|---|
+| tools/test_v2.py | **PASS** · 6,733 checks, 0 failed, across 6 viewports + demo unlock |
+| tests/verify_answers.py | **PASS** · 52,876 checks, 0 failed |
+| Minimum rendered text | 16.0 px DOM/canvas |
+| tools/secret_scan.py | **clean** |
+| New story art | 17 panels (II.1 p01–p09, II.2 p01–p08), each 1152×864 WebP, shown uncropped (object-fit: contain) |
 
 ## QA results (v2.5 build, on the bot's computer, 2026-12-29)
 | Gate | Result |
@@ -34,6 +43,7 @@
 5c. Specimen Drawer records fill the landscape width with the art on the left and 22 px text on the right. Nothing should be cut off at the right edge. The three Chapter I records have new Tank Water plates, and there is no `← SPECIMEN DRAWER` line above them.
 5d. Specimen Drawer *Hooke vs. Newton* and *The Draper's Secret Lens* are repainted in Hollywood day-for-night lighting: the walls, shelves, flasks, charts and portraits behind the figures should be clearly readable, not black.
 5e. Shift I.1 STORY panels 1 to 9 are new Tank Water 4:3 paintings (uncropped), including the night Hooke panels 7 and 8 with readable backgrounds. The WATCH INTRO slides now use the new I.1 panels 1, 2 and 9.
+5g. Shift II.1 STORY panels 1 to 9 and Shift II.2 STORY panels 1 to 8 are new Tank Water 4:3 paintings (uncropped). Shifts II.3 and II.4 still show placeholder key art until the next build.
 5f. Shift I.2 and Shift I.3 STORY panels are new Tank Water 4:3 paintings (uncropped). Chapter I art is now complete. The Royal Society panel in I.3 (panel 7) should show readable shelves and portraits behind the gentlemen, not black.
 6. Airplane Mode after one full visit, then reload: everything still works offline.
 

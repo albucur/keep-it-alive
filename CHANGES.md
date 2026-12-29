@@ -1,5 +1,12 @@
 # Keep It Alive · CHANGES
 
+## v2.6 · Chapter II story panels: Shift II.1 and Shift II.2 (2026-12-29)
+- Shift II.1 *The Strange Liquid*: 9 new story panels assets/art/ch02/ch02-s1-p01.webp … ch02-s1-p09.webp, painted fresh as single 4:3 1152×864 WebP paintings, uncropped (object-fit: contain), no text. The dim Organism in its tray; Pip, Mira and the needle resting on water; floating ice, drops on wax, glass and a leaf; bent water-molecule hologram; hydrogen-bond network hologram with the needle; floating ice roof over the tank; Cavendish burning hydrogen; Lavoisier with the flask of water; ice floating above the glowing organisms.
+- Shift II.2 *Four Kinds of Brick*: 8 new story panels assets/art/ch02/ch02-s2-p01.webp … ch02-s2-p08.webp, same format. Night lab under the moonlit dome; the colour tests (blue-black, brick-red, violet, milky white); sugar, butter, egg and noodles on the bench; monomer beads snapping together and releasing water; the four molecular forms hologram; Emil Fischer with a peptide chain model; Friedrich Wöhler heating the salt to urea crystals; four chains beside the Organism.
+- Night panels use Hollywood day-for-night lighting: cool moonlight fill plus warm lamps, readable backgrounds. Only Avi has blue hair; Pip keeps his sticky notes.
+- Wired into chapters/ch2/g1/story.js, chapters/ch2/g2/story.js (new descriptive alt text) and assets/art/MANIFEST.txt. Shifts II.3 and II.4 still use the temporary key art / Shift thumbnails.
+- Service-worker cache kia-v2-6, build v2.6; the 17 new panels are precached.
+
 ## v2.5 · Chapter II · The Chemical Workshop — core build (2026-12-29)
 - New chapters/ch2/: chapter page, four Shifts (II.1 The Strange Liquid · WATER BENCH, II.2 Four Kinds of Brick · FOOD TEST BENCH, II.3 The Catalyst Bench · ENZYME RATE RIG, II.4 Doors and Gates · MEMBRANE PERMEABILITY RIG), each with Story, a live Wet Lab (M1–M4, mission pills + i GOAL + ? BRIEFING under the canvas, controls update the canvas live), LIFE CODE, Field Trial (RINK CHECK, PANTRY AUDIT, FEVER IN THE KELP BAY, SUGAR-POOR POOL), MARGIN NOTES (Discovery Stories + two Margin Notes) and MUTATION LOG.
 - Chapter II story panels temporarily show the Chapter II key art and Shift thumbnails until v2.6 paints each panel.

@@ -1,11 +1,11 @@
-/* Keep It Alive · II.2 story panels (v2.5). Art: temporary Chapter II key art / Shift thumbnail; individual panels painted in v2.6. */
+/* Keep It Alive · II.2 story panels. Art: assets/art/ch02/ch02-s2-p01.webp … ch02-s2-p08.webp (v2.6, Tank Water 4:3 1152x864) */
 window.KIA_STORY = [
  {
   "n": 1,
   "id": "II.2 P01",
-  "img": "../../../assets/art/ch02/ch02-s2-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s2-p01.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Four Kinds of Brick, panel 1 (temporary Chapter II key art until the panel is painted)",
+  "alt": "At night under a moonlit dome, {P} and Mira look down at a small golden Organism in a shallow tray on the bench.",
   "lines": [
    {
     "w": "n",
@@ -30,9 +30,9 @@ window.KIA_STORY = [
  {
   "n": 2,
   "id": "II.2 P02",
-  "img": "../../../assets/art/ch02/ch02-s2-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s2-p02.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Four Kinds of Brick, panel 2 (temporary Chapter II key art until the panel is painted)",
+  "alt": "At night, Mira gestures over a rack of test tubes coloured blue-black, brick-red, violet and milky white, while Pip shrugs and {P} watches.",
   "lines": [
    {
     "w": "f",
@@ -57,9 +57,9 @@ window.KIA_STORY = [
  {
   "n": 3,
   "id": "II.2 P03",
-  "img": "../../../assets/art/ch02/ch02-s2-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s2-p03.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Four Kinds of Brick, panel 3 (temporary Chapter II key art until the panel is painted)",
+  "alt": "{P} tests a sample while Mira watches; bowls of sugar, butter, an egg and noodles sit on the bench, and Pip holds up a blank sticky note.",
   "lines": [
    {
     "w": "a",
@@ -78,9 +78,9 @@ window.KIA_STORY = [
  {
   "n": 4,
   "id": "II.2 P04",
-  "img": "../../../assets/art/ch02/ch02-s2-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s2-p04.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Four Kinds of Brick, panel 4 (temporary Chapter II key art until the panel is painted)",
+  "alt": "A hologram shows amber monomer beads snapping into a chain, with small water droplets leaving at the joins, as Mira explains and {P} reaches toward it.",
   "lines": [
    {
     "w": "n",
@@ -105,9 +105,9 @@ window.KIA_STORY = [
  {
   "n": 5,
   "id": "II.2 P05",
-  "img": "../../../assets/art/ch02/ch02-s2-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s2-p05.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Four Kinds of Brick, panel 5 (temporary Chapter II key art until the panel is painted)",
+  "alt": "A hologram panel shows four molecular forms: a starch spiral, a bundle of lipid tails, a folded protein ribbon and a double helix, with Mira explaining to {P}.",
   "lines": [
    {
     "w": "v",
@@ -126,9 +126,9 @@ window.KIA_STORY = [
  {
   "n": 6,
   "id": "II.2 P06",
-  "img": "../../../assets/art/ch02/ch02-s2-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s2-p06.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: Four Kinds of Brick, panel 6 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Emil Fischer, bearded and bespectacled, examines a ball-and-stick chain model in his laboratory, with dishes of sugar crystals on the bench.",
   "lines": [
    {
     "w": "n",
@@ -147,9 +147,9 @@ window.KIA_STORY = [
  {
   "n": 7,
   "id": "II.2 P07",
-  "img": "../../../assets/art/ch02/ch02-s2-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s2-p07.webp",
   "set": "HISTORICAL",
-  "alt": "Historical scene: Four Kinds of Brick, panel 7 (temporary Chapter II key art until the panel is painted)",
+  "alt": "Friedrich Wöhler heats a white salt in a dish over a spirit lamp, while long needle-like urea crystals lie on a glass plate beside him.",
   "lines": [
    {
     "w": "n",
@@ -168,9 +168,9 @@ window.KIA_STORY = [
  {
   "n": 8,
   "id": "II.2 P08",
-  "img": "../../../assets/art/ch02/ch02-s2-thumb.webp",
+  "img": "../../../assets/art/ch02/ch02-s2-p08.webp",
   "set": "LAB",
-  "alt": "Tidewell lab: Four Kinds of Brick, panel 8 (temporary Chapter II key art until the panel is painted)",
+  "alt": "{P} grins and Mira looks thoughtful beside four small molecular chains laid on the bench and the softly glowing Organism in its tray.",
   "lines": [
    {
     "w": "n",
