@@ -2,11 +2,20 @@
 
 > Taking over? Read `START-HERE.md` then `WORKFLOW-RULES.md` first (repo root).
 
-**Updated:** 2026-12-29 (America/New_York) · **Build:** v2.7 (Chapter II complete: story panels for Shift II.3 The Catalyst Bench and Shift II.4 Doors and Gates) · previous v2.6 (Shift II.1 and II.2 story panels) · service-worker cache kia-v2-7.
+**Updated:** 2026-12-29 (America/New_York) · **Build:** v2.8 (Chapter III · Power Plant — core Shifts III.1–III.4, zero-scroll Wet Labs, MIRA ASKS, Specimen Drawer, and key art) · previous v2.7 (Chapter II complete) · service-worker cache kia-v2-8.
 **Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
-**Previous live build:** v2.6 (cache kia-v2-6).
-**Release archive:** v2.7.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.6.tar.gz, v2.7.tar.gz). Tag v2.7.
-**Next:** Hold for Alex's feedback. Chapter II is 100% complete. Chapter I re-roll candidates queued for Alex's review: I.2 p05, I.3 p02, I.3 p04, I.3 p05. Chapter II panels to eyeball: II.1 p01 and II.2 p01 (the Organism sits in a shallow tray rather than in the tank), II.1 p07 (Cavendish is the dimmest panel, though shelves and glassware read), II.2 p06 (Fischer has many dishes of sugar crystals). New v2.7 panels to eyeball: II.3 p05 (the three enzyme states sit inside glass hologram cards), II.3 p08 (Fischer holds a literal padlock and key), II.4 p04 (bilayer proteins read as small molecular trees rather than clear channels, carriers and pumps), II.4 p06 (the fluid mosaic model is stacked wavy layers rather than one fluid bilayer), II.4 p08 (the membrane hologram is a stylized curved band), II.3 p01 and II.4 p01 (the Organism sits in a shallow tray, same as II.1 p01 and II.2 p01).
+**Previous live build:** v2.7 (cache kia-v2-7).
+**Release archive:** v2.8.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.7.tar.gz, v2.8.tar.gz). Tag v2.8.
+**Next:** Paint dedicated Chapter III story panels (v2.9+) and continue queued Chapter I/II review items when Alex weighs in. Queued for Alex's review — Chapter I: I.2 p05, I.3 p02, I.3 p04, I.3 p05; Chapter II: II.1 p01, II.1 p07, II.2 p01, II.2 p06, II.3 p01, II.3 p05, II.3 p08, II.4 p01, II.4 p04, II.4 p06, II.4 p08.
+
+## QA results (v2.8 build, on the bot's computer, 2026-12-29)
+| Gate | Result |
+|---|---|
+| tools/test_v2.py | **PASS** · 9,114 checks, 0 failed, across 6 viewports + demo unlock (including Chapter III pages, zero-scroll Wet Labs for III.1–III.4 on every landscape viewport, and the Chapter III MIRA ASKS ladder) |
+| tests/verify_answers.py | **PASS** · 61,644 checks, 0 failed (Chapters I–III MIRA ASKS + Wet Lab models) |
+| Minimum rendered text | 16.0 px DOM/canvas |
+| tools/secret_scan.py | **clean** |
+| New key art | 9 paintings in assets/art/ch03/ (ch03-open, ch03-close, ch03-s1-thumb … ch03-s4-thumb, ch03-sd1 … ch03-sd3), each 1152×864 WebP, uncropped, zero text, day-for-night lighting |
 
 ## QA results (v2.7 build, on the bot's computer, 2026-12-29)
 | Gate | Result |

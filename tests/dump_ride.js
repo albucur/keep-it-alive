@@ -1,6 +1,6 @@
 // tests/dump_ride.js - loads the shipped checkride files in a stub window and dumps params/answers for N seeds as JSON.
 const path = require('path'), fs = require('fs'), vm = require('vm');
-const root = path.join(__dirname, '..'), N = +(process.argv[2] || 200), CH = process.argv[3] === 'ch2' ? 'ch2' : 'ch1';
+const root = path.join(__dirname, '..'), N = +(process.argv[2] || 200), CH = ['ch1', 'ch2', 'ch3'].includes(process.argv[3]) ? process.argv[3] : 'ch1';
 const ctx = { window: {}, document: { getElementById: () => null }, console, Math, JSON, Date, performance: { now: () => 0 } };
 ctx.window = ctx; vm.createContext(ctx);
 ['assets/js/ride-config.js', 'chapters/' + CH + '/ride-data.js', 'assets/js/ride.js'].forEach(f => vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, { filename: f }));

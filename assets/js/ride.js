@@ -65,7 +65,7 @@
   /* v2.5: one engine serves every chapter; the page's data-ride names the chapter (ch1 default). */
   var CHL = CHN === 2 ? 'CHAPTER II' : 'CHAPTER I';
   if (!root) return;
-  var CHN = document.documentElement && document.documentElement.getAttribute('data-ride') === 'ch2' ? 2 : 1;
+  var _ra = document.documentElement && document.documentElement.getAttribute('data-ride'); var CHN = _ra === 'ch3' ? 3 : _ra === 'ch2' ? 2 : 1;
   /* ---------------- page UI ---------------- */
   var R = K.root(), RUN = null;
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
@@ -90,7 +90,8 @@
     h += '</div>' + '<div class="panel stem"><b>' + CFG.stem + '</b><ul>' + CFG.checklist.map(function (c) { return '<li>' + c + '</li>'; }).join('') + '</ul><p class="muted">Right answers add depth; wrong ones spike the pressure but the dive goes on. One hint per question costs ' + CFG.hintCost + ' reserves and caps that question at half credit. No timer.</p><p class="muted">' + D.pipLine + '</p></div>' + (K.viableOf(CHN) ? '<p class="viable-stamp">' + (CHN === 2 ? 'CHEMISTRY · STABLE ✓' : 'MEMBRANE · VIABLE ✓') + '</p>' : '') + '</div>';
     root.innerHTML = h;
     root.querySelectorAll('.tier-btn').forEach(function (b) { b.onclick = function () { var k = b.getAttribute('data-tier'); if (!K.tierOpen(k, CHN)) { toast(k === 'tide' ? 'Mira: “Finish the files. Then we\u2019ll see.”' : 'Sealed. ' + tierCfg(k).unlock + '.'); return; } begin(k); }; });
-    if (!(CHN === 2 ? K.chapter2Done() : K.chapterDone()) && !K.preview()) root.querySelector('.tier-grid').insertAdjacentHTML('beforebegin', '<p class="panel"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> ' + (CHN === 2 ? 'Complete II.1, II.2, II.3 and II.4 to open the Tide Pool.' : 'Complete I.1, I.2 and I.3 to open the Tide Pool.') + '</p>');
+    var _chDone = CHN === 3 ? K.chapter3Done() : CHN === 2 ? K.chapter2Done() : K.chapterDone();
+    if (!_chDone && !K.preview()) root.querySelector('.tier-grid').insertAdjacentHTML('beforebegin', '<p class="panel"><i>Mira: “Finish the files. Then we\u2019ll see.”</i> ' + (CHN === 3 ? 'Complete III.1, III.2, III.3 and III.4 to open the Tide Pool.' : CHN === 2 ? 'Complete II.1, II.2, II.3 and II.4 to open the Tide Pool.' : 'Complete I.1, I.2 and I.3 to open the Tide Pool.') + '</p>');
   }
   function toast(m) { var t = el('div', 'toast', m); document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3500); }
   /* one painted 1280x720 (16:9) establishing frame per depth, set as tier.art in ride-config.js.
@@ -253,7 +254,7 @@
     if (cleared && t.certifies) h += '<p class="viable-stamp">' + (CHN === 2 ? 'CHEMISTRY · STABLE ✓' : 'MEMBRANE · VIABLE ✓') + '</p>' + (!wasViable ? '<p class="mira-line">Mira (half-smile): “' + D.certLine + '”</p>' : '');
     if (cleared && t.key === 'savanna' && !wasVent) h += '<p class="mira-line">“' + D.perfectLine + '”</p>';
     if (cleared && t.key === 'vent') h += '<p class="mira-line">“' + D.topLine + '”</p>';
-    if (missed.length) h += '<h3>REVIEW THESE LIFE CODE CARDS</h3><div class="row gap">' + missed.map(function (c) { var cd = KIA_DECK.byId[c]; return cd ? '<a class="btn ghost small" href="' + R + 'deck/index.html?from=' + (CHN === 2 ? 'ride-ch2' : 'ride') + '#' + c + '">' + cd.title.replace(/<[^>]+>/g, '') + '</a>' : ''; }).join('') + '</div>';
+    if (missed.length) h += '<h3>REVIEW THESE LIFE CODE CARDS</h3><div class="row gap">' + missed.map(function (c) { var cd = KIA_DECK.byId[c]; return cd ? '<a class="btn ghost small" href="' + R + 'deck/index.html?from=' + (CHN === 3 ? 'ride-ch3' : CHN === 2 ? 'ride-ch2' : 'ride') + '#' + c + '">' + cd.title.replace(/<[^>]+>/g, '') + '</a>' : ''; }).join('') + '</div>';
     h += '<div class="row gap" style="margin-top:1rem"><button type="button" class="btn" data-home>ALL TIERS</button><button type="button" class="btn teal" data-again>DIVE AGAIN</button></div></div>';
     root.innerHTML = h;
     root.querySelector('[data-home]').onclick = home; root.querySelector('[data-again]').onclick = function () { begin(t.key); };

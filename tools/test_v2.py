@@ -270,7 +270,7 @@ def wetlab_checks(vp, browser, w, h, touch):
     """v2.2: Chapter I Wet Lab control column fits with zero vertical overflow on landscape viewports."""
     if h > w: return
     ctx = new_ctx(browser, w, h, touch, mode='demo'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
-    for ch, f in (('ch1', 'f1'), ('ch1', 'f2'), ('ch1', 'f3'), ('ch2', 'g1'), ('ch2', 'g2'), ('ch2', 'g3'), ('ch2', 'g4')):
+    for ch, f in (('ch1', 'f1'), ('ch1', 'f2'), ('ch1', 'f3'), ('ch2', 'g1'), ('ch2', 'g2'), ('ch2', 'g3'), ('ch2', 'g4'), ('ch3', 'h1'), ('ch3', 'h2'), ('ch3', 'h3'), ('ch3', 'h4')):
         goto(page, 'chapters/%s/%s/index.html?from=hub#toy' % (ch, f)); page.wait_for_timeout(400)
         for m in page.evaluate("() => KIA_QZ.toy.missions.map(m => m.id)"):
             page.evaluate("m => { const b = [...document.querySelectorAll('#toy-root [data-mission]')].find(x => x.getAttribute('data-mission') === m); if (b.getAttribute('aria-pressed') !== 'true') b.click(); }", m)
@@ -376,7 +376,7 @@ def static_checks():
     pre = json.loads(re.search(r'const PRE = (\[.*?\]);', sw, re.S).group(1))
     miss = [x for x in pre if x != './' and not os.path.exists(os.path.join(ROOT, x[2:]))]
     check('static', 'sw.js PRE paths all exist (%d)' % len(pre), not miss, str(miss[:5]))
-    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-7' and BUILD == 'v2.7' and '/video/' in sw and '/audio/' in sw)
+    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-8' and BUILD == 'v2.8' and '/video/' in sw and '/audio/' in sw)
     check('static', 'local fonts precached', sum(1 for x in pre if x.startswith('./assets/fonts/')) == 5)
     leak = [x for x in pre if x.endswith(('.js', '.html')) and 'Avram' in open(os.path.join(ROOT, x[2:] if x != './' else 'index.html'), encoding='utf-8').read()]
     check('static', 'no hardcoded name in shipped files', not leak, str(leak))
@@ -506,6 +506,78 @@ def ch2_checks(vp, browser, w, h, touch, shotdir):
     check(vp, 'ch2 checks: console/page errors', not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
     ctx.close()
 
+
+def ch3_checks(vp, browser, w, h, touch, shotdir):
+    """v2.8: Chapter III progression, Wet Labs, Field Trials, Margin Notes, Mutation Log, MIRA ASKS ladder, hub unlock."""
+    ctx = new_ctx(browser, w, h, touch); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
+    goto(page, 'chapters/ch3/h1/index.html#toy'); page.wait_for_timeout(200)
+    sealed = page.evaluate("() => document.body.innerText")
+    check(vp, 'ch3 III.1 sealed for a fresh student', 'sealed' in sealed.lower(), sealed[:80].replace('\n', ' '))
+    st = page.evaluate("() => ({ open: KIA.chapter3Open(), h1: KIA.lessonOpen('h1') })")
+    check(vp, 'ch3 locked before Chapter II is done', not st['open'] and not st['h1'], json.dumps(st))
+    ctx.close()
+    ctx = new_ctx(browser, w, h, touch, mode='demo'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
+    for h_id, n in (('h1', 1), ('h2', 2), ('h3', 3), ('h4', 4)):
+        goto(page, 'chapters/ch3/%s/index.html#toy' % h_id); page.evaluate("() => KIACH.show('toy', true)"); page.wait_for_timeout(200)
+        hook = 'KIA_TOY_III%d' % n
+        ms = page.evaluate("() => KIA_QZ.toy.missions.map(m => m.id)")
+        for m in ms: page.evaluate("([h, m]) => window[h].solve(m)", [hook, m])
+        win = page.evaluate("(id) => ({ done: KIA.lessonDone(id), stars: KIA.les(id).toy.stars, win: !!document.querySelector('.win-card:not([hidden])') })", h_id)
+        check(vp, '%s wet lab win (%s)' % (h_id, ','.join(ms)), win['done'] and win['stars'] >= 1 and win['win'], json.dumps(win))
+        page.evaluate("() => KIACH.show('field', true)")
+        page.evaluate("n => window['KIA_FIELD_III' + n].solve()", n)
+        fs = page.evaluate("(id) => KIA.les(id).field.stars", h_id)
+        check(vp, '%s field trial solve' % h_id, fs == 3, 'saved=%s' % fs)
+        page.evaluate("() => KIACH.show('notes', true)"); page.wait_for_timeout(150)
+        nt = page.evaluate("() => (document.querySelector('#notes') || document.body).innerText")
+        check(vp, '%s margin notes: discovery story + margin notes' % h_id, 'MARGIN' in nt.upper() and len(nt) > 350, nt[:80].replace('\n', ' '))
+        page.evaluate("() => KIACH.show('log', true)"); page.wait_for_timeout(150)
+        lg = page.evaluate("() => document.querySelector('#log-root').innerText")
+        check(vp, '%s mutation log unlocked' % h_id, 'ONLINE' in lg.upper(), lg[:80].replace('\n', ' '))
+        page.evaluate("() => KIACH.show('code', true)"); page.wait_for_timeout(150)
+        cd = page.evaluate("() => document.querySelectorAll('.katex-error').length")
+        check(vp, '%s life code renders' % h_id, cd == 0)
+    goto(page, 'index.html'); page.wait_for_timeout(400)
+    rows = page.evaluate("() => [...document.querySelectorAll('.ch-row')].map(b => b.innerText)")
+    if len(rows) > 2:
+        page.evaluate("() => document.querySelectorAll('.ch-row')[2].click()"); page.wait_for_timeout(300)
+    hub = page.evaluate("() => ({ txt: document.body.innerText, imgs: [...document.querySelectorAll('#hub-detail img')].map(i => i.getAttribute('src')), shifts: document.querySelectorAll('#hub-detail .shift-card').length })")
+    check(vp, 'hub demo: Chapter III selected with hero + 4 shift thumbnails', hub['shifts'] == 4 and any('ch03-open' in (x or '') or 'ch03-close' in (x or '') for x in hub['imgs']) and sum(1 for x in hub['imgs'] if 'ch03-s' in (x or '')) == 4, json.dumps(hub)[:300])
+    sctx = new_ctx(browser, w, h, touch); sp = sctx.new_page(); sw_ = Watch(sp); guard(sctx, sw_)
+    goto(sp, 'index.html')
+    sp.evaluate("() => { const s = KIA.state; ['f1','f2','f3','g1','g2','g3','g4','h1','h2','h3','h4'].forEach(id => { s.les[id].done = 1; }); KIA.save(); }")
+    goto(sp, 'chapters/ch3/ride.html'); sp.wait_for_timeout(300)
+    vt0 = sp.evaluate("() => { const b = document.querySelector('.tier-btn[data-tier=vent]'); return { txt: b.innerText, locked: b.classList.contains('locked') }; }")
+    check(vp, 'ch3 Deep Vent cloaked before Savanna Deck is passed', vt0['locked'] and 'CLOAKED' in vt0['txt'] and 'Deep Vent' not in vt0['txt'], json.dumps(vt0))
+    sp.evaluate("() => { KIA.state.ride3.savanna.cleared = 1; KIA.save(); }")
+    goto(sp, 'chapters/ch3/ride.html'); sp.wait_for_timeout(300)
+    vt1 = sp.evaluate("() => { const b = document.querySelector('.tier-btn[data-tier=vent]'); return { txt: b.innerText, locked: b.classList.contains('locked') }; }")
+    check(vp, 'ch3 Deep Vent unlocked right after passing Savanna Deck (student)', not vt1['locked'] and 'Deep Vent' in vt1['txt'], json.dumps(vt1))
+    check(vp, 'ch3 student ride: console/page errors', not sw_.console and not sw_.errors, str((sw_.console + sw_.errors)[:3]))
+    sctx.close()
+    goto(page, 'chapters/ch3/ride.html'); page.wait_for_timeout(300)
+    def run_tier(tier, good=True):
+        goto(page, 'chapters/ch3/ride.html')
+        page.click('.tier-btn[data-tier=%s]' % tier)
+        page.click('[data-begin]')
+        page.wait_for_selector('.splash', timeout=3000); page.click('.splash .sp-skip'); page.wait_for_timeout(200)
+        page.wait_for_function("() => KIA_RIDE.state() && !KIA_RIDE.state().over", timeout=5000)
+        for _ in range(12):
+            st = page.evaluate("() => KIA_RIDE.state()")
+            if st['over']: break
+            page.evaluate("g => g ? KIA_RIDE.plug() : KIA_RIDE.wrong()", good)
+            page.wait_for_function("() => KIA_RIDE.state().done", timeout=8000)
+            page.evaluate("() => KIA_RIDE.next()"); page.wait_for_timeout(60)
+        return page.evaluate("() => { const r = document.querySelector('.ride-results'); return r ? r.innerText : ''; }")
+    res = run_tier('tide', good=False)
+    check(vp, 'ch3 tide fail run -> NOT TODAY', 'NOT TODAY' in res, res[:60].replace('\n', ' '))
+    for tier in ('tide', 'reef', 'savanna', 'vent'):
+        res = run_tier(tier)
+        check(vp, 'ch3 %s cleared' % tier, 'CLEARED' in res, res[:80].replace('\n', ' '))
+        if tier == 'savanna': check(vp, 'ch3 savanna certifies STABLE', 'STABLE' in res, res[:120].replace('\n', ' '))
+    check(vp, 'ch3 checks: console/page errors', not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
+    ctx.close()
+
 def main():
     t0 = time.time()
     static_checks()
@@ -524,8 +596,11 @@ def main():
             for g in ('g1', 'g2', 'g3', 'g4'):
                 for t in ('story', 'toy', 'code', 'field', 'notes', 'log'):
                     page_checks(vp, page, watch2, 'demo-%s-%s' % (g, t), 'chapters/ch2/%s/index.html#%s' % (g, t), shotdir)
-            for nm, u in (('demo-ch2', 'chapters/ch2/index.html?from=hub'), ('demo-ride-ch2', 'chapters/ch2/ride.html?from=hub')):
+            for nm, u in (('demo-ch2', 'chapters/ch2/index.html?from=hub'), ('demo-ride-ch2', 'chapters/ch2/ride.html?from=hub'), ('demo-ch3', 'chapters/ch3/index.html?from=hub'), ('demo-ride-ch3', 'chapters/ch3/ride.html?from=hub')):
                 page_checks(vp, page, watch2, nm, u, shotdir)
+            for h_id in ('h1', 'h2', 'h3', 'h4'):
+                for t in ('story', 'toy', 'code', 'field', 'notes', 'log'):
+                    page_checks(vp, page, watch2, 'demo-%s-%s' % (h_id, t), 'chapters/ch3/%s/index.html#%s' % (h_id, t), shotdir)
             for rid in recs: page_checks(vp, page, watch2, 'record-' + rid, 'archive/record.html?id=%s&from=archive' % rid, shotdir)
             check(vp, 'specimen records present', len(recs) >= 3, str(recs))
             ctx.close()
@@ -535,6 +610,7 @@ def main():
             wetlab_checks(vp, browser, w, h, touch)
             offline(vp, browser, w, h, touch, shotdir)
             ch2_checks(vp, browser, w, h, touch, shotdir)
+            ch3_checks(vp, browser, w, h, touch, shotdir)
         demo_passcode(browser)
         browser.close()
     srv.shutdown()

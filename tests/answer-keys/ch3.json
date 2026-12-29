@@ -1,0 +1,366 @@
+{
+ "C3T1": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "stepwise-ox",
+   "resp-combustion"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Respiration releases energy in many small enzyme-guided steps that carriers can catch, instead of dumping it all as heat"
+ },
+ "C3T2": {
+  "tier": "tide",
+  "fmt": "tools",
+  "cards": [
+   "resp-combustion",
+   "hist-lavoisier"
+  ],
+  "seed1_params": {
+   "co2": 11,
+   "k": 27
+  },
+  "seed1_answer": 297,
+  "unit": "g",
+  "key_html": "cards: resp-combustion, hist-lavoisier<br><b>297 g</b>"
+ },
+ "C3T3": {
+  "tier": "tide",
+  "fmt": "tools",
+  "cards": [
+   "atp-coin"
+  ],
+  "seed1_params": {
+   "atp": 18,
+   "slope": 12
+  },
+  "seed1_answer": 18,
+  "unit": "µmol/L",
+  "key_html": "cards: atp-coin<br><b>18 µmol/L</b>"
+ },
+ "C3T4": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "proton-grad",
+   "etc-chain"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: From the matrix across the inner membrane into the intermembrane space"
+ },
+ "C3T5": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "resp-combustion"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: CO₂ breathed out replaces the volume of O₂ taken in, so total gas volume barely changes"
+ },
+ "C3T6": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "atp-coin"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Boiling denatured luciferase, so the enzyme can no longer catalyse the glow reaction"
+ },
+ "C3T7": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "coupled-rxn",
+   "atp-coin"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Coupling the pump directly to ATP hydrolysis (phosphorylation), so the downhill split pays for the uphill push"
+ },
+ "C3T8": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "fermentation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Animal muscle makes lactate; yeast makes ethanol and carbon dioxide"
+ },
+ "C3R1": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "fermentation",
+   "atp-synthase"
+  ],
+  "seed1_params": {
+   "g": 16
+  },
+  "seed1_answer": 448,
+  "unit": "ATP",
+  "key_html": "cards: fermentation, atp-synthase<br><b>448 ATP</b>"
+ },
+ "C3R2": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "fermentation"
+  ],
+  "seed1_params": {
+   "aero": 3,
+   "atp": 90
+  },
+  "seed1_answer": 45,
+  "unit": "glucose",
+  "key_html": "cards: fermentation<br><b>45 glucose</b>"
+ },
+ "C3R3": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "resp-combustion"
+  ],
+  "seed1_params": {
+   "d": 18,
+   "t": 3,
+   "r": 1
+  },
+  "seed1_answer": 18.84955592153876,
+  "unit": "mm³/min",
+  "key_html": "cards: resp-combustion<br><b>18.85 mm³/min</b>"
+ },
+ "C3R4": {
+  "tier": "reef",
+  "fmt": "mc",
+  "cards": [
+   "proton-grad",
+   "etc-chain",
+   "atp-synthase"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Pumping stalls from low O₂ while leaks drain remaining protons, collapsing the gradient and ATP synthesis"
+ },
+ "C3R5": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "atp-synthase",
+   "proton-grad"
+  ],
+  "seed1_params": {
+   "h": 48,
+   "per": 4
+  },
+  "seed1_answer": 12,
+  "unit": "ATP",
+  "key_html": "cards: atp-synthase, proton-grad<br><b>12 ATP</b>"
+ },
+ "C3R6": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "proton-grad",
+   "atp-synthase"
+  ],
+  "seed1_params": {
+   "leak": 20,
+   "max": 30
+  },
+  "seed1_answer": 24,
+  "unit": "ATP",
+  "key_html": "cards: proton-grad, atp-synthase<br><b>24 ATP</b>"
+ },
+ "C3R7": {
+  "tier": "reef",
+  "fmt": "mc",
+  "cards": [
+   "atp-coin"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: 5 °C slows collisions without unfolding enzymes; 75 °C denatures the enzymes permanently"
+ },
+ "C3R8": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "fermentation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": 15,
+  "unit": "× (no unit)",
+  "key_html": "cards: fermentation<br><b>15 × (no unit)</b>"
+ },
+ "C3S1": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "fermentation",
+   "atp-coin"
+  ],
+  "seed1_params": {
+   "aeroAtp": 90,
+   "anaAtp": 20
+  },
+  "seed1_answer": 13,
+  "unit": "glucose",
+  "key_html": "cards: fermentation, atp-coin<br><b>13 glucose</b>"
+ },
+ "C3S2": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "etc-chain",
+   "proton-grad",
+   "fermentation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: A leaky inner membrane (uncoupler) draining protons around ATP synthase as heat"
+ },
+ "C3S3": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "etc-chain",
+   "fermentation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Oxygen supply (or the terminal ETC step) is blocked, forcing the cell onto anaerobic glycolysis"
+ },
+ "C3S4": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "resp-combustion",
+   "hist-lavoisier"
+  ],
+  "seed1_params": {
+   "m1": 4,
+   "m2": 10,
+   "ice1": 108,
+   "ice2": 270
+  },
+  "seed1_answer": 27,
+  "unit": "g",
+  "key_html": "cards: resp-combustion, hist-lavoisier<br><b>27 g</b>"
+ },
+ "C3S5": {
+  "tier": "savanna",
+  "fmt": "tools",
+  "cards": [
+   "proton-grad",
+   "atp-synthase"
+  ],
+  "seed1_params": {
+   "got": 18,
+   "max": 30
+  },
+  "seed1_answer": 60,
+  "unit": "%",
+  "key_html": "cards: proton-grad, atp-synthase<br><b>60 %</b>"
+ },
+ "C3S6": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "fermentation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Extra oxygen is needed to oxidise accumulated lactate and restore ATP reserves (oxygen debt)"
+ },
+ "C3V1": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "proton-grad",
+   "dep-store-heat",
+   "atp-synthase"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Defend: a proton gradient is directional free energy (ΔpH + voltage) across an insulating wall; poking a leak turns it INTO useless heat and stops ATP synthesis"
+ },
+ "C3V2": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "hist-mitchell",
+   "atp-synthase",
+   "etc-chain"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Yes: imposing an artificial proton gradient across vesicles containing ATP synthase produces ATP even with zero electron transport"
+ },
+ "C3V3": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "atp-coin"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: ATP is heavy per unit energy and unstable in water; cells recycle a tiny pool thousands of times a day from compact fuels like glucose and lipid"
+ },
+ "C3V4": {
+  "tier": "vent",
+  "fmt": "tools",
+  "cards": [
+   "atp-coin"
+  ],
+  "seed1_params": {
+   "pool": 60,
+   "cycles": 1000
+  },
+  "seed1_answer": 60000,
+  "unit": "g",
+  "key_html": "cards: atp-coin<br><b>60000 g</b>"
+ },
+ "C3V5": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "fermentation",
+   "resp-combustion"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: With oxygen, each glucose yields ~15× more ATP (~30 vs 2), so yeast needs far less sugar to meet its ATP budget"
+ },
+ "C3V6": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "proton-grad",
+   "dep-store-heat"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: It deliberately converts the proton gradient into heat to warm the animal without shivering"
+ }
+}

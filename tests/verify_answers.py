@@ -164,7 +164,7 @@ kres = json.loads(kc.stdout or '{"bad": ["node failed"], "checked": 0, "version"
 ok(kres['version'] == '0.16.11', 'vendored KaTeX version is %r' % kres['version'])
 lines.append('LIFE CODE: %d card equations strict-compiled with KaTeX %s' % (kres['checked'], kres['version']))
 ok(not bad, 'LIFE CODE equations that do not compile: %r' % bad)
-ok(len(data['cards']) == 33, 'expected 33 LIFE CODE cards (17 Chapter I + 16 Chapter II)')
+ok(len(data['cards']) == 44, 'expected 44 LIFE CODE cards (17 Chapter I + 16 Chapter II + 11 Chapter III)')
 # copy guardrail over every shipped text file
 FORBID = re.compile(r'not in (the )?book|outside the book', re.I)
 for d0, dirs, files in os.walk(ROOT):
@@ -314,6 +314,88 @@ ok('Math.pow(10, 7 - ph)' in src('chapters/ch2/g1/field.js'), 'II.1 field [H+] r
 key2 = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], 'seed1_params': it['seeds'][0]['p'], 'seed1_answer': it['seeds'][0].get('val'),
         'unit': it['ask']['units'][0]['u'] if it.get('ask') else None, 'key_html': it['seeds'][0]['key']} for it in data2['items']}
 json.dump(key2, open(os.path.join(HERE, 'answer-keys', 'ch2.json'), 'w'), indent=1, ensure_ascii=False)
+
+
+# ---------- Chapter III · Power Plant (v2.8) ----------
+data3 = json.loads(subprocess.check_output(['node', os.path.join(HERE, 'dump_ride.js'), str(SEEDS), 'ch3']))
+FN3 = {
+    'C3T2': lambda p: p['co2'] * p['k'],
+    'C3T3': lambda p: p['atp'],
+    'C3R1': lambda p: p['g'] * 28,
+    'C3R2': lambda p: p['atp'] / 2,
+    'C3R3': lambda p: math.pi * p['r'] * p['r'] * p['d'] / p['t'],
+    'C3R5': lambda p: p['h'] / p['per'],
+    'C3R6': lambda p: p['max'] * (1 - p['leak'] / 100),
+    'C3R8': lambda p: 15,
+    'C3S1': lambda p: p['aeroAtp'] / 30 + p['anaAtp'] / 2,
+    'C3S4': lambda p: 27,
+    'C3S5': lambda p: p['got'] / p['max'] * 100,
+    'C3V4': lambda p: p['pool'] * p['cycles'],
+}
+ids3 = set(); fmt3 = {}
+for it in data3['items']:
+    iid = it['id']; f = it['fmt']
+    ok(iid not in ids3, 'duplicate Chapter III item id: ' + iid); ids3.add(iid)
+    fmt3.setdefault(it['tier'], {}); fmt3[it['tier']][f] = fmt3[it['tier']].get(f, 0) + 1
+    for c in it['cards']: ok(c in card_ids, iid + ': missing card ' + c)
+    if it.get('opts'):
+        ok(sum(1 for x in it['opts'] if x['ok']) == 1, iid + ': opts must have exactly one correct choice')
+        ok(len(it['opts']) == 5, iid + ': opts must have 5 choices')
+    if it.get('ask'):
+        ok(iid in FN3, iid + ': missing independent formula in verify_answers.py')
+        for rec in it['seeds']:
+            exp = float(FN3[iid](rec['p'])); got = float(rec['val'])
+            ok(math.isfinite(got) and math.isclose(got, exp, rel_tol=1e-9, abs_tol=1e-9), '%s seed %d: shipped %r != independent %r' % (iid, rec['seed'], got, exp))
+            ok(rec['plugOk'], '%s seed %d: shipped answer did not pass checkNum' % (iid, rec['seed']))
+            ok(rec['noUnit'], '%s seed %d: missing unit was not refused' % (iid, rec['seed']))
+        lines.append('%-5s %-8s %-7s %d seeds exact' % (iid, it['tier'], f, len(it['seeds'])))
+    else:
+        ok(iid not in FN3, iid + ': has a formula but no numeric part')
+        lines.append('%-5s %-8s %-7s (no numeric part)' % (iid, it['tier'], f))
+    for rec in it['seeds'][:50]:
+        ok(len(rec['sol']) >= 2, iid + ': worked solution needs at least 2 lines')
+ok(len(ids3) == 28, 'expected 28 Chapter III MIRA ASKS items, got %d' % len(ids3))
+ok({t: sum(v.values()) for t, v in fmt3.items()} == {'tide': 8, 'reef': 8, 'savanna': 6, 'vent': 6}, 'Chapter III tier sizes differ: %r' % fmt3)
+lines.append('Chapter III MIRA ASKS: %d items · format mix %r' % (len(ids3), fmt3))
+
+JS3 = r"""
+const fs = require('fs'), vm = require('vm');
+const stub = new Proxy(function () { return stub; }, { get: () => stub, apply: () => stub });
+const el = () => stub;
+const ctx = { window: {}, console, Math, JSON, setTimeout: () => 0, requestAnimationFrame: () => 0, devicePixelRatio: 1,
+  document: { getElementById: el, querySelector: el, querySelectorAll: () => [], createElement: el, addEventListener: () => {}, body: stub, documentElement: stub } }; ctx.window = ctx; vm.createContext(ctx);
+for (const h of ['h1', 'h2', 'h3', 'h4']) {
+  const src = fs.readFileSync('chapters/ch3/' + h + '/toys.js', 'utf8');
+  ctx.KIACH = stub; ctx.KIA = stub; ctx.KIA_QZ = {};
+  try { vm.runInContext(src, ctx); } catch (e) {}
+  ctx['T_' + h] = ctx.window['KIA_TOY_III' + h.slice(1)] || ctx['KIA_TOY_III' + h.slice(1)] || null;
+}
+const out = {};
+for (const h of ['h1', 'h2', 'h3', 'h4']) { const t = ctx['T_' + h]; out[h] = t ? Object.keys(t) : null; }
+if (ctx.T_h1) out.h1m = [ctx.T_h1.meltwater(6), ctx.T_h1.respRate(25, true), ctx.T_h1.respRate(10, true), ctx.T_h1.respRate(25, false)];
+if (ctx.T_h2) out.h2m = [ctx.T_h2.rlu('fresh', 50), ctx.T_h2.rlu('boiled', 60), ctx.T_h2.rlu('blank', 0), ctx.T_h2.pumpWorks(true, 'fresh', 40), ctx.T_h2.pumpWorks(false, 'fresh', 40)];
+if (ctx.T_h3) out.h3m = [ctx.T_h3.sim({ pumps: 4, feed: 100, turbines: 4, leaks: 0, o2: true }), ctx.T_h3.sim({ pumps: 4, feed: 100, turbines: 4, leaks: 0, o2: false }), ctx.T_h3.sim({ pumps: 4, feed: 100, turbines: 4, leaks: 3, o2: true })];
+if (ctx.T_h4) out.h4m = [ctx.T_h4.model({ o2: true, sugar: 6, temp: 35 }), ctx.T_h4.model({ o2: false, sugar: 6, temp: 35 }), ctx.T_h4.model({ o2: false, sugar: 0, temp: 35 }), ctx.T_h4.model({ o2: false, sugar: 6, temp: 65 })];
+process.stdout.write(JSON.stringify(out));
+"""
+try:
+    M3 = json.loads(subprocess.check_output(['node', '-e', JS3], cwd=ROOT))
+except Exception as e:
+    M3 = {}; ok(False, 'Chapter III model hooks could not be evaluated: %s' % e)
+lines.append('Chapter III model hooks: %r' % {h: M3.get(h) for h in ('h1', 'h2', 'h3', 'h4')})
+if M3.get('h1m'):
+    ok(M3['h1m'][0] == 162.0 and M3['h1m'][1] == 18.0 and M3['h1m'][2] == 6.0 and M3['h1m'][3] == 0.6, 'III.1 calorimeter/respirometer model mismatch: %r' % M3['h1m'])
+if M3.get('h2m'):
+    ok(M3['h2m'] == [840, 0, 0, True, False], 'III.2 luciferase/pump model mismatch: %r' % M3['h2m'])
+if M3.get('h3m'):
+    ok(M3['h3m'][0]['atp'] == 120 and M3['h3m'][0]['eff'] == 100 and M3['h3m'][1]['atp'] == 0 and M3['h3m'][2]['eff'] <= 45, 'III.3 proton dam model mismatch: %r' % M3['h3m'])
+if M3.get('h4m'):
+    ok(M3['h4m'][0]['atpPerGlu'] == 30 and M3['h4m'][1]['atpPerGlu'] == 2 and M3['h4m'][2]['gas'] == 0 and M3['h4m'][3]['denatured'] is True, 'III.4 yeast respirometer model mismatch: %r' % M3['h4m'])
+for h, hook in (('h1', 'KIA_FIELD_III1'), ('h2', 'KIA_FIELD_III2'), ('h3', 'KIA_FIELD_III3'), ('h4', 'KIA_FIELD_III4')):
+    ok(hook in src('chapters/ch3/%s/field.js' % h), '%s field trial hook %s missing' % (h, hook))
+key3 = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], 'seed1_params': it['seeds'][0]['p'], 'seed1_answer': it['seeds'][0].get('val'),
+        'unit': it['ask']['units'][0]['u'] if it.get('ask') else None, 'key_html': it['seeds'][0]['key']} for it in data3['items']}
+json.dump(key3, open(os.path.join(HERE, 'answer-keys', 'ch3.json'), 'w'), indent=1, ensure_ascii=False)
 
 # ---------- answer key + report ----------
 key = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], 'seed1_params': it['seeds'][0]['p'], 'seed1_answer': it['seeds'][0].get('val'),

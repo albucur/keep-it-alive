@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>III.2 The Energy Coin · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch3 h2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER III</a>
+<div class="tb-title"><small>III.2 · CHAPTER III · POWER PLANT</small>The Energy Coin</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "h2",
+ "idx": 2,
+ "ch": 3,
+ "code": "III.2",
+ "title": "The Energy Coin",
+ "anchor": "Lohmann (1929) & Lipmann (1941)",
+ "crisis": "The Drain refuses heat at the counter. Warming the sample does nothing for the building job. Status: PAYMENT REJECTED: HEAT.",
+ "prev": "h1",
+ "next": "../h3/index.html",
+ "nextLabel": "III.3 · The Proton Dam",
+ "toy": {
+  "name": "ATP GLOW TEST",
+  "goal": "Use firefly luciferase to measure ATP, show that heat alone cannot power an uphill pump, and balance the coupled ATP energy budget.",
+  "fail": "Without ATP the building job stalls and glow reads near zero; boiled extract gives no glow because luciferase is denatured.",
+  "controls": "Pick a sample (FRESH, OLD, BOILED, BLANK), adjust ATP SPIKE (µmol/L), toggle COUPLING (JOB ALONE / JOB + ATP), test WARM HEAT, and LOCK IN.",
+  "constraints": "Fresh luciferase reads 12 RLU per µmol/L of ATP. Boiled extract reads 0 RLU at any ATP level.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Light the vial",
+    "goal": "Select FRESH extract, spike ATP to at least 40 µmol/L, and record a strong luminometer glow."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Heat vs ATP",
+    "goal": "Try WARM HEAT with JOB ALONE (watch it stall), then switch to JOB + ATP with ATP ≥ 40 µmol/L to complete the uphill pump."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Spot the depleted tube",
+    "goal": "Compare FRESH extract vs BLANK at 0 µmol/L spike to confirm fresh living extract carries native ATP while blank reads zero."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Boiled luciferase trap",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Switch to BOILED extract, spike ATP to 60+ µmol/L, and verify why the luminometer stays dark."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "BOILED EXTRACT",
+   "what": "Boiling denatures luciferase (callback II.3), so even with fresh ATP spiked, no light is emitted."
+  }
+ },
+ "field": {
+  "name": "PAY THE PUMP",
+  "setting": "The Organism’s ion pumps are stalling. Read ATP concentrations from luminometer traces and settle the coupled energy budget.",
+  "goal": "Convert luminometer RLU readings to µmol/L ATP and calculate how many ATP coins pay for the night’s pump cycles.",
+  "controls": "Enter [ATP] from RLU, enter ATP coins needed, pick what drives an uphill job, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Just warm the tray!” Mira: “One coin, every job. Heat is refused at the counter.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v3.2",
+  "title": "Energy Coin Online.",
+  "entries": [
+   {
+    "tag": "NEW FEATURE",
+    "t": "ATP (adenosine triphosphate): rechargeable energy carrier (ATP + H₂O ⇌ ADP + Pᵢ + usable energy)."
+   },
+   {
+    "tag": "COUPLED JOBS",
+    "t": "Downhill ATP hydrolysis coupled to enzymes and pumps pays for uphill work; heat alone fails."
+   },
+   {
+    "tag": "BENCH ASSAY",
+    "t": "Firefly luciferase converts ATP into light (12 RLU per µmol/L); boiling denatures the enzyme."
+   },
+   {
+    "tag": "NEXT BILL",
+    "t": "Where does the cell recharge ATP at industrial scale? Build the Proton Dam (III.3)."
+   }
+  ],
+  "online": {
+   "card": "ENERGY COIN · ONLINE",
+   "on": "ATP/ADP rechargeable carrier; coupled uphill jobs; luciferase assay.",
+   "off": "Industrial-scale ATP recharge via the proton dam; anaerobic backup.",
+   "next": "III.3 · The Proton Dam"
+  }
+ },
+ "cards": [
+  "atp-coin",
+  "coupled-rxn"
+ ]
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

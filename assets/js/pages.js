@@ -50,11 +50,23 @@
       });
       sec.appendChild(g); host.appendChild(sec);
     });
+    LES3.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id);
+      var sec = el('section', ''); sec.innerHTML = '<h2 style="margin-top:1.2rem">' + l.code + ' · ' + l.title + '</h2>';
+      var g = el('div', 'grid');
+      [['toy', 'WET LAB', l.toy, s.toy.stars], ['field', 'FIELD TRIAL', l.field, s.field.stars]].forEach(function (x) {
+        var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (x[3] ? ' done' : ''));
+        if (open) a.href = R + 'chapters/ch3/' + l.id + '/index.html?from=toys#' + x[0]; else a.setAttribute('aria-disabled', 'true');
+        a.innerHTML = '<span class="t-badge">' + (open ? x[1] : 'SEALED') + '</span><span class="t-code">' + ico(x[0]) + l.code + ' · ' + x[1] + '</span><span class="t-title">' + x[2] + '</span>' + stars(x[3]);
+        g.appendChild(a);
+      });
+      sec.appendChild(g); host.appendChild(sec);
+    });
   }
   function checkrides() {
-    var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides');
+    var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    [ 'III · The Recipe and the Editor', 'IV · The Merger', 'V · Too Big to Breathe', 'VI · Crawling Out', 'VII · Running Hot', 'VIII · The Arms Race', 'IX · Thinking Meat'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['IV · Catching Light', 'V · The Code and the Copy', 'VI · Splitting and Shuffling', 'VII · Packets, Not Paint', 'VIII · The Merger', 'IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -120,10 +132,50 @@
     }
     drawer(document.getElementById('drawer'), true);
   }
+  var LES3 = [
+    { id: 'h1', code: 'III.1', title: 'Slow Fire', anchor: 'Lavoisier and Laplace (1782–83)', toy: 'CALORIMETER REPLAY', field: 'NIGHT WATCH LEDGER', blurb: 'Respiration is slow combustion, measured in meltwater and oxygen.' },
+    { id: 'h2', code: 'III.2', title: 'The Energy Coin', anchor: 'Lohmann (1929) & Lipmann (1941)', toy: 'ATP GLOW TEST', field: 'PAY THE PUMP', blurb: 'Heat cannot build; one rechargeable coin pays every uphill job.' },
+    { id: 'h3', code: 'III.3', title: 'The Proton Dam', anchor: 'Peter Mitchell (1961–1978)', toy: 'PROTON DAM', field: 'PLUG THE LEAK', blurb: 'Pump protons across the inner membrane and spin ATP synthase.' },
+    { id: 'h4', code: 'III.4', title: 'Running on Empty', anchor: 'Louis Pasteur (1850s–1860s)', toy: 'YEAST RESPIROMETER', field: 'CHASE WITHOUT AIR', blurb: 'Backup power without oxygen: fast, wasteful, and short-lived.' }
+  ];
+  function rideTile3(host, from) {
+    var open = K.tierOpen('tide', 3), st = K.state.ride3 || {};
+    var t = el('div', 'tile' + (open ? '' : ' locked') + (K.state.viable3 ? ' done' : ''));
+    var chips = TIERS.map(function (x) {
+      var cloaked = x[0] === 'vent' && !K.tierOpen('vent', 3);
+      var s = st[x[0]] && st[x[0]].cleared ? ' ✓' : K.tierOpen(x[0], 3) ? '' : ' · sealed';
+      return '<span class="chip ' + (st[x[0]] && st[x[0]].cleared ? 'teal' : '') + '">' + (cloaked ? '? · CLOAKED' : x[1] + s) + '</span>';
+    }).join(' ');
+    t.innerHTML = '<span class="t-badge">' + (K.state.viable3 ? 'STABLE ✓' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('ride') + 'MIRA ASKS</span><span class="t-title">Chapter III · Power Plant</span>' +
+      '<span class="t-sub">Tide Pool, then Reef, then Savanna. Balance the energy ledger.</span><div class="row gap" style="margin:.3rem 0">' + chips + '</div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch3/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all four Shifts)</p>');
+    host.appendChild(t);
+  }
+  function ch3() {
+    var host = document.getElementById('lessons');
+    LES3.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="shift-thumb" src="../../assets/art/ch03/ch03-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864" loading="lazy"><span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('story') + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">WET LAB ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
+      host.appendChild(a);
+    });
+    rideTile3(document.getElementById('ride'), '');
+    var hero = document.getElementById('ch-hero-art'), chDone = K.chapter3Done();
+    if (hero) { hero.src = '../../assets/art/ch03/' + (chDone ? 'ch03-close' : 'ch03-open') + '.webp'; hero.alt = chDone ? 'Chapter III closing art: glowing mitochondrion cutaway with spinning ATP synthase turbines while The Drain frowns at his ledger' : 'Chapter III opening art: deep-vent sub-bay with respirometer, yeast flasks and The Drain holding his ledger'; }
+    var close = document.getElementById('ch-close');
+    if (close) {
+      close.hidden = false;
+      close.innerHTML = chDone
+        ? '<img src="../../assets/art/ch03/ch03-close.webp" alt="Chapter III closing art: mitochondrion cutaway glowing teal as protons spin ATP synthase while The Drain frowns at his ledger" width="1152" height="864"><div><div class="sh-kicker">CHAPTER III · CLOSING</div><h2>Paid in full. Barely.</h2><p class="muted">Protons stream through spinning ATP synthase and the ledger balances — as long as oxygen holds.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER III · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), true);
+  }
   function gateOpen(r) { return K.preview() || K.lessonDone(r.gate); }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -144,6 +196,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

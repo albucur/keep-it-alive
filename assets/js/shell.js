@@ -162,6 +162,7 @@
     var p = location.pathname;
     var m = /ch1\/f(\d)\//.exec(p); if (m) return 'SHIFT ' + m[1];
     var m2 = /ch2\/g(\d)\//.exec(p); if (m2) return 'SHIFT ' + m2[1]; if (/ch2\/(index\.html)?$/.test(p)) return 'CHAPTER II';
+    var m3 = /ch3\/h(\d)\//.exec(p); if (m3) return 'SHIFT ' + m3[1]; if (/ch3\/(index\.html)?$/.test(p)) return 'CHAPTER III';
     if (/ride\.html/.test(p)) return 'MIRA ASKS'; if (/ch1\/(index\.html)?$/.test(p)) return 'CHAPTER I';
     if (/deck\//.test(p)) return 'LIFE CODE'; if (/archive\//.test(p)) return 'SPECIMEN DRAWER';
     if (/toys\.html/.test(p)) return 'WET LABS'; if (/checkrides\.html/.test(p)) return 'MIRA ASKS';
@@ -249,8 +250,8 @@
       return o;
     }
     var pg2 = doc.body.getAttribute('data-page');
-    o.text = { toys: 'Pick a Wet Lab or a Field Trial. Sealed ones open in order.', checkrides: 'Choose a chapter’s rounds.', deck: 'LIFE CODE: cards are decoded as you pass each Wet Lab.', archive: 'Specimen Drawer: open a record.', record: 'Specimen record.', ch1: 'Open a Shift.', ch2: 'Open a Shift.' }[pg2] || '';
-    if (pg2 === 'ch1' || pg2 === 'ch2') o.act = true;
+    o.text = { toys: 'Pick a Wet Lab or a Field Trial. Sealed ones open in order.', checkrides: 'Choose a chapter’s rounds.', deck: 'LIFE CODE: cards are decoded as you pass each Wet Lab.', archive: 'Specimen Drawer: open a record.', record: 'Specimen record.', ch1: 'Open a Shift.', ch2: 'Open a Shift.', ch3: 'Open a Shift.' }[pg2] || '';
+    if (pg2 === 'ch1' || pg2 === 'ch2' || pg2 === 'ch3') o.act = true;
     return o;
   }
   function refresh() {

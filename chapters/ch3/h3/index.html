@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>III.3 The Proton Dam · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch3 h3">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER III</a>
+<div class="tb-title"><small>III.3 · CHAPTER III · POWER PLANT</small>The Proton Dam</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "h3",
+ "idx": 3,
+ "ch": 3,
+ "code": "III.3",
+ "title": "The Proton Dam",
+ "anchor": "Peter Mitchell (1961–1978)",
+ "crisis": "Food energy arrives in big packets and leaks away as heat. The Drain bills every leak. Status: GRADIENT: FLAT.",
+ "prev": "h2",
+ "next": "../h4/index.html",
+ "nextLabel": "III.4 · Running on Empty",
+ "toy": {
+  "name": "PROTON DAM",
+  "goal": "Build a proton gradient across the inner mitochondrial membrane with electron-transport pumps and spin ATP synthase turbines to make 100+ ATP at high efficiency.",
+  "fail": "A leaky membrane flattens the gradient and collapses ATP production into wasted heat; without oxygen the electron chain backs up and pumping stops.",
+  "controls": "Set PUMPS (0–4), ELECTRON FEED (%), TURBINES (0–4), LEAKS (0–4), and OXYGEN (ON/OFF), then LOCK IN.",
+  "constraints": "Target: ≥100 ATP from one 4-glucose sugar budget (max 120 ATP at 30 ATP/glucose) with ≥85% efficiency and 0 leaks.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Charge the dam",
+    "goal": "Turn OXYGEN ON, set PUMPS ≥ 3, ELECTRON FEED ≥ 80%, LEAKS = 0, and build a strong proton gradient (ΔpH ≥ 1.2)."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Hit 100 ATP",
+    "goal": "Add ATP synthase TURBINES (≥3) with OXYGEN ON and LEAKS = 0 to produce at least 100 ATP at ≥85% efficiency."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Cut the oxygen",
+    "goal": "Switch OXYGEN OFF on an active dam and observe the electron chain back up as ATP collapses."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Poke the dam",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> With OXYGEN ON and pumps running, poke at least 2 LEAKS in the membrane to see protons bypass ATP synthase as heat."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "MEMBRANE LEAK",
+   "what": "Leaks let protons slip straight back across the inner membrane without turning ATP synthase, flattening the gradient and dumping energy as heat."
+  }
+ },
+ "field": {
+  "name": "PLUG THE LEAK",
+  "setting": "Three mitochondria in the bay are underperforming. Diagnose the fault from O₂ uptake, heat, and ATP output, and compute ATP yield under partial uncoupling.",
+  "goal": "Compute remaining ATP per glucose when 30% of protons leak, compute ATP from 48 protons at 4 H⁺/ATP, and diagnose the uncoupled mitochondrion.",
+  "controls": "Enter both ATP values, pick the diagnosis for high O₂ + high heat + near-zero ATP, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Store energy as heat!” Mira: “Heat spreads everywhere. A proton dam can spin a turbine.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v3.3",
+  "title": "Proton Dam Spinning.",
+  "entries": [
+   {
+    "tag": "NEW FEATURE",
+    "t": "Chemiosmosis: electron transport pumps H⁺ into the intermembrane space; ATP synthase spins as H⁺ flows back."
+   },
+   {
+    "tag": "THE NUMBERS",
+    "t": "Tight membrane + oxygen + rotary ATP synthase yields ~30 ATP per glucose (~120 ATP per 4-glucose budget)."
+   },
+   {
+    "tag": "DEPRECATED",
+    "t": "“Store energy as heat.” Leaks convert an ordered proton gradient into disordered heat and stop ATP synthesis."
+   },
+   {
+    "tag": "HISTORY",
+    "t": "Peter Mitchell & Jennifer Moyle at Glynn House (1961–1978); Paul Boyer & John Walker (rotary motor, 1997)."
+   }
+  ],
+  "online": {
+   "card": "PROTON DAM · ONLINE",
+   "on": "Electron transport chain, proton-motive force, rotary ATP synthase.",
+   "off": "What happens when oxygen runs out during a chase? (III.4)",
+   "next": "III.4 · Running on Empty"
+  }
+ },
+ "cards": [
+  "etc-chain",
+  "proton-grad",
+  "atp-synthase",
+  "hist-mitchell",
+  "dep-store-heat"
+ ]
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

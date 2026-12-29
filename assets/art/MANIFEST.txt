@@ -80,3 +80,14 @@ assets/art/ch02/ch02-s4-thumb.webp  1152x864
 assets/art/ch02/ch02-sd1.webp  1152x864
 assets/art/ch02/ch02-sd2.webp  1152x864
 assets/art/ch02/ch02-sd3.webp  1152x864
+
+# Chapter III · Power Plant — Key Art & Specimen Plates (v2.8, 1152x864 WebP, Tank Water, day-for-night)
+ch03/ch03-open.webp        1152x864  Chapter III opening hero (deep-vent sub-bay, respirometer, yeast flasks, The Drain)
+ch03/ch03-close.webp       1152x864  Chapter III closing hero (mitochondrion cutaway, ATP synthase turbines, The Drain)
+ch03/ch03-s1-thumb.webp    1152x864  Shift III.1 thumb (brass ice calorimeter + germinating-seed respirometer)
+ch03/ch03-s2-thumb.webp    1152x864  Shift III.2 thumb (firefly luciferase vials + luminometer chamber)
+ch03/ch03-s3-thumb.webp    1152x864  Shift III.3 thumb (inner membrane proton pumps + ATP synthase turbine)
+ch03/ch03-s4-thumb.webp    1152x864  Shift III.4 thumb (yeast fermentation flask with balloon + anaerobic jar)
+ch03/ch03-sd1.webp         1152x864  Specimen plate: Lavoisier & Laplace ice calorimeter (1782-83, historical-only)
+ch03/ch03-sd2.webp         1152x864  Specimen plate: Peter Mitchell at Glynn House (1960s, historical-only)
+ch03/ch03-sd3.webp         1152x864  Specimen plate: Louis Pasteur swan-neck flasks (1860s, historical-only)
