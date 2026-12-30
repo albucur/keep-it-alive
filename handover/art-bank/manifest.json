@@ -2651,10 +2651,10 @@
       "/workspace/keep-it-alive/handover/art-bank/ready/assets/art/ch07/ch07-s2-thumb.webp"
     ],
     "prompt": "Exactly three people in this image: Pip, a 16-year-old boy junior keeper with curly brown hair (zero blue hair), round tortoiseshell glasses, teal-and-cream Tidewell lab coat over a warm ochre sweater; {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Greenhouse bench demo at night watch. Pip stands proudly beside a neat row of small stoppered glass fruit-fly vials, gesturing confidently with open hands. In the foreground on a clean white porcelain dish under a warm brass lamp sits one realistic close-up fruit fly with pale white eyes (matching the realistic fruit-fly reference, not a cartoon and not a housefly) beside a brass hand lens; {P} leans in toward the dish with a sceptical look while Mira raises a sceptical eyebrow at Pip. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 26,
     "created_date": "2026-12-29",
-    "notes": "Re-specced try 2 rejected: {P} held a brass handbell instead of a magnifying glass. Retrying (try 3).",
+    "notes": "Approved on try 3 (re-specced): Pip on-model by fly vials, {P} holding glass magnifying glass over white porcelain dish with realistic white-eyed fruit fly (matching ch07-s2-thumb), Mira sceptical; plain clothing, zero text. Shift VII.2 complete.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -2910,10 +2910,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "prompt": "Exactly three people in this image: Pip, a young lab assistant with messy sandy-brown hair, an oversized cream lab coat over teal waders and blank sticky notes on his sleeves; {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Bench demo. Pip confidently stirs red and white paint into pink, insisting that anything not three-to-one means traits blend after all. On the bench, a tray of flowers shows red, pink and white blooms as separate distinct colours. {P} looks doubtful; Mira raises a sceptical eyebrow at Pip. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 26,
     "created_date": "2026-12-29",
-    "notes": "Try 1 rejected: Pip off-model (missing round glasses, white lab coat over denim overalls instead of teal-and-cream coat over ochre sweater). Retrying (try 2).",
+    "notes": "Approved on try 3: Pip on-model (round glasses, plain teal-and-cream coat over ochre sweater) stirring red & white paint into pink beside tray of red, rose-pink, and white flowers; {P} doubtful, Mira sceptical; zero text. Shift VII.4 & Chapter VII complete.",
     "characters": "Pip, {P}, Mira"
   },
   {
