@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **205 / 241** planned slots (208 through Chapter IX + 33 Chapter X slots specced in Art Plan 11.9) | Needs re-roll: **2**
+Updated: 2026-12-30 | Approved: **208 / 241** planned slots | Needs re-roll: **0** | Planned: **33** | Chapter IX complete
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -208,12 +208,12 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch09-s3-p04` | ch09 | IX.3 | HIST | HIST | `assets/art/ch09/ch09-s3-p04.webp` | approved | 31 | Try 1: 1765 Spallanzani seals broth flasks over a brazier; teal bottle. |
 | `ch09-s3-p05` | ch09 | IX.3 | HIST | HIST | `assets/art/ch09/ch09-s3-p05.webp` | approved | 31 | Try 1: 1860s Pasteur holds a swan-neck flask; other swan-neck flasks; teal bottle. |
 | `ch09-s3-p06` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p06.webp` | approved | 31 | Try 2: payoff; {P} smiles at microscope with pond-water jars; Mira holds blank teal tablet; plain clothing. |
-| `ch09-s4-p01` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p01.webp` | needs-reroll | 31 | Try 1 rejected: Mira wears a star patch on her sleeve (zero badges rule). Re-roll with plain clothing. |
-| `ch09-s4-p02` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p02.webp` | needs-reroll | 31 | Try 1 rejected: Mira wears a star patch on her sleeve (zero badges rule). Pip outfit and mushroom OK. Re-roll with plain clothing. |
+| `ch09-s4-p01` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p01.webp` | approved | 32 | Try 2: {P} and Mira look at a bench piled with unsorted specimens (mushrooms, ferns, sponge, jellyfish jar, worm, insects); plain clothing, no patches; DFN. |
+| `ch09-s4-p02` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p02.webp` | approved | 32 | Try 2: Pip (cream lab coat over teal waders, sticky notes, no glasses) holds up a mushroom; Charlie teal hologram questions; {P} thoughtful; Mira unimpressed; plain clothing, no patches. |
 | `ch09-s4-p03` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p03.webp` | approved | 31 | Try 1: hologram of green plant, mushroom with mycelium threads, small animal; no labels. |
 | `ch09-s4-p04` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p04.webp` | approved | 31 | Try 1: 1735 Linnaeus arranges a pressed plant sheet and pinned insects; closed book; teal bottle. |
 | `ch09-s4-p05` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p05.webp` | approved | 31 | Try 1: 1969 Whittaker with mushroom, potted plant, preserved animal jar, microbe dish; blank papers; teal bottle. |
-| `ch09-s4-p06` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p06.webp` | planned |  |  |
+| `ch09-s4-p06` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p06.webp` | approved | 32 | Try 1: payoff; specimens sorted into neat groups; {P} smiles; Mira holds blank teal tablet with faint approving look; plain clothing. |
 | `ch10-open` | ch10 | Key Art | LAB | DFN | `assets/art/ch10/ch10-open.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-close` | ch10 | Key Art | LAB | DFN | `assets/art/ch10/ch10-close.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s1-thumb` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-thumb.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |

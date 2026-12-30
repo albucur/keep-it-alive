@@ -4066,10 +4066,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Specimen hall bench piled with unsorted specimens: mushrooms, fern fronds, a sponge, a jellyfish in a jar, a worm, insects. {P} and Mira look at the pile, unsure where to start. App overlay: status (SPECIMENS: UNSORTED). Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "needs-reroll",
-    "batch": 31,
+    "status": "approved",
+    "batch": 32,
     "created_date": "2026-12-30",
-    "notes": "Try 1 rejected: Mira wears a star patch on her sleeve (zero badges rule). Re-roll with plain clothing.",
+    "notes": "Try 2: {P} and Mira look at a bench piled with unsorted specimens (mushrooms, ferns, sponge, jellyfish jar, worm, insects); plain clothing, no patches; DFN.",
     "characters": "{P}, Mira"
   },
   {
@@ -4088,10 +4088,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "prompt": "Exactly four people in this image: Pip Osmo, a lanky 19-year-old intern with messy sandy-brown hair (zero blue hair), an oversized cream lab coat over teal chest-high rubber waders, blank pastel sticky notes on the sleeves, no glasses; the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling; Charlie, the translucent teal hologram of the elderly naturalist Charles Darwin in his late sixties (bald crown with white hair at the sides, long full white beard, heavy brow, slightly stooped, dark Victorian frock coat, slightly untidy), softly glowing teal and see-through with faint scan lines, kind and curious. No other people. Specimen hall bench. Pip holds up a mushroom, insisting it is a plant. Charlie's teal hologram leans in, gently questioning; {P} looks at the mushroom thoughtfully; Mira is unimpressed with Pip. Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "needs-reroll",
-    "batch": 31,
+    "status": "approved",
+    "batch": 32,
     "created_date": "2026-12-30",
-    "notes": "Try 1 rejected: Mira wears a star patch on her sleeve (zero badges rule). Pip outfit and mushroom OK. Re-roll with plain clothing.",
+    "notes": "Try 2: Pip (cream lab coat over teal waders, sticky notes, no glasses) holds up a mushroom; Charlie teal hologram questions; {P} thoughtful; Mira unimpressed; plain clothing, no patches.",
     "characters": "Pip, {P}, Mira, Charlie"
   },
   {
@@ -4164,10 +4164,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Specimen hall payoff. Specimens now sorted into neat groups on the bench; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. App overlay: named terms (kingdoms, body plan, modes of nutrition). Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 32,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: payoff; specimens sorted into neat groups; {P} smiles; Mira holds blank teal tablet with faint approving look; plain clothing.",
     "characters": "{P}, Mira"
   },
   {
