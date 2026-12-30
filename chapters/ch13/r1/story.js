@@ -1,6 +1,6 @@
 window.KIA_STORY = [
  { n: 1, id: "XIII.1 P01", img: "../../../assets/art/ch13/ch13-s1-p01.webp", set: "LAB",
-   alt: "Savanna deck at night: glossy lime-green featureless Spore slips through a pale scuff on the translucent Organism while {P} and Mira look worried.",
+   alt: "Close-up of the translucent Organism’s flank at night: a faint glossy greenish, faceless Spore seeps into a small scrape, while {P} and Mira stand blurred behind.",
    overlay: "<svg viewBox=\"0 0 460 76\" width=\"100%\" style=\"display:block;max-height:84px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: breach, alarm off, skin barrier broken\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"68\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · BREACH · ALARM: OFF</text><text x=\"20\" y=\"56\" fill=\"#eaf4f4\" font-size=\"16\">SKIN BARRIER BROKEN → INVADER ENTERS</text></svg>",
    lines: [
      { w: "n", who: "NARRATOR", x: "", t: "SAVANNA DECK AT NIGHT. SPORE SLIPS THROUGH A SMALL PALE SCUFF ON THE ORGANISM’S SKIN." },

@@ -2,8 +2,8 @@
 
 > Taking over with no context? Start at `README.md` (START HERE section), then `START-HERE.md`, `WORKFLOW-RULES.md`, `docs/HANDOVER.md`, `docs/OWNER-RULES-LEDGER.md`, and the Master Script and Art Plan in `docs/plans/`.
 
-**Updated:** 2026-12-30 (America/New_York) · **Live `main` (GitHub Pages):** v2.21 hotfix. Course complete: all 13 chapters + Finale. Fixes the Chapter XIII and Finale hub headings that had copied Chapter XII's "Milliseconds Matter" caption, and stops Wet Lab canvas labels from running past the right edge (including the Finale F.2 pyramid labels). Service worker `kia-v2-21`, 813 precached files. Demo passcode mismatch remains parked.
-**Previous:** v2.8 (Chapter III · Power Plant — core Shifts III.1–III.4, zero-scroll Wet Labs, MIRA ASKS, Specimen Drawer, and key art) · previous v2.7 (Chapter II complete) · service-worker cache kia-v2-8.
+**Updated:** 2026-12-30 (America/New_York) · **Live `main` (GitHub Pages):** v2.22. Course complete: all 13 chapters + Finale. 22 approved re-rolled images wired in, including finished art for the 4 former placeholder panels (ch11-s1-p02, ch11-s4-p06, ch13-s1-p01, fin-s2-p02). Alt text updated on 5 panels whose composition changed. Service worker `kia-v2-22`, 813 precached files. All gates pass, including the demo-unlock checks.
+**Previous:** v2.21 hotfix (hub headings and canvas label clipping) · earlier v2.8 (Chapter III · Power Plant — core Shifts III.1–III.4, zero-scroll Wet Labs, MIRA ASKS, Specimen Drawer, and key art) · previous v2.7 (Chapter II complete) · service-worker cache kia-v2-8.
 **Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
 **Previous live build:** v2.7 (cache kia-v2-7).
 **Release archive:** v2.8.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.7.tar.gz, v2.8.tar.gz). Tag v2.8.

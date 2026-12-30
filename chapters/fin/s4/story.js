@@ -13,7 +13,7 @@ window.KIA_STORY = [
      { w: "v", who: "MIRA", x: "", t: "Everything is connected to something else. Show me the order." }
    ] },
  { n: 3, id: "F.4 P03", img: "../../../assets/art/fin/fin-s4-p03.webp", set: "LAB",
-   alt: "{P} and Mira study a teal hologram linking all five biodome zones with the Organism’s internal organ systems.",
+   alt: "{P} and Mira study a teal hologram of the whole Organism in side view, with a distinct glowing heart and other organs, while the biodome zones show through the curved glass.",
    overlay: "<svg viewBox=\"0 0 460 112\" width=\"100%\" style=\"display:block;max-height:124px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Cascade map across body systems and ecosystem web\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"104\" rx=\"8\" fill=\"#081d26\" stroke=\"#3fe0cf\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#3fe0cf\" font-size=\"16\">BODY: Lungs → Blood O₂ → ATP → Kidneys/Nerves</text><text x=\"20\" y=\"60\" fill=\"#f2b84b\" font-size=\"16\">WEB: Decomposers → Producers → O₂ → Consumers</text><text x=\"20\" y=\"90\" fill=\"#5be08c\" font-size=\"16\">FIX ROOT LINK → STABILISE FEEDBACK LOOP</text></svg>",
    lines: [
      { w: "v", who: "MIRA", x: "", t: "Cells depend on organs; organs depend on circulation and ATP; the Organism depends on the living web. Predict the cascade, then intervene at the root." }

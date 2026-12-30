@@ -1,5 +1,12 @@
 # Keep It Alive · CHANGES
 
+## v2.22 on `main` (2026-12-30)
+- **Art re-roll pass wired in:** 22 approved images from the art bank replaced the app copies, matched by path: ch10-s2-p04, ch10-s4-p02, ch10-s4-p06, ch11-s1-p02, ch11-s4-p06, ch12-close, ch12-s2-p03, ch12-s2-p06, ch12-s3-p01, ch12-s3-thumb, ch12-s4-p06, ch12-s4-thumb, ch13-s1-p01, ch13-s2-p04, fin-s1-p04, fin-s2-p01, fin-s2-p02, fin-s2-p03, fin-s2-p04, fin-s3-p02, fin-s4-p03, fin-s4-p06. This includes the 4 former placeholder panels (ch11-s1-p02, ch11-s4-p06, ch13-s1-p01, fin-s2-p02), which now ship finished art; the placeholder check passes. Of the 63 flagged panels, 18 were replaced (the 4 placeholders plus 14 flagged re-rolls) and 45 kept their current image because the re-roll was not clearly better. No Chapter I or II art changed.
+- **Alt text and speaker cues:** updated on panels whose composition changed: ch11-s1-p02 (alt text plus Pip's and {P}'s speaker cues), ch13-s1-p01, ch12-s3-p01, fin-s1-p04 and fin-s4-p03. Overlays sit in the caption column and still match the new art.
+- **Offline:** `sw.js` bumped to `kia-v2-22` / `v2.22` (813 precached files).
+- **QA:** Playwright 30,731/30,731 PASS across 6 viewports, including all 5 demo-unlock checks; answers 61,888/61,888 PASS; secret scan clean; minimum rendered text 16.0 px.
+- **Known issue (pre-existing):** long lines in some story overlay boxes are cut off at the right edge of the box (about 42 panels at 1180×820). Not caused by this release.
+
 ## v2.21 hotfix on `main` (2026-12-30)
 - **Hub headings:** Chapter XIII hub heading is now **The Arms Race**, status `INVADERS: PRESENT · DEFENCES: UNAWARE`. Finale hub heading is now **Keep It Alive: The Living Web**, status `BIODOME: UNSTABLE`. Both had copied Chapter XII's **Milliseconds Matter** caption. Chapters I–XII hubs were checked and were already correct.
 - **Canvas labels:** `assets/js/shell.js` shifts canvas text back inside the right edge when the whole string fits. Long Wet Lab labels from Chapter IV through the Finale were shortened where the boosted 16 px font made them wider than the canvas. Finale F.2 pyramid labels were shortened so they stay inside their bars, and the right-side oxygen labels now fit.

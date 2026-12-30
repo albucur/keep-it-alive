@@ -19,7 +19,7 @@ window.KIA_STORY = [
      { w: "v", who: "MIRA", x: "", t: "Abundant resources give exponential growth; limiting space, food, or waste bends it into a logistic curve at carrying capacity K. Mark–release–recapture estimates hidden numbers." }
    ] },
  { n: 4, id: "F.1 P04", img: "../../../assets/art/fin/fin-s1-p04.webp", set: "HISTORY",
-   alt: "Early-1930s Moscow laboratory: Georgy Gause examines racks of Paramecium competition tubes under a microscope.",
+   alt: "Early-1930s Moscow laboratory: Georgy Gause stands at the culture shelf holding up two Paramecium tubes to compare, one cloudy and one nearly clear.",
    lines: [
      { w: "n", who: "HISTORY · 1932–1934", x: "Georgy Gause", t: "Growing Paramecium species alone and together in Moscow, Gause proved that two species competing for the exact same limiting niche cannot coexist indefinitely." }
    ] },

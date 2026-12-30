@@ -8,11 +8,11 @@ window.KIA_STORY = [
      { w: "v", who: "MIRA", x: "", t: "A rigid frame to resist gravity — and levers that only ever work in one direction." }
    ] },
  { n: 2, id: "XI.1 P02", img: "../../../assets/art/ch11/ch11-s1-p02.webp", set: "LAB",
-   alt: "Pip tests the joint model with elastic bands at the bench while {P} points at the opposing pair and Mira watches.",
+   alt: "On the savanna deck at night, Pip presses his two fists together mid-argument while {P} flexes an arm and Mira watches skeptically with her arms crossed.",
    overlay: "<svg viewBox=\"0 0 460 118\" width=\"100%\" style=\"display:block;max-height:132px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Muscles only pull diagram: flexor pulls to bend, extensor pulls to straighten, muscles never push\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"110\" rx=\"8\" fill=\"#081d26\" stroke=\"#f2b84b\" stroke-width=\"2\"/><text x=\"20\" y=\"28\" fill=\"#f2b84b\" font-size=\"16\">CORE RULE: MUSCLES ONLY PULL (NEVER PUSH)</text><text x=\"20\" y=\"56\" fill=\"#5be08c\" font-size=\"16\">← FLEXOR PULLS (CONTRACTS)  → JOINT BENDS</text><text x=\"20\" y=\"82\" fill=\"#3fe0cf\" font-size=\"16\">EXTENSOR PULLS (CONTRACTS) → JOINT STRAIGHTENS</text><text x=\"20\" y=\"104\" fill=\"#ff6b6b\" font-size=\"16\">✕ PUSHING IMPOSSIBLE — PAIRS ARE MANDATORY</text></svg>",
    lines: [
-     { w: "f", who: "PIP", x: "pushing the model bands", t: "Easy! Muscles push and pull, like tiny pistons!" },
-     { w: "a", who: "{P}", x: "pointing at both sides of the joint", t: "If one muscle could push AND pull, why would every joint need a pair on opposite sides?" }
+     { w: "f", who: "PIP", x: "pressing his fists together", t: "Easy! Muscles push and pull, like tiny pistons!" },
+     { w: "a", who: "{P}", x: "flexing an arm", t: "If one muscle could push AND pull, why would every joint need a pair on opposite sides?" }
    ] },
  { n: 3, id: "XI.1 P03", img: "../../../assets/art/ch11/ch11-s1-p03.webp", set: "LAB",
    alt: "Teal hologram of an arm skeleton bent at the elbow showing the upper-arm lever and opposing muscle detail.",
