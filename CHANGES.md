@@ -1,5 +1,8 @@
 # Keep It Alive · CHANGES
 
+## v2.8 art bank · Chapter V story-panel specs (2026-12-29, docs only, app unchanged)
+- Added shot-by-shot specs for the 24 Chapter V story panels (`ch05-s1-p01..p06` through `ch05-s4-p01..p06`) to `docs/plans/keep-it-alive-art-plan.md` §11.4, in the same table format as the Chapter III panels, derived from the Master Script's Chapter V beats, the refs/ character guide and shipped canon. Discovery Story panels use the stories not already shown on the Chapter V Specimen Drawer plates. Matching prompts and reference images were added to the art-bank manifest (`handover/art-bank/manifest.json`), which also gained full prompts for `ch05-s3-thumb` and `ch05-sd1..sd3`. Service worker stays `kia-v2-8`.
+
 ## v2.8 plan audit · Master Art Plan & Script alignment (2026-12-29, docs only, app unchanged)
 - Added `docs/plans/keep-it-alive-art-plan.md` §11 and an alignment note in `docs/plans/keep-it-alive-master-script.md`: locked the v2.8+ uniform 4:3 1152×864 WebP slot standard, locked The Drain's visual canon from shipped `ch03-open.webp`, and authored shot-by-shot briefs for Chapter III story panels (24 slots), Chapter IV key art/Specimen Drawer/story panels (33 slots), and Chapter V key art/Specimen Drawer/planned story panels (33 slots). Service worker stays `kia-v2-8`.
 

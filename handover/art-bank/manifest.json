@@ -1148,8 +1148,11 @@
   "beat": "Shift V.3 Thumbnail: Detailed physical ribosome model on the bench with coral mRNA ribbon and teal protein chain.",
   "target_repo_path": "assets/art/ch05/ch05-s3-thumb.webp",
   "code_ref": "chapters/ch5/index.html (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
+  "prompt": "Close-up on the dark Tidewell wet-lab bench at night: a detailed, realistic, non-cartoonish physical molecular model of a ribosome made of two rounded subunits (a larger lower subunit and a smaller upper subunit) built from smooth brass-toned and frosted-glass molecular beads, resting on a small brass stand. A glowing coral messenger-RNA ribbon threads through the cleft between the two subunits, and a folded chain of teal protein beads emerges from the top of the larger subunit. Lit by a warm amber bench lamp and cool teal tank glow; walls and shelves readable; no people. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
@@ -1183,8 +1186,11 @@
   "beat": "Specimen Drawer V.1: 1952 Hershey & Chase Waring blender bench at Cold Spring Harbor.",
   "target_repo_path": "assets/art/ch05/ch05-sd1.webp",
   "code_ref": "archive/records.js (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
+  "prompt": "1952 Cold Spring Harbor laboratory bench in warm window daylight. Alfred Hershey (middle-aged American scientist, lean, in a white lab coat) and Martha Chase (young woman scientist, dark hair tied back, white lab coat) operate a gleaming chrome-and-glass 1950s kitchen Waring blender on the bench, beside glass centrifuge tubes in a rack, wooden test-tube racks, small glass flasks of bacterial culture and one small teal glass bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
@@ -1199,8 +1205,11 @@
   "beat": "Specimen Drawer V.2: 1952 Rosalind Franklin microfocus X-ray diffraction camera at King's College London.",
   "target_repo_path": "assets/art/ch05/ch05-sd2.webp",
   "code_ref": "archive/records.js (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
+  "prompt": "1952 basement laboratory at King's College London. Rosalind Franklin (young British woman scientist with dark wavy shoulder-length hair, in a crisp white lab coat over a tailored dark skirt and blouse) carefully adjusts a brass-and-steel microfocus X-ray diffraction camera, a small cylindrical metal camera on a heavy stand, on a heavy wooden bench; nearby a flat film-plate holder and a fine glass capillary holding a thin fibre, under a warm shaded lamp and cool basement window light, one small teal glass bottle. No photographs with marks. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
@@ -1215,8 +1224,11 @@
   "beat": "Specimen Drawer V.3: 1961 Nirenberg & Matthaei 20-tube codon-cracking bench at NIH.",
   "target_repo_path": "assets/art/ch05/ch05-sd3.webp",
   "code_ref": "archive/records.js (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
+  "prompt": "1961 NIH laboratory bench in Bethesda. Marshall Nirenberg (young American scientist with short dark hair, white lab coat) and Heinrich Matthaei (young German scientist, white lab coat) carefully pipette drops into a long row of about twenty plain glass test tubes in a wooden rack, beside a brass-rimmed glass water bath, glass flasks of cloudy cell extract and small reagent bottles, warm practical lamp and cool window fill, one small teal glass bottle. Tubes carry no writing. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
@@ -1228,15 +1240,21 @@
   "shift": "V.1",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.1 story panel p01 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Crisis hook: Molecular biology bay at night watch.",
   "target_repo_path": "assets/art/ch05/ch05-s1-p01.webp",
   "code_ref": "chapters/ch5/j1/story.js [0] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Molecular biology bay at night watch. On the bench a shallow glass culture tray holds the Organism, a glowing amber-gold sphere, caught mid-division, beside its daughter cells from earlier divisions: the daughters are visibly wrong, mismatched in size and shape, some lopsided, some pale and dim, some with patchy teal beads. {P} (sand vest, blue hair) leans in, troubled; Mira (olive jacket, dark bun) studies the tray with narrowed eyes. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s1-p02",
@@ -1244,15 +1262,22 @@
   "shift": "V.1",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.1 story panel p02 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Pip's wrong assumption + bench demo: Wet-lab bench.",
   "target_repo_path": "assets/art/ch05/ch05-s1-p02.webp",
   "code_ref": "chapters/ch5/j1/story.js [1] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt; Pip, a 19-year-old lab technician with messy sandy-brown hair (zero blue hair), oversized cream lab coat over teal chest-high waders, blank coloured sticky notes on his sleeves. Wet-lab bench. Pip (messy sandy-brown hair, oversized cream lab coat over teal waders, blank sticky notes on sleeves) confidently holds up a small glass dish of pale protein powder, insisting proteins must carry the instructions. In front of him the strawberry DNA extraction: a zip bag of mashed strawberries, a filter funnel over a beaker, and a tall glass cylinder of dark red extract under a clear layer of ice-cold ethanol, with a glass rod lifting a spool of pearly-white stringy DNA from the boundary. {P} looks from the protein dish to the DNA spool; Mira raises a sceptical eyebrow. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
+   "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Pip, {P}, Mira"
  },
  {
   "slot_id": "ch05-s1-p03",
@@ -1260,15 +1285,21 @@
   "shift": "V.1",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.1 story panel p03 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Hologram mechanism: Hologram above the bench showing the remove-one-candidate test as three side-by-side lanes.",
   "target_repo_path": "assets/art/ch05/ch05-s1-p03.webp",
   "code_ref": "chapters/ch5/j1/story.js [2] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Hologram above the bench showing the remove-one-candidate test as three side-by-side lanes. Each lane holds a small dish of extract beside a cluster of round harmless bacteria: in the first lane the teal protein molecules in the extract are broken into fragments and the bacteria glow with a new thick capsule; in the second lane the coral RNA strands are broken and the bacteria again gain the capsule; in the third lane the coral DNA strands are broken and the bacteria stay plain, with no capsule. {P} points at the third lane; Mira watches the comparison. No letters or symbols. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s1-p04",
@@ -1276,15 +1307,19 @@
   "shift": "V.1",
   "set": "HISTORICAL",
   "lighting": "HIST",
-  "beat": "Shift V.1 story panel p04 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Discovery Story 1: 1928 London pathology laboratory bench in warm window daylight.",
   "target_repo_path": "assets/art/ch05/ch05-s1-p04.webp",
   "code_ref": "chapters/ch5/j1/story.js [3] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "1928 London pathology laboratory bench in warm window daylight. Frederick Griffith, a middle-aged British pathologist in a white lab coat, examines round glass petri dishes of bacterial colonies: smooth glistening colonies and rough dull colonies, beside a small heated water bath holding a flask of heat-killed culture, glass flasks and one small teal bottle. Calm and clinical; no animals in view. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Frederick Griffith"
  },
  {
   "slot_id": "ch05-s1-p05",
@@ -1292,15 +1327,19 @@
   "shift": "V.1",
   "set": "HISTORICAL",
   "lighting": "HIST",
-  "beat": "Shift V.1 story panel p05 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Discovery Story 2: 1944 Rockefeller Institute laboratory, New York.",
   "target_repo_path": "assets/art/ch05/ch05-s1-p05.webp",
   "code_ref": "chapters/ch5/j1/story.js [4] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "1944 Rockefeller Institute laboratory, New York. Oswald Avery (elderly, slender, white-haired, in a white lab coat), Colin MacLeod and Maclyn McCarty (both middle-aged, in white coats) work at a bench over rows of glass test tubes of bacterial extract, small dropper bottles of purified enzymes, a bench centrifuge and glass petri dishes, warm window daylight with one small teal reagent bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Avery, MacLeod, McCarty"
  },
  {
   "slot_id": "ch05-s1-p06",
@@ -1308,15 +1347,21 @@
   "shift": "V.1",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.1 story panel p06 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Name & payoff: Molecular biology bay bench.",
   "target_repo_path": "assets/art/ch05/ch05-s1-p06.webp",
   "code_ref": "chapters/ch5/j1/story.js [5] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Molecular biology bay bench. {P} holds up the glass rod wound with the pearly-white DNA spool from the strawberry extraction, sure of the answer; Mira stands beside him with her blank glowing teal tablet, attentive. At the back of the bench a chrome-and-glass kitchen blender stands quietly, an echo of the blender experiment. In the culture tray the Organism's newest daughter cells now match it evenly in size and glow. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s2-p01",
@@ -1324,15 +1369,21 @@
   "shift": "V.2",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.2 story panel p01 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Crisis hook: Night watch in the molecular biology bay.",
   "target_repo_path": "assets/art/ch05/ch05-s2-p01.webp",
   "code_ref": "chapters/ch5/j2/story.js [0] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Night watch in the molecular biology bay. A luminous coral DNA double-helix hologram floats above the bench, and around the culture tray the Organism's daughter cells are copies with visible errors: uneven shapes and patchy glow, though less scrambled than in V.1. {P} frowns at the flawed copies; Mira studies the helix, arms folded. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s2-p02",
@@ -1340,15 +1391,22 @@
   "shift": "V.2",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.2 story panel p02 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Pip's wrong assumption + bench demo: Wet-lab bench.",
   "target_repo_path": "assets/art/ch05/ch05-s2-p02.webp",
   "code_ref": "chapters/ch5/j2/story.js [1] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt; Pip, a 19-year-old lab technician with messy sandy-brown hair (zero blue hair), oversized cream lab coat over teal chest-high waders, blank coloured sticky notes on his sleeves. Wet-lab bench. Pip proudly sets a brand-new small physical double-helix model on the bench right beside an older, untouched helix model, acting out his idea that copying means building a new molecule from scratch next to the old one. In front of them a rack of clear centrifuge tubes holding pale density gradients, each with one thin horizontal band of DNA: the bands sit at a middle height, not as a fully new light band beside an unchanged heavy one. {P} points at the middle band; Mira looks unconvinced by Pip. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
+   "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Pip, {P}, Mira"
  },
  {
   "slot_id": "ch05-s2-p03",
@@ -1356,15 +1414,21 @@
   "shift": "V.2",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.2 story panel p03 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Hologram mechanism: Hologram stage above the bench: a luminous upright coral DNA double helix stands in the centre, unzipped from the top into a Y shape, the two separated strands peeling apart.",
   "target_repo_path": "assets/art/ch05/ch05-s2-p03.webp",
   "code_ref": "chapters/ch5/j2/story.js [2] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Hologram stage above the bench: a luminous upright coral DNA double helix stands in the centre, unzipped from the top into a Y shape, the two separated strands peeling apart. Along each separated strand a new partner strand is being built from free nucleotide pieces, and the base pairs show as matching coloured bead pairs of only two kinds (one colour pair and another colour pair), so each strand is visibly the template for the other. Each finished arm is a double helix made of one older, deeper-toned strand and one newer, brighter strand. {P} and Mira stand on either side, following the unzipping. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s2-p04",
@@ -1372,15 +1436,19 @@
   "shift": "V.2",
   "set": "HISTORICAL",
   "lighting": "HIST",
-  "beat": "Shift V.2 story panel p04 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Discovery Story 1: 1953 Cavendish Laboratory, Cambridge.",
   "target_repo_path": "assets/art/ch05/ch05-s2-p04.webp",
   "code_ref": "chapters/ch5/j2/story.js [3] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "1953 Cavendish Laboratory, Cambridge. Young James Watson and Francis Crick in shirts and ties stand beside their tall laboratory model of the DNA double helix built from metal plates, rods and retort-stand clamps on a wooden bench, adjusting a base plate; a few loose metal plates and a brass lamp nearby, window daylight, one small teal glass bottle. No photographs or papers with marks. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Watson, Crick"
  },
  {
   "slot_id": "ch05-s2-p05",
@@ -1388,15 +1456,19 @@
   "shift": "V.2",
   "set": "HISTORICAL",
   "lighting": "HIST",
-  "beat": "Shift V.2 story panel p05 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Discovery Story 2: 1958 Caltech laboratory.",
   "target_repo_path": "assets/art/ch05/ch05-s2-p05.webp",
   "code_ref": "chapters/ch5/j2/story.js [4] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "1958 Caltech laboratory. Matthew Meselson and Franklin Stahl, two young scientists in white lab coats, examine a row of slender transparent ultracentrifuge cells held up before a viewing lamp; each cell shows one or two thin horizontal bands in a clear density gradient, beside the large analytical ultracentrifuge and flasks of bacterial culture, warm lamp and cool window fill, one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Meselson, Stahl"
  },
  {
   "slot_id": "ch05-s2-p06",
@@ -1404,15 +1476,21 @@
   "shift": "V.2",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.2 story panel p06 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Name & payoff: Molecular biology bay bench.",
   "target_repo_path": "assets/art/ch05/ch05-s2-p06.webp",
   "code_ref": "chapters/ch5/j2/story.js [5] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Molecular biology bay bench. Between {P} and Mira floats the coral hologram of the helix unzipped into two strands, each rebuilt with its new partner strand; on the bench the rack of density-gradient tubes with their middle bands. {P} gestures along the two strands as he explains; Mira nods, holding her blank teal tablet. The daughter cells in the culture tray now match the Organism cleanly. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s3-p01",
@@ -1420,15 +1498,21 @@
   "shift": "V.3",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.3 story panel p01 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Crisis hook: Night watch in the molecular biology bay.",
   "target_repo_path": "assets/art/ch05/ch05-s3-p01.webp",
   "code_ref": "chapters/ch5/j3/story.js [0] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Night watch in the molecular biology bay. The Organism in its culture tray glows intact and healthy, its recipe safe, but on the bench beside it a detailed physical ribosome model (two rounded subunits) sits idle and dark, and the tray holds no new protein glow. {P} looks puzzled at the idle model; Mira studies it, chin on hand. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s3-p02",
@@ -1436,15 +1520,22 @@
   "shift": "V.3",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.3 story panel p02 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Pip's wrong assumption + bench demo: Wet-lab bench.",
   "target_repo_path": "assets/art/ch05/ch05-s3-p02.webp",
   "code_ref": "chapters/ch5/j3/story.js [1] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt; Pip, a 19-year-old lab technician with messy sandy-brown hair (zero blue hair), oversized cream lab coat over teal chest-high waders, blank coloured sticky notes on his sleeves. Wet-lab bench. Pip confidently lines up four smooth coloured glass beads (four distinct colours, no markings) beside a shallow tray holding twenty small amino-acid beads of many different shapes and shades, trying to pair one letter bead with one amino acid and plainly running short. {P} counts along the tray; Mira watches deadpan. No letters, numbers or symbols on anything. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
+   "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Pip, {P}, Mira"
  },
  {
   "slot_id": "ch05-s3-p03",
@@ -1452,15 +1543,21 @@
   "shift": "V.3",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.3 story panel p03 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Hologram mechanism: Hologram above the bench: on the left a coral DNA double helix opens along a short stretch while a single coral messenger-RNA ribbon is built along one strand and peels away; the ribbon threads through the cleft of a ribosome (two rounded subunits) in the centre, where small clover-shaped transfer-RNA carriers arrive carrying single amino-acid beads; on the right a growing chain of teal amino-acid beads folds into a protein.",
   "target_repo_path": "assets/art/ch05/ch05-s3-p03.webp",
   "code_ref": "chapters/ch5/j3/story.js [2] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Hologram above the bench: on the left a coral DNA double helix opens along a short stretch while a single coral messenger-RNA ribbon is built along one strand and peels away; the ribbon threads through the cleft of a ribosome (two rounded subunits) in the centre, where small clover-shaped transfer-RNA carriers arrive carrying single amino-acid beads; on the right a growing chain of teal amino-acid beads folds into a protein. The ribbon's beads are read in groups of three. {P} and Mira stand on either side of the hologram. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s3-p04",
@@ -1468,15 +1565,19 @@
   "shift": "V.3",
   "set": "HISTORICAL",
   "lighting": "HIST",
-  "beat": "Shift V.3 story panel p04 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Discovery Story 1: 1941 Stanford laboratory.",
   "target_repo_path": "assets/art/ch05/ch05-s3-p04.webp",
   "code_ref": "chapters/ch5/j3/story.js [3] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "1941 Stanford laboratory. George Beadle and Edward Tatum in white lab coats examine rows of glass culture tubes of orange-pink bread mould *Neurospora*, some tubes with lush growth and some with thin, stunted growth, beside a period X-ray tube apparatus on a stand, warm lamp and window daylight, one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Beadle, Tatum"
  },
  {
   "slot_id": "ch05-s3-p05",
@@ -1484,15 +1585,19 @@
   "shift": "V.3",
   "set": "HISTORICAL",
   "lighting": "HIST",
-  "beat": "Shift V.3 story panel p05 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Discovery Story 2: 1961 Cambridge molecular biology laboratory.",
   "target_repo_path": "assets/art/ch05/ch05-s3-p05.webp",
   "code_ref": "chapters/ch5/j3/story.js [4] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "1961 Cambridge molecular biology laboratory. Francis Crick and Sydney Brenner in shirts and lab coats lean over round glass petri dishes showing cloudy bacterial lawns dotted with clear round plaques made by a virus, comparing dishes, with glass flasks and a warm desk lamp, one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Crick, Brenner"
  },
  {
   "slot_id": "ch05-s3-p06",
@@ -1500,15 +1605,21 @@
   "shift": "V.3",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.3 story panel p06 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Name & payoff: Molecular biology bay bench.",
   "target_repo_path": "assets/art/ch05/ch05-s3-p06.webp",
   "code_ref": "chapters/ch5/j3/story.js [5] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Molecular biology bay bench. The physical ribosome model is now lit and working, a coral messenger ribbon threaded through it and a folded teal protein chain resting beside it; {P} holds a short strip of plain coloured beads grouped in threes, pleased; Mira stands beside him with her blank teal tablet. The Organism glows steadily in its tray. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s4-p01",
@@ -1516,15 +1627,22 @@
   "shift": "V.4",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.4 story panel p01 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Crisis hook: Night watch in the molecular biology bay.",
   "target_repo_path": "assets/art/ch05/ch05-s4-p01.webp",
   "code_ref": "chapters/ch5/j4/story.js [0] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Night watch in the molecular biology bay. The culture tray holds the Organism and several daughter cells that all blaze with the same wasteful over-bright glow, none specialised, while faint warm wisps of wasted energy drift off the tray. {P} and Mira look at the glaring daughters; at the edge of the lamplight The Drain (tall, gaunt, pale-grey, long dark charcoal coat, slicked-back dark hair, heat-shimmer wisps, dark leather ledger) tallies the waste. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch03/ch03-open.webp",
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira, The Drain"
  },
  {
   "slot_id": "ch05-s4-p02",
@@ -1532,15 +1650,22 @@
   "shift": "V.4",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.4 story panel p02 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Pip's wrong assumption + bench demo: Wet-lab bench.",
   "target_repo_path": "assets/art/ch05/ch05-s4-p02.webp",
   "code_ref": "chapters/ch5/j4/story.js [1] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt; Pip, a 19-year-old lab technician with messy sandy-brown hair (zero blue hair), oversized cream lab coat over teal chest-high waders, blank coloured sticky notes on his sleeves. Wet-lab bench. Pip holds up two small glass sample dishes of clearly different cells and insists different cells must carry different recipes. Between the dishes stand two tall glass cylinders, each with an identical spool of pearly-white DNA lifted on a glass rod, showing the recipes are the same. {P} compares the two spools; Mira raises a sceptical eyebrow at Pip. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
+   "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Pip, {P}, Mira"
  },
  {
   "slot_id": "ch05-s4-p03",
@@ -1548,15 +1673,21 @@
   "shift": "V.4",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.4 story panel p03 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Hologram mechanism: Hologram above the bench showing a bacterial gene switch as a split view of the same coral DNA strand.",
   "target_repo_path": "assets/art/ch05/ch05-s4-p03.webp",
   "code_ref": "chapters/ch5/j4/story.js [2] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Hologram above the bench showing a bacterial gene switch as a split view of the same coral DNA strand. Left half: a teal repressor protein sits clamped on the DNA just ahead of a row of genes that stay dark and idle. Right half: small sugar beads bind the repressor, which has lifted off the DNA, and the genes glow bright turquoise as they are read. {P} and Mira compare the two halves. No letters. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  },
  {
   "slot_id": "ch05-s4-p04",
@@ -1564,15 +1695,19 @@
   "shift": "V.4",
   "set": "HISTORICAL",
   "lighting": "HIST",
-  "beat": "Shift V.4 story panel p04 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Discovery Story 1: 1961 Pasteur Institute, Paris.",
   "target_repo_path": "assets/art/ch05/ch05-s4-p04.webp",
   "code_ref": "chapters/ch5/j4/story.js [3] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "1961 Pasteur Institute, Paris. François Jacob and Jacques Monod in white lab coats at a bench of glass flasks of bacterial culture in a gently shaking water bath and round petri dishes, one dish of pale cream colonies and one of colonies tinted blue, warm lamp and tall window daylight, one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Jacob, Monod"
  },
  {
   "slot_id": "ch05-s4-p05",
@@ -1580,15 +1715,19 @@
   "shift": "V.4",
   "set": "HISTORICAL",
   "lighting": "HIST",
-  "beat": "Shift V.4 story panel p05 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Discovery Story 2: Late-1940s Cold Spring Harbor laboratory bench by a sunny window.",
   "target_repo_path": "assets/art/ch05/ch05-s4-p05.webp",
   "code_ref": "chapters/ch5/j4/story.js [4] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Late-1940s Cold Spring Harbor laboratory bench by a sunny window. Barbara McClintock, a small middle-aged woman with short dark hair, in a practical shirt, examines several ears of maize whose kernels are speckled and streaked with purple and cream patches, beside a brass dissecting magnifier, a field notebook of pressed leaves with no writing, and one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/kia-round4/refs/ch02-s1-p08.webp",
+   "/workspace/kia-round4/refs/ch04-sd1.webp"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "Barbara McClintock"
  },
  {
   "slot_id": "ch05-s4-p06",
@@ -1596,14 +1735,20 @@
   "shift": "V.4",
   "set": "LAB",
   "lighting": "DFN",
-  "beat": "Shift V.4 story panel p06 (planned per Master Script & Art Plan §11.4).",
+  "beat": "Name & payoff: Molecular biology bay bench.",
   "target_repo_path": "assets/art/ch05/ch05-s4-p06.webp",
   "code_ref": "chapters/ch5/j4/story.js [5] (to be wired at build)",
-  "prompt": "(planned)",
-  "refs": [],
+  "prompt": "Characters present: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt. Molecular biology bay bench. Two round glass petri dishes side by side: pale cream colonies on the left, vivid turquoise glowing colonies on the right. {P} gestures between them like a coach calling a line change; Mira stands beside him with her blank teal tablet, attentive and unsmiling. In the culture tray the Organism's daughter cells now glow calmly and differently from one another, each doing its own job. Setting: the Tidewell molecular biology bay at night watch, with its tall brass-banded cylindrical tank of glowing teal reef water and arched dome windows. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round4/refs/ch05-open.webp",
+   "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "",
+  "characters": "{P}, Mira"
  }
 ]
