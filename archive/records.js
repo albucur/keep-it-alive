@@ -564,5 +564,47 @@ window.KIA_RECORDS = [
       'That observation led to penicillin — and in his 1945 Nobel lecture Fleming already warned that careless misuse of antibiotics would select for resistant bacteria.'
     ],
     hook: 'Mira: “We win rounds. Never the whole war. Use antibiotics wisely, or selection takes them away.”'
+  },
+  {
+    id: 'sd-gause-competition',
+    gate: 's1',
+    unlock: 'after Finale Part 1',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1932–1934 · MOSCOW',
+    title: 'Georgy Gause’s Paramecium Competition Cultures',
+    thumb: 'assets/art/fin/fin-sd1.webp',
+    body: [
+      'In early-1930s Moscow, Georgy Gause grew yeast and Paramecium species alone and together in test tubes, publishing The Struggle for Existence in 1934.',
+      'Alone, both Paramecium species followed smooth logistic curves to carrying capacity; together on the same food source, one consistently outcompeted the other — establishing the competitive exclusion principle.'
+    ],
+    hook: 'Mira: “Somewhere runs out — and two species in the exact same niche can’t both hold it forever.”'
+  },
+  {
+    id: 'sd-lindeman-cedar-bog',
+    gate: 's2',
+    unlock: 'after Finale Part 2',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1941–1942 · MINNESOTA',
+    title: 'Raymond Lindeman’s Cedar Bog Lake Energy Budget',
+    thumb: 'assets/art/fin/fin-sd2.webp',
+    body: [
+      'At Cedar Bog Lake, Minnesota, Raymond Lindeman measured how sunlight energy moved from plants through herbivores, predators, and decomposers — quantifying the ~10% energy loss at each trophic step.',
+      'Initially rejected as “too theoretical,” his 1942 Ecology paper was championed by G. Evelyn Hutchinson and founded modern ecosystem ecology, though Lindeman died at age 26 before seeing its impact.'
+    ],
+    hook: 'Mira: “Energy flows through once as light and leaves as heat. Matter goes round.”'
+  },
+  {
+    id: 'sd-paine-starfish',
+    gate: 's3',
+    unlock: 'after Finale Part 3',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1960s · PACIFIC SHORE',
+    title: 'Robert Paine’s Pisaster Starfish Removal Plots',
+    thumb: 'assets/art/fin/fin-sd3.webp',
+    body: [
+      'On low-tide Pacific rocky shores in the 1960s, Robert Paine repeatedly removed the predatory ochre starfish Pisaster from test plots while leaving neighbouring control rocks untouched.',
+      'Without Pisaster, mussels crowded out barnacles, limpets, and algae, dropping local species richness from 15 to 8 — launching the keystone species concept (named in 1969).'
+    ],
+    hook: 'Mira: “Pull one keystone predator, and the whole tide pool rearranges itself.”'
   }
 ];

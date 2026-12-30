@@ -65,7 +65,7 @@
   /* v2.5: one engine serves every chapter; the page's data-ride names the chapter (ch1 default). */
   if (!root) return;
   var _ra = document.documentElement && document.documentElement.getAttribute('data-ride');
-  var CHN = _ra === 'ch13' ? 13 : _ra === 'ch12' ? 12 : _ra === 'ch11' ? 11 : _ra === 'ch10' ? 10 : _ra === 'ch9' ? 9 : _ra === 'ch8' ? 8 : _ra === 'ch7' ? 7 : _ra === 'ch6' ? 6 : _ra === 'ch5' ? 5 : _ra === 'ch4' ? 4 : _ra === 'ch3' ? 3 : _ra === 'ch2' ? 2 : 1;
+  var CHN = _ra === 'fin' ? 14 : _ra === 'ch13' ? 13 : _ra === 'ch12' ? 12 : _ra === 'ch11' ? 11 : _ra === 'ch10' ? 10 : _ra === 'ch9' ? 9 : _ra === 'ch8' ? 8 : _ra === 'ch7' ? 7 : _ra === 'ch6' ? 6 : _ra === 'ch5' ? 5 : _ra === 'ch4' ? 4 : _ra === 'ch3' ? 3 : _ra === 'ch2' ? 2 : 1;
   var CHL = CHN === 12 ? 'CHAPTER XII' : CHN === 11 ? 'CHAPTER XI' : CHN === 10 ? 'CHAPTER X' : CHN === 9 ? 'CHAPTER IX' : CHN === 8 ? 'CHAPTER VIII' : CHN === 7 ? 'CHAPTER VII' : CHN === 6 ? 'CHAPTER VI' : CHN === 5 ? 'CHAPTER V' : CHN === 4 ? 'CHAPTER IV' : CHN === 3 ? 'CHAPTER III' : CHN === 2 ? 'CHAPTER II' : 'CHAPTER I';
   /* ---------------- page UI ---------------- */
   var R = K.root(), RUN = null;

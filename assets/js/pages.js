@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['Finale · The Living Web'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    g.appendChild(rideTile13('checkrides')); g.appendChild(rideTile14('checkrides'));
     host.appendChild(g);
   }
   function ch1() {
@@ -593,9 +593,47 @@
     }
     drawer(document.getElementById('drawer'), 'ch13');
   }
+  var LES14 = [
+    { id: 's1', code: 'F.1', title: 'Populations and Limits', anchor: 'Gause, Verhulst & Lincoln Index', toy: 'POPULATION COUNTS LAB', field: 'POPULATION & LINCOLN AUDIT', blurb: 'Exponential vs logistic growth, carrying capacity K, competitive exclusion, and mark–release–recapture.' },
+    { id: 's2', code: 'F.2', title: 'Webs and Cycles', anchor: 'Lindeman, Simard & O₂ Curves', toy: 'FOOD WEB & OXYGEN LAB', field: 'ENERGY & CYCLES AUDIT', blurb: 'One-way 10% trophic energy flow, carbon & nutrient cycles, decomposers, and day–night dissolved O₂.' },
+    { id: 's3', code: 'F.3', title: 'Niches, Stability and Change', anchor: 'MacArthur’s Warblers & Paine’s Starfish', toy: 'SPECIES TRANSECT LAB', field: 'NICHE & KEYSTONE AUDIT', blurb: 'Resource partitioning, keystone predators, biodiversity resilience, and systematic belt transects.' },
+    { id: 's4', code: 'F.4', title: 'Synthesis · Keep It Alive', anchor: 'Cascades, Miller–Urey & Dawn', toy: 'CASCADE PREDICTOR LAB', field: 'SYSTEMS SYNTHESIS AUDIT', blurb: 'Interdependence across body systems and ecosystem links, cascade prediction, and open questions.' }
+  ];
+  function rideTile14(from) {
+    var open = K.chapter14Done() || K.preview();
+    var t = el('div', 'tile' + (open ? '' : ' locked') + (K.viableOf(14) ? ' done' : ''));
+    t.innerHTML = '<span class="t-badge">' + (K.viableOf(14) ? '✓ COURSE COMPLETE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">MIRA ASKS · THE LONG NIGHT</span><span class="t-title">Course-Wide Final · 4 Rounds</span><p class="t-sub">Draws from Chapters I–XIII + Finale · Passing Savanna Deck certifies the whole course ✓ STABLE</p>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/fin/ride.html' + (from ? '?from=' + from : '') + '">ENTER THE LONG NIGHT</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish all four Finale parts. Then The Long Night opens.”</i></p>');
+    return t;
+  }
+  function fin() {
+    var host = document.getElementById('lessons');
+    LES14.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html?from=fin'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="t-thumb" src="../../assets/art/fin/fin-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864">' +
+        '<span class="t-badge">' + (done ? '✓ STABLE' : open ? 'OPEN' : 'SEALED') + '</span>' +
+        '<span class="t-code">PART ' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<p class="t-sub">' + l.blurb + '</p>' +
+        '<span class="t-meta"><span>Wet Lab ' + stars(s.toy.stars) + '</span><span>Field Trial ' + stars(s.field.stars) + '</span></span>';
+      host.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile14('fin'));
+    var closeHost = document.getElementById('ch-close');
+    if (closeHost) {
+      var done14 = K.chapter14Done() || K.viableOf(14) || K.preview();
+      closeHost.className = 'panel ch-close-card' + (done14 ? '' : ' locked');
+      closeHost.innerHTML = done14
+        ? '<img class="ch-close-img" src="../../assets/art/fin/fin-close.webp" alt="Dawn in Tidewell: all zones stable, the Organism alive in the living web, the thirteenth tardigrade revealed, and Mira’s first full smile" width="1152" height="864"><div><div class="sh-kicker">DAWN · COURSE COMPLETE · BONUS: 13/13 TARDIGRADES FOUND</div><h2>Alive — And Part of Something That Keeps It Alive.</h2><p class="muted">Mira gives her first full smile: “Alive. And this time, it’s part of something that keeps it alive.” Every zone from Tide Pool to Deep Vent is <span class="stable">✓ STABLE</span> — and all 13 hidden tardigrades have surfaced in the dawn light.</p></div>'
+        : '<div class="sh-kicker">FINALE · DAWN</div><h2>SEALED</h2><p class="muted">Complete Parts F.1–F.4 and The Long Night to unlock Dawn and the 13/13 tardigrade reveal.</p>';
+    }
+    drawer(document.getElementById('drawer'), 'fin');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^r/.test(r.gate) ? '&from=ch13' : /^q/.test(r.gate) ? '&from=ch12' : /^p/.test(r.gate) ? '&from=ch11' : /^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^s/.test(r.gate) ? '&from=fin' : /^r/.test(r.gate) ? '&from=ch13' : /^q/.test(r.gate) ? '&from=ch12' : /^p/.test(r.gate) ? '&from=ch11' : /^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -616,6 +654,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, ch11: ch11, ch12: ch12, ch13: ch13, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, ch11: ch11, ch12: ch12, ch13: ch13, fin: fin, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

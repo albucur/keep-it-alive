@@ -83,6 +83,12 @@
     { id: 'r2', n: 2, title: 'Self, Not-Self and Memory', thumb: 'ch13-s2-thumb', sub: 'Jenner & Burnet’s Clonal Selection' },
     { id: 'r3', n: 3, title: 'Infection and Resistance', thumb: 'ch13-s3-thumb', sub: 'Fleming, Marshall & Selection' }
   ];
+  var SH14 = [
+    { id: 's1', n: 1, title: 'Populations and Limits', thumb: 'fin-s1-thumb', sub: 'Gause, Verhulst & Lincoln Index' },
+    { id: 's2', n: 2, title: 'Webs and Cycles', thumb: 'fin-s2-thumb', sub: 'Lindeman, Simard & O₂ Curves' },
+    { id: 's3', n: 3, title: 'Niches, Stability and Change', thumb: 'fin-s3-thumb', sub: 'MacArthur’s Warblers & Paine’s Starfish' },
+    { id: 's4', n: 4, title: 'Synthesis · Keep It Alive', thumb: 'fin-s4-thumb', sub: 'Cascades, Miller–Urey & Dawn' }
+  ];
   var sel = 0;
   function $(s) { return document.querySelector(s); }
   function stars(n) { return '<span class="stars" aria-label="' + n + ' of 3 stars">' + '★★★'.slice(0, n) + '<span class="off">' + '★★★'.slice(n) + '</span></span>'; }
@@ -100,7 +106,14 @@
   }
   function detail() {
     var c = CH[sel], host = $('#hub-detail'), h;
-    if (sel === 12 && K.chapter13Open()) {
+    if (sel === 13 && K.chapter14Open()) {
+      var nx14 = SH14.filter(function (s) { return !K.lessonDone(s.id); })[0], done14 = K.chapter14Done(), courseDone = K.viableOf(14);
+      h = '<div class="ch-hero"><img src="assets/art/fin/' + (done14 || courseDone ? 'fin-close' : 'fin-open') + '.webp" alt="' + (done14 || courseDone ? 'Finale dawn closing art: all Tidewell zones stable, Organism alive in the living web, tardigrade bonus revealed, and Mira’s first full smile' : 'Finale opening art: Tidewell biodome control room at night with all five zones visible through glass') + '" width="1152" height="864"><div><div class="sh-kicker">FINALE · KEEP IT ALIVE</div><h2>The Living Web</h2><p class="sh-muted">Populations &amp; limits, energy flow &amp; nutrient cycles, niches &amp; keystone species, and full-biodome cascade synthesis.</p>' + (courseDone ? '<span class="stable">✓ COURSE COMPLETE · 13/13 TARDIGRADES</span>' : done14 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
+        SH14.map(function (s) {
+          var open = K.lessonOpen(s.id), l = K.les(s.id), isNext = nx14 && nx14.id === s.id;
+          return '<a class="shift-card' + (isNext ? ' is-next hub-next' : '') + (open ? '' : ' locked') + '" data-shift="' + s.id + '" data-board="Open Finale Part ' + s.n + ': ' + s.title + '."' + (open ? ' href="chapters/fin/' + s.id + '/index.html?from=hub"' : ' aria-disabled="true"') + '><img src="assets/art/fin/' + s.thumb + '.webp" alt="" width="1152" height="864"><span class="sh-kicker">PART ' + s.n + '</span><b>' + s.title + '</b><span class="sh-muted">' + s.sub + '</span><span class="card-state">' + (K.lessonDone(s.id) ? '<span class="stable">✓ STABLE</span> ' : isNext ? '<span class="next-chip">NEXT</span> ' : open ? '' : 'SEALED ') + stars(l.toy.stars) + '</span></a>';
+        }).join('') + '</div><div class="hub-row"><a class="btn' + (done14 ? ' teal hub-next' : '') + '" data-board="The Long Night: course-wide MIRA ASKS is open." href="chapters/fin/ride.html?from=hub">MIRA ASKS · THE LONG NIGHT</a><a class="btn ghost" href="chapters/fin/index.html?from=hub">FINALE PAGE</a></div>';
+    } else if (sel === 12 && K.chapter13Open()) {
       var nx13 = SH13.filter(function (s) { return !K.lessonDone(s.id); })[0], done13 = K.chapter13Done();
       var hero13 = done13
         ? '<div style="position:relative"><img src="assets/art/ch13/ch13-close.webp" alt="Chapter XIII closing art: agar plate with antimicrobial disks, clear zones of inhibition, one resistant colony inside a zone, and Spore still present beside the plate" width="1152" height="864"><svg viewBox="0 0 1152 864" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-hidden="true"><circle cx="480" cy="286" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="664" cy="364" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="344" cy="416" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="466" cy="548" r="78" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="660" cy="530" r="78" fill="none" stroke="#ff8a65" stroke-width="5"/><circle cx="664" cy="526" r="24" fill="none" stroke="#ffd166" stroke-width="4"/></svg></div>'
