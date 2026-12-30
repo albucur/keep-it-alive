@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -517,9 +517,48 @@
     }
     drawer(document.getElementById('drawer'), 'ch11');
   }
+
+  var LESSONS12 = [
+    { id: 'q1', code: 'XII.1', title: 'Frog Legs and the Spike', anchor: 'Galvani, Volta, Hodgkin & Huxley', toy: 'REACTION TIMER & SPIKE MODEL', field: 'ACTION POTENTIAL AUDIT', blurb: 'Resting potential, threshold, all-or-nothing Na⁺/K⁺ action potentials, and fast myelinated axons.' },
+    { id: 'q2', code: 'XII.2', title: 'Across the Gap', anchor: 'Loewi’s Frog Hearts & Sherrington', toy: 'SYNAPSE WET LAB', field: 'SYNAPSE & SUMMATION AUDIT', blurb: 'Neurotransmitters cross the synaptic cleft; excitatory and inhibitory inputs sum at the postsynaptic cell.' },
+    { id: 'q3', code: 'XII.3', title: 'Senses and the Control Room', anchor: 'Müller, Cajal, Golgi & Reflex Arcs', toy: 'REFLEX & BLIND-SPOT LAB', field: 'REFLEX ARC AUDIT', blurb: 'Sensory receptors, optic blind spot, and fast spinal reflex arcs that bypass conscious delay.' },
+    { id: 'q4', code: 'XII.4', title: 'Behaviour and Clocks', anchor: 'Tinbergen, Siffre & Hamilton', toy: 'CHOICE CHAMBER LAB', field: 'BEHAVIOUR & CLOCKS AUDIT', blurb: 'Innate sign-stimulus behaviours, learned plasticity, habituation, and internal circadian clocks.' }
+  ];
+  function rideTile12(from) {
+    var open = K.chapter12Done() || K.preview();
+    var box = el('div', 'ride-box');
+    box.innerHTML = '<div><div class="sh-kicker">CHAPTER XII · MIRA ASKS</div><h2>Chapter Rounds · Fast Signals</h2>' +
+      '<p class="muted" style="margin:6px 0 0">' + (K.viableOf(12) ? '<span class="stable">✓ STABLE</span> · Savanna Deck passed. Deep Vent unlocked.' : 'Tide Pool → Reef → Savanna Deck → Deep Vent.') + '</p></div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch12/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all four Shifts)</p>');
+    return box;
+  }
+  function ch12() {
+    var g = document.getElementById('lessons');
+    LESSONS12.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile lesson-tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html?from=ch12'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="t-thumb" src="../../assets/art/ch12/ch12-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864">' +
+        '<span class="t-badge">' + (done ? '✓ STABLE' : open ? 'OPEN' : 'SEALED') + '</span>' +
+        '<span class="t-code">' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<p class="muted" style="margin:.35rem 0 0">' + l.blurb + '</p>' + stars(s.toy.stars);
+      g.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile12('ch12'));
+    var cl = document.getElementById('ch-close');
+    if (cl) {
+      var done12 = K.chapter12Done() || K.preview();
+      cl.hidden = false;
+      cl.innerHTML = done12
+        ? '<img class="ch-close-img" src="../../assets/art/ch12/ch12-close.webp" alt="Chapter XII closing art: Organism reacting instantly to a shadow with glowing myelinated nerve pathway from eye to brain to muscle" width="1152" height="864"><div><div class="sh-kicker">CHAPTER XII · CLOSING</div><h2>Fast Enough. Now Know What to Do.</h2><p class="muted">“Fast enough. Now it has to know what to do.” Action potentials, chemical synapses, spinal reflex arcs, and behaviour clocks are <span class="stable">✓ STABLE</span>.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER XII · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), 'ch12');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^p/.test(r.gate) ? '&from=ch11' : /^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^q/.test(r.gate) ? '&from=ch12' : /^p/.test(r.gate) ? '&from=ch11' : /^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -540,6 +579,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, ch11: ch11, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, ch11: ch11, ch12: ch12, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

@@ -480,5 +480,47 @@ window.KIA_RECORDS = [
       'In 1905 Starling coined the word “hormone” (from Greek horman, to set in motion), opening the study of slow, body-wide chemical coordination alongside insulin (Banting & Best, 1921) and plant auxin (Darwin & Went).'
     ],
     hook: 'Mira: “Nerves aren’t the only mail service — hormones ride the bloodstream to every matching receptor.”'
+  },
+  {
+    id: 'sd-galvani-frog',
+    gate: 'q1',
+    unlock: 'after Shift XII.1',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1780s · BOLOGNA',
+    title: 'Galvani’s Frog Legs & Volta’s Pile',
+    thumb: 'assets/art/ch12/ch12-sd1.webp',
+    body: [
+      'In 1780s Bologna, Luigi Galvani observed prepared frog legs twitching whenever a nearby electrostatic machine sparked or two metals bridged nerve and muscle, proposing “animal electricity” in living tissue.',
+      'Alessandro Volta countered that dissimilar metals generated the current — inventing the voltaic pile (the first battery) in 1800. Both were right in part, and their debate launched electrophysiology, culminating in Hodgkin and Huxley’s 1952 squid-axon action potential.'
+    ],
+    hook: 'Mira: “An argument over a twitching frog leg gave humanity both the battery and modern neuroscience.”'
+  },
+  {
+    id: 'sd-loewi-hearts',
+    gate: 'q2',
+    unlock: 'after Shift XII.2',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1921 · GRAZ',
+    title: 'Otto Loewi’s Two Frog Hearts (The Dream Experiment)',
+    thumb: 'assets/art/ch12/ch12-sd2.webp',
+    body: [
+      'On Easter Sunday 1921 in Graz, after dreaming the design twice, Otto Loewi stimulated the vagus nerve of a beating frog heart to slow it, then transferred the bathing fluid to a second unstimulated heart — and the second heart slowed too.',
+      'That simple fluid transfer proved chemical neurotransmission across Charles Sherrington’s “synapse,” earning Loewi the 1936 Nobel Prize in Physiology or Medicine.'
+    ],
+    hook: 'Mira: “Sparks carry the message down the axon; chemicals carry it across the gap.”'
+  },
+  {
+    id: 'sd-tinbergen-gulls',
+    gate: 'q4',
+    unlock: 'after Shift XII.4',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1950s · NORTH SEA DUNES',
+    title: 'Niko Tinbergen’s Herring-Gull Chicks & Sign Stimuli',
+    thumb: 'assets/art/ch12/ch12-sd3.webp',
+    body: [
+      'On North Sea sand dunes, Niko Tinbergen tested newly hatched herring-gull chicks with cardboard models and discovered they instinctively peck at a red spot on the parent’s yellow bill — a built-in “sign stimulus” releasing begging behaviour without learning.',
+      'Tinbergen shared the 1973 Nobel Prize in Physiology or Medicine with Konrad Lorenz and Karl von Frisch for founding modern ethology.'
+    ],
+    hook: 'Mira: “Behaviour is biology too — some circuits come pre-wired, others rewrite themselves with experience.”'
   }
 ];

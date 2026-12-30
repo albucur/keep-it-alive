@@ -376,7 +376,7 @@ def static_checks():
     pre = json.loads(re.search(r'const PRE = (\[.*?\]);', sw, re.S).group(1))
     miss = [x for x in pre if x != './' and not os.path.exists(os.path.join(ROOT, x[2:]))]
     check('static', 'sw.js PRE paths all exist (%d)' % len(pre), not miss, str(miss[:5]))
-    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-17' and BUILD == 'v2.17' and '/video/' in sw and '/audio/' in sw)
+    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-18' and BUILD == 'v2.18' and '/video/' in sw and '/audio/' in sw)
     check('static', 'local fonts precached', sum(1 for x in pre if x.startswith('./assets/fonts/')) == 5)
     leak = [x for x in pre if x.endswith(('.js', '.html')) and 'Avram' in open(os.path.join(ROOT, x[2:] if x != './' else 'index.html'), encoding='utf-8').read()]
     check('static', 'no hardcoded name in shipped files', not leak, str(leak))
@@ -596,7 +596,7 @@ def main():
             for g in ('g1', 'g2', 'g3', 'g4'):
                 for t in ('story', 'toy', 'code', 'field', 'notes', 'log'):
                     page_checks(vp, page, watch2, 'demo-%s-%s' % (g, t), 'chapters/ch2/%s/index.html#%s' % (g, t), shotdir)
-            for nm, u in (('demo-ch2', 'chapters/ch2/index.html?from=hub'), ('demo-ride-ch2', 'chapters/ch2/ride.html?from=hub'), ('demo-ch3', 'chapters/ch3/index.html?from=hub'), ('demo-ride-ch3', 'chapters/ch3/ride.html?from=hub'), ('demo-ch4', 'chapters/ch4/index.html?from=hub'), ('demo-ride-ch4', 'chapters/ch4/ride.html?from=hub'), ('demo-ch5', 'chapters/ch5/index.html?from=hub'), ('demo-ride-ch5', 'chapters/ch5/ride.html?from=hub'), ('demo-ch6', 'chapters/ch6/index.html?from=hub'), ('demo-ride-ch6', 'chapters/ch6/ride.html?from=hub'), ('demo-ch7', 'chapters/ch7/index.html?from=hub'), ('demo-ride-ch7', 'chapters/ch7/ride.html?from=hub'), ('demo-ch8', 'chapters/ch8/index.html?from=hub'), ('demo-ride-ch8', 'chapters/ch8/ride.html?from=hub'), ('demo-ch9', 'chapters/ch9/index.html?from=hub'), ('demo-ride-ch9', 'chapters/ch9/ride.html?from=hub'), ('demo-ch10', 'chapters/ch10/index.html?from=hub'), ('demo-ride-ch10', 'chapters/ch10/ride.html?from=hub'), ('demo-ch11', 'chapters/ch11/index.html?from=hub'), ('demo-ride-ch11', 'chapters/ch11/ride.html?from=hub')):
+            for nm, u in (('demo-ch2', 'chapters/ch2/index.html?from=hub'), ('demo-ride-ch2', 'chapters/ch2/ride.html?from=hub'), ('demo-ch3', 'chapters/ch3/index.html?from=hub'), ('demo-ride-ch3', 'chapters/ch3/ride.html?from=hub'), ('demo-ch4', 'chapters/ch4/index.html?from=hub'), ('demo-ride-ch4', 'chapters/ch4/ride.html?from=hub'), ('demo-ch5', 'chapters/ch5/index.html?from=hub'), ('demo-ride-ch5', 'chapters/ch5/ride.html?from=hub'), ('demo-ch6', 'chapters/ch6/index.html?from=hub'), ('demo-ride-ch6', 'chapters/ch6/ride.html?from=hub'), ('demo-ch7', 'chapters/ch7/index.html?from=hub'), ('demo-ride-ch7', 'chapters/ch7/ride.html?from=hub'), ('demo-ch8', 'chapters/ch8/index.html?from=hub'), ('demo-ride-ch8', 'chapters/ch8/ride.html?from=hub'), ('demo-ch9', 'chapters/ch9/index.html?from=hub'), ('demo-ride-ch9', 'chapters/ch9/ride.html?from=hub'), ('demo-ch10', 'chapters/ch10/index.html?from=hub'), ('demo-ride-ch10', 'chapters/ch10/ride.html?from=hub'), ('demo-ch11', 'chapters/ch11/index.html?from=hub'), ('demo-ride-ch11', 'chapters/ch11/ride.html?from=hub'), ('demo-ch12', 'chapters/ch12/index.html?from=hub'), ('demo-ride-ch12', 'chapters/ch12/ride.html?from=hub')):
                 page_checks(vp, page, watch2, nm, u, shotdir)
             for h_id in ('h1', 'h2', 'h3', 'h4'):
                 for t in ('story', 'toy', 'code', 'field', 'notes', 'log'):
@@ -625,6 +625,9 @@ def main():
             for p_id in ('p1', 'p2', 'p3', 'p4'):
                 for t in ('story', 'toy', 'code', 'field', 'notes', 'log'):
                     page_checks(vp, page, watch2, 'demo-%s-%s' % (p_id, t), 'chapters/ch11/%s/index.html#%s' % (p_id, t), shotdir)
+            for q_id in ('q1', 'q2', 'q3', 'q4'):
+                for t in ('story', 'toy', 'code', 'field', 'notes', 'log'):
+                    page_checks(vp, page, watch2, 'demo-%s-%s' % (q_id, t), 'chapters/ch12/%s/index.html#%s' % (q_id, t), shotdir)
             for rid in recs: page_checks(vp, page, watch2, 'record-' + rid, 'archive/record.html?id=%s&from=archive' % rid, shotdir)
             check(vp, 'specimen records present', len(recs) >= 3, str(recs))
             ctx.close()

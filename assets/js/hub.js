@@ -72,6 +72,12 @@
     { id: 'p3', n: 3, title: 'Holding Temperature', thumb: 'ch11-s3-thumb', sub: 'Thermoregulation & Kleiber Scaling' },
     { id: 'p4', n: 4, title: 'Slow Signals: Hormones & Signalling', thumb: 'ch11-s4-thumb', sub: 'Bayliss, Starling, Banting, Best & Auxin' }
   ];
+  var SH12 = [
+    { id: 'q1', n: 1, title: 'Frog Legs and the Spike', thumb: 'ch12-s1-thumb', sub: 'Galvani, Volta, Hodgkin & Huxley' },
+    { id: 'q2', n: 2, title: 'Across the Gap', thumb: 'ch12-s2-thumb', sub: 'Loewi’s Frog Hearts & Sherrington' },
+    { id: 'q3', n: 3, title: 'Senses and the Control Room', thumb: 'ch12-s3-thumb', sub: 'Müller, Cajal, Golgi & Reflex Arcs' },
+    { id: 'q4', n: 4, title: 'Behaviour and Clocks', thumb: 'ch12-s4-thumb', sub: 'Tinbergen, Siffre & Hamilton' }
+  ];
   var sel = 0;
   function $(s) { return document.querySelector(s); }
   function stars(n) { return '<span class="stars" aria-label="' + n + ' of 3 stars">' + '★★★'.slice(0, n) + '<span class="off">' + '★★★'.slice(n) + '</span></span>'; }
@@ -89,7 +95,14 @@
   }
   function detail() {
     var c = CH[sel], host = $('#hub-detail'), h;
-    if (sel === 10 && K.chapter11Open()) {
+    if (sel === 11 && K.chapter12Open()) {
+      var nx12 = SH12.filter(function (s) { return !K.lessonDone(s.id); })[0], done12 = K.chapter12Done();
+      h = '<div class="ch-hero"><img src="assets/art/ch12/' + (done12 ? 'ch12-close' : 'ch12-open') + '.webp" alt="' + (done12 ? 'Chapter XII closing art: Organism reacting instantly to a shadow with glowing myelinated nerve pathway from eye to brain to muscle' : 'Chapter XII opening art: dim Tidewell neuro lab with oscilloscope trace, squid specimen tray, reflex hammer, model brain, and choice chamber') + '" width="1152" height="864"><div><div class="sh-kicker">CHAPTER XII</div><h2>Fast Signals</h2><p class="sh-muted">All-or-nothing action potentials, chemical synapses, spinal reflex arcs, and innate vs learned behaviour.</p>' + (done12 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
+        SH12.map(function (s) {
+          var open = K.lessonOpen(s.id), l = K.les(s.id), isNext = nx12 && nx12.id === s.id;
+          return '<a class="shift-card' + (isNext ? ' is-next hub-next' : '') + (open ? '' : ' locked') + '" data-shift="' + s.id + '" data-board="Open Shift ' + s.n + ': ' + s.title + '."' + (open ? ' href="chapters/ch12/' + s.id + '/index.html?from=hub"' : ' aria-disabled="true"') + '><img src="assets/art/ch12/' + s.thumb + '.webp" alt="" width="1152" height="864"><span class="sh-kicker">SHIFT ' + s.n + '</span><b>' + s.title + '</b><span class="sh-muted">' + s.sub + '</span><span class="card-state">' + (K.lessonDone(s.id) ? '<span class="stable">✓ STABLE</span> ' : isNext ? '<span class="next-chip">NEXT</span> ' : open ? '' : 'SEALED ') + stars(l.toy.stars) + '</span></a>';
+        }).join('') + '</div><div class="hub-row"><a class="btn' + (done12 ? ' teal hub-next' : '') + '" data-board="Chapter Rounds: MIRA ASKS is open." href="chapters/ch12/ride.html?from=hub">MIRA ASKS · ROUNDS</a><a class="btn ghost" href="chapters/ch12/index.html?from=hub">CHAPTER XII PAGE</a></div>';
+    } else if (sel === 10 && K.chapter11Open()) {
       var nx11 = SH11.filter(function (s) { return !K.lessonDone(s.id); })[0], done11 = K.chapter11Done();
       h = '<div class="ch-hero"><img src="assets/art/ch11/' + (done11 ? 'ch11-close' : 'ch11-open') + '.webp" alt="' + (done11 ? 'Chapter XI closing art: warm-bodied land vertebrate on savanna deck at sunset with glowing skeleton, kidney, and hormone glands' : 'Chapter XI opening art: savanna deck bench with bone specimens, joint model, kidney tray, thermometers, and plant leaning toward lamp') + '" width="1152" height="864"><div><div class="sh-kicker">CHAPTER XI</div><h2>Out of Water &amp; Holding Steady</h2><p class="sh-muted">Antagonistic levers, kidney osmoregulation, negative-feedback thermoregulation, and slow chemical signals.</p>' + (done11 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
         SH11.map(function (s) {
