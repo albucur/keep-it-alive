@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **230 / 241** planned slots | Needs re-roll: **0** | Planned: **11** | round 16
+Updated: 2026-12-30 | Approved: **241 / 274** planned slots | Needs re-roll: **0** | Planned: **33** | round 17
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -232,18 +232,51 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch10-s2-p01` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p01.webp` | approved | 37 | Try 1: {P} and Mira worried beside the tank where the large translucent Organism blob glows weakly; plain clothing. |
 | `ch10-s2-p02` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p02.webp` | approved | 37 | Try 1: Pip (cream coat, teal waders, sticky notes) waves a hand over the fish specimen with exposed red gill filaments; {P} gestures both ways; Mira raises an eyebrow. |
 | `ch10-s2-p03` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p03.webp` | approved | 37 | Try 1: hologram of two feathery gill filaments, one teal and one amber, with soft opposing streams of light; {P} and Mira point. |
-| `ch10-s2-p04` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p04.webp` | planned |  | Try 1 rejected: specimen on the table is a flat lung-like sheet, no frog visible. Reject saved rejects/ch10-s2-p04-try1.jpg. |
-| `ch10-s2-p05` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p05.webp` | planned |  | Try 1 rejected: dish holds pale tangled tubes, not a recognisable fish gill preparation. Reject saved rejects/ch10-s2-p05-try1.jpg. |
-| `ch10-s2-p06` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p06.webp` | planned |  | Try 1 rejected: star patches on the vest of {P} and on Mira sleeve, plus a round badge on her sleeve. Reject saved rejects/ch10-s2-p06-try1.jpg. |
+| `ch10-s2-p04` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p04.webp` | approved | 39 | Try 2: 1661 Malpighi (dark brown hair, moustache) at his microscope; small whole frog clearly visible on the parchment, delicate lungs exposed with fine capillary network; pinned insect nearby. A tiny odd creature on a left sheet is minor. Non-gory. |
+| `ch10-s2-p05` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p05.webp` | approved | 39 | Try 2: mid-century lab, whole fish in a glass dish with gill cover lifted showing bright red feathery gill filaments; glass tubes carry water past; brass microscope, blank papers, teal bottle. Non-gory. |
+| `ch10-s2-p06` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p06.webp` | approved | 39 | Try 2: payoff; fish with lifted gill cover on tray; {P} smiles, Mira holds blank teal tablet. Clothing completely plain, no patches or badges. |
 | `ch10-s3-p01` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p01.webp` | approved | 37 | Try 1: heart specimen jar in front of the tank with the Organism blob glowing unevenly; {P} and Mira puzzled; plain clothing. |
 | `ch10-s3-p02` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p02.webp` | approved | 37 | Try 1: Pip stirs a shallow tray of water like a tide; heart specimen on its tray; Mira points skeptically; {P} between them. |
 | `ch10-s3-p03` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p03.webp` | approved | 37 | Try 1: teal hologram of a heart joined to a closed loop of vessels; {P} and Mira point. |
-| `ch10-s3-p04` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s3-p05` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s3-p06` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s4-p01` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s3-p04` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p04.webp` | approved | 39 | Try 1: 1628 Harvey counts pulse at a seated patient wrist, pendulum beside; blank paper. Harvey hair dark with grey at temples, consistent with approved ch10-sd3. |
+| `ch10-s3-p05` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p05.webp` | approved | 39 | Try 1: 1661 Malpighi at microscope; whole frog with exposed lungs showing vessel network. Composition close to ch10-sd2. |
+| `ch10-s3-p06` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p06.webp` | approved | 39 | Try 1: payoff; {P} checks pulse on own wrist, stethoscope and heart jar nearby; Mira with blank tablet. Plain clothing. |
+| `ch10-s4-p01` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p01.webp` | approved | 39 | Try 1: dish of food on bench; big translucent Organism in tank with dim patchy glow; {P} and Mira concerned. Plain clothing. |
 | `ch10-s4-p02` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p02.webp` | approved | 38 | Try 1: Pip (sandy-brown hair, cream coat, teal waders) grinds food in a stone mortar; starch tubes and a white spot tile on the bench; {P} doubtful; Mira unimpressed. Pip sticky notes not visible (arms cropped by coat). |
-| `ch10-s4-p03` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s4-p04` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s4-p05` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s4-p06` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-p03` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p03.webp` | approved | 39 | Try 1: teal hologram slab of finger-like villi with glowing nutrient specks; {P} and Mira study it. Plain clothing. |
+| `ch10-s4-p04` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p04.webp` | approved | 39 | Try 2: 1780s Spallanzani (grey hair, clerical coat) lifts a sponge on a thread above a glass dish; calm crow perched inside the glass jar. Try 1 rejected: crow outside the jar. |
+| `ch10-s4-p05` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p05.webp` | approved | 39 | Try 1: paired scene; left Beaumont (dark hair, sideburns) with St Martin (dark hair) and food samples, no wound; right Pavlov (brown beard) with calm dog, bowls and glass tubes. Blank papers. |
+| `ch10-s4-p06` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p06.webp` | approved | 39 | Try 1: payoff; microscope with slide, glass vessels; {P} smiles; Mira faint approving look. Plain clothing. Test tubes not prominent (glass beakers at right). |
+| `ch11-open` | ch11 | Key Art | LAB | DAY | `assets/art/ch11/ch11-open.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-close` | ch11 | Key Art | LAB | DAY | `assets/art/ch11/ch11-close.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-thumb` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-thumb.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s2-thumb` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-thumb.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s3-thumb` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-thumb.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s4-thumb` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-thumb.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-sd1` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd1.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-sd2` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd2.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-sd3` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd3.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-p01` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-p02` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-p03` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p03.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-p04` | ch11 | XI.1 | HIST | HIST | `assets/art/ch11/ch11-s1-p04.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-p05` | ch11 | XI.1 | HIST | HIST | `assets/art/ch11/ch11-s1-p05.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-p06` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s2-p01` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s2-p02` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s2-p03` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p03.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s2-p04` | ch11 | XI.2 | HIST | HIST | `assets/art/ch11/ch11-s2-p04.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s2-p05` | ch11 | XI.2 | HIST | HIST | `assets/art/ch11/ch11-s2-p05.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s2-p06` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s3-p01` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s3-p02` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s3-p03` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p03.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s3-p04` | ch11 | XI.3 | HIST | HIST | `assets/art/ch11/ch11-s3-p04.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s3-p05` | ch11 | XI.3 | HIST | HIST | `assets/art/ch11/ch11-s3-p05.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s3-p06` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s4-p01` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s4-p02` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s4-p03` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p03.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s4-p04` | ch11 | XI.4 | HIST | HIST | `assets/art/ch11/ch11-s4-p04.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s4-p05` | ch11 | XI.4 | HIST | HIST | `assets/art/ch11/ch11-s4-p05.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s4-p06` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |

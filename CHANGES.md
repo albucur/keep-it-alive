@@ -1,5 +1,10 @@
 # Keep It Alive · CHANGES
 
+## Art-bank docs update (2026-12-30, round 17 — Chapter X finished, Chapter XI specs §11.10)
+- **Art bank:** Chapter X story panels completed (Batch 39, 11 slots). Chapters III–X are fully painted: 241 / 241 approved.
+- **Art Plan §11.10:** Added shot-by-shot production specs for all 33 Chapter XI (*Out of Water & Holding Steady*) slots (opening/closing key art, 4 Shift thumbnails, 3 Specimen Drawer plates, 24 story panels across Shifts XI.1–XI.4), applying the §11.1(5) overlay rule from the start and reusing the §11.8 character locks. Specimen Drawer decision: sd1 Mary Anning (Lyme Regis), sd2 Claude Bernard's fasting rabbits (1840s), sd3 Bayliss and Starling (1902). Story choices: XI.2 p05 and XI.3 p04 are paired Bernard/Cannon compositions; XI.4 p05 pairs Darwin and Francis Darwin (1880) with Frits Went (1928); Tiktaalik (XI.1 p05) shows Neil Shubin at the 2004 Ellesmere Island site.
+- **Art bank manifest:** Added 33 planned Chapter XI entries (planned total 274). Docs and art-bank staging only; no app code or shipped assets changed (live v2.8 untouched).
+
 ## Art-bank docs update (2026-12-30, round 12 — Chapter IX specs §11.8)
 - **Art Plan §11.8:** Added shot-by-shot production specs for all 33 Chapter IX (*The Tree of Life*) slots (opening/closing key art, 4 Shift thumbnails, 3 Specimen Drawer plates, 24 story panels across Shifts IX.1–IX.4), applying the §11.1(5) overlay rule from the start. Closing art is wordless. Specimen Drawer decision: sd1 Wallace (1858), sd2 Woese and Fox (1977), sd3 Redi (1668), so IX.1 and IX.3 story panels take the remaining Discovery Stories.
 - **Art Plan §11.8 · New character locks:** Locked the looks of Charlie (the elderly Darwin as a translucent teal hologram: white hair fringe, long white beard) and The Grinder (stern coach, dark tracksuit, whistle, stopwatch, short iron-grey hair, carved-stone face) for reuse in later chapters.

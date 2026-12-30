@@ -1,54 +1,30 @@
 {
-  "queued_at": "2026-12-30 ET (round 16)",
-  "reason": "Image-generation limit (24 calls) reached during Chapter X story panels.",
-  "approved_total": "230 / 241",
-  "canon_check": {
-    "ch10-close": "On-model: Master Script Ch X closing beat and Art Plan 5.10 both specify 'The Organism, now a small fish-like vertebrate'. Kept, no re-roll.",
-    "ch10-sd2": "Was off: flat lung-like sheet, no frog. Re-rolled in Batch 36; old image archived rejects/ch10-sd2-superseded.jpg."
-  },
+  "queued_at": "2026-12-30 ET (round 17)",
+  "approved_total": "241 / 274",
+  "chapter_x": "Complete (33/33). Batch 39 approved the last 11 panels.",
+  "chapter_xi_specs": "Art Plan 11.10 written and pushed; 33 manifest entries added (planned).",
   "unreviewed_tries": [],
   "jobs": [
     {
-      "slot": "ch10-s2-p04",
-      "status": "planned",
-      "tries_used": 1,
-      "next_try": 2,
-      "note": "Try 1 rejected: flat lung-like sheet, no frog. Reject in store rejects/ch10-s2-p04-try1.jpg. Use approved ch10-sd2 (workspace copy /workspace/kia-round16/refs/ch10-sd2.jpg) as reference; require a small whole frog with its delicate lung spread out."
-    },
-    {
-      "slot": "ch10-s2-p05",
-      "status": "planned",
-      "tries_used": 1,
-      "next_try": 2,
-      "note": "Try 1 rejected: dish holds pale tangled tubes, not gills. Reject in store rejects/ch10-s2-p05-try1.jpg. Use ch10-s2-thumb as reference: whole fish with flank opened showing red feathery gill filaments in a glass dish."
-    },
-    {
-      "slot": "ch10-s2-p06",
-      "status": "planned",
-      "tries_used": 1,
-      "next_try": 2,
-      "note": "Try 1 rejected: star patches on vest of {P} and Mira sleeve plus round sleeve badge. Reject in store rejects/ch10-s2-p06-try1.jpg. Reference approved plain-clothing ch10-s1-p06 and ch10-s2-thumb."
-    },
-    {
-      "slots": [
-        "ch10-s3-p04",
-        "ch10-s3-p05",
-        "ch10-s3-p06",
-        "ch10-s4-p01",
-        "ch10-s4-p03",
-        "ch10-s4-p04",
-        "ch10-s4-p05",
-        "ch10-s4-p06"
-      ],
+      "slots": ["ch11-open", "ch11-close", "ch11-s1-thumb", "ch11-s2-thumb", "ch11-s3-thumb", "ch11-s4-thumb", "ch11-sd1", "ch11-sd2", "ch11-sd3"],
       "status": "planned",
       "tries_used": 0,
-      "note": "Not yet painted (generation limit). Prompts in /workspace/kia-round16/prompts10.json; specs Art Plan 11.9. For ch10-s3-p05 use ch10-sd2 as reference so the frog is visible. Add strong plain-clothing clause; star patches recurred on ch10-s2-p06."
+      "note": "Paint first. Specs in Art Plan 11.10. ch11-open: dawn, DAY light, Organism slumped on sand, tiny tardigrade on kidney tray. ch11-close: sunset, land vertebrate with cutaway skeleton, kidney, hormone glands. sd1 Mary Anning about 12 with brother Joseph. Historical panels: no modern cast."
+    },
+    {
+      "slots": ["ch11-s1-p01..p06", "ch11-s2-p01..p06", "ch11-s3-p01..p06", "ch11-s4-p01..p06"],
+      "status": "planned",
+      "tries_used": 0,
+      "note": "After key art. Strong plain-clothing clause in every LAB prompt. Pip: sandy-brown hair, cream lab coat over teal waders, sticky notes, no glasses."
     }
   ],
-  "after_chapter_x": "Write Chapter XI (Out of Water & Holding Steady) specs as Art Plan 11.10, add manifest entries, push BEFORE painting; then key art/thumbs/Specimen Drawer first.",
-  "notes": [
-    "Round-16 tries are in /workspace/kia-round16/. Keepers in originals/, rejects in rejects/ (store only).",
-    "Reference images for generateImage must be under /workspace; store paths are refused.",
-    "ch10-s4-p02: Pip sticky notes not visible; eyeball optional."
-  ]
+  "after_chapter_xi": "Write Chapter XII (Fast Signals) specs as Art Plan 11.11 and push before painting.",
+  "eyeball": [
+    "ch10-s4-p03: villi hologram reads as a row of upright finger shapes in a slab.",
+    "ch10-s4-p06: test tubes not prominent; glass beakers at right.",
+    "ch10-s2-p04: tiny odd creature on the left sheet beside the pinned insect.",
+    "ch10-s3-p05: composition close to ch10-sd2.",
+    "ch10-s4-p02 (round 16): Pip sticky notes not visible."
+  ],
+  "notes": ["Round-17 tries are in /workspace/kia-round17/. Reference images must be under /workspace."]
 }
