@@ -1,5 +1,9 @@
 # Keep It Alive · CHANGES
 
+## Art-bank docs update (2026-12-30, round 9 — Chapter VIII specs §11.7)
+- **Art Plan §11.7:** Added shot-by-shot production specs for all 26 Chapter VIII (*The Merger*) slots (opening/closing key art, 3 Shift thumbnails, 3 Specimen Drawer plates, 18 story panels across Shifts VIII.1–VIII.3), applying the §11.1(5) overlay rule from the start.
+- **Art bank manifest:** Added 26 planned Chapter VIII entries (bringing planned total to 175; Chapters III–VII are 149/149 approved). No app code or shipped assets changed (live v2.8 untouched).
+
 ## Art-bank docs update (2026-12-30, round 9 — overlay rule & Ch VII re-specs)
 - **Art Plan §11.1(5) & §11.6:** Added standing overlay rule (*"Paintings carry scene and mood; exact diagrams, counts, symbols and ratios are rendered by the app as vector overlays, never painted"*) and re-specced 11 diagram-heavy Chapter VII story panels (`ch07-s2-p01/p02/p03/p06`, `ch07-s3-p01/p02/p03/p06`, `ch07-s4-p01/p03/p06`) as cinematic scenes with explicit app-overlay build notes.
 - **Art bank manifest:** Updated prompts and refs (using approved `ch07-s2-thumb.webp` as the fruit-fly reference for `ch07-s2-p02` and `ch07-s2-p06`) and reset tries for the 11 re-specced slots; previous tries remain archived in `rejects/`. No app code or shipped assets changed (live v2.8 untouched).
