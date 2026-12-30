@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **250 / 307** planned slots | Needs re-roll: **0** | Planned: **57** | round 18
+Updated: 2026-12-30 | Approved: **259 / 307** planned slots | Needs re-roll: **0** | Planned: **48** | Batch 41
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -256,17 +256,17 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch11-sd1` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd1.webp` | approved | 40 | Try 1: Lyme Regis cliffs; young Mary Anning (bonnet, shawl) and brother Joseph with pick beside a fossil marine-reptile skeleton; teal bottle. |
 | `ch11-sd2` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd2.webp` | approved | 40 | Try 1: 1840s Bernard (dark hair, short beard) with calm rabbits, meat and greens, clear and cloudy dishes; blank papers. |
 | `ch11-sd3` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd3.webp` | approved | 40 | Try 1: 1902 Bayliss (dark beard, dark suit) and Starling (moustache, white coat) at glass apparatus; blank papers; no animals. |
-| `ch11-s1-p01` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-p01` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p01.webp` | approved | 41 | Approved try 1. Blob Organism slumped on sand; {P} crouches worried; Mira watches. Plain clothing, DFN. |
 | `ch11-s1-p02` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s1-p03` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p03.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s1-p04` | ch11 | XI.1 | HIST | HIST | `assets/art/ch11/ch11-s1-p04.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s1-p05` | ch11 | XI.1 | HIST | HIST | `assets/art/ch11/ch11-s1-p05.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s1-p06` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s1-p03` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p03.webp` | approved | 41 | Approved try 2. Teal hologram of arm skeleton bent at the elbow with a glowing muscle band on the upper arm; opposing pair not clearly separated (overlay carries detail). |
+| `ch11-s1-p04` | ch11 | XI.1 | HIST | HIST | `assets/art/ch11/ch11-s1-p04.webp` | approved | 41 | Approved try 1. Mary Anning brushes the fossil; Joseph holds a lantern; teal bottle. |
+| `ch11-s1-p05` | ch11 | XI.1 | HIST | HIST | `assets/art/ch11/ch11-s1-p05.webp` | approved | 41 | Approved try 1. Neil Shubin brushes a fossil skull and fin on Ellesmere rock; teal flask. |
+| `ch11-s1-p06` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p06.webp` | approved | 41 | Approved try 1. {P} smiles and mimes a skating stride; Mira holds blank teal tablet; bones and joint model. |
 | `ch11-s2-p01` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s2-p02` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s2-p03` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p03.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s2-p04` | ch11 | XI.2 | HIST | HIST | `assets/art/ch11/ch11-s2-p04.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s2-p05` | ch11 | XI.2 | HIST | HIST | `assets/art/ch11/ch11-s2-p05.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-s2-p02` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p02.webp` | approved | 41 | Approved try 1. Pip tips a tray so water pours off beside the cut kidney specimen; {P} doubtful; Mira unimpressed. Pip framed waist-up. |
+| `ch11-s2-p03` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p03.webp` | approved | 41 | Approved try 1. Teal hologram of kidney cross-section with a long hairpin loop; {P} and Mira study it. |
+| `ch11-s2-p04` | ch11 | XI.2 | HIST | HIST | `assets/art/ch11/ch11-s2-p04.webp` | approved | 41 | Approved try 1. Claude Bernard compares clear and cloudy dishes beside calm rabbits. |
+| `ch11-s2-p05` | ch11 | XI.2 | HIST | HIST | `assets/art/ch11/ch11-s2-p05.webp` | approved | 41 | Approved try 1. Paired: Bernard (greying temples, dark beard) with rabbits; Cannon (grey hair, grey moustache) with recording drum. |
 | `ch11-s2-p06` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
 | `ch11-s3-p01` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
 | `ch11-s3-p02` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |

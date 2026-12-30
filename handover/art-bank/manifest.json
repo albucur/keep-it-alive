@@ -4959,10 +4959,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Blob Organism slumped on sand; {P} crouches worried; Mira watches. Plain clothing, DFN.",
     "characters": "{P}, Mira"
   },
   {
@@ -5000,10 +5000,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 2. Teal hologram of arm skeleton bent at the elbow with a glowing muscle band on the upper arm; opposing pair not clearly separated (overlay carries detail).",
     "characters": "{P}, Mira"
   },
   {
@@ -5016,10 +5016,10 @@
     "target_repo_path": "assets/art/ch11/ch11-s1-p04.webp",
     "code_ref": "chapters/ch11/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Mary Anning brushes the fossil; Joseph holds a lantern; teal bottle.",
     "characters": "Mary Anning, Joseph Anning"
   },
   {
@@ -5032,10 +5032,10 @@
     "target_repo_path": "assets/art/ch11/ch11-s1-p05.webp",
     "code_ref": "chapters/ch11/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Neil Shubin brushes a fossil skull and fin on Ellesmere rock; teal flask.",
     "characters": "Neil Shubin"
   },
   {
@@ -5052,10 +5052,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. {P} smiles and mimes a skating stride; Mira holds blank teal tablet; bones and joint model.",
     "characters": "{P}, Mira"
   },
   {
@@ -5093,10 +5093,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Pip tips a tray so water pours off beside the cut kidney specimen; {P} doubtful; Mira unimpressed. Pip framed waist-up.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5113,10 +5113,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Teal hologram of kidney cross-section with a long hairpin loop; {P} and Mira study it.",
     "characters": "{P}, Mira"
   },
   {
@@ -5129,10 +5129,10 @@
     "target_repo_path": "assets/art/ch11/ch11-s2-p04.webp",
     "code_ref": "chapters/ch11/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Claude Bernard compares clear and cloudy dishes beside calm rabbits.",
     "characters": "Claude Bernard"
   },
   {
@@ -5145,10 +5145,10 @@
     "target_repo_path": "assets/art/ch11/ch11-s2-p05.webp",
     "code_ref": "chapters/ch11/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 41,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Paired: Bernard (greying temples, dark beard) with rabbits; Cannon (grey hair, grey moustache) with recording drum.",
     "characters": "Claude Bernard, Walter Cannon"
   },
   {
