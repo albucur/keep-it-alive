@@ -1,60 +1,37 @@
 {
-  "queued_at": "2026-12-30 ET (round 13)",
-  "reason": "Round 13 reconciled the round-12 mid-batch tries and pushed them as Batch 30 (14 Chapter IX slots approved, ch08-s1-p02 Pip outfit re-roll landed). Round 13 hit its step limit before generating any new images, so no new tries exist.",
-  "approved_total": "189 / 208",
+  "queued_at": "2026-12-30 ET (round 14)",
+  "reason": "Batch 31 approved 16 Chapter IX images. Image-generation limit reached before ch09-s4-p06. Chapter X specs written as Art Plan 11.9.",
+  "approved_total": "205 / 241 (205 / 208 through Chapter IX)",
   "unreviewed_tries": [],
   "jobs": [
     {
-      "slot": "ch09-s3-thumb",
+      "slot": "ch09-s4-p01",
       "status": "needs-reroll",
-      "tries_used": 2,
-      "next_try": 3,
-      "note": "Try 1: giant glowing ciliates, not a microscope view. Try 2: circular eyepiece vignette and a starfish. Retry 3 with an edge-to-edge microscope field of a pond-water drop: slipper-shaped ciliates with fine hair fringes, amoeba with pseudopods, glassy diatoms, tiny rod bacteria; no starfish, no circular vignette, no faces. Prompt in /workspace/kia-round12/prompts9.json."
+      "tries_used": 1,
+      "next_try": 2,
+      "note": "Try 1 rejected: star patch on Mira's sleeve. Re-roll with plain clothing. Prompt in /workspace/kia-round12/prompts9.json."
     },
     {
-      "slots": [
-        "ch09-s2-p01",
-        "ch09-s2-p02",
-        "ch09-s2-p03",
-        "ch09-s2-p04",
-        "ch09-s2-p05",
-        "ch09-s2-p06"
-      ],
-      "status": "planned",
-      "tries_used": 0
+      "slot": "ch09-s4-p02",
+      "status": "needs-reroll",
+      "tries_used": 1,
+      "next_try": 2,
+      "note": "Try 1 rejected: star patch on Mira's sleeve; Pip outfit and mushroom otherwise right. Re-roll with plain clothing, Pip waders visible."
     },
     {
-      "slots": [
-        "ch09-s3-p01",
-        "ch09-s3-p02",
-        "ch09-s3-p03",
-        "ch09-s3-p04",
-        "ch09-s3-p05",
-        "ch09-s3-p06"
-      ],
+      "slot": "ch09-s4-p06",
       "status": "planned",
-      "tries_used": 0
+      "tries_used": 0,
+      "note": "Not generated: run image limit. Add plain-clothing clause."
     },
     {
-      "slots": [
-        "ch09-s4-p01",
-        "ch09-s4-p02",
-        "ch09-s4-p03",
-        "ch09-s4-p04",
-        "ch09-s4-p05",
-        "ch09-s4-p06"
-      ],
+      "slots": "Chapter X, 33 slots",
       "status": "planned",
-      "tries_used": 0
+      "note": "Specs in Art Plan 11.9; prompts in /workspace/kia-round14/prompts10.json. Paint only after Batch 32 unless told otherwise."
     }
   ],
-  "next_steps": [
-    "Paint ch09-s3-thumb try 3 plus Shift IX.2 panels (prompts ready in /workspace/kia-round12/prompts9.json), review, save, push as Batch 31.",
-    "Then Shifts IX.3 and IX.4 panels (Batch 32), completing Chapter IX (33 slots).",
-    "Then write Chapter X (Too Big to Breathe) specs as Art Plan section 11.9 (overlay rule, reuse Charlie/Grinder locks, slot count by Shift count) and push BEFORE painting.",
-    "Pip outfit mismatches to list for Alex (no re-roll unless asked): ch07-s2-p02, ch07-s3-p02, ch07-s4-p02 (teal-and-cream jacket over mustard sweater, glasses); ch08-s2-p02 and ch08-s3-p02 (correct cream coat and teal waders, but wearing glasses)."
-  ],
   "notes": [
-    "Round-12 tries in /workspace/kia-round12/ are all archived in the store (originals/ch09/, originals/ch08-s1-p02.jpg, rejects/). ch09 originals live in originals/ch09/."
+    "Round-14 tries are in /workspace/kia-round14/. Keepers are in originals/ch09/, rejects in rejects/ (store only).",
+    "Recurring defect this round: a star patch on Mira's olive sleeve or on {P}'s vest. Add an explicit no-star-patch clause to modern-cast prompts."
   ]
 }

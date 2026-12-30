@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **189 / 208** planned slots | Needs re-roll: **1**
+Updated: 2026-12-30 | Approved: **205 / 241** planned slots (208 through Chapter IX + 33 Chapter X slots specced in Art Plan 11.9) | Needs re-roll: **2**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -185,7 +185,7 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch09-close` | ch09 | Key Art | LAB | DFN | `assets/art/ch09/ch09-close.webp` | approved | 30 | Try 1: wordless back-wall tree of life filled with painted specimens on glowing teal branches; elderly teal Charlie (white hair, white beard) leans over a beetle jar; {P} and Mira quietly satisfied; DFN, zero text. |
 | `ch09-s1-thumb` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-thumb.webp` | approved | 30 | Try 3. |
 | `ch09-s2-thumb` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-thumb.webp` | approved | 30 | Try 2: mounted finches with differing beaks. |
-| `ch09-s3-thumb` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-thumb.webp` | needs-reroll | 30 | Try 1: giant glowing ciliates, not a microscope view. Try 2: circular eyepiece vignette and a starfish (not a microbe). Retry with edge-to-edge microscope field, microbes only. |
+| `ch09-s3-thumb` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-thumb.webp` | approved | 31 | Try 3: edge-to-edge microscope field of a pond-water drop, slipper-shaped ciliates, amoeba-like blob, glassy diatoms, rod bacteria; no vignette, no starfish, no faces. |
 | `ch09-s4-thumb` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-thumb.webp` | approved | 30 | Try 2. |
 | `ch09-sd1` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd1.webp` | approved | 30 | Try 1: 1858 Wallace (dark brown hair, full dark beard) wrapped in a blanket writing at a desk, blank papers, sealed envelope, beetle boxes, bird skins, brass lens, teal bottle; zero text. |
 | `ch09-sd2` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd2.webp` | approved | 30 | Try 1: 1977 Woese (greying hair and beard, glasses) and Fox (dark brown hair, moustache) study autoradiogram band films over a light box; teal bottle; zero text. |
@@ -196,21 +196,54 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch09-s1-p04` | ch09 | IX.1 | HIST | HIST | `assets/art/ch09/ch09-s1-p04.webp` | approved | 30 | Try 1: 1908 Hardy (dark hair, clean-shaven) writes faint marks on a chalkboard while Punnett (dark hair, moustache) watches; cricket bat, teal bottle; zero text. |
 | `ch09-s1-p05` | ch09 | IX.1 | HIST | HIST | `assets/art/ch09/ch09-s1-p05.webp` | approved | 30 | Try 1: 1950s Kettlewell (dark hair, glasses) places marked peppered moths on lichen-pale and soot-dark bark, moth trap nearby, teal tin; zero text. |
 | `ch09-s1-p06` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p06.webp` | approved | 30 | Try 1: {P} smiles beside trays of moth specimens; Mira holds a blank glowing teal tablet; DFN, zero text. |
-| `ch09-s2-p01` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p01.webp` | planned |  |  |
-| `ch09-s2-p02` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p02.webp` | planned |  |  |
-| `ch09-s2-p03` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p03.webp` | planned |  |  |
-| `ch09-s2-p04` | ch09 | IX.2 | HIST | HIST | `assets/art/ch09/ch09-s2-p04.webp` | planned |  |  |
-| `ch09-s2-p05` | ch09 | IX.2 | HIST | HIST | `assets/art/ch09/ch09-s2-p05.webp` | planned |  |  |
-| `ch09-s2-p06` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p06.webp` | planned |  |  |
-| `ch09-s3-p01` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p01.webp` | planned |  |  |
-| `ch09-s3-p02` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p02.webp` | planned |  |  |
-| `ch09-s3-p03` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p03.webp` | planned |  |  |
-| `ch09-s3-p04` | ch09 | IX.3 | HIST | HIST | `assets/art/ch09/ch09-s3-p04.webp` | planned |  |  |
-| `ch09-s3-p05` | ch09 | IX.3 | HIST | HIST | `assets/art/ch09/ch09-s3-p05.webp` | planned |  |  |
-| `ch09-s3-p06` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p06.webp` | planned |  |  |
-| `ch09-s4-p01` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p01.webp` | planned |  |  |
-| `ch09-s4-p02` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p02.webp` | planned |  |  |
-| `ch09-s4-p03` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p03.webp` | planned |  |  |
-| `ch09-s4-p04` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p04.webp` | planned |  |  |
-| `ch09-s4-p05` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p05.webp` | planned |  |  |
+| `ch09-s2-p01` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p01.webp` | approved | 31 | Try 2: divided tank, left side round golden-orange fish, right side slender silvery fish; {P} and Mira puzzled. |
+| `ch09-s2-p02` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p02.webp` | approved | 31 | Try 3: Pip (cream coat over teal waders, sticky notes, no glasses) points at preserved dolphin and shark jars; Charlie teal hologram; Mira. |
+| `ch09-s2-p03` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p03.webp` | approved | 31 | Try 2: teal branching-tree hologram over fossil slabs; Mira jacket plain. |
+| `ch09-s2-p04` | ch09 | IX.2 | HIST | HIST | `assets/art/ch09/ch09-s2-p04.webp` | approved | 31 | Try 1: 1977 Daphne Major, Peter and Rosemary Grant measure a finch with callipers; blank notebook, teal canteen. |
+| `ch09-s2-p05` | ch09 | IX.2 | HIST | HIST | `assets/art/ch09/ch09-s2-p05.webp` | approved | 31 | Try 1: 1837 young Darwin sketches an unlabelled branching tree by lamplight; teal ink bottle. |
+| `ch09-s2-p06` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p06.webp` | approved | 31 | Try 1: payoff; {P} smiles beside skeleton and fossils; Mira holds blank teal tablet. |
+| `ch09-s3-p01` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p01.webp` | approved | 31 | Try 2: microscope station, monitor shows glowing microbes with no text; {P} amazed, Mira watches. |
+| `ch09-s3-p02` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p02.webp` | approved | 31 | Try 1: Pip (cream coat, teal waders) waves dismissively; monitor shows hairy ciliate and blob; {P} points; Mira unimpressed. |
+| `ch09-s3-p03` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p03.webp` | approved | 31 | Try 1: hologram of microbe clusters (rods, odd shapes, spiky protists), no labels. |
+| `ch09-s3-p04` | ch09 | IX.3 | HIST | HIST | `assets/art/ch09/ch09-s3-p04.webp` | approved | 31 | Try 1: 1765 Spallanzani seals broth flasks over a brazier; teal bottle. |
+| `ch09-s3-p05` | ch09 | IX.3 | HIST | HIST | `assets/art/ch09/ch09-s3-p05.webp` | approved | 31 | Try 1: 1860s Pasteur holds a swan-neck flask; other swan-neck flasks; teal bottle. |
+| `ch09-s3-p06` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p06.webp` | approved | 31 | Try 2: payoff; {P} smiles at microscope with pond-water jars; Mira holds blank teal tablet; plain clothing. |
+| `ch09-s4-p01` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p01.webp` | needs-reroll | 31 | Try 1 rejected: Mira wears a star patch on her sleeve (zero badges rule). Re-roll with plain clothing. |
+| `ch09-s4-p02` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p02.webp` | needs-reroll | 31 | Try 1 rejected: Mira wears a star patch on her sleeve (zero badges rule). Pip outfit and mushroom OK. Re-roll with plain clothing. |
+| `ch09-s4-p03` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p03.webp` | approved | 31 | Try 1: hologram of green plant, mushroom with mycelium threads, small animal; no labels. |
+| `ch09-s4-p04` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p04.webp` | approved | 31 | Try 1: 1735 Linnaeus arranges a pressed plant sheet and pinned insects; closed book; teal bottle. |
+| `ch09-s4-p05` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p05.webp` | approved | 31 | Try 1: 1969 Whittaker with mushroom, potted plant, preserved animal jar, microbe dish; blank papers; teal bottle. |
 | `ch09-s4-p06` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p06.webp` | planned |  |  |
+| `ch10-open` | ch10 | Key Art | LAB | DFN | `assets/art/ch10/ch10-open.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-close` | ch10 | Key Art | LAB | DFN | `assets/art/ch10/ch10-close.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-thumb` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-thumb.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s2-thumb` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-thumb.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s3-thumb` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-thumb.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-thumb` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-thumb.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-sd1` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd1.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-sd2` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd2.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-sd3` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd3.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-p01` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-p02` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-p03` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-p04` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-p05` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-p06` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s2-p01` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s2-p02` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s2-p03` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s2-p04` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s2-p05` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s2-p06` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s3-p01` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s3-p02` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s3-p03` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s3-p04` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s3-p05` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s3-p06` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-p01` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-p02` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-p03` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-p04` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-p05` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-p06` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
