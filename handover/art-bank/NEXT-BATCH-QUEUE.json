@@ -1,30 +1,52 @@
 {
   "queued_at": "2026-12-30 ET (round 17)",
-  "approved_total": "241 / 274",
-  "chapter_x": "Complete (33/33). Batch 39 approved the last 11 panels.",
-  "chapter_xi_specs": "Art Plan 11.10 written and pushed; 33 manifest entries added (planned).",
+  "approved_total": "250 / 274",
+  "chapter_x": "Complete (33/33), Batch 39.",
+  "chapter_xi": "Specs Art Plan 11.10 pushed. Key art, 4 thumbnails and 3 Specimen Drawer plates approved (Batch 40): 9/33.",
   "unreviewed_tries": [],
   "jobs": [
     {
-      "slots": ["ch11-open", "ch11-close", "ch11-s1-thumb", "ch11-s2-thumb", "ch11-s3-thumb", "ch11-s4-thumb", "ch11-sd1", "ch11-sd2", "ch11-sd3"],
+      "slots": [
+        "ch11-s1-p01",
+        "ch11-s1-p02",
+        "ch11-s1-p03",
+        "ch11-s1-p04",
+        "ch11-s1-p05",
+        "ch11-s1-p06",
+        "ch11-s2-p01",
+        "ch11-s2-p02",
+        "ch11-s2-p03",
+        "ch11-s2-p04",
+        "ch11-s2-p05",
+        "ch11-s2-p06",
+        "ch11-s3-p01",
+        "ch11-s3-p02",
+        "ch11-s3-p03",
+        "ch11-s3-p04",
+        "ch11-s3-p05",
+        "ch11-s3-p06",
+        "ch11-s4-p01",
+        "ch11-s4-p02",
+        "ch11-s4-p03",
+        "ch11-s4-p04",
+        "ch11-s4-p05",
+        "ch11-s4-p06"
+      ],
       "status": "planned",
       "tries_used": 0,
-      "note": "Paint first. Specs in Art Plan 11.10. ch11-open: dawn, DAY light, Organism slumped on sand, tiny tardigrade on kidney tray. ch11-close: sunset, land vertebrate with cutaway skeleton, kidney, hormone glands. sd1 Mary Anning about 12 with brother Joseph. Historical panels: no modern cast."
-    },
-    {
-      "slots": ["ch11-s1-p01..p06", "ch11-s2-p01..p06", "ch11-s3-p01..p06", "ch11-s4-p01..p06"],
-      "status": "planned",
-      "tries_used": 0,
-      "note": "After key art. Strong plain-clothing clause in every LAB prompt. Pip: sandy-brown hair, cream lab coat over teal waders, sticky notes, no glasses."
+      "note": "24 story panels, specs Art Plan 11.10. Use /workspace/kia-round17/refs copies: ch11 approved key art for the deck look (convert ready webp to /workspace jpg). Organism in XI.1-XI.3 panels is the smooth blob with no legs, face or eyes (see ch11-open); XI.4 p01 is a small land vertebrate. Strong plain-clothing clause. Pip: sandy-brown hair, cream lab coat over teal waders, sticky notes, no glasses. generateImage allows at most 8 calls per cell."
     }
   ],
   "after_chapter_xi": "Write Chapter XII (Fast Signals) specs as Art Plan 11.11 and push before painting.",
   "eyeball": [
-    "ch10-s4-p03: villi hologram reads as a row of upright finger shapes in a slab.",
-    "ch10-s4-p06: test tubes not prominent; glass beakers at right.",
-    "ch10-s2-p04: tiny odd creature on the left sheet beside the pinned insect.",
+    "ch11-open: the Organism blob is nearly clear with only a faint glow.",
+    "ch10-s4-p03: villi hologram reads as upright finger shapes in a slab.",
+    "ch10-s4-p06: test tubes not prominent.",
+    "ch10-s2-p04: tiny odd creature on the left sheet.",
     "ch10-s3-p05: composition close to ch10-sd2.",
-    "ch10-s4-p02 (round 16): Pip sticky notes not visible."
+    "ch10-s4-p02: Pip sticky notes not visible."
   ],
-  "notes": ["Round-17 tries are in /workspace/kia-round17/. Reference images must be under /workspace."]
+  "notes": [
+    "Round-17 tries in /workspace/kia-round17/. Reference images must be under /workspace."
+  ]
 }

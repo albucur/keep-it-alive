@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **241 / 274** planned slots | Needs re-roll: **0** | Planned: **33** | round 17
+Updated: 2026-12-30 | Approved: **250 / 274** planned slots | Needs re-roll: **0** | Planned: **24** | round 17
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -247,15 +247,15 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch10-s4-p04` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p04.webp` | approved | 39 | Try 2: 1780s Spallanzani (grey hair, clerical coat) lifts a sponge on a thread above a glass dish; calm crow perched inside the glass jar. Try 1 rejected: crow outside the jar. |
 | `ch10-s4-p05` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p05.webp` | approved | 39 | Try 1: paired scene; left Beaumont (dark hair, sideburns) with St Martin (dark hair) and food samples, no wound; right Pavlov (brown beard) with calm dog, bowls and glass tubes. Blank papers. |
 | `ch10-s4-p06` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p06.webp` | approved | 39 | Try 1: payoff; microscope with slide, glass vessels; {P} smiles; Mira faint approving look. Plain clothing. Test tubes not prominent (glass beakers at right). |
-| `ch11-open` | ch11 | Key Art | LAB | DAY | `assets/art/ch11/ch11-open.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-close` | ch11 | Key Art | LAB | DAY | `assets/art/ch11/ch11-close.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s1-thumb` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-thumb.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s2-thumb` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-thumb.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s3-thumb` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-thumb.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s4-thumb` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-thumb.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-sd1` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd1.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-sd2` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd2.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-sd3` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd3.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch11-open` | ch11 | Key Art | LAB | DAY | `assets/art/ch11/ch11-open.webp` | approved | 40 | Try 2: savanna deck at dawn; smooth translucent blob Organism with no legs, face or eyes, slumped on sand; bench with bones, joint model, kidney tray, thermometers, plant by lamp; tiny tardigrade on the kidney tray. Organism glow is faint. Try 1 rejected: Organism drawn as a legged tardigrade-like creature with an eye. |
+| `ch11-close` | ch11 | Key Art | LAB | DAY | `assets/art/ch11/ch11-close.webp` | approved | 40 | Try 1: sunset savanna deck; translucent land vertebrate with skeleton, glowing teal kidney and small glands. |
+| `ch11-s1-thumb` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-thumb.webp` | approved | 40 | Try 1: long bone, ball-and-socket joint, knee model with elastic muscle bands; warm lamp, cool fill. |
+| `ch11-s2-thumb` | ch11 | XI.2 | LAB | DFN | `assets/art/ch11/ch11-s2-thumb.webp` | approved | 40 | Try 2: bean-shaped kidney cut lengthwise, darker cortex rim, paler medulla pyramids; non-gory. Try 1 rejected: round radial slice, not a lengthwise kidney. |
+| `ch11-s3-thumb` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-thumb.webp` | approved | 40 | Try 1: four warm-water tubes, bare, twine, felt, foil; plain thermometers. |
+| `ch11-s4-thumb` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-thumb.webp` | approved | 40 | Try 2: seedlings leaning toward the lamp on the right; dish with crowded glowing teal clusters and pale scattered colonies. Try 1 rejected: seedlings upright, colonies evenly glowing. |
+| `ch11-sd1` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd1.webp` | approved | 40 | Try 1: Lyme Regis cliffs; young Mary Anning (bonnet, shawl) and brother Joseph with pick beside a fossil marine-reptile skeleton; teal bottle. |
+| `ch11-sd2` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd2.webp` | approved | 40 | Try 1: 1840s Bernard (dark hair, short beard) with calm rabbits, meat and greens, clear and cloudy dishes; blank papers. |
+| `ch11-sd3` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd3.webp` | approved | 40 | Try 1: 1902 Bayliss (dark beard, dark suit) and Starling (moustache, white coat) at glass apparatus; blank papers; no animals. |
 | `ch11-s1-p01` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
 | `ch11-s1-p02` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
 | `ch11-s1-p03` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p03.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
