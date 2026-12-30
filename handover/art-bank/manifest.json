@@ -4980,11 +4980,12 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "needs-reroll",
-    "batch": 43,
+    "status": "approved",
+    "batch": 45,
     "created_date": null,
-    "notes": "Needs re-roll. Spec clarified in Art Plan 11.10 (round 20). Three more tries this round still failed: try 4 Pip holds his palms up in the air; try 5 bands stretch between two separate bone pieces; try 6 Pip rests his hands on the bone shaft, bands read as straps. Six tries total. Cast, clothing and lighting fine.",
-    "characters": "Pip, {P}, Mira"
+    "notes": "PLACEHOLDER, re-roll later. Best of tries 1-6 (try 6): Pip, {P} and Mira at the bench with the knee model; Pip rests both hands on the model, bands read as straps around the bone rather than being squeezed. Round 21 close-up tries 7 and 8 failed: try 7 hands pull the bands outward; try 8 bands wrap the joint like straps.",
+    "characters": "Pip, {P}, Mira",
+    "placeholder": true
   },
   {
     "slot_id": "ch11-s1-p03",
@@ -5319,10 +5320,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "needs-reroll",
-    "batch": 43,
+    "status": "approved",
+    "batch": 45,
     "created_date": null,
-    "notes": "Needs re-roll after 3 tries: the seedlings never bend toward the lamp (upright or wilted), and Pip holds a pen in try 2. Cast and clothing fine.",
+    "notes": "Approved try 5 (round 21 re-spec: tight close-up). Tray of grass seedlings clearly leaning and curving toward the warm lamp on the right; no people; no text.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5391,11 +5392,12 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "needs-reroll",
-    "batch": 43,
+    "status": "approved",
+    "batch": 45,
     "created_date": null,
-    "notes": "Needs re-roll after 3 tries: the seedlings stay upright instead of bending toward the lamp; try 2 also put a glowing blob dome on the sand.",
-    "characters": "{P}, Mira"
+    "notes": "PLACEHOLDER, re-roll later. Best available (round 21 try 4, close-up re-spec): seedling tray with shoots leaning slightly toward the lamp on the right, dish of teal-glowing colonies beside it; the bend is only slight. Try 5 seedlings upright. Earlier tries 1-3 upright.",
+    "characters": "{P}, Mira",
+    "placeholder": true
   },
   {
     "slot_id": "ch12-open",
