@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>XIII.1 Walls and Alarms · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch13 r1">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER XIII</a>
+<div class="tb-title"><small>XIII.1 · CHAPTER XIII · THE ARMS RACE</small>Walls and Alarms</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "r1",
+ "idx": 1,
+ "ch": 13,
+ "code": "XIII.1",
+ "title": "Walls and Alarms",
+ "anchor": "Metchnikoff’s Starfish & Pasteur",
+ "crisis": "Spore slips through a pale scrape on the Organism’s skin. BREACH · ALARM: OFF.",
+ "nextLabel": "XIII.2 · Self, Not-Self and Memory",
+ "toy": {
+  "name": "BLOOD SMEAR LAB",
+  "goal": "Sharpen microscope focus at 400×, classify red blood cells, phagocytes, and lymphocytes by size and nucleus shape, and trigger local inflammation at a skin breach.",
+  "fail": "Blurry focus hides white-cell nuclei; confusing pale anucleate red cells with lobed phagocytes fails the count.",
+  "controls": "Set FOCUS (BLURRY / SHARP), MAG (100× / 400×), VIEW (SMEAR / BREACH), tap a cell or pick CLASSIFY, then LOCK IN.",
+  "constraints": "Red cells: small pale discs, no nucleus. Phagocytes: large, lobed purple nucleus. Lymphocytes: large round nucleus filling most of the cell.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Focus & zoom",
+    "goal": "Set FOCUS to SHARP and MAG to 400× to resolve purple white-cell nuclei."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Spot a red blood cell",
+    "goal": "Select a pale disc without a nucleus and classify it as RED CELL."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Spot a phagocyte",
+    "goal": "Select a large white cell with a multi-lobed purple nucleus and classify it as PHAGOCYTE."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Trigger inflammation",
+    "goal": "Switch VIEW to BREACH, release histamine to widen capillaries, and let phagocytes engulf Spore."
+   }
+  ],
+  "par": 5,
+  "breakrule": {
+   "name": "Out-of-Focus Smear",
+   "what": "Switch FOCUS to BLURRY and try classifying — without sharp optics, nuclei disappear and red cells blur into white cells."
+  }
+ },
+ "field": {
+  "name": "BARRIER & PHAGOCYTE AUDIT",
+  "setting": "Tidewell biosafety bench · 5 innate-defence diagnostics",
+  "goal": "Identify the barrier, alarm signal, or innate responder for each breach before the timer runs out.",
+  "controls": "Pick the matching innate-defence call on each prompt.",
+  "scoring": "3★ = 5/5 · 2★ = 4/5 · 1★ = 3/5",
+  "lines": [
+   "Fast, general, and always on watch.",
+   "Good call — barriers first, phagocytes second."
+  ],
+  "time": 45
+ },
+ "log": {
+  "version": "v2.19",
+  "title": "SHIFT XIII.1 · INNATE DEFENCE ONLINE",
+  "entries": [
+   "Physical & chemical barriers logged: intact skin, airway mucus/cilia, tear lysozyme, stomach acid.",
+   "Inflammation pathway verified: local histamine → vasodilation & permeability → phagocyte influx.",
+   "Phagocytosis active: neutrophils and macrophages engulf and digest invaders via lysosomes.",
+   "Innate immunity confirmed: fast (minutes), general, no long-term memory."
+  ],
+  "online": "INNATE BARRIERS & PHAGOCYTES · ONLINE"
+ },
+ "cards": [
+  "barriers",
+  "inflammation",
+  "phagocytosis",
+  "innate-immunity",
+  "hist-metchnikoff"
+ ],
+ "prev": null,
+ "next": "../r2/index.html",
+ "story": [
+  {
+   "art": "../../../assets/art/ch13/ch13-s1-p01.webp",
+   "alt": "Savanna deck at night: glossy lime-green featureless Spore slips through a pale scuff on the translucent Organism while {P} and Mira look worried",
+   "overlay": "<svg viewBox=\"0 0 1152 864\" aria-hidden=\"true\"><rect x=\"36\" y=\"28\" width=\"460\" height=\"62\" rx=\"10\" fill=\"rgba(9,18,28,0.88)\" stroke=\"#ff8a65\" stroke-width=\"3\"/><text x=\"60\" y=\"69\" fill=\"#ff8a65\" font-family=\"system-ui,sans-serif\" font-size=\"30\" font-weight=\"700\">BREACH · ALARM: OFF</text><rect x=\"36\" y=\"756\" width=\"540\" height=\"64\" rx=\"10\" fill=\"rgba(9,18,28,0.86)\" stroke=\"#5ce1e6\" stroke-width=\"2.5\"/><text x=\"58\" y=\"798\" fill=\"#e8f7fa\" font-family=\"system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\">SKIN BARRIER BROKEN → INVADER IN</text></svg>",
+   "who": "MIRA",
+   "say": "Spore didn’t climb through the airlock — it slipped through a tiny scuff on the Organism’s skin. Status: BREACH · ALARM: OFF."
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s1-p02.webp",
+   "alt": "Biosafety bench: Pip wraps clear cling film loosely around a model limb while {P} points at a stained blood-smear slide under the microscope and Mira looks unimpressed",
+   "who": "PIP",
+   "say": "“Skin is just wrapping, like cling film! Patch the plastic and we’re done.” Mira doesn’t blink: “Wrapping doesn’t fight back, Pip.”"
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s1-p03.webp",
+   "alt": "Luminous teal hologram above the bench showing layered skin barrier and rounded defender cells engulfing small plain invading shapes as {P} and Mira study it",
+   "overlay": "<svg viewBox=\"0 0 1152 864\" aria-hidden=\"true\"><rect x=\"34\" y=\"28\" width=\"330\" height=\"96\" rx=\"12\" fill=\"rgba(8,22,32,0.88)\" stroke=\"#5ce1e6\" stroke-width=\"2.5\"/><text x=\"54\" y=\"68\" fill=\"#5ce1e6\" font-family=\"system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\">1. BARRIERS</text><text x=\"54\" y=\"104\" fill=\"#e8f7fa\" font-family=\"system-ui,sans-serif\" font-size=\"24\">Skin · mucus · acid</text><rect x=\"410\" y=\"28\" width=\"334\" height=\"96\" rx=\"12\" fill=\"rgba(8,22,32,0.88)\" stroke=\"#ffd166\" stroke-width=\"2.5\"/><text x=\"430\" y=\"68\" fill=\"#ffd166\" font-family=\"system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\">2. INFLAMMATION</text><text x=\"430\" y=\"104\" fill=\"#e8f7fa\" font-family=\"system-ui,sans-serif\" font-size=\"24\">Histamine · blood flow</text><rect x=\"788\" y=\"28\" width=\"330\" height=\"96\" rx=\"12\" fill=\"rgba(8,22,32,0.88)\" stroke=\"#7ce0a8\" stroke-width=\"2.5\"/><text x=\"808\" y=\"68\" fill=\"#7ce0a8\" font-family=\"system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\">3. PHAGOCYTOSIS</text><text x=\"808\" y=\"104\" fill=\"#e8f7fa\" font-family=\"system-ui,sans-serif\" font-size=\"24\">Engulf · digest</text><path d=\"M366 76 L406 76 M746 76 L784 76\" stroke=\"#e8f7fa\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+   "who": "MIRA",
+   "say": "First line: skin, airway mucus and cilia, tears, stomach acid. If a breach happens, damaged cells sound a histamine alarm — vessels widen, and phagocytes swarm in to engulf invaders."
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s1-p04.webp",
+   "alt": "1882 Messina seaside laboratory: Élie Metchnikoff bends over a brass microscope inspecting transparent starfish larvae in a glass dish beside a tiny rose thorn",
+   "who": "1882 · MESSINA",
+   "say": "Élie Metchnikoff pushed tiny thorns into transparent starfish larvae and watched mobile cells rush in to surround and digest the splinters — naming the process phagocytosis."
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s1-p05.webp",
+   "alt": "1860s Paris laboratory: Louis Pasteur inspects curved swan-neck glass flasks with clear and cloudy broth",
+   "who": "1860s · PARIS",
+   "say": "Louis Pasteur’s swan-neck flasks proved microbes arrive from the outside world rather than appearing from nothing — showing why living barriers matter."
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s1-p06.webp",
+   "alt": "Biosafety bench payoff: stained blood-smear slide under microscope; {P} smiles and Mira holds her blank teal tablet with a faint approving look",
+   "overlay": "<svg viewBox=\"0 0 1152 864\" aria-hidden=\"true\"><rect x=\"36\" y=\"742\" width=\"1080\" height=\"86\" rx=\"12\" fill=\"rgba(8,22,32,0.9)\" stroke=\"#5ce1e6\" stroke-width=\"2.5\"/><text x=\"64\" y=\"796\" fill=\"#5ce1e6\" font-family=\"system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\">BARRIERS · INFLAMMATION · PHAGOCYTOSIS · INNATE IMMUNITY</text></svg>",
+   "who": "{P}",
+   "say": "“Defenders blocking the zone entry before anything gets to the net.” Mira nods: “First line. Fast, general, and it doesn’t remember.”"
+  }
+ ]
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="toys.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>XIII.2 Self, Not-Self and Memory · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch13 r2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER XIII</a>
+<div class="tb-title"><small>XIII.2 · CHAPTER XIII · THE ARMS RACE</small>Self, Not-Self and Memory</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "r2",
+ "idx": 2,
+ "ch": 13,
+ "code": "XIII.2",
+ "title": "Self, Not-Self and Memory",
+ "anchor": "Jenner & Burnet’s Clonal Selection",
+ "crisis": "Spore returns a week later in a slightly altered shape. SECOND EXPOSURE.",
+ "nextLabel": "XIII.3 · Infection and Resistance",
+ "toy": {
+  "name": "SHAPE-MATCHING MODEL",
+  "goal": "Match complementary antibody shapes to Spore’s antigen, compare primary vs secondary antibody curves, test vaccination safely, and trigger the self-reactive friendly-fire check.",
+  "fail": "Mismatched antibody shapes fail to bind; self-reactive receptors trigger autoimmune friendly fire.",
+  "controls": "Pick ANTIBODY (SHAPE A / SHAPE B / SELF-REACTIVE), set EXPOSURE (1ST / 2ND / VACCINE), click TEST BIND.",
+  "constraints": "Only the complementary shape binds the antigen. Memory cells slash lag time and multiply peak antibody output.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Shape mismatch check",
+    "goal": "Test SHAPE B against Antigen A to see why specificity requires a complementary fit."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Clonal selection (1st)",
+    "goal": "Select SHAPE A + EXPOSURE: 1ST and click TEST BIND to see the slow primary surge."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Memory surge (2nd)",
+    "goal": "Select SHAPE A + EXPOSURE: 2ND and click TEST BIND to see the fast, huge secondary peak."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Vaccinate safely",
+    "goal": "Select SHAPE A + VACCINE to build memory cells without disease."
+   }
+  ],
+  "par": 5,
+  "breakrule": {
+   "name": "Autoimmune Friendly Fire",
+   "what": "Select SELF-REACTIVE and click TEST BIND — when self-tolerance fails, defenders attack host cells."
+  }
+ },
+ "field": {
+  "name": "CLONAL SELECTION & MEMORY AUDIT",
+  "setting": "Tidewell biosafety bench · 5 adaptive-immunity diagnostics",
+  "goal": "Diagnose antigen matching, primary vs secondary curves, vaccination, and self-tolerance.",
+  "controls": "Pick the exact adaptive-immunity call on each prompt.",
+  "scoring": "3★ = 5/5 · 2★ = 4/5 · 1★ = 3/5",
+  "lines": [
+   "Second time around, the defence already knows the play.",
+   "Clean adaptive read — memory beats starting from scratch."
+  ],
+  "time": 45
+ },
+ "log": {
+  "version": "v2.19",
+  "title": "SHIFT XIII.2 · ADAPTIVE MEMORY ONLINE",
+  "entries": [
+   "Antigen–antibody complementarity verified: only matching Y-shaped receptors bind and flag invaders.",
+   "Clonal selection logged: matched lymphocytes multiply into effector plasma cells and memory cells.",
+   "Secondary response confirmed: shorter lag time, far higher peak antibody concentration.",
+   "Vaccination & self-tolerance verified: safe antigens build memory; self-reactive clones must be silenced."
+  ],
+  "online": "ADAPTIVE MEMORY & SELF-TOLERANCE · ONLINE"
+ },
+ "cards": [
+  "antigens-antibodies",
+  "clonal-selection",
+  "immune-memory",
+  "vaccination",
+  "autoimmunity",
+  "hist-jenner",
+  "dep-scratch-infection"
+ ],
+ "prev": "../r1/index.html",
+ "next": "../r3/index.html",
+ "story": [
+  {
+   "art": "../../../assets/art/ch13/ch13-s2-p01.webp",
+   "alt": "Savanna deck at night: glossy violet featureless Spore returns and hovers near the wary translucent Organism while {P} and Mira watch closely",
+   "overlay": "<svg viewBox=\"0 0 1152 864\" aria-hidden=\"true\"><rect x=\"36\" y=\"28\" width=\"420\" height=\"62\" rx=\"10\" fill=\"rgba(9,18,28,0.88)\" stroke=\"#ffd166\" stroke-width=\"3\"/><text x=\"60\" y=\"69\" fill=\"#ffd166\" font-family=\"system-ui,sans-serif\" font-size=\"30\" font-weight=\"700\">SECOND EXPOSURE</text></svg>",
+   "who": "MIRA",
+   "say": "Spore is back a week later — and look at the Organism. Wary, but steadier. Status: SECOND EXPOSURE."
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s2-p02.webp",
+   "alt": "Biosafety bench: Pip resets a row of plain glass tubes to the start while {P} points at small and large sculptural antibody clusters and Mira raises an eyebrow",
+   "who": "PIP",
+   "say": "“Every infection hits just as hard! The body starts from scratch each time.” {P} points to the bench: “Then why was the second round over so fast?”"
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s2-p03.webp",
+   "alt": "Luminous teal hologram showing rounded lymphocytes with distinct receptors, one matching a spiky antigen and multiplying into a cluster with calm memory cells set aside",
+   "overlay": "<svg viewBox=\"0 0 1152 864\" aria-hidden=\"true\"><rect x=\"34\" y=\"26\" width=\"520\" height=\"96\" rx=\"12\" fill=\"rgba(8,22,32,0.88)\" stroke=\"#5ce1e6\" stroke-width=\"2.5\"/><text x=\"56\" y=\"66\" fill=\"#5ce1e6\" font-family=\"system-ui,sans-serif\" font-size=\"28\" font-weight=\"700\">CLONAL SELECTION + MEMORY</text><text x=\"56\" y=\"102\" fill=\"#e8f7fa\" font-family=\"system-ui,sans-serif\" font-size=\"24\">Match antigen → clone → store memory</text><rect x=\"650\" y=\"590\" width=\"468\" height=\"238\" rx=\"14\" fill=\"rgba(8,22,32,0.9)\" stroke=\"#ffd166\" stroke-width=\"2.5\"/><text x=\"676\" y=\"630\" fill=\"#ffd166\" font-family=\"system-ui,sans-serif\" font-size=\"26\" font-weight=\"700\">ANTIBODY LEVEL OVER TIME</text><path d=\"M686 786 L1086 786 M686 786 L686 654\" stroke=\"#8fb8c9\" stroke-width=\"3\"/><path d=\"M686 786 Q760 784 795 732 Q825 782 870 778\" fill=\"none\" stroke=\"#5ce1e6\" stroke-width=\"5\"/><path d=\"M870 778 Q912 650 950 656 Q998 670 1074 714\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\"/><text x=\"742\" y=\"718\" fill=\"#5ce1e6\" font-family=\"system-ui,sans-serif\" font-size=\"24\" font-weight=\"700\">1ST</text><text x=\"952\" y=\"690\" fill=\"#ffd166\" font-family=\"system-ui,sans-serif\" font-size=\"24\" font-weight=\"700\">2ND (FAST)</text></svg>",
+   "who": "MIRA",
+   "say": "Each lymphocyte carries a specific receptor. When one matches an antigen, clonal selection multiplies it into active defenders and long-lived memory cells — making round two far faster and stronger."
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s2-p04.webp",
+   "alt": "1796 English country surgery: Edward Jenner stands beside eight-year-old James Phipps seated on a stool while milkmaid Sarah Nelmes shows her hand",
+   "who": "1796 · BERKELEY",
+   "say": "Edward Jenner inoculated eight-year-old James Phipps with milder cowpox material from milkmaid Sarah Nelmes. Later smallpox exposure caused no illness — vaccines build memory safely without the disease."
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s2-p05.webp",
+   "alt": "1950s Melbourne laboratory: Macfarlane Burnet at a desk with microscope and unlabelled sketches of rounded lymphocytes",
+   "who": "1950s · MELBOURNE",
+   "say": "Macfarlane Burnet explained how it works: clonal selection chooses pre-existing matching lymphocytes — and deletes self-reactive ones so the immune system doesn’t attack the body’s own cells."
+  },
+  {
+   "art": "../../../assets/art/ch13/ch13-s2-p06.webp",
+   "alt": "Biosafety bench payoff with sculptural antibody and antigen models; {P} smiles and Mira holds her blank teal tablet with a faint approving look",
+   "overlay": "<svg viewBox=\"0 0 1152 864\" aria-hidden=\"true\"><rect x=\"36\" y=\"742\" width=\"1080\" height=\"86\" rx=\"12\" fill=\"rgba(8,22,32,0.9)\" stroke=\"#5ce1e6\" stroke-width=\"2.5\"/><text x=\"58\" y=\"796\" fill=\"#5ce1e6\" font-family=\"system-ui,sans-serif\" font-size=\"26\" font-weight=\"700\">ADAPTIVE · ANTIGEN · ANTIBODY · CLONAL SELECTION · MEMORY · VACCINE</text></svg>",
+   "who": "{P}",
+   "say": "“Like remembering an opponent’s moves from the last game.” Mira smiles faintly: “The second time, it already knows the play.”"
+  }
+ ]
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="toys.js"></script>
+</body>
+</html>
