@@ -4981,11 +4981,12 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "status": "approved",
-    "batch": 63,
+    "batch": 64,
     "created_date": null,
-    "notes": "Re-rolled (round 27, try 10 of the new no-model composition). Savanna deck at night: Pip mid-argument presses his two clenched fists together in front of his chest; {P} flexes one arm, fist up toward the shoulder; Mira arms crossed, skeptical. No bone model. Clearly better than the previous stand-in (Pip resting hands on the knee model, bands as straps). Eyeball: Pip has no sticky notes on his coat in this try; try 9 had sticky notes but Pip held his fists apart.",
+    "notes": "Round 28 edit pass: same composition as the round 27 keeper (Pip presses his fists together, {P} flexes, Mira skeptical), with plain blank sticky notes added to Pip's cream coat. Clearly better: sticky notes now visible.",
     "characters": "Pip, {P}, Mira",
-    "placeholder": false
+    "placeholder": false,
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch11-s1-p03",
@@ -5004,8 +5005,9 @@
     "status": "approved",
     "batch": 41,
     "created_date": null,
-    "notes": "Approved try 2. Teal hologram of arm skeleton bent at the elbow with a glowing muscle band on the upper arm; opposing pair not clearly separated (overlay carries detail).",
-    "characters": "{P}, Mira"
+    "notes": "Approved try 2. Teal hologram of arm skeleton bent at the elbow with a glowing muscle band on the upper arm; opposing pair not clearly separated (overlay carries detail). | Round 28: kept, re-roll not better (muscle still reads as a band around the forearm, opposing pair not separated).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch11-s1-p04",
@@ -5097,8 +5099,9 @@
     "status": "approved",
     "batch": 41,
     "created_date": null,
-    "notes": "Approved try 1. Pip tips a tray so water pours off beside the cut kidney specimen; {P} doubtful; Mira unimpressed. Pip framed waist-up.",
-    "characters": "Pip, {P}, Mira"
+    "notes": "Approved try 1. Pip tips a tray so water pours off beside the cut kidney specimen; {P} doubtful; Mira unimpressed. Pip framed waist-up. | Round 28: kept, re-roll not better (still framed waist-up; kidney reads like a cut of meat).",
+    "characters": "Pip, {P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch11-s2-p03",
@@ -5282,8 +5285,9 @@
     "status": "approved",
     "batch": 43,
     "created_date": null,
-    "notes": "Approved try 2. Insulated warm-water tubes (wool, felt, foil, twine, bare) with plain blank thermometers; {P} smiles; Mira holds blank teal tablet.",
-    "characters": "{P}, Mira"
+    "notes": "Approved try 2. Insulated warm-water tubes (wool, felt, foil, twine, bare) with plain blank thermometers; {P} smiles; Mira holds blank teal tablet. | Round 28: kept, re-roll not better (Mira still looks down with a near-neutral face, not clearly faintly approving).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch11-s4-p01",
@@ -5302,8 +5306,9 @@
     "status": "approved",
     "batch": 43,
     "created_date": null,
-    "notes": "Approved try 3. Small translucent land vertebrate Organism with head lowered to a dish of food, patchy teal glow; {P} and Mira concerned. Try 1: food dish tiny. Try 2 rejected: {P} held a pen against the Organism.",
-    "characters": "{P}, Mira"
+    "notes": "Approved try 3. Small translucent land vertebrate Organism with head lowered to a dish of food, patchy teal glow; {P} and Mira concerned. Try 1: food dish tiny. Try 2 rejected: {P} held a pen against the Organism. | Round 28: kept, re-roll not better (Organism stands with head up, but patchy glow no clearer and bones on the bench).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch11-s4-p02",
@@ -5343,8 +5348,9 @@
     "status": "approved",
     "batch": 43,
     "created_date": null,
-    "notes": "Approved try 2. Teal hologram of a branching vessel with glowing messenger cubes ending at rounded cell shapes. Try 1 rejected: hologram was a tree of little human figures.",
-    "characters": "{P}, Mira"
+    "notes": "Approved try 2. Teal hologram of a branching vessel with glowing messenger cubes ending at rounded cell shapes. Try 1 rejected: hologram was a tree of little human figures. | Round 28: kept, re-roll not better (hologram is a blob creature with cubes, not a vessel with messengers fitting receptors).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch11-s4-p04",
@@ -5375,8 +5381,9 @@
     "status": "approved",
     "batch": 43,
     "created_date": null,
-    "notes": "Approved try 1. Paired: Darwin (bald crown, white beard) and Francis Darwin (brown hair, brown beard) with capped seedlings; Went (dark hair) with seedlings under a lamp; blank papers; teal bottles.",
-    "characters": "Charles Darwin, Francis Darwin, Frits Went"
+    "notes": "Approved try 1. Paired: Darwin (bald crown, white beard) and Francis Darwin (brown hair, brown beard) with capped seedlings; Went (dark hair) with seedlings under a lamp; blank papers; teal bottles. | Round 28: kept, re-roll not better (seedlings still mostly upright).",
+    "characters": "Charles Darwin, Francis Darwin, Frits Went",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch11-s4-p06",
@@ -5393,11 +5400,12 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "status": "approved",
-    "batch": 63,
+    "batch": 64,
     "created_date": null,
-    "notes": "Re-rolled (round 27, try 8 of the macro side close-up). A few seedlings in a pot, most stems leaning diagonally toward the warm lamp at the right edge; dish of teal-glowing colonies at left. Clearly better than the previous stand-in (tray of nearly upright shoots). Eyeball: the leftmost seedling bends away from the lamp, to the left.",
+    "notes": "Round 28 edit pass: same pot, dish and lamp; all five seedlings now lean toward the lamp on the right, including the leftmost one. Clearly better.",
     "characters": "{P}, Mira",
-    "placeholder": false
+    "placeholder": false,
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch12-open",
@@ -5673,8 +5681,9 @@
     "status": "approved",
     "batch": 49,
     "created_date": null,
-    "notes": "Approved try 1. Organism mid-stride with legs buckling, teal pulses along its body; {P} and Mira concerned. Eyeball: bones on the side bench; the lagging is subtle.",
-    "characters": "{P}, Mira"
+    "notes": "Approved try 1. Organism mid-stride with legs buckling, teal pulses along its body; {P} and Mira concerned. Eyeball: bones on the side bench; the lagging is subtle. | Round 28: kept, re-roll not better (bones still on the side bench; lagging still subtle).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch12-s2-p02",
@@ -6779,11 +6788,12 @@
     "refs": [],
     "prompt": "",
     "characters": "Pip, {P}, Mira",
-    "batch": 63,
+    "batch": 64,
     "status": "approved",
     "placeholder": false,
-    "notes": "Re-rolled (round 27, try 7 of the hands-making-a-circle composition). Kelp-forest deck at night: Pip explains with both hands held together making a big round circle; {P} looks up and points up at the dark dome glass; Mira skeptical. Clearly better than the previous stand-in (Pip pointing up). Eyeball: Pip has no sticky notes on his coat.",
-    "created_date": "2026-12-30"
+    "notes": "Round 28 edit pass: same composition as the round 27 keeper (Pip makes a big round circle with both hands, {P} points up, Mira skeptical), with plain blank sticky notes added to Pip's cream coat. Clearly better: sticky notes now visible.",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "fin-s2-p03",
