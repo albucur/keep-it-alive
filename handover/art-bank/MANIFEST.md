@@ -1,8 +1,8 @@
 # Keep It Alive · Art Bank Manifest
 
 **Updated:** 2026-12-29 · **Total scoped slots:** 90
-**Status counts:** generated=17 · wired=0 · needs-reroll=0 · planned=73 · approved=0
-**Format:** 4:3, 1152×864 WebP (`object-fit: contain`, zero crop, zero text).
+**Status counts:** generated=24 · needs-reroll=0 · planned=66 · approved=0 · wired=0
+**Format:** 4:3, 1152×864 WebP (`object-fit: contain`, zero crop, zero text). Ready files mirror repo paths under `ready/assets/art/chNN/`.
 
 ## CH03 (24 slots)
 
@@ -33,18 +33,18 @@
 | `ch03-s3-p02` | LAB | **generated** | 3 | `assets/art/ch03/ch03-s3-p02.webp` | Mechanism 1: Electron transport pumps build a dense cyan proton reservoir across the inner mitochondrial membrane. | {P} & Mira at proton pump hologram; DFN. |
 | `ch03-s3-p03` | LAB | **generated** | 3 | `assets/art/ch03/ch03-s3-p03.webp` | Mechanism 2: Protons stream through the spinning golden ATP synthase rotary turbine, generating ATP sparks. | {P} & Mira at spinning ATP synthase turbine; DFN. |
 | `ch03-s3-p04` | HISTORICAL | **generated** | 3 | `assets/art/ch03/ch03-s3-p04.webp` | Discovery Story 1: 1960s Glynn House, Cornwall — Peter Mitchell & Jennifer Moyle testing chemiosmosis. | Mitchell & Moyle at Glynn House Cornwall; HIST. |
-| `ch03-s3-p05` | HISTORICAL | **planned** | — | `assets/art/ch03/ch03-s3-p05.webp` | Discovery Story 2: 1990s Boyer & Walker — rotary molecular motor model of ATP synthase. |  |
+| `ch03-s3-p05` | HISTORICAL | **generated** | 3 | `assets/art/ch03/ch03-s3-p05.webp` | Discovery Story 2: 1990s Boyer & Walker — rotary molecular motor model of ATP synthase. | Try 2 clean: brass rotary ATP synthase model + geometric crystal diffraction dots, zero text. |
 | `ch03-s3-p06` | LAB | **generated** | 3 | `assets/art/ch03/ch03-s3-p06.webp` | Name & payoff: {P} ready to run the Proton Dam console as the Organism glows brighter. | {P} & Mira at turbine console, Organism glowing emerald-teal; DFN. |
 
 ### III.4
 | Slot | Set | Status | Batch | Target Repo Path | Beat | Notes |
 |---|---|---|---|---|---|---|
-| `ch03-s4-p01` | LAB | **planned** | — | `assets/art/ch03/ch03-s4-p01.webp` | Crisis hook & Pip's wrong assumption: Oxygen dips low; Pip panics, Mira points at the inflating sealed yeast balloon. |  |
-| `ch03-s4-p02` | LAB | **planned** | — | `assets/art/ch03/ch03-s4-p02.webp` | Bench demo: Side-by-side aerobic vs sealed anaerobic yeast respirometer flasks with gas syringe. |  |
-| `ch03-s4-p03` | LAB | **planned** | — | `assets/art/ch03/ch03-s4-p03.webp` | Mechanism: Hologram comparing anaerobic backup (2 ATP) vs full aerobic mitochondrion (30 ATP). |  |
-| `ch03-s4-p04` | HISTORICAL | **planned** | — | `assets/art/ch03/ch03-s4-p04.webp` | Discovery Story 1: 1860s Paris — Louis Pasteur holding a curved swan-neck yeast flask toward window light. |  |
-| `ch03-s4-p05` | HISTORICAL | **planned** | — | `assets/art/ch03/ch03-s4-p05.webp` | Discovery Story 2: 1907 Cambridge — Fletcher & Hopkins physiology bench (muscle lactic acid & recovery). |  |
-| `ch03-s4-p06` | LAB | **planned** | — | `assets/art/ch03/ch03-s4-p06.webp` | Name & payoff: Chapter III close beat — Organism glows steady, Mira's rare subtle half-smile, The Drain frowns at his balanced ledger. |  |
+| `ch03-s4-p01` | LAB | **generated** | 4 | `assets/art/ch03/ch03-s4-p01.webp` | Crisis hook & Pip's wrong assumption: Oxygen dips low; Pip panics, Mira points at the inflating sealed yeast balloon. | Pip alarmed, Mira points at inflating yeast balloon, {P} amazed; DFN. |
+| `ch03-s4-p02` | LAB | **generated** | 4 | `assets/art/ch03/ch03-s4-p02.webp` | Bench demo: Side-by-side aerobic vs sealed anaerobic yeast respirometer flasks with gas syringe. | {P}, Mira, Pip comparing anaerobic bell jar + gas syringe vs open flask; DFN. |
+| `ch03-s4-p03` | LAB | **generated** | 4 | `assets/art/ch03/ch03-s4-p03.webp` | Mechanism: Hologram comparing anaerobic backup (2 ATP) vs full aerobic mitochondrion (30 ATP). | Split hologram: 2 ATP vs ~30 ATP yield gap; DFN. |
+| `ch03-s4-p04` | HISTORICAL | **generated** | 4 | `assets/art/ch03/ch03-s4-p04.webp` | Discovery Story 1: 1860s Paris — Louis Pasteur holding a curved swan-neck yeast flask toward window light. | Louis Pasteur holding curved swan-neck flask in 1860s Paris lab; HIST. |
+| `ch03-s4-p05` | HISTORICAL | **generated** | 4 | `assets/art/ch03/ch03-s4-p05.webp` | Discovery Story 2: 1907 Cambridge — Fletcher & Hopkins physiology bench (muscle lactic acid & recovery). | 1907 Cambridge Fletcher-Hopkins kymograph & respiration bench; HIST. |
+| `ch03-s4-p06` | LAB | **generated** | 4 | `assets/art/ch03/ch03-s4-p06.webp` | Name & payoff: Chapter III close beat — Organism glows steady, Mira's rare subtle half-smile, The Drain frowns at his balanced ledger. | Ch III payoff: {P} grins, Mira subtle half-smile, The Drain frowns at ledger; DFN. |
 
 ## CH04 (33 slots)
 
