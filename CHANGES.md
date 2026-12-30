@@ -1,5 +1,12 @@
 # Keep It Alive · CHANGES
 
+## v2.23 on `main` (2026-12-30)
+- **Story overlay clipping fixed:** after the 16 px font boost, `svgPass()` in `assets/js/shell.js` shifts or wraps long lines in story diagram/overlay boxes and grows the box to fit. Text stays at least 16 px and uses the Tank Water palette.
+- **Hand-laid-out diagrams:** overlays marked `data-nofit` skip automatic fitting and are fixed in their source: Punnett square (ch7/l1 panel 3, short PP/Pp/pp labels, ratios below the grid), cell comparison (ch8/m3 panel 6), reflex arc (ch12/q3 panel 3) and pedigree (ch7/l3 panel 1). Other long lines were split across two lines while keeping causes and key values.
+- **Landscape spacing:** the landscape caption column uses slightly tighter padding and gaps so taller overlay boxes do not add scrolling.
+- **QA:** `tools/test_v2.py` checks all 77 story overlay boxes in 52 Shift pages on every viewport for clipping at the overlay edges and for text spilling out of an inner box. Full run: 30,737/30,737 PASS across 6 viewports, including all 5 demo-unlock checks; answers 61,888/61,888 PASS; secret scan clean; minimum rendered text 16.0 px.
+- **Offline:** `sw.js` bumped to `kia-v2-23` / `v2.23` (813 precached files).
+
 ## v2.22 on `main` (2026-12-30)
 - **Art re-roll pass wired in:** 22 approved images from the art bank replaced the app copies, matched by path: ch10-s2-p04, ch10-s4-p02, ch10-s4-p06, ch11-s1-p02, ch11-s4-p06, ch12-close, ch12-s2-p03, ch12-s2-p06, ch12-s3-p01, ch12-s3-thumb, ch12-s4-p06, ch12-s4-thumb, ch13-s1-p01, ch13-s2-p04, fin-s1-p04, fin-s2-p01, fin-s2-p02, fin-s2-p03, fin-s2-p04, fin-s3-p02, fin-s4-p03, fin-s4-p06. This includes the 4 former placeholder panels (ch11-s1-p02, ch11-s4-p06, ch13-s1-p01, fin-s2-p02), which now ship finished art; the placeholder check passes. Of the 63 flagged panels, 18 were replaced (the 4 placeholders plus 14 flagged re-rolls) and 45 kept their current image because the re-roll was not clearly better. No Chapter I or II art changed.
 - **Alt text and speaker cues:** updated on panels whose composition changed: ch11-s1-p02 (alt text plus Pip's and {P}'s speaker cues), ch13-s1-p01, ch12-s3-p01, fin-s1-p04 and fin-s4-p03. Overlays sit in the caption column and still match the new art.

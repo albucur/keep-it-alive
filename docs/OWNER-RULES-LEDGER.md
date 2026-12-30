@@ -1,6 +1,6 @@
 # Keep It Alive · OWNER RULES LEDGER
 
-> The current non-negotiable list is `WORKFLOW-RULES.md` (repo root; the **Current rules (v2)** section wins over older rules). This ledger is the dated history behind it. Updated 2026-12-30 for v2.22 on live `main`.
+> The current non-negotiable list is `WORKFLOW-RULES.md` (repo root; the **Current rules (v2)** section wins over older rules). This ledger is the dated history behind it. Updated 2026-12-30 for v2.23 on live `main`.
 
 ## Standing rules (Alex, 2026-12-13)
 1. **Build on the bot's own computer**, not in the Cursor agent: working copy, coding, tests, typechecks, builds, screenshots and screenshot review all happen there.
@@ -88,3 +88,4 @@
 - **v2.11** pushed to single `build` branch (Ch V · The Code and the Copy 100% complete; `main` stays on v2.8 until full build completes; backups keep 2 newest: `v2.10.tar.gz`, `v2.11.tar.gz`).
 - **v2.12** pushed to single `build` branch (Ch VI · Splitting and Shuffling 100% complete; `main` stays on v2.8 until full build completes; backups keep 2 newest: `v2.11.tar.gz`, `v2.12.tar.gz`).
 - **v2.13** pushed to single `build` branch (Ch VII · Packets, Not Paint 100% complete with §11.6 vector overlays; `main` stays on v2.8 until full build completes; backups keep 2 newest: `v2.12.tar.gz`, `v2.13.tar.gz`).
+- **v2.23** pushed to `main`: story overlay text must stay inside its overlay and inner boxes on every panel and viewport; prefer wrapping, wider boxes or tighter spacing over shortening; never remove teaching content just to save space (put causes and key values on a second line); minimize new landscape caption scrolling. Backups keep 2 newest: v2.22 and v2.23.

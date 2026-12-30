@@ -1,7 +1,7 @@
 window.KIA_STORY = [
  { n: 1, id: "XII.4 P01", img: "../../../assets/art/ch12/ch12-s4-p01.webp", set: "LAB",
    alt: "The Organism wanders aimlessly between dry sunlit sand and cool damp shelter while {P} and Mira watch the choice monitor.",
-   overlay: "<svg viewBox=\"0 0 460 52\" width=\"100%\" style=\"display:block;max-height:60px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: decisions random\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"44\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"32\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · DECISIONS: RANDOM (NO SHELTER)</text></svg>",
+   overlay: "<svg viewBox=\"0 0 460 76\" width=\"100%\" style=\"display:block;max-height:84px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: decisions random\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"68\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#ff6b6b\" font-size=\"16\"><tspan x=\"20\" dy=\"0\">STATUS · DECISIONS: RANDOM</tspan><tspan x=\"20\" dy=\"24\">(NO SHELTER)</tspan></text></svg>",
    lines: [
      { w: "n", who: "NARRATOR", x: "", t: "FAST SIGNALS ARE WIRED — NOW THE ORGANISM MUST DECIDE WHERE TO GO AND WHEN." },
      { w: "a", who: "{P}", x: "", t: "It has nerves and senses, yet it’s wandering at random! How do animals pick shelter and keep time?" },

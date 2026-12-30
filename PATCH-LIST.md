@@ -1,11 +1,16 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.23 on `main` (2026-12-30)
+- [x] Long story overlay lines are no longer cut off at the right edge or spilling out of inner boxes (pre-existing issue reported in v2.22).
+- [x] `tools/test_v2.py` checks every story overlay on all viewports.
+- [ ] **For Alex's review:** the remaining art review items listed under v2.22 below.
+
 ## v2.22 on `main` (2026-12-30)
 - [x] The 4 placeholder panels (ch11-s1-p02, ch11-s4-p06, ch13-s1-p01, fin-s2-p02) now ship finished art.
 - [x] 18 flagged panels replaced with clearly better re-rolls; 45 kept as-is.
 - [x] Demo passcode checks pass (5/5 demo-unlock checks).
 - [ ] **For Alex's review:** ch12-s2-p03 (Mira still sleeveless); fin-s1-p04 (Gause looks down at the tubes); fin-s4-p06 (Organism small and low at the left); kept-as-is panels listed in the report.
-- [ ] **Known issue (pre-existing):** long story overlay lines are cut off at the right edge of the overlay box on some panels.
+- [x] **Known issue (pre-existing, fixed in v2.23):** long story overlay lines were cut off at the right edge of the overlay box on some panels.
 
 ## v2.21 hotfix on `main` (2026-12-30)
 - [x] Chapter XIII and Finale hub headings no longer show Chapter XII's "Milliseconds Matter" caption.

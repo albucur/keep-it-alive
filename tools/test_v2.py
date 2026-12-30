@@ -283,6 +283,51 @@ def wetlab_checks(vp, browser, w, h, touch):
     check(vp, 'wet labs: console/page errors', not watch.console and not watch.errors, str((watch.console + watch.errors)[:3]))
     ctx.close()
 
+OVERLAY_CLIP_JS = r"""() => { const svg = document.querySelector('.story-overlay svg'); if (!svg) return null;
+  const sr = svg.getBoundingClientRect(); if (!sr.width) return ['overlay not rendered'];
+  const vb = svg.viewBox.baseVal;
+  const rects = [...svg.querySelectorAll('rect')].map(e => { const b = e.getBBox(); return { x: b.x, y: b.y, w: b.width, h: b.height }; });
+  const area = r => r.w * r.h;
+  const outer = rects.slice().sort((a, b) => area(b) - area(a))[0];
+  const bad = [];
+  const parts = [];
+  svg.querySelectorAll('text').forEach(t => { const ts = [...t.querySelectorAll('tspan')]; (ts.length ? ts : [t]).forEach(e => parts.push([e, t])); });
+  parts.forEach(([e, t]) => {
+    const b = e.getBBox(); if (!b.width) return;
+    const cx = b.x + b.width / 2, cy = b.y + b.height / 2;
+    const tb = t.getBBox(), tcx = tb.x + tb.width / 2, tcy = tb.y + tb.height / 2;
+    let host = rects.filter(r => r !== outer && cx >= r.x && cx <= r.x + r.w && cy >= r.y && cy <= r.y + r.h).sort((a, b) => area(a) - area(b))[0]
+      || rects.filter(r => r !== outer && tcx >= r.x && tcx <= r.x + r.w && tcy >= r.y && tcy <= r.y + r.h).sort((a, b) => area(a) - area(b))[0]
+      || outer;
+    const rr = e.getBoundingClientRect();
+    const why = [];
+    if (host && (b.x < host.x + 1 || b.x + b.width > host.x + host.w - 1)) why.push('spills out of its box');
+    if (b.x < vb.x + 1 || b.x + b.width > vb.x + vb.width - 1 || b.y < vb.y - 1 || b.y + b.height > vb.y + vb.height + 1) why.push('outside viewBox');
+    if (rr.right > sr.right + 0.5 || rr.left < sr.left - 0.5 || rr.bottom > sr.bottom + 0.5 || rr.top < sr.top - 0.5) why.push('outside overlay');
+    if (why.length) bad.push((e.textContent || '').trim().slice(0, 40) + ' (' + why.join(', ') + ')');
+  });
+  return bad; }"""
+def overlay_clip_checks(vp, browser, w, h, touch):
+    """v2.23: every story overlay box keeps all of its text inside the overlay on every viewport."""
+    import glob as _glob
+    ctx = new_ctx(browser, w, h, touch, mode='demo'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
+    files = sorted(_glob.glob(os.path.join(ROOT, 'chapters', '*', '*', 'story.js')))
+    n = 0; bad = []
+    for f in files:
+        rel = os.path.relpath(os.path.dirname(f), ROOT).replace(os.sep, '/')
+        goto(page, rel + '/index.html?s=2#story'); page.wait_for_timeout(250)
+        k = page.evaluate("() => (window.KIA_STORY || []).length")
+        for i in range(k):
+            if i:
+                page.keyboard.press('ArrowRight'); page.wait_for_timeout(160)
+            page.wait_for_timeout(120)
+            r = page.evaluate(OVERLAY_CLIP_JS)
+            if r is None: continue
+            n += 1
+            if r: bad.append('%s p%d: %s' % (rel, i + 1, ' | '.join(r[:3])))
+    check(vp, 'story overlays: %d overlay boxes, no text clipped at the edges or spilling out of its inner box (%d lessons)' % (n, len(files)), not bad and n > 0, '; '.join(bad[:5]))
+    ctx.close()
+
 def fit_checks(vp, browser, w, h, touch, shotdir):
     ctx = new_ctx(browser, w, h, touch, mode='demo'); page = ctx.new_page(); watch = Watch(page); guard(ctx, watch)
     n = 0; bad = []
@@ -376,7 +421,7 @@ def static_checks():
     pre = json.loads(re.search(r'const PRE = (\[.*?\]);', sw, re.S).group(1))
     miss = [x for x in pre if x != './' and not os.path.exists(os.path.join(ROOT, x[2:]))]
     check('static', 'sw.js PRE paths all exist (%d)' % len(pre), not miss, str(miss[:5]))
-    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-22' and BUILD == 'v2.22' and '/video/' in sw and '/audio/' in sw)
+    check('static', "sw.js CACHE '%s' + KIA_BUILD '%s' + media skip" % (CACHE, BUILD), CACHE == 'kia-v2-23' and BUILD == 'v2.23' and '/video/' in sw and '/audio/' in sw)
     check('static', 'local fonts precached', sum(1 for x in pre if x.startswith('./assets/fonts/')) == 5)
     leak = [x for x in pre if x.endswith(('.js', '.html')) and 'Avram' in open(os.path.join(ROOT, x[2:] if x != './' else 'index.html'), encoding='utf-8').read()]
     check('static', 'no hardcoded name in shipped files', not leak, str(leak))
@@ -640,6 +685,7 @@ def main():
             check(vp, 'pages: 0 external requests', not watch.external and not watch2.external, str((watch.external + watch2.external)[:3]))
             functional(vp, browser, w, h, touch, shotdir)
             fit_checks(vp, browser, w, h, touch, shotdir)
+            overlay_clip_checks(vp, browser, w, h, touch)
             wetlab_checks(vp, browser, w, h, touch)
             offline(vp, browser, w, h, touch, shotdir)
             ch2_checks(vp, browser, w, h, touch, shotdir)

@@ -1,7 +1,7 @@
 window.KIA_STORY = [
  { n: 1, id: "XI.3 P01", img: "../../../assets/art/ch11/ch11-s3-p01.webp", set: "LAB",
    alt: "Cold night on the savanna deck under lanterns: the Organism shivers on the sand while {P} hugs his arms and Mira watches.",
-   overlay: "<svg viewBox=\"0 0 460 52\" width=\"100%\" style=\"display:block;max-height:60px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: body temperature drifting\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"44\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"32\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · BODY TEMP: DRIFTING (COLD NIGHT)</text></svg>",
+   overlay: "<svg viewBox=\"0 0 460 76\" width=\"100%\" style=\"display:block;max-height:84px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: body temperature drifting\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"68\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#ff6b6b\" font-size=\"16\"><tspan x=\"20\" dy=\"0\">STATUS · BODY TEMP: DRIFTING</tspan><tspan x=\"20\" dy=\"24\">(COLD NIGHT)</tspan></text></svg>",
    lines: [
      { w: "n", who: "NARRATOR", x: "", t: "SAVANNA DECK AT NIGHT. AIR TEMPERATURE PLUMMETS; ENZYMES SLOW DOWN." },
      { w: "a", who: "{P}", x: "hugging his arms", t: "It’s freezing out here! How does a land body hold 37 °C when the air swings from freezing nights to scorching afternoons?" },

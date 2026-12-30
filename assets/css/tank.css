@@ -323,3 +323,8 @@ sub,sup{font-size:max(var(--fs-min),.75em)}
 body.ch2 .shelled #toy-root.wetlab .seg button, body.ch2.shelled #toy-root.wetlab .seg button{padding-left:.5rem;padding-right:.5rem}
 body.ch2.g2.shelled #toy-root.wetlab .seg button{padding-left:.4rem;padding-right:.4rem;letter-spacing:.02em}
 body.ch2.g2.shelled #toy-root.wetlab .ctrl-row > label{min-width:0}
+/* v2.23: landscape story caption column — tighter spacing so wrapped/two-line overlay boxes add no new scrolling */
+.stage:not(.portrait) .story-overlay{padding:.25rem .5rem!important;margin-bottom:.25rem!important}
+.stage:not(.portrait) .story-crisis{margin-bottom:4px!important}
+.stage:not(.portrait) .story-cap{gap:.3rem!important}
+.stage:not(.portrait) .story-cap .cap-s,.stage:not(.portrait) .story-cap .cap-n{padding-top:5px!important;padding-bottom:5px!important}

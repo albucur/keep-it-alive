@@ -1,7 +1,7 @@
 window.KIA_STORY = [
  { n: 1, id: "XI.4 P01", img: "../../../assets/art/ch11/ch11-s4-p01.webp", set: "LAB",
    alt: "Small translucent land vertebrate Organism lowers its head to a food dish with patchy teal glow while {P} and Mira watch concerned.",
-   overlay: "<svg viewBox=\"0 0 460 52\" width=\"100%\" style=\"display:block;max-height:60px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: coordination poor, blood glucose high\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"44\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"32\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · COORDINATION: POOR · GLUCOSE: HIGH</text></svg>",
+   overlay: "<svg viewBox=\"0 0 460 76\" width=\"100%\" style=\"display:block;max-height:84px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: coordination poor, blood glucose high\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"68\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#ff6b6b\" font-size=\"16\"><tspan x=\"20\" dy=\"0\">STATUS · COORDINATION: POOR</tspan><tspan x=\"20\" dy=\"24\">GLUCOSE: HIGH</tspan></text></svg>",
    lines: [
      { w: "n", who: "NARRATOR", x: "", t: "SAVANNA DECK. POST-MEAL SUGAR FLOODS THE BLOOD AND STAYS HIGH." },
      { w: "a", who: "{P}", x: "", t: "Its organs are acting out of sync! How do distant cells coordinate when there’s no wire connecting them?" },

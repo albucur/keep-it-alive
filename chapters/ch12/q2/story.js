@@ -1,7 +1,7 @@
 window.KIA_STORY = [
  { n: 1, id: "XII.2 P01", img: "../../../assets/art/ch12/ch12-s2-p01.webp", set: "LAB",
    alt: "A glowing neural pulse stops at a microscopic synaptic gap on the monitor while {P} and Mira inspect the break.",
-   overlay: "<svg viewBox=\"0 0 460 52\" width=\"100%\" style=\"display:block;max-height:60px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: handoff failing\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"44\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"32\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · HANDOFF: FAILING (SYNAPTIC GAP)</text></svg>",
+   overlay: "<svg viewBox=\"0 0 460 76\" width=\"100%\" style=\"display:block;max-height:84px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: handoff failing\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"68\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#ff6b6b\" font-size=\"16\"><tspan x=\"20\" dy=\"0\">STATUS · HANDOFF: FAILING</tspan><tspan x=\"20\" dy=\"24\">(SYNAPTIC GAP)</tspan></text></svg>",
    lines: [
      { w: "n", who: "NARRATOR", x: "", t: "THE ACTION POTENTIAL REACHES THE AXON TIP — AND MEETS A 20-NANOMETRE GAP." },
      { w: "a", who: "{P}", x: "", t: "The two neurones don’t even touch! How does the signal cross the gap?" },

@@ -1,7 +1,7 @@
 window.KIA_STORY = [
  { n: 1, id: "XII.1 P01", img: "../../../assets/art/ch12/ch12-s1-p01.webp", set: "LAB",
    alt: "A predator shadow sweeps across the savanna deck while the Organism reacts too slowly; {P} and Mira watch the neuro monitor.",
-   overlay: "<svg viewBox=\"0 0 460 52\" width=\"100%\" style=\"display:block;max-height:60px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: signal delay high\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"44\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"32\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · SIGNAL DELAY: HIGH (TOO SLOW)</text></svg>",
+   overlay: "<svg viewBox=\"0 0 460 76\" width=\"100%\" style=\"display:block;max-height:84px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: signal delay high\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"68\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#ff6b6b\" font-size=\"16\"><tspan x=\"20\" dy=\"0\">STATUS · SIGNAL DELAY: HIGH</tspan><tspan x=\"20\" dy=\"24\">(TOO SLOW)</tspan></text></svg>",
    lines: [
      { w: "n", who: "NARRATOR", x: "", t: "TIDEWELL NEURO LAB. A SHADOW CROSSES THE DECK; HORMONES ARRIVE SECONDS TOO LATE." },
      { w: "a", who: "{P}", x: "", t: "Danger moves in milliseconds! What carries a signal fast enough to dodge a shadow?" },

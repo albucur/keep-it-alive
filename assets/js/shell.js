@@ -95,12 +95,146 @@
       return m === undefined ? ft.call(this, s, x, y) : ft.call(this, s, x, y, m);
     };
   })();
+  /* v2.23: story overlay boxes — wrap or refit long lines so nothing is cut at the right edge */
+
+  var NS='http://www.w3.org/2000/svg';
+  function bb(e){ try { return e.getBBox(); } catch(x) { return null; } }
+  function fitOverlaySvg(svg){
+    if (svg.__orig == null) { svg.__orig = svg.innerHTML; svg.__origVB = svg.getAttribute('viewBox'); }
+    else { svg.innerHTML = svg.__orig; svg.setAttribute('viewBox', svg.__origVB); }
+    svg.style.maxHeight = 'none';
+    svgPass(); // re-apply the 16 px floor after restoring the original markup
+    var vb = svg.viewBox.baseVal, L = vb.x + 12, R = vb.x + vb.width - 12;
+    var kids = [].slice.call(svg.children);
+    var texts = kids.filter(function(e){ return e.tagName === 'text'; });
+    var shapes = kids.filter(function(e){ return e.tagName !== 'text'; });
+    var outer = shapes.filter(function(e){ return e.tagName === 'rect'; }).sort(function(a,b){ return bb(b).width*bb(b).height - bb(a).width*bb(a).height; })[0];
+    var inner = shapes.filter(function(e){ return e !== outer; });
+    function ext(t){ var b = bb(t); return b ? [b.x, b.x + b.width] : [0,0]; }
+    function over(t){ var e = ext(t); return e[0] < L - 0.5 || e[1] > R + 0.5; }
+    function shift(e, dx, dy){
+      if (e.tagName === 'text') { e.setAttribute('x', parseFloat(e.getAttribute('x') || 0) + dx); e.setAttribute('y', parseFloat(e.getAttribute('y') || 0) + dy);
+        [].forEach.call(e.querySelectorAll('tspan[x]'), function(s){ s.setAttribute('x', parseFloat(s.getAttribute('x')) + dx); }); return; }
+      var tr = e.getAttribute('transform') || '';
+      e.setAttribute('transform', 'translate(' + dx + ' ' + dy + ') ' + tr);
+    }
+    function rowMates(t){ var b = bb(t); var out = []; kids.forEach(function(o){ if (o === t || o === outer || o.tagName !== 'text') return; var ob = bb(o); if (!ob) return; if (ob.y < b.y + b.height - 2 && ob.y + ob.height > b.y + 2 && ob.x >= b.x + b.width - 1) out.push(o); }); return out; }
+    function sideBySide(t){ var b = bb(t); var left = false; kids.forEach(function(o){ if (o === t || o === outer || o.tagName !== 'text') return; var ob = bb(o); if (!ob) return; if (ob.y < b.y + b.height - 2 && ob.y + ob.height > b.y + 2 && ob.x + ob.width <= b.x + 1) left = true; }); return left || rowMates(t).length > 0; }
+    function stackRow(t){
+      // t is the right-hand text of a side-by-side row: move it (and its marker shape) onto a new row below
+      var b = bb(t); var ty = parseFloat(t.getAttribute('y') || 0);
+      var rowTexts = texts.filter(function(o){ var ob = bb(o); return ob.y < b.y + b.height - 2 && ob.y + ob.height > b.y + 2; });
+      var leftMost = Math.min.apply(null, rowTexts.map(function(o){ return bb(o).x; }));
+      var marker = null;
+      inner.forEach(function(s){ var sb = bb(s); if (sb.y < b.y + b.height && sb.y + sb.height > b.y && sb.x + sb.width <= b.x + 1 && sb.x + sb.width > b.x - 40) marker = s; });
+      var markerLeft = marker ? bb(marker).x : b.x;
+      var leftMarker = null;
+      inner.forEach(function(s){ var sb = bb(s); if (sb.y < b.y + b.height && sb.y + sb.height > b.y && sb.x + sb.width <= leftMost + 1 && sb.x + sb.width > leftMost - 40) leftMarker = s; });
+      var targetLeft = leftMarker ? bb(leftMarker).x : leftMost;
+      var dx = targetLeft - markerLeft;
+      var lh = Math.max(b.height * 1.15, 24);
+      var extra = lh + 6;
+      shift(t, dx, extra); if (marker) shift(marker, dx, extra);
+      var bottom = b.y + b.height;
+      kids.forEach(function(o){ if (o === t || o === marker || o === outer) return;
+        if (o.tagName === 'text') { if (parseFloat(o.getAttribute('y') || 0) > ty + 1) shift(o, 0, extra); return; }
+        var ob = bb(o); if (ob && ob.y > bottom - 2) shift(o, 0, extra); });
+      outer.setAttribute('height', parseFloat(outer.getAttribute('height')) + extra);
+      svg.setAttribute('viewBox', vb.x + ' ' + vb.y + ' ' + vb.width + ' ' + (vb.height + extra));
+    }
+    var guard = 0, changed = true;
+    while (changed && guard++ < 60) {
+      changed = false;
+      // 1) horizontal: move left if the line has room on its left and nothing sits to its left on the same rows
+      texts.forEach(function(t){
+        if (!over(t)) return;
+        var e = ext(t), b = bb(t);
+        var dx = 0;
+        if (e[1] > R) dx = R - e[1];
+        if (e[0] + dx < L) return; // too wide: needs wrap
+        var top = b.y, bot = b.y + b.height;
+        var blocked = false;
+        kids.forEach(function(o){ if (o === t || o === outer) return; var ob = bb(o); if (!ob) return;
+          if (ob.y < bot - 2 && ob.y + ob.height > top + 2 && ob.x + ob.width <= e[0] + 1 && ob.x + ob.width > e[0] + dx - 6) blocked = true; });
+        if (blocked) return;
+        shift(t, dx, 0); changed = true;
+      });
+      // 1b) side-by-side rows: stack the right-hand item below
+      texts.slice().forEach(function(t){ if (over(t) && sideBySide(t) && rowMates(t).length === 0) { stackRow(t); changed = true; texts = [].slice.call(svg.querySelectorAll('text')); kids = [].slice.call(svg.children); inner = kids.filter(function(e){ return e.tagName !== 'text' && e !== outer; }); } });
+      // 2) wrap lines that are still too wide
+      texts.slice().forEach(function(t){
+        if (!over(t)) return;
+        if ((t.getAttribute('text-anchor') || 'start') !== 'start') return;
+        if (sideBySide(t)) return;
+        var b = bb(t), x0 = parseFloat(t.getAttribute('x') || 0);
+        var avail = R - x0;
+        var words = t.textContent.split(/(\s+)/);
+        var lines = [], cur = '';
+        function widthOf(s){ var old = t.textContent; t.textContent = s; var w = bb(t).width; t.textContent = old; return w; }
+        for (var i = 0; i < words.length; i++) {
+          var w = words[i]; if (!w) continue;
+          var trial = cur ? cur + (/^\s+$/.test(w) ? w : (/\s$/.test(cur) ? '' : ' ') + w) : w.replace(/^\s+/, '');
+          if (/^\s+$/.test(w)) { cur = trial; continue; }
+          if (cur && widthOf(trial.replace(/\s+$/, '')) > avail) { lines.push(cur.replace(/\s+$/, '')); cur = w; }
+          else cur = trial;
+        }
+        if (cur.trim()) lines.push(cur.replace(/\s+$/, ''));
+        if (lines.length < 2) return;
+        var fs = parseFloat(getComputedStyle(t).fontSize) || 16;
+        var lh = Math.max(fs * 1.25, b.height * 0.95);
+        var extra = lh * (lines.length - 1);
+        var y0 = parseFloat(t.getAttribute('y') || 0);
+        t.textContent = '';
+        lines.forEach(function(ln, k){ var ts = document.createElementNS(NS, 'tspan'); ts.setAttribute('x', x0); ts.setAttribute('dy', k === 0 ? 0 : lh); ts.textContent = ln; t.appendChild(ts); });
+        // push down everything below this line
+        var ty = parseFloat(t.getAttribute('y') || 0);
+        var belowTexts = texts.filter(function(o){ return o !== t && parseFloat(o.getAttribute('y') || 0) > ty + 1; });
+        var nextY = Math.min.apply(null, belowTexts.map(function(o){ return parseFloat(o.getAttribute('y')); }).concat([1e9]));
+        kids.forEach(function(o){
+          if (o === t || o === outer) return;
+          if (o.tagName === 'text') { if (parseFloat(o.getAttribute('y') || 0) > ty + 1) shift(o, 0, extra); return; }
+          var ob = bb(o); if (!ob) return;
+          if (ob.y + ob.height / 2 > ty && ob.y < nextY + 40 && nextY < 1e9) shift(o, 0, extra);
+          else if (nextY === 1e9 && ob.y > ty) shift(o, 0, extra);
+        });
+        var oh = parseFloat(outer.getAttribute('height')); outer.setAttribute('height', oh + extra);
+        var H = vb.height + extra; svg.setAttribute('viewBox', vb.x + ' ' + vb.y + ' ' + vb.width + ' ' + H);
+        texts = [].slice.call(svg.querySelectorAll('text'));
+        kids = [].slice.call(svg.children);
+        changed = true;
+      });
+    }
+    svg.setAttribute('data-fit', guard);
+  }
+  var fitting = false;
+  function fitOverlays(){
+    if (fitting) return;
+    fitting = true;
+    try { fitOverlaysNow(); } finally { fitting = false; }
+  }
+  function fitOverlaysNow(){
+    [].forEach.call(doc.querySelectorAll('.story-overlay svg'), function(svg){
+      if (svg.hasAttribute('data-nofit')) return; // structured diagrams are hand-laid-out in their source
+      var w = svg.getBoundingClientRect().width; if (!w) return;
+      var fs = [].map.call(svg.querySelectorAll('text'), function(t){ return t.style.fontSize; }).join(',');
+      var sig = Math.round(w) + '|' + fs + '|' + (doc.fonts ? doc.fonts.status : '');
+      if (svg.__fitSig === sig && svg.getAttribute('data-fit')) return;
+      try { fitOverlaySvg(svg); } catch (e) { W.__fitErr = String(e && e.stack || e); }
+      // font boost may change after restore; boost this overlay, then refit once if sizes changed
+      svgPass();
+      var fs2 = [].map.call(svg.querySelectorAll('text'), function(t){ return t.style.fontSize; }).join(',');
+      if (fs2 !== fs) { fitOverlaySvg(svg); svgPass(); fs2 = [].map.call(svg.querySelectorAll('text'), function(t){ return t.style.fontSize; }).join(','); }
+      svg.__fitSig = Math.round(svg.getBoundingClientRect().width) + '|' + fs2 + '|' + (doc.fonts ? doc.fonts.status : '');
+    });
+  }
+
   function svgPass() {
     [].forEach.call(doc.querySelectorAll('svg text'), function (t) {
       if (t.closest('.katex')) return;
       var m = t.getScreenCTM && t.getScreenCTM(); if (!m) return; var k = Math.hypot(m.a, m.b); if (!k) return;
       if (parseFloat(getComputedStyle(t).fontSize) * k < 15.99) t.style.fontSize = (16.05 / k) + 'px';
     });
+    fitOverlays(); // v2.23: after the font boost, wrap/refit story overlay lines that would be cut off
   }
 
   /* ---------- pop-up standard ---------- */

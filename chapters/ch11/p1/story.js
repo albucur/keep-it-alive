@@ -1,7 +1,7 @@
 window.KIA_STORY = [
  { n: 1, id: "XI.1 P01", img: "../../../assets/art/ch11/ch11-s1-p01.webp", set: "LAB",
    alt: "The Organism slumps flat on the dry sand of the savanna deck while {P} crouches worried and Mira watches.",
-   overlay: "<svg viewBox=\"0 0 460 52\" width=\"100%\" style=\"display:block;max-height:60px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: support none\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"44\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"32\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · SUPPORT: NONE (BUOYANCY GONE)</text></svg>",
+   overlay: "<svg viewBox=\"0 0 460 76\" width=\"100%\" style=\"display:block;max-height:84px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: support none\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"68\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#ff6b6b\" font-size=\"16\"><tspan x=\"20\" dy=\"0\">STATUS · SUPPORT: NONE</tspan><tspan x=\"20\" dy=\"24\">(BUOYANCY GONE)</tspan></text></svg>",
    lines: [
      { w: "n", who: "NARRATOR", x: "", t: "SAVANNA DECK AT DAWN. STATUS: SUPPORT: NONE · WATER: FALLING · TEMP: DRIFTING." },
      { w: "a", who: "{P}", x: "", t: "It crawled out of the water and immediately slumped flat! Without buoyancy, how does a land body hold itself up and move?" },
