@@ -6152,7 +6152,7 @@
     "batch": null,
     "status": "planned",
     "placeholder": false,
-    "notes": "Planned. Try 1 rejected: the Organism is a tiny glassy lump held by {P}, not the land vertebrate; Mira holds Spore in her hands; Spore is not slipping through a skin scrape. Retry next round.",
+    "notes": "Planned. Try 1 rejected (round 23): Organism a tiny lump, Mira holds Spore. Try 2 rejected (round 24): faceless Spore hangs as a drip under the chest, not entering a flank scrape. Try 3 rejected: Spore sits on the neck like a growth. 3 tries used.",
     "created_date": "2026-12-30"
   },
   {
@@ -6167,10 +6167,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Pip, {P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 57,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned. Try 1 rejected: the model limb has a bloody open wound (gory); {P} points at the cling film, not at a blood-smear slide. Retry next round.",
+    "notes": "Approved try 2 (round 24). Pip wraps clear cling film around a clean plastic model forearm with no wound; {P} points down at a stained blood-smear slide lying on the bench in front of the microscope; Mira arms crossed, unimpressed. Eyeball: the slide is on the bench, not on the microscope stage.",
     "created_date": "2026-12-30"
   },
   {
@@ -6185,10 +6185,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 57,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned. Try 1 rejected: hologram is a skin block with a crack and loose blocks below; no defender cells engulfing invaders; faint UI-like lines on the bench. Retry next round.",
+    "notes": "Approved try 3 (round 24). Exactly {P} and Mira. Teal hologram: skin cut-through with a small gap on top, pale defender cells below with small dark rods. Eyeball: defenders sit beside the rods rather than clearly wrapping and swallowing them.",
     "created_date": "2026-12-30"
   },
   {
@@ -6203,10 +6203,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Élie Metchnikoff",
-    "batch": null,
-    "status": "planned",
+    "batch": 57,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 1. Metchnikoff, 1882 Messina seaside room, brass microscope, dish of tiny starfish larvae, teal bottle, blank papers. Eyeball: a small spiny larva-like creature lies on the bench (same as ch13-sd1); no thorn visible.",
     "created_date": "2026-12-30"
   },
   {
@@ -6221,10 +6221,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Louis Pasteur",
-    "batch": null,
-    "status": "planned",
+    "batch": 57,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 1. Pasteur, 1860s Paris lab, row of swan-neck flasks, one cloudy; teal bottle; blank papers.",
     "created_date": "2026-12-30"
   },
   {
@@ -6239,10 +6239,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 57,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned. Try 1 rejected: Mira's tablet shows UI-like graphics and lines instead of a blank teal glow; otherwise good. Retry next round.",
+    "notes": "Approved try 2 (round 24). Microscope and stained blood-smear slide on the bench; {P} smiles and points at the slide; Mira holds a tablet with a plain blank teal screen, serious look.",
     "created_date": "2026-12-30"
   },
   {

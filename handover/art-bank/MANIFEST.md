@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **313 / 367** planned slots | Needs re-roll: **2** | Planned: **52** | Round 24: Spore re-spec; ch13-open and ch13-close demoted to needs-reroll
+Updated: 2026-12-30 | Approved: **318 / 367** planned slots | Needs re-roll: **2** | Planned: **47** | Batch 57
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -321,12 +321,12 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch13-sd1` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-sd1.webp` | approved | 53 | Approved try 1. Metchnikoff, 1882 Messina seaside room, brass microscope, dish of tiny starfish larvae, teal bottle, blank papers. Eyeball: a small spiny larva-like creature lies on the bench. |
 | `ch13-sd2` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-sd2.webp` | approved | 54 | Approved try 1. Jenner, 1796 country surgery, vials, lancet laid down, teal bottle, blank papers, no patient. |
 | `ch13-sd3` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-sd3.webp` | approved | 53 | Approved try 1. Fleming, 1928, holding an agar plate with colonies and a blue-green mould patch with a clear ring; teal bottle; blank papers. |
-| `ch13-s1-p01` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p01.webp` | planned |  | Planned. Try 1 rejected: the Organism is a tiny glassy lump held by {P}, not the land vertebrate; Mira holds Spore in her hands; Spore is not slipping through a skin scrape. Retry next round. |
-| `ch13-s1-p02` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p02.webp` | planned |  | Planned. Try 1 rejected: the model limb has a bloody open wound (gory); {P} points at the cling film, not at a blood-smear slide. Retry next round. |
-| `ch13-s1-p03` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p03.webp` | planned |  | Planned. Try 1 rejected: hologram is a skin block with a crack and loose blocks below; no defender cells engulfing invaders; faint UI-like lines on the bench. Retry next round. |
-| `ch13-s1-p04` | ch13 | XIII.1 | HIST | HIST | `assets/art/ch13/ch13-s1-p04.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s1-p05` | ch13 | XIII.1 | HIST | HIST | `assets/art/ch13/ch13-s1-p05.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s1-p06` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p06.webp` | planned |  | Planned. Try 1 rejected: Mira's tablet shows UI-like graphics and lines instead of a blank teal glow; otherwise good. Retry next round. |
+| `ch13-s1-p01` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p01.webp` | planned |  | Planned. Try 1 rejected (round 23): Organism a tiny lump, Mira holds Spore. Try 2 rejected (round 24): faceless Spore hangs as a drip under the chest, not entering a flank scrape. Try 3 rejected: Spore sits on the neck like a growth. 3 tries used. |
+| `ch13-s1-p02` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p02.webp` | approved | 57 | Approved try 2 (round 24). Pip wraps clear cling film around a clean plastic model forearm with no wound; {P} points down at a stained blood-smear slide lying on the bench in front of the microscope; Mira arms crossed, unimpressed. Eyeball: the slide is on the bench, not on the microscope stage. |
+| `ch13-s1-p03` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p03.webp` | approved | 57 | Approved try 3 (round 24). Exactly {P} and Mira. Teal hologram: skin cut-through with a small gap on top, pale defender cells below with small dark rods. Eyeball: defenders sit beside the rods rather than clearly wrapping and swallowing them. |
+| `ch13-s1-p04` | ch13 | XIII.1 | HIST | HIST | `assets/art/ch13/ch13-s1-p04.webp` | approved | 57 | Approved try 1. Metchnikoff, 1882 Messina seaside room, brass microscope, dish of tiny starfish larvae, teal bottle, blank papers. Eyeball: a small spiny larva-like creature lies on the bench (same as ch13-sd1); no thorn visible. |
+| `ch13-s1-p05` | ch13 | XIII.1 | HIST | HIST | `assets/art/ch13/ch13-s1-p05.webp` | approved | 57 | Approved try 1. Pasteur, 1860s Paris lab, row of swan-neck flasks, one cloudy; teal bottle; blank papers. |
+| `ch13-s1-p06` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p06.webp` | approved | 57 | Approved try 2 (round 24). Microscope and stained blood-smear slide on the bench; {P} smiles and points at the slide; Mira holds a tablet with a plain blank teal screen, serious look. |
 | `ch13-s2-p01` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p01.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
 | `ch13-s2-p02` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p02.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
 | `ch13-s2-p03` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p03.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
