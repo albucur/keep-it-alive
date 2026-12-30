@@ -26,8 +26,8 @@
     c.fillText('10% ENERGY PYRAMID', 48, 98);
     c.fillStyle = '#5be08c'; c.fillRect(46, 286, 234, 48);
     c.fillStyle = '#071b24'; c.fillText('PRODUCERS: 20,000 kJ', 60, 316);
-    c.fillStyle = '#3fe0cf'; c.fillRect(80, 222, 166, 48);
-    c.fillStyle = '#071b24'; c.fillText('1° CONS: 2,000 kJ', 88, 252);
+    c.fillStyle = '#3fe0cf'; c.fillRect(64, 222, 198, 48);
+    c.fillStyle = '#071b24'; c.fillText('1° CONS: 2,000 kJ', 76, 252);
     c.fillStyle = '#f2b84b'; c.fillRect(112, 158, 102, 48);
     c.fillStyle = '#071b24'; c.fillText('2°: 200', 126, 188);
     c.fillStyle = '#ff6b6b'; c.fillText('~90% heat lost / step', 56, 134);
@@ -49,7 +49,7 @@
     c.fillStyle = '#eaf4f4';
     var msg = !st.decomp ? 'FAULT: No decomposers — nutrients locked, producers failing!'
       : st.light === 'night' ? 'Night: photosynthesis stops; respiration alone drains O₂!'
-      : 'Day: photosynthesis > respiration → O₂ climbs; matter cycles.';
+      : 'Day: photosynthesis > respiration → O₂ climbs.';
     c.fillText(msg, 30, 410);
   }
 

@@ -3601,7 +3601,7 @@ window.KIA_DECK_DATA = {
   sym: [{ s: 'Carbon cycle', t: 'photosynthesis vs respiration and decay' }, { s: 'Nitrogen cycle', t: 'fixation, assimilation, nitrification, denitrification' }],
   who: 'Biogeochemistry & Suzanne Simard (1997 mycorrhizal carbon sharing)',
   when: 'Keeping closed biospheres and wild ecosystems supplied with raw atoms.',
-  limits: 'Human fossil-fuel burning releases geological carbon far faster than photosynthesis can absorb it.',
+  limits: 'Rapid combustion of buried carbon deposits releases CO₂ far faster than photosynthesis can absorb it.',
   stack: ['energy-trophic', 'decomposers'],
   bonus: 'Suzanne Simard traced isotope-labelled carbon travelling underground from birch to Douglas fir via fungal webs.',
   deep: 'Nitrogen-fixing bacteria convert inert N₂ gas into ammonia/nitrates plants can build into amino acids and DNA.',

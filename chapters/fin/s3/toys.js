@@ -52,7 +52,7 @@
     c.fillStyle = '#eaf4f4';
     var msg = st.samp === 'bias' ? 'FAULT: Biased sampling hides the 90%→15% moisture gradient!'
       : !st.star ? 'Keystone Pisaster removed: mussels crowd rock (15 → 8 spp)!'
-      : 'Systematic transect tracks moisture cleanly; Pisaster holds 15 spp!';
+      : 'Systematic transect tracks moisture; Pisaster holds 15 spp!';
     c.fillText(msg, 30, 410);
   }
 

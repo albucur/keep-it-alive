@@ -46,7 +46,7 @@
     c.fillStyle = solved ? '#5be08c' : '#eaf4f4';
     var msg = st.pip ? 'FAULT: Random knob failed — match the root biological intervention!'
       : solved ? 'STABILISED! Root link restored — all 5 biodome zones hold till Dawn!'
-      : 'Pick the matching INTERVENTION for ' + mp.label + ' & click SIMULATE.';
+      : 'Pick matching INTERVENTION & click SIMULATE.';
     c.fillText(msg, 30, 410);
   }
 
