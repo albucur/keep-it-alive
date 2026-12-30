@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>V.2 Photo 51 and the Copy · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch5 j2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER V</a>
+<div class="tb-title"><small>V.2 · CHAPTER V · THE CODE AND THE COPY</small>Photo 51 and the Copy</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "j2",
+ "idx": 2,
+ "ch": 5,
+ "code": "V.2",
+ "title": "Photo 51 and the Copy",
+ "anchor": "Franklin (1952) & Meselson–Stahl (1958)",
+ "crisis": "Copy fidelity sits at 71%. How does DNA’s shape copy itself while keeping one old strand? COPY FIDELITY: 71%.",
+ "nextLabel": "V.3 · Reading the Recipe",
+ "toy": {
+  "name": "DIFFRACTION & DENSITY BANDS",
+  "goal": "Match the helical laser X-cross to Photo 51 and test Meselson–Stahl density bands across Generations 0–2 to prove semi-conservative replication.",
+  "fail": "Conservative predicts two separate bands at Gen 1; dispersive predicts only one band at Gen 2 — both clash with real tubes.",
+  "controls": "Set GENERATION (0–2), pick COPYING MODEL (CONSERVATIVE / SEMI-CONS / DISPERSIVE), tune HELIX PITCH, then RUN and LOCK IN.",
+  "constraints": "Real Meselson–Stahl tubes: Gen 0 = 100% heavy; Gen 1 = 100% hybrid; Gen 2 = 50% hybrid + 50% light.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Match Gen 1 & Gen 2 bands",
+    "goal": "Select SEMI-CONS and run at Generation 1 and Generation 2 to match the real centrifuge bands."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Rule out conservative copying",
+    "goal": "Select CONSERVATIVE at Generation 1 and RUN to see its false heavy+light prediction clash with the real hybrid band."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Rule out dispersive copying",
+    "goal": "Select DISPERSIVE at Generation 2 and RUN to see its single-band prediction miss the light band."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Match Photo 51 pitch",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Tune HELIX PITCH to 3.4 nm/turn (10 bp) and RUN to align the laser diffraction X-cross."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "WRONG MODEL OVERLAY",
+   "what": "Conservative and dispersive models predict density bands that do not appear in Meselson & Stahl’s real centrifuge tubes."
+  }
+ },
+ "field": {
+  "name": "CHARGAFF & BANDS",
+  "setting": "Molecular bay light box. Mira gives you a dsDNA sample’s adenine percentage and a Gen 2 Meselson–Stahl tube.",
+  "goal": "Apply Chargaff’s rules (%A = %T, %G = %C), compute the Gen 2 hybrid DNA fraction (%), and name the proven copying model.",
+  "controls": "Enter %G and Gen 2 hybrid %, pick the model, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Just copy a single ribbon!” Mira: “Unzip two complementary strands and each rebuilds its partner.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v5.2",
+  "title": "Double Helix & Semi-Conservative Copy.",
+  "entries": [
+   {
+    "tag": "STRUCTURE",
+    "t": "Antiparallel double helix (pitch 3.4 nm, 10 bp/turn); A–T and G–C complementary pairing."
+   },
+   {
+    "tag": "COPYING",
+    "t": "Meselson & Stahl (1958): Gen 1 = 100% hybrid, Gen 2 = 50% hybrid + 50% light."
+   },
+   {
+    "tag": "CREDIT",
+    "t": "Rosalind Franklin & Raymond Gosling’s Photo 51 revealed the helical X-cross."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Read DNA codons into working proteins (V.3)."
+   }
+  ],
+  "online": {
+   "card": "DOUBLE HELIX · ONLINE",
+   "on": "Chargaff base pairing; Photo 51 geometry; semi-conservative replication.",
+   "off": "Transcription & translation; gene switches.",
+   "next": "V.3 · Reading the Recipe"
+  }
+ },
+ "cards": [
+  "double-helix",
+  "semi-cons",
+  "hist-photo51"
+ ],
+ "prev": "../j1/index.html",
+ "next": "../j3/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

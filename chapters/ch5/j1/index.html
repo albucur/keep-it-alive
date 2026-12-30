@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>V.1 What Carries the Recipe? · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch5 j1">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER V</a>
+<div class="tb-title"><small>V.1 · CHAPTER V · THE CODE AND THE COPY</small>What Carries the Recipe?</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "j1",
+ "idx": 1,
+ "ch": 5,
+ "code": "V.1",
+ "title": "What Carries the Recipe?",
+ "anchor": "Avery (1944) & Hershey–Chase (1952)",
+ "crisis": "Generation 4 daughters come out scrambled. Pip bets on protein. INHERITANCE: CORRUPTED.",
+ "nextLabel": "V.2 · Photo 51 and the Copy",
+ "toy": {
+  "name": "DNA EXTRACTION",
+  "goal": "Extract a visible spool of strawberry DNA using detergent, salt, filtration, and ice-cold ethanol — and test the enzyme-elimination & blender proofs.",
+  "fail": "Skipping detergent traps DNA inside membranes; warm ethanol or rough stirring yields little or sheared DNA.",
+  "controls": "Toggle DETERGENT, SALT, ETHANOL TEMP (COLD / WARM), STIR (GENTLE / ROUGH), then EXTRACT and LOCK IN.",
+  "constraints": "Clean spool requires DETERGENT ON, SALT ON, COLD ethanol, and GENTLE stirring.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Spool clean DNA",
+    "goal": "Set DETERGENT ON, SALT ON, ETHANOL COLD, STIR GENTLE, then click EXTRACT."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Spot the warm-ethanol fault",
+    "goal": "Switch ETHANOL to WARM and click EXTRACT to see yield collapse."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Run the Hershey–Chase check",
+    "goal": "Toggle PHAGE TRACER to ³²P (DNA) and verify the label enters the bacterial pellet."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Skip the detergent",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Turn DETERGENT OFF and click EXTRACT to see DNA stay trapped inside membranes."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "NO DETERGENT",
+   "what": "Without detergent dissolving lipid membranes, DNA stays locked inside the cells."
+  }
+ },
+ "field": {
+  "name": "THE BLENDER AUDIT",
+  "setting": "Molecular bay bench. Mira hands you the Hershey–Chase centrifuge counts and Avery’s three enzyme-elimination tubes.",
+  "goal": "Calculate the percentage of ³²P DNA inside the pellet, identify the enzyme that stops transformation, and name the hereditary carrier.",
+  "controls": "Enter the percentage, pick the blocking enzyme and carrier, then LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Proteins do everything!” Mira: “The blender disagreed.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v5.1",
+  "title": "DNA Confirmed as Carrier.",
+  "entries": [
+   {
+    "tag": "CARRIER",
+    "t": "DNA — not protein — carries heredity (Avery 1944; Hershey–Chase 1952)."
+   },
+   {
+    "tag": "BENCH",
+    "t": "Detergent lyses membranes, salt shields phosphates, ice-cold ethanol precipitates DNA."
+   },
+   {
+    "tag": "DEPRECATED",
+    "t": "“Proteins carry heredity.” ³⁵S coats stayed outside; ³²P DNA entered the cell."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Solve DNA’s structure and how it copies itself faithfully (V.2)."
+   }
+  ],
+  "online": {
+   "card": "DNA CARRIER · ONLINE",
+   "on": "DNA extraction; Avery & Hershey–Chase carrier proof.",
+   "off": "Double helix geometry; codon reading; gene switches.",
+   "next": "V.2 · Photo 51 and the Copy"
+  }
+ },
+ "cards": [
+  "dna-carrier",
+  "hist-hershey-chase",
+  "dep-protein-heredity"
+ ],
+ "prev": null,
+ "next": "../j2/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "chapter": 5,
+  "title": "The Code and the Copy",
+  "field_trials": {
+    "j1": {
+      "formula": "340/400 * 100 = 85%; DNase blocks transformation; DNA carries heredity",
+      "answers": {
+        "pct_pellet": 85,
+        "enzyme": "dnase",
+        "carrier": "dna"
+      }
+    },
+    "j2": {
+      "formula": "%A=22 -> %T=22 -> %G=(100-44)/2=28%; Gen2 hybrid=50%; semi-conservative",
+      "answers": {
+        "guanine_pct": 28,
+        "gen2_hybrid_pct": 50,
+        "model": "semi"
+      }
+    },
+    "j3": {
+      "formula": "4^3 = 64 codons; 90/3 = 30 amino acids; +1 insertion = frameshift",
+      "answers": {
+        "codons": 64,
+        "amino_acids": 30,
+        "mutation": "frameshift"
+      }
+    },
+    "j4": {
+      "formula": "12 * 150 = 1800 ATP/min; broken repressor = always ON; same DNA different switches",
+      "answers": {
+        "atp_saved": 1800,
+        "broken_repressor": "on",
+        "specialisation": "switches"
+      }
+    }
+  },
+  "mira_asks": {
+    "total_items": 28,
+    "tiers": {
+      "1": 8,
+      "2": 8,
+      "3": 6,
+      "4": 6
+    }
+  }
+}

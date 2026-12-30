@@ -83,3 +83,6 @@
 ## Overnight build & branch rules (Alex, 2026-12-30)
 - **Markdown reports allowed:** Reports, plans, and review packs may be sent as `.md` (readers improved).
 - **Single `build` branch:** Never create per-milestone branches. Push every tested milestone to the single `build` branch while keeping `main` (live site) at v2.8 until the full build is ready to publish. `build-wip` is temporary only and must be deleted from remote once its work lands on `build`.
+
+## Milestone log note (2026-12-30)
+- **v2.11** pushed to single `build` branch (Ch V · The Code and the Copy 100% complete; `main` stays on v2.8 until full build completes; backups keep 2 newest: `v2.10.tar.gz`, `v2.11.tar.gz`).

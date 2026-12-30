@@ -1483,6 +1483,291 @@ window.KIA_DECK_DATA = {
     "deep": "Dry-habitat (savanna/xerophyte) leaves combine thick cuticles, sunken lower stomata, and regulated closure.",
     "badge": "SCALAR",
     "vec": 0
+  },
+  {
+    "id": "dna-carrier",
+    "lesson": "j1",
+    "code": "V.1",
+    "kind": "CONCEPT",
+    "title": "DNA Carries the Recipe",
+    "plain": "DNA — not protein — is the hereditary molecule passed from parent cell to daughter cell, proven by transformation and bacteriophage labelling.",
+    "eq": "\\text{DNase} \\Rightarrow \\text{no transformation};\\quad \\text{}^{32}\\text{P (DNA)} \\to \\text{inside cell}",
+    "eqp": "Destroying DNA halts transformation; ³²P DNA enters host",
+    "sym": [
+      {
+        "s": "³²P",
+        "m": "radioactive phosphorus in DNA",
+        "u": "label"
+      },
+      {
+        "s": "³⁵S",
+        "m": "radioactive sulfur in protein",
+        "u": "label"
+      }
+    ],
+    "who": "Griffith (1928), Avery (1944), Hershey–Chase (1952)",
+    "when": "1928–1952",
+    "limits": "Some viruses use RNA genomes, but all cellular life stores its hereditary recipe in DNA.",
+    "stack": "Chapter V · V.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Cold ethanol precipitates DNA out of salt-detergent extract as visible white strands.",
+    "deep": "Detergent lyses lipid membranes; salt shields negative phosphate backbones so strands clump in cold ethanol.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "hist-hershey-chase",
+    "lesson": "j1",
+    "code": "V.1",
+    "kind": "HISTORY",
+    "title": "Hershey & Chase (1952)",
+    "plain": "Using ³⁵S-labelled phage protein and ³²P-labelled phage DNA plus a kitchen blender, they proved phage DNA enters bacteria to build new phages.",
+    "eq": "\\text{}^{35}\\text{S (protein)} \\to \\text{outside},\\quad \\text{}^{32}\\text{P (DNA)} \\to \\text{pellet}",
+    "eqp": "³⁵S stays in supernatant; ³²P enters bacterial pellet",
+    "sym": [
+      {
+        "s": "Pellet",
+        "m": "infected bacteria",
+        "u": "centrifuge"
+      }
+    ],
+    "who": "Alfred Hershey & Martha Chase",
+    "when": "1952",
+    "limits": "Confirmed Avery, MacLeod and McCarty’s 1944 biochemical proof.",
+    "stack": "Specimen Drawer · V.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> They literally used a Waring kitchen blender to shear phage coats off bacteria.",
+    "deep": "Independent biochemical (Avery) and physical-tracer (Hershey–Chase) evidence together settled the carrier question.",
+    "badge": "HISTORY",
+    "vec": 0
+  },
+  {
+    "id": "dep-protein-heredity",
+    "lesson": "j1",
+    "code": "V.1",
+    "kind": "DEPRECATED",
+    "title": "DEPRECATED: “Proteins carry heredity”",
+    "plain": "Pip’s bet failed because destroying proteins with protease left transformation intact, and ³⁵S-labelled phage coats stayed outside the cell.",
+    "eq": "\\text{Protease} \\not\\Rightarrow \\text{loss of heredity}",
+    "eqp": "Proteins execute jobs; DNA carries the hereditary recipe",
+    "sym": [
+      {
+        "s": "Protease",
+        "m": "protein-digesting enzyme",
+        "u": "enzyme"
+      }
+    ],
+    "who": "Refuted 1944–1952",
+    "when": "1944–1952",
+    "limits": "Proteins are the cell’s enzymes and machines, built FROM the DNA recipe.",
+    "stack": "Chapter V · V.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> DNA’s 4-letter alphabet seemed ‘too simple’ until sequence order was appreciated.",
+    "deep": "Replaced by DNA as hereditary material.",
+    "badge": "DEPRECATED",
+    "vec": 0
+  },
+  {
+    "id": "double-helix",
+    "lesson": "j2",
+    "code": "V.2",
+    "kind": "CONCEPT",
+    "title": "Double Helix & Base Pairing",
+    "plain": "DNA is two antiparallel sugar-phosphate strands twisted into a double helix, joined by complementary hydrogen-bonded base pairs: A with T, G with C.",
+    "eq": "\\%A = \\%T,\\quad \\%G = \\%C,\\quad \\%A + \\%T + \\%G + \\%C = 100\\%",
+    "eqp": "%A = %T and %G = %C (Chargaff’s rules)",
+    "sym": [
+      {
+        "s": "A–T",
+        "m": "2 hydrogen bonds",
+        "u": "pair"
+      },
+      {
+        "s": "G–C",
+        "m": "3 hydrogen bonds",
+        "u": "pair"
+      }
+    ],
+    "who": "Chargaff (1949), Franklin (1952), Watson & Crick (1953)",
+    "when": "1949–1953",
+    "limits": "Base pairing applies strictly to double-stranded DNA; single-stranded RNA replaces T with U.",
+    "stack": "Chapter V · V.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Knowing just one base percentage in dsDNA determines all four percentages.",
+    "deep": "Purine (A, G) pairs with pyrimidine (T, C) to keep the helix diameter constant (~2 nm).",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "semi-cons",
+    "lesson": "j2",
+    "code": "V.2",
+    "kind": "CONCEPT",
+    "title": "Semi-Conservative Replication",
+    "plain": "Each DNA helix unzips and each old strand templates a new complementary partner, so every daughter helix keeps one old strand and one new strand.",
+    "eq": "\\text{Gen 1: } 100\\%\\text{ hybrid},\\quad \\text{Gen 2: } 50\\%\\text{ hybrid} + 50\\%\\text{ light}",
+    "eqp": "After 15N→14N switch: Gen 1 = 100% hybrid; Gen 2 = 50% hybrid, 50% light",
+    "sym": [
+      {
+        "s": "Gen n",
+        "m": "generations after switch",
+        "u": "count"
+      }
+    ],
+    "who": "Matthew Meselson & Franklin Stahl",
+    "when": "1958",
+    "limits": "Ruled out conservative (Gen 1 would have heavy + light) and dispersive (Gen 2 would stay 1 band).",
+    "stack": "Chapter V · V.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> At generation n ≥ 1, fraction hybrid = 2 / 2ⁿ = 1 / 2ⁿ⁻¹.",
+    "deep": "CsCl equilibrium density-gradient centrifugation resolved ¹⁵N/¹⁵N, ¹⁵N/¹⁴N, and ¹⁴N/¹⁴N DNA bands.",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "hist-photo51",
+    "lesson": "j2",
+    "code": "V.2",
+    "kind": "HISTORY",
+    "title": "Franklin & Photo 51 (1952)",
+    "plain": "Rosalind Franklin and Raymond Gosling’s X-ray diffraction Photo 51 showed a clear X-cross proving DNA is helical with phosphates facing outward.",
+    "eq": "P = 3.4\\ \\text{nm/turn},\\quad 10\\ \\text{bp/turn}",
+    "eqp": "Helix pitch 3.4 nm (~10 base pairs per turn)",
+    "sym": [
+      {
+        "s": "P",
+        "m": "helical pitch",
+        "u": "nm"
+      }
+    ],
+    "who": "Rosalind Franklin & Raymond Gosling",
+    "when": "1952",
+    "limits": "Photo 51 was shown to Watson without Franklin’s knowledge; she died in 1958 before the 1962 Nobel.",
+    "stack": "Specimen Drawer · V.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> A laser shone at a helical spring projects the exact same X-shaped diffraction cross.",
+    "deep": "X-angle gives helical tilt; layer-line spacing gives repeat pitch.",
+    "badge": "HISTORY",
+    "vec": 0
+  },
+  {
+    "id": "transcription",
+    "lesson": "j3",
+    "code": "V.3",
+    "kind": "CONCEPT",
+    "title": "Transcription (DNA → mRNA)",
+    "plain": "RNA polymerase reads one DNA template strand and builds a complementary single-stranded messenger RNA copy, substituting uracil (U) for thymine (T).",
+    "eq": "\\text{DNA: } 3'\\text{-TAC-5'} \\longrightarrow \\text{mRNA: } 5'\\text{-AUG-3'}",
+    "eqp": "DNA template A→U, T→A, C→G, G→C in mRNA",
+    "sym": [
+      {
+        "s": "mRNA",
+        "m": "messenger RNA transcript",
+        "u": "strand"
+      }
+    ],
+    "who": "Central Dogma (Crick, 1958)",
+    "when": "1958–1961",
+    "limits": "DNA stays protected as the master archive; many mRNA copies can be transcribed from one gene.",
+    "stack": "Chapter V · V.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Eukaryotes also splice out non-coding introns before mRNA reaches ribosomes.",
+    "deep": "Template strand is read 3′→5′ so mRNA grows 5′→3′.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "translation-codon",
+    "lesson": "j3",
+    "code": "V.3",
+    "kind": "CONCEPT",
+    "title": "Translation & the Triplet Codon",
+    "plain": "Ribosomes read mRNA in 3-base codons; tRNA anticodons deliver matching amino acids. Four bases in threes give 4³ = 64 codons — enough for 20 amino acids plus spares and stops.",
+    "eq": "4^1 = 4 < 20,\\quad 4^2 = 16 < 20,\\quad 4^3 = 64 \\ge 20",
+    "eqp": "Triplet code gives 4³ = 64 codons for 20 amino acids (degenerate/synonymous)",
+    "sym": [
+      {
+        "s": "64",
+        "m": "triplet codons (61 sense + 3 stop)",
+        "u": "codons"
+      }
+    ],
+    "who": "Beadle & Tatum (1941), Nirenberg & Matthaei (1961)",
+    "when": "1941–1961",
+    "limits": "AUG starts translation (Met); UAA, UAG, UGA signal stop.",
+    "stack": "Chapter V · V.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Redundancy (synonyms like UUU/UUC = Phe) buffers the cell against many third-base typos.",
+    "deep": "The genetic code is nearly universal across all life on Earth.",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "reading-frame",
+    "lesson": "j3",
+    "code": "V.3",
+    "kind": "CONCEPT",
+    "title": "Reading Frame",
+    "plain": "Codons are read sequentially without spaces from a fixed start (AUG). Inserting or deleting 1 or 2 bases shifts the entire downstream reading frame.",
+    "eq": "\\Delta n \\not\\equiv 0 \\pmod{3} \\Rightarrow \\text{frameshift}",
+    "eqp": "Insert/delete 1 or 2 bases → frameshift; 3 bases → frame restored",
+    "sym": [
+      {
+        "s": "Δn",
+        "m": "bases inserted or deleted",
+        "u": "bases"
+      }
+    ],
+    "who": "Crick, Brenner et al. (1961)",
+    "when": "1961",
+    "limits": "An early frameshift typically scrambles every downstream amino acid and hits a premature stop.",
+    "stack": "Chapter V · V.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Crick and Brenner proved the code is a triplet by showing +3 or −3 indels restored phage function.",
+    "deep": "Non-overlapping, comma-free reading makes start-site alignment critical.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "gene-regulation",
+    "lesson": "j4",
+    "code": "V.4",
+    "kind": "CONCEPT",
+    "title": "Gene Regulation & Operons",
+    "plain": "Every cell carries the same DNA recipe, yet switches genes ON or OFF to save energy and specialise. In bacteria, the lac operon turns ON only when lactose is present and glucose is low.",
+    "eq": "\\text{Lac ON} \\iff \\text{Lactose present} \\land \\text{Glucose low}",
+    "eqp": "lac operon: lactose removes repressor; low glucose boosts activation",
+    "sym": [
+      {
+        "s": "Repressor",
+        "m": "protein blocking RNA polymerase",
+        "u": "switch"
+      }
+    ],
+    "who": "François Jacob & Jacques Monod (1961)",
+    "when": "1961",
+    "limits": "A broken repressor leaves the operon permanently ON (constitutive), wasting ATP even without lactose.",
+    "stack": "Chapter V · V.4",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Eukaryotes layer enhancers, transcription factors, and chromatin packing to differentiate tissues.",
+    "deep": "Differentiation changes which genes are expressed, not the underlying DNA sequence.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "mutation-types",
+    "lesson": "j4",
+    "code": "V.4",
+    "kind": "CONCEPT",
+    "title": "Mutation Types",
+    "plain": "Sequence typos include silent substitutions (same amino acid), missense (different amino acid), nonsense (early stop), and frameshift indels; mutations can be neutral, harmful, or beneficial.",
+    "eq": "\\text{Silent} \\to \\text{same aa},\\quad \\text{Missense} \\to \\text{new aa},\\quad \\text{Nonsense} \\to \\text{STOP}",
+    "eqp": "Substitution (silent/missense/nonsense) vs indel (frameshift)",
+    "sym": [
+      {
+        "s": "Indel",
+        "m": "insertion or deletion",
+        "u": "mutation"
+      }
+    ],
+    "who": "McClintock (1940s–50s), molecular genetics",
+    "when": "1940s–present",
+    "limits": "A mutation in a regulatory switch alters WHEN/HOW MUCH protein is made rather than its amino acid sequence.",
+    "stack": "Chapter V · V.4",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Barbara McClintock discovered mobile ‘jumping genes’ (transposons) in speckled maize kernels.",
+    "deep": "Mutations are the raw variation on which natural selection acts (Chapter IX).",
+    "badge": "CONCEPT",
+    "vec": 0
   }
 ]
 };

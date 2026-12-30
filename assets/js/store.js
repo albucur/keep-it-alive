@@ -6,32 +6,35 @@
   var REQ2 = ['g1', 'g2', 'g3', 'g4']; /* Chapter II · The Chemical Workshop (v2.5) */
   var REQ3 = ['h1', 'h2', 'h3', 'h4']; /* Chapter III · Power Plant (v2.8) */
   var REQ4 = ['i1', 'i2', 'i3', 'i4']; /* Chapter IV · Catching Light (v2.10) */
-  var ALL = REQ.concat(REQ2, REQ3, REQ4);
+  var REQ5 = ['j1', 'j2', 'j3', 'j4']; /* Chapter V · The Code and the Copy (v2.11) */
+  var ALL = REQ.concat(REQ2, REQ3, REQ4, REQ5);
   var LESSONS = { f1: { code: 'I.1', title: 'Oil and Water', sub: 'LIPID WALL' }, f2: { code: 'I.2', title: 'Bigger Is Not Better', sub: 'SIZE GOVERNOR' }, f3: { code: 'I.3', title: 'The Water Rush', sub: 'WATER BAILER' },
     g1: { code: 'II.1', title: 'The Strange Liquid', sub: 'WATER KIT' }, g2: { code: 'II.2', title: 'Four Kinds of Brick', sub: 'BUILDING BLOCKS' },
     g3: { code: 'II.3', title: 'The Catalyst Bench', sub: 'ENZYMES' }, g4: { code: 'II.4', title: 'Doors and Gates', sub: 'MEMBRANE DOORS' },
     h1: { code: 'III.1', title: 'Slow Fire', sub: 'CALORIMETER' }, h2: { code: 'III.2', title: 'The Energy Coin', sub: 'ATP BUDGET' },
     h3: { code: 'III.3', title: 'The Proton Dam', sub: 'CHEMIOSMOSIS' }, h4: { code: 'III.4', title: 'Running on Empty', sub: 'FERMENTATION' },
     i1: { code: 'IV.1', title: 'Where Does the Tree Come From?', sub: 'CARBON FIXATION' }, i2: { code: 'IV.2', title: 'Splitting Water', sub: 'LIGHT REACTIONS' },
-    i3: { code: 'IV.3', title: 'Building Sugar', sub: 'STARCH & CALVIN' }, i4: { code: 'IV.4', title: 'Plumbing Without a Pump', sub: 'TRANSPIRATION' } };
+    i3: { code: 'IV.3', title: 'Building Sugar', sub: 'STARCH & CALVIN' }, i4: { code: 'IV.4', title: 'Plumbing Without a Pump', sub: 'TRANSPIRATION' },
+    j1: { code: 'V.1', title: 'What Carries the Recipe?', sub: 'DNA CARRIER' }, j2: { code: 'V.2', title: 'Photo 51 and the Copy', sub: 'DOUBLE HELIX' },
+    j3: { code: 'V.3', title: 'Reading the Recipe', sub: 'CODON DECODER' }, j4: { code: 'V.4', title: 'Switches and Typos', sub: 'GENE SWITCHES' } };
   var TIERS = ['tide', 'reef', 'savanna', 'vent'];
   function blank() {
-    var s = { v: 1, les: {}, ride: {}, viable: 0, ride2: {}, viable2: 0, ride3: {}, viable3: 0, ride4: {}, viable4: 0, deckSeen: {}, t: 0 };
+    var s = { v: 1, les: {}, ride: {}, viable: 0, ride2: {}, viable2: 0, ride3: {}, viable3: 0, ride4: {}, viable4: 0, ride5: {}, viable5: 0, deckSeen: {}, t: 0 };
     ALL.forEach(function (id) { s.les[id] = { story: 0, read: 0, toy: { m: {}, runs: 0, miss: 0, stars: 0 }, field: { stars: 0, runs: 0 }, done: 0, filed: {} }; });
-    TIERS.forEach(function (t) { s.ride[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; s.ride2[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; s.ride3[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; s.ride4[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; });
+    TIERS.forEach(function (t) { s.ride[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; s.ride2[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; s.ride3[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; s.ride4[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; s.ride5[t] = { runs: 0, best: 0, cleared: 0, perfect: 0 }; });
     return s;
   }
   function fix(s) {
     var b = blank();
     if (!s || typeof s !== 'object') return b;
-    s.v = 1; s.les = s.les || {}; s.ride = s.ride || {}; s.ride2 = s.ride2 || {}; s.ride3 = s.ride3 || {}; s.ride4 = s.ride4 || {}; s.deckSeen = s.deckSeen || {};
+    s.v = 1; s.les = s.les || {}; s.ride = s.ride || {}; s.ride2 = s.ride2 || {}; s.ride3 = s.ride3 || {}; s.ride4 = s.ride4 || {}; s.ride5 = s.ride5 || {}; s.deckSeen = s.deckSeen || {};
     ALL.forEach(function (id) {
       var l = s.les[id] = s.les[id] || b.les[id];
       l.toy = l.toy || b.les[id].toy; l.toy.m = l.toy.m || {}; l.field = l.field || b.les[id].field; l.filed = l.filed || {};
       ['story', 'read', 'done'].forEach(function (k) { l[k] = +l[k] || 0; });
     });
-    TIERS.forEach(function (t) { s.ride[t] = s.ride[t] || b.ride[t]; s.ride2[t] = s.ride2[t] || b.ride2[t]; s.ride3[t] = s.ride3[t] || b.ride3[t]; s.ride4[t] = s.ride4[t] || b.ride4[t]; });
-    s.viable = +s.viable || 0; s.viable2 = +s.viable2 || 0; s.viable3 = +s.viable3 || 0; s.viable4 = +s.viable4 || 0;
+    TIERS.forEach(function (t) { s.ride[t] = s.ride[t] || b.ride[t]; s.ride2[t] = s.ride2[t] || b.ride2[t]; s.ride3[t] = s.ride3[t] || b.ride3[t]; s.ride4[t] = s.ride4[t] || b.ride4[t]; s.ride5[t] = s.ride5[t] || b.ride5[t]; });
+    s.viable = +s.viable || 0; s.viable2 = +s.viable2 || 0; s.viable3 = +s.viable3 || 0; s.viable4 = +s.viable4 || 0; s.viable5 = +s.viable5 || 0;
     return s;
   }
   function readJSON(store, k) { try { var raw = store.getItem(k); return raw ? JSON.parse(raw) : null; } catch (e) { return null; } }
@@ -47,7 +50,7 @@
   }
   function mode() { try { return sessionStorage.getItem('kia.mode') || ''; } catch (e) { return ''; } }
   var KIA = {
-    REQ: REQ, REQ2: REQ2, REQ3: REQ3, REQ4: REQ4, ALL: ALL, LESSONS: LESSONS, TIERS: TIERS, KEY: KEY,
+    REQ: REQ, REQ2: REQ2, REQ3: REQ3, REQ4: REQ4, REQ5: REQ5, ALL: ALL, LESSONS: LESSONS, TIERS: TIERS, KEY: KEY,
     get state() { return state; },
     blank: blank, fix: fix, save: save,
     get readOnly() { return readOnly; },
@@ -65,8 +68,9 @@
       var i = REQ.indexOf(id); if (i >= 0) return i <= 0 || KIA.lessonDone(REQ[i - 1]);
       var j = REQ2.indexOf(id); if (j >= 0) return j === 0 ? KIA.chapterDone() : KIA.lessonDone(REQ2[j - 1]);
       var k = REQ3.indexOf(id); if (k >= 0) return k === 0 ? KIA.chapter2Done() : KIA.lessonDone(REQ3[k - 1]);
-      var m = REQ4.indexOf(id); if (m < 0) return false;
-      return m === 0 ? KIA.chapter3Done() : KIA.lessonDone(REQ4[m - 1]);
+      var m = REQ4.indexOf(id); if (m >= 0) return m === 0 ? KIA.chapter3Done() : KIA.lessonDone(REQ4[m - 1]);
+      var n = REQ5.indexOf(id); if (n < 0) return false;
+      return n === 0 ? KIA.chapter4Done() : KIA.lessonDone(REQ5[n - 1]);
     },
     chapterDone: function () { return REQ.every(function (id) { return state.les[id].done; }); },
     chapter2Open: function () { return !!mode() || KIA.chapterDone(); },
@@ -75,6 +79,8 @@
     chapter3Done: function () { return REQ3.every(function (id) { return state.les[id].done; }); },
     chapter4Open: function () { return !!mode() || KIA.chapter3Done(); },
     chapter4Done: function () { return REQ4.every(function (id) { return state.les[id].done; }); },
+    chapter5Open: function () { return !!mode() || KIA.chapter4Done(); },
+    chapter5Done: function () { return REQ5.every(function (id) { return state.les[id].done; }); },
     unlockedCards: function (id) { return !!mode() || KIA.lessonDone(id); },
     markDone: function (id) { var l = state.les[id]; if (!l.done) { l.done = 1; save(); return true; } return false; },
     storyAt: function (id, i, n) { var l = state.les[id]; if (i > l.story) l.story = i; if (i >= n - 1) l.read = 1; save(); },
@@ -85,9 +91,14 @@
     file: function (id, card) { state.les[id].filed[card] = 1; save(); },
     stars: function () { var n = 0; ALL.forEach(function (id) { n += state.les[id].toy.stars + state.les[id].field.stars; }); return n; },
     ride: function (t) { return state.ride[t]; },
-    rideOf: function (ch) { return ch === 4 ? state.ride4 : ch === 3 ? state.ride3 : ch === 2 ? state.ride2 : state.ride; },
-    viableOf: function (ch) { return ch === 4 ? !!state.viable4 : ch === 3 ? !!state.viable3 : ch === 2 ? !!state.viable2 : !!state.viable; },
+    rideOf: function (ch) { return ch === 5 ? state.ride5 : ch === 4 ? state.ride4 : ch === 3 ? state.ride3 : ch === 2 ? state.ride2 : state.ride; },
+    viableOf: function (ch) { return ch === 5 ? !!state.viable5 : ch === 4 ? !!state.viable4 : ch === 3 ? !!state.viable3 : ch === 2 ? !!state.viable2 : !!state.viable; },
     rideResult: function (t, score, cleared, perfect, ch) {
+      if (ch === 5) {
+        var r5 = state.ride5[t]; r5.runs++; if (score > r5.best) r5.best = score; if (cleared) r5.cleared = 1; if (perfect) r5.perfect = 1;
+        if (t === 'savanna' && cleared) state.viable5 = 1;
+        save(); return;
+      }
       if (ch === 4) {
         var r4 = state.ride4[t]; r4.runs++; if (score > r4.best) r4.best = score; if (cleared) r4.cleared = 1; if (perfect) r4.perfect = 1;
         if (t === 'savanna' && cleared) state.viable4 = 1;
@@ -109,6 +120,13 @@
     },
     tierOpen: function (t, ch) {
       if (mode()) return true;
+      if (ch === 5) {
+        if (t === 'tide') return KIA.chapter5Done();
+        if (t === 'reef') return !!state.ride5.tide.cleared;
+        if (t === 'savanna') return !!state.ride5.reef.cleared;
+        if (t === 'vent') return !!state.ride5.savanna.cleared;
+        return false;
+      }
       if (ch === 4) {
         if (t === 'tide') return KIA.chapter4Done();
         if (t === 'reef') return !!state.ride4.tide.cleared;
