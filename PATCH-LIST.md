@@ -1,5 +1,10 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.19 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
+- [x] **Chapter XIII · The Arms Race 100% complete** (26 art assets, 3 Shifts `r1`–`r3` with vector SVG overlays for all manifest `App overlay:` slots + geometric clear-zone & resistant-colony ring SVG overlay on `ch13-close.webp`, 3 zero-scroll Wet Labs, 3 Field Trials, 14 LIFE CODE cards [166 total], 3 Specimen Drawer records [39 total], 28 MIRA ASKS items, `kia-v2-19` / 759 SW PRE entries, 28,645/28,648 QA checks PASS with 0 real failures).
+- [ ] **Parked for later art re-roll:** `assets/art/ch13/ch13-s1-p01.webp` (placeholder art; wired normally with `BREACH · ALARM: OFF` + skin-barrier-broken overlay), alongside `assets/art/ch11/ch11-s1-p02.webp` and `assets/art/ch11/ch11-s4-p06.webp`.
+- [ ] **Next:** Milestone 12 (`v2.20` — Finale · The Living Web).
+
 ## v2.18 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
 - [x] **Chapter XII · Fast Signals 100% complete** (33 approved art assets, 4 Shifts with vector SVG overlays for all manifest `App overlay:` slots including full spinal reflex-arc loop on `ch12-s3-p03`, 4 zero-scroll Wet Labs, 4 Field Trials, 15 LIFE CODE cards [152 total], 3 Specimen Drawer records [36 total], 28 MIRA ASKS items).
 - [ ] **Parked for later art re-roll:** `assets/art/ch11/ch11-s1-p02.webp` and `assets/art/ch11/ch11-s4-p06.webp` (placeholder art slots; app SVG overlays carry the teaching points).
