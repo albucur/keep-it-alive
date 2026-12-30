@@ -1,5 +1,9 @@
 # Keep It Alive · CHANGES
 
+## Art-bank docs update (2026-12-30, round 9 — overlay rule & Ch VII re-specs)
+- **Art Plan §11.1(5) & §11.6:** Added standing overlay rule (*"Paintings carry scene and mood; exact diagrams, counts, symbols and ratios are rendered by the app as vector overlays, never painted"*) and re-specced 11 diagram-heavy Chapter VII story panels (`ch07-s2-p01/p02/p03/p06`, `ch07-s3-p01/p02/p03/p06`, `ch07-s4-p01/p03/p06`) as cinematic scenes with explicit app-overlay build notes.
+- **Art bank manifest:** Updated prompts and refs (using approved `ch07-s2-thumb.webp` as the fruit-fly reference for `ch07-s2-p02` and `ch07-s2-p06`) and reset tries for the 11 re-specced slots; previous tries remain archived in `rejects/`. No app code or shipped assets changed (live v2.8 untouched).
+
 ## v2.8 art bank · Chapter VII slot specs (2026-12-29, docs only, app unchanged)
 - Added shot-by-shot specs for all 33 Chapter VII · Packets, Not Paint slots (opening, closing, 4 Shift thumbnails, 3 Specimen Drawer plates, 24 story panels) to `docs/plans/keep-it-alive-art-plan.md` §11.6, in the same table format as §11.5. Chapter VII has four Shifts. VII.2 lists three Discovery Stories, so its story panels show Sutton and Boveri, and Sturtevant, while Morgan is the Specimen Drawer plate `ch07-sd2`. Every Chapter VII prompt names the exact cast ("Exactly N people in this image"). Matching manifest entries were added as planned. Batch 20 staged the VI.2 retries and all six Shift VI.3 panels; `ch06-s2-p01` needs a re-roll. Nothing under `assets/` or `chapters/` changed; service worker stays `kia-v2-8`.
 
