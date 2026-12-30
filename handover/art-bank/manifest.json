@@ -2315,10 +2315,10 @@
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
   "prompt": "No people in this image. Sunlit Tidewell greenhouse bench: trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, fine tweezers, and an open notebook showing only rows of tally marks (no writing). A rack of fruit-fly vials stands beside a stereo microscope. One tiny, easy-to-miss translucent tardigrade sits on a pea pod in the seed tray. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: daylight with warm golden sun shafts through the glass greenhouse roof, cool teal water reflections, crisp readable shadows; never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 21,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1: sunlit greenhouse bench, pea plants with purple and white flowers, paper bags over blossoms, tweezers, notebook of tally marks, fruit-fly vials and stereo microscope; small translucent tardigrade on a pea pod in the foreground seed tray. No people, no text.",
   "characters": "None"
  },
  {
@@ -2337,10 +2337,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
   "prompt": "Exactly one person in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt. No other people: no Pip, no lab assistant, no third person. Evening greenhouse, warm bench lamps and cool teal dusk through the glass. A large family-tree chart of the biodome's tank fish is pinned to the wall, drawn as branching lines with small fish shapes and coloured dot markers (no text). {P} traces a line across a skipped generation with one finger. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 21,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1: evening greenhouse; {P} only, tracing a line on a wall chart of tank fish drawn as branching lines, small fish shapes and coloured dots; no text. Chart reads as a pedigree with fish icons.",
   "characters": "{P}"
  },
  {
@@ -2357,10 +2357,10 @@
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
   "prompt": "No people in this image. Close-up on the bench: a corn cob with a mix of purple and yellow kernels on a wooden tray, beside dried pea pods and a blank tally sheet, warm lamp and cool teal fill. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 21,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1: corn cob with purple and yellow kernels on a tray beside dried pea pods and a blank sheet; pea plants behind.",
   "characters": "None"
  },
  {
@@ -2378,9 +2378,9 @@
   ],
   "prompt": "No people in this image. Stereo-microscope view of fruit flies on a white dish: red-eyed and white-eyed flies, males and females, beside a sorting brush and glass vials. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
   "status": "planned",
-  "batch": null,
+  "batch": 21,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Try 1 rejected: two fuzzy cartoon pom-pom creatures with big eyes instead of realistic fruit flies. 2 tries left.",
   "characters": "None"
  },
  {
@@ -2397,10 +2397,10 @@
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
   "prompt": "No people in this image. A pedigree chart of biodome animal records on a clipboard: three generations of squares and circles joined by lines, some shapes shaded, with coloured markers beside it (no text). Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 21,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1: pedigree chart on a clipboard, three generations of squares and circles joined by lines, some shapes filled with colour, coloured markers beside it; no text.",
   "characters": "None"
  },
  {
