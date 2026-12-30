@@ -5409,10 +5409,10 @@
     "target_repo_path": "assets/art/ch12/ch12-open.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "needs-reroll",
-    "batch": 44,
+    "status": "approved",
+    "batch": 47,
     "created_date": null,
-    "notes": "Needs re-roll after 1 try (generation budget for the round ran out): the oscilloscope front panel and screen carry small tick marks and glyph-like markings; the choice chamber reads as a tray of large tardigrade-like animals rather than woodlice; no tiny hidden tardigrade visible.",
+    "notes": "Approved try 5 (round 21 re-roll). Dim neuro lab; plain wooden oscilloscope cabinet with one green curve, no knobs or markings; squid in tray, reflex hammer, model brain; glass choice chamber with small woodlice on the damp dark side. Hidden tardigrade omitted per round 21 decision.",
     "characters": "None"
   },
   {
@@ -5441,10 +5441,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s1-thumb.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "needs-reroll",
-    "batch": 44,
+    "status": "approved",
+    "batch": 46,
     "created_date": null,
-    "notes": "Needs re-roll after 1 try (budget ran out): the specimen on the brass apparatus is a whole small skinned animal with hands and feet, not a prepared pair of frog legs, and reads slightly gory; the ruler shows tick marks.",
+    "notes": "Approved try 2 (round 21 re-roll, simplified). 1790s bench: one prepared pair of frog hind legs hanging from a brass hook on a stand, candle, teal bottle; clean, non-gory; no ruler, no markings.",
     "characters": "None"
   },
   {
@@ -5457,10 +5457,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s2-thumb.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "needs-reroll",
-    "batch": 44,
+    "status": "approved",
+    "batch": 46,
     "created_date": null,
-    "notes": "Needs re-roll after 1 try (budget ran out): each flask holds a frog head with eyes instead of a calm frog heart.",
+    "notes": "Approved try 2 (round 21 re-roll). Two clear glass flasks joined by a glass tube, each holding one small calm reddish heart, 1921-style lab; non-gory; no markings.",
     "characters": "None"
   },
   {
@@ -5505,10 +5505,10 @@
     "target_repo_path": "assets/art/ch12/ch12-sd1.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 47,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 2. Galvani (about 50, powdered grey wig, dark coat) with frog-leg pair on brass hook, electrostatic glass-disc machine with spark, candle, teal bottle; no papers; non-gory.",
     "characters": "Luigi Galvani"
   },
   {
@@ -5521,10 +5521,10 @@
     "target_repo_path": "assets/art/ch12/ch12-sd2.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 47,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 2. Loewi (about 48, dark hair, dark moustache, white coat) with two flasks joined by a tube, each holding a small heart, fine electrode; teal bottle; no papers.",
     "characters": "Otto Loewi"
   },
   {
@@ -5537,10 +5537,10 @@
     "target_repo_path": "assets/art/ch12/ch12-sd3.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 46,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Tinbergen (light brown hair, clean-shaven, field jacket) crouching in dunes watching two downy gull chicks with an adult gull whose yellow bill has a red spot; teal flask; no text.",
     "characters": "Niko Tinbergen"
   },
   {
@@ -5557,10 +5557,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
+    "status": "needs-reroll",
     "batch": null,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Needs re-roll after 2 tries (round 21): try 1 Mira has a star patch on her sleeve and the Organism is mid-stride; try 2 Mira still has a star patch on her sleeve, and the Organism is walking rather than frozen.",
     "characters": "{P}, Mira"
   },
   {
@@ -5578,10 +5578,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 48,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 2. Pip (sandy-brown hair, cream coat, sticky notes, teal waders) pours water through a glass tube into a model muscle; {P} holds the brass stand and points at the frog-leg pair; Mira raises an eyebrow. Clothing plain. Eyeball: {P} wears a sleeveless sand shirt rather than a vest.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5598,10 +5598,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 47,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. {P} and Mira study a teal hologram of a neurone with bead-like myelin segments and a bright pulse along the axon; clothing plain; no labels.",
     "characters": "{P}, Mira"
   },
   {
@@ -5614,10 +5614,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s1-p04.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 48,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 2. Paired: Galvani (powdered grey wig) with pale frog-leg pair on brass hook and glass-disc machine; Volta (powdered grey hair) stacking a metal-disc battery pile; candles, teal bottles; no papers.",
     "characters": "Luigi Galvani, Alessandro Volta"
   },
   {

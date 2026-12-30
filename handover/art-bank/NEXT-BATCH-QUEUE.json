@@ -1,43 +1,39 @@
 {
-  "queued_at": "2026-12-30 ET (round 20)",
-  "approved_total": "274 / 307",
-  "chapter_xi": "30/33 approved. Three needs-reroll: ch11-s1-p02, ch11-s4-p02, ch11-s4-p06.",
-  "chapter_xii": "3/33 approved (ch12-close, ch12-s3-thumb, ch12-s4-thumb). Three needs-reroll: ch12-open, ch12-s1-thumb, ch12-s2-thumb. Unpainted: ch12-sd1..sd3 and 24 story panels.",
+  "queued_at": "2026-12-30 ET (round 21)",
+  "approved_total": "286 / 307",
+  "chapter_xi": "33/33 approved, of which 2 are placeholders marked 'placeholder, re-roll later': ch11-s1-p02 (try 6) and ch11-s4-p06 (round 21 try 4).",
+  "chapter_xii": "13/33 approved (ch12-open, ch12-close, ch12-s1..s4-thumb, ch12-sd1..sd3, ch12-s1-p02, ch12-s1-p03, ch12-s1-p04). needs-reroll: ch12-s1-p01. Unpainted: 19 story panels.",
   "unreviewed_tries": [],
   "jobs": [
     {
-      "slots": ["ch12-open", "ch12-s1-thumb", "ch12-s2-thumb"],
+      "slots": ["ch12-s1-p01"],
       "status": "needs-reroll",
-      "tries_used": 1,
-      "note": "ch12-open: oscilloscope panel/screen had tick marks and glyph-like markings; chamber held large tardigrade-like animals, not woodlice; no tiny hidden tardigrade. ch12-s1-thumb: specimen was a whole small skinned animal with hands and feet, not frog legs. ch12-s2-thumb: flasks held frog heads with eyes, not hearts. Reword: 'oscilloscope screen completely blank except one smooth green curve, front panel plain with no markings'; 'two pale frog hind legs only, joined at the pelvis, no body, no head, no front limbs'; 'each chamber holds one small smooth rounded reddish frog heart, no head, no eyes, no animal body'. Tries in store rejects/."
+      "tries_used": 2,
+      "note": "Both tries put a star patch on Mira's sleeve; try 2 also shows the Organism walking, not frozen. Reword: 'Mira's olive jacket is plain fabric with bare sleeves, no emblem of any kind'; 'the Organism stands rigid, legs locked, frozen mid-step'. Tries in store rejects/."
     },
     {
-      "slots": ["ch12-sd1", "ch12-sd2", "ch12-sd3"],
+      "slots": ["ch12-s1-p05", "ch12-s1-p06", "ch12-s2-p01", "ch12-s2-p02", "ch12-s2-p03", "ch12-s2-p04"],
       "status": "planned",
       "tries_used": 0,
-      "note": "Chapter XII Specimen Drawer, specs Art Plan 11.11. sd1 Galvani, sd2 Loewi, sd3 Tinbergen."
+      "note": "Resume point. Specs Art Plan 11.11. Avoid instrument dials, labels and glyphs; papers blank or absent; clothing completely plain (star patches keep appearing on Mira)."
     },
     {
-      "slots": ["ch11-s1-p02", "ch11-s4-p02", "ch11-s4-p06"],
-      "status": "needs-reroll",
-      "tries_used": {"ch11-s1-p02": 6, "ch11-s4-p02": 3, "ch11-s4-p06": 3},
-      "note": "ch11-s1-p02: spec clarified in 11.10 this round, but tries 4-6 still failed (palms in the air; bands between two separate bones; hands resting on the bone shaft). Consider a reference-image edit or accepting the closest try. ch11-s4-p02 and ch11-s4-p06: seedlings never bend toward the lamp. Suggest prompt: 'grass seedlings leaning sideways at a clear angle toward the lamp, curved stems pointing at the light'. Tries in store rejects/."
-    },
-    {
-      "slots": ["ch12-s1-p01..ch12-s4-p06"],
+      "slots": ["ch12-s2-p05", "ch12-s2-p06", "ch12-s3-p01", "ch12-s3-p02", "ch12-s3-p03", "ch12-s3-p04", "ch12-s3-p05", "ch12-s3-p06"],
       "status": "planned",
       "tries_used": 0,
-      "note": "24 Chapter XII story panels, specs Art Plan 11.11."
+      "note": "Then XII.3. ch12-s3-p02 has a plain card with one cross and one dot (simple shapes only)."
+    },
+    {
+      "slots": ["ch12-s4-p01", "ch12-s4-p02", "ch12-s4-p03", "ch12-s4-p04", "ch12-s4-p05", "ch12-s4-p06"],
+      "status": "planned",
+      "tries_used": 0,
+      "note": "Then XII.4."
+    },
+    {
+      "slots": ["ch11-s1-p02", "ch11-s4-p06"],
+      "status": "placeholder, re-roll later",
+      "tries_used": 8,
+      "note": "Approved as placeholders per round 21 decision. ch11-s1-p02 = try 6 (hands rest on the knee model, bands read as straps). ch11-s4-p06 = round 21 try 4 (shoots lean only slightly toward the lamp). Re-roll when a better approach is available."
     }
-  ],
-  "eyeball": [
-    "ch11-s4-p03: the hologram reads as a branching teal form with glowing cubes inside it; the messenger shapes reaching matching receptors on distant cells are not clearly shown (overlay carries the detail).",
-    "ch11-s4-p01: the Organism has its head down eating from the dish; the patchy glow is subtle.",
-    "ch11-s3-p06: Mira looks down at her tablet, serious rather than faintly approving.",
-    "ch11-s4-p05: the seedlings have dark tip caps but are mostly upright, not clearly bending toward the window.",
-    "ch12-s3-thumb: the eye model is a whole eyeball with lids, not a cutaway.",
-    "ch12-s4-thumb: woodlice are on both sides, though more are crowded on the damp dark side.",
-    "ch12-close: the predator shadow is crocodile-like, with visible teeth."
-  ],
-  "round_20_note": "24 image generations used. Plan edit for ch11-s1-p02 and Batches 43-44 pushed to main. No unreviewed tries."
+  ]
 }
