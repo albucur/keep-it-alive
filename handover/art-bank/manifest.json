@@ -1096,10 +1096,10 @@
    "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
-  "status": "needs-reroll",
-  "batch": 11,
-  "created_date": null,
-  "notes": "Needs re-roll: try 1 shows a helix lying flat and broken in the middle, not unzipping into two strands with new partner strands; the ribosome model is a clockwork gear mechanism under a glass dome. Generation cap reached before retry."
+  "status": "approved",
+  "batch": 12,
+  "created_date": "2026-12-29",
+  "notes": "Try 3 approved: upright Y-shaped replication fork, parent double helix below splitting into two daughter double helices, each with a coral and a teal strand; bead-built two-subunit ribosome model; dawn. Try 2 rejected (helix split and rejoined into a closed loop; ribosome model unclear)."
  },
  {
   "slot_id": "ch05-s1-thumb",
@@ -1153,10 +1153,10 @@
    "/workspace/kia-round4/refs/ch05-open.webp",
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "Not generated in Batch 11: generation cap reached before this slot was attempted. Still planned."
+  "status": "approved",
+  "batch": 12,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: bead-built two-subunit ribosome model on brass stand, coral ribbon through the cleft, teal chain rising from the top; DFN, no text."
  },
  {
   "slot_id": "ch05-s4-thumb",
@@ -1191,10 +1191,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "status": "approved",
+  "batch": 12,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: Hershey and Chase at a chrome kitchen blender, tube racks, teal bottle; papers show illegible scribble only; HIST."
  },
  {
   "slot_id": "ch05-sd2",
@@ -1210,10 +1210,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "status": "approved",
+  "batch": 12,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: Rosalind Franklin adjusting a brass-and-steel camera on a gimbal stand, film holder and fibre capillary on the bench; HIST. The camera reads as an ornate gimbal instrument."
  },
  {
   "slot_id": "ch05-sd3",
@@ -1229,10 +1229,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "status": "approved",
+  "batch": 12,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: two scientists pipetting into a long row of plain tubes, brass water bath, teal bottle; HIST."
  },
  {
   "slot_id": "ch05-s1-p01",
@@ -1250,10 +1250,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 13,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: {P} and Mira over a tray with the golden Organism mid-division and mismatched, lopsided, dim daughter cells; DFN.",
   "characters": "{P}, Mira"
  },
  {
@@ -1273,10 +1273,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 13,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: Pip holds up pale protein powder; strawberry mash bag, funnel, cylinder of red extract with white DNA spool on the rod; Mira sceptical; DFN.",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -1295,10 +1295,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 13,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: three hologram lanes; bacteria in lanes 1-2 have pale capsule haloes, lane 3 bacteria bare; Mira points at lane 3. Try 1 rejected (capsules not distinguishable, fuzzy bacteria).",
   "characters": "{P}, Mira"
  },
  {
@@ -1315,10 +1315,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 13,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: Griffith comparing two colony dishes, glassware, teal bottle; HIST.",
   "characters": "Frederick Griffith"
  },
  {
@@ -1335,10 +1335,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 13,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: Avery, MacLeod and McCarty (three men) at tube racks with enzyme bottles and centrifuge; HIST. Try 1 rejected (McCarty drawn as a woman).",
   "characters": "Avery, MacLeod, McCarty"
  },
  {
@@ -1357,10 +1357,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 13,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: {P} holds the DNA spool rod, Mira with blank tablet, blender behind, three matching golden daughter spheres in the tray. Try 1 rejected (tray held rows of teal dishes instead of daughter cells; spool read as a syringe).",
   "characters": "{P}, Mira"
  },
  {

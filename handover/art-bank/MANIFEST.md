@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **61 / 90** planned slots | Needs re-roll: **1**
+Updated: 2026-12-29 | Approved: **72 / 90** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -64,20 +64,20 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch04-s4-p05` | ch04 | IV.4 | HISTORICAL | HIST | `assets/art/ch04/ch04-s4-p05.webp` | approved | 10 | Try 2: Went placing agar cube on coleoptile tip, pale coleoptiles in dishes, one curved, amber lamp, teal bottle; HIST. Try 1 rejected (mature oat stalks with seed heads). |
 | `ch04-s4-p06` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p06.webp` | approved | 10 | Try 1: dusk, {P} sipping through a glass straw, Mira with blank teal tablet and subtle half-smile, upright plants; DFN. Potometer not visible in frame. |
 | `ch05-open` | ch05 | Key Art | LAB | DFN | `assets/art/ch05/ch05-open.webp` | approved | 11 | Try 1: Mira studies a bold dark X on a glowing light box; cylinder of red strawberry extract with white fibrous DNA strands; brass centrifuge; DFN, no text. The X is a solid painted cross rather than fuzzy diffraction dashes. |
-| `ch05-close` | ch05 | Key Art | LAB | DAY | `assets/art/ch05/ch05-close.webp` | needs-reroll | 11 | Needs re-roll: try 1 shows a helix lying flat and broken in the middle, not unzipping into two strands with new partner strands; the ribosome model is a clockwork gear mechanism under a glass dome. Generation cap reached before retry. |
+| `ch05-close` | ch05 | Key Art | LAB | DAY | `assets/art/ch05/ch05-close.webp` | approved | 12 | Try 3 approved: upright Y-shaped replication fork, parent double helix below splitting into two daughter double helices, each with a coral and a teal strand; bead-built two-subunit ribosome model; dawn. Try 2 rejected (helix split and rejoined into a closed loop; ribosome model unclear). |
 | `ch05-s1-thumb` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-thumb.webp` | approved | 11 | Try 1: glass rod lifting a spool of pearly-white fibrous strands from the red strawberry / clear ethanol boundary; DFN, no text. |
 | `ch05-s2-thumb` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-thumb.webp` | approved | 11 | Try 1: dark X of short dashes with concentric arcs on a glowing light box; DFN, no text. |
-| `ch05-s3-thumb` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-thumb.webp` | planned | - | Not generated in Batch 11: generation cap reached before this slot was attempted. Still planned. |
+| `ch05-s3-thumb` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-thumb.webp` | approved | 12 | Try 1: bead-built two-subunit ribosome model on brass stand, coral ribbon through the cleft, teal chain rising from the top; DFN, no text. |
 | `ch05-s4-thumb` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-thumb.webp` | approved | 11 | Try 1: left dish pale cream colonies, right dish vivid turquoise glowing colonies; DFN, no text. Colonies read a little bead-like. |
-| `ch05-sd1` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd1.webp` | planned | - |  |
-| `ch05-sd2` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd2.webp` | planned | - |  |
-| `ch05-sd3` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd3.webp` | planned | - |  |
-| `ch05-s1-p01` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p01.webp` | planned | - |  |
-| `ch05-s1-p02` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p02.webp` | planned | - |  |
-| `ch05-s1-p03` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p03.webp` | planned | - |  |
-| `ch05-s1-p04` | ch05 | V.1 | HISTORICAL | HIST | `assets/art/ch05/ch05-s1-p04.webp` | planned | - |  |
-| `ch05-s1-p05` | ch05 | V.1 | HISTORICAL | HIST | `assets/art/ch05/ch05-s1-p05.webp` | planned | - |  |
-| `ch05-s1-p06` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p06.webp` | planned | - |  |
+| `ch05-sd1` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd1.webp` | approved | 12 | Try 1: Hershey and Chase at a chrome kitchen blender, tube racks, teal bottle; papers show illegible scribble only; HIST. |
+| `ch05-sd2` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd2.webp` | approved | 12 | Try 1: Rosalind Franklin adjusting a brass-and-steel camera on a gimbal stand, film holder and fibre capillary on the bench; HIST. The camera reads as an ornate gimbal instrument. |
+| `ch05-sd3` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd3.webp` | approved | 12 | Try 1: two scientists pipetting into a long row of plain tubes, brass water bath, teal bottle; HIST. |
+| `ch05-s1-p01` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p01.webp` | approved | 13 | Try 1: {P} and Mira over a tray with the golden Organism mid-division and mismatched, lopsided, dim daughter cells; DFN. |
+| `ch05-s1-p02` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p02.webp` | approved | 13 | Try 1: Pip holds up pale protein powder; strawberry mash bag, funnel, cylinder of red extract with white DNA spool on the rod; Mira sceptical; DFN. |
+| `ch05-s1-p03` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p03.webp` | approved | 13 | Try 2: three hologram lanes; bacteria in lanes 1-2 have pale capsule haloes, lane 3 bacteria bare; Mira points at lane 3. Try 1 rejected (capsules not distinguishable, fuzzy bacteria). |
+| `ch05-s1-p04` | ch05 | V.1 | HISTORICAL | HIST | `assets/art/ch05/ch05-s1-p04.webp` | approved | 13 | Try 1: Griffith comparing two colony dishes, glassware, teal bottle; HIST. |
+| `ch05-s1-p05` | ch05 | V.1 | HISTORICAL | HIST | `assets/art/ch05/ch05-s1-p05.webp` | approved | 13 | Try 2: Avery, MacLeod and McCarty (three men) at tube racks with enzyme bottles and centrifuge; HIST. Try 1 rejected (McCarty drawn as a woman). |
+| `ch05-s1-p06` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p06.webp` | approved | 13 | Try 2: {P} holds the DNA spool rod, Mira with blank tablet, blender behind, three matching golden daughter spheres in the tray. Try 1 rejected (tray held rows of teal dishes instead of daughter cells; spool read as a syringe). |
 | `ch05-s2-p01` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p01.webp` | planned | - |  |
 | `ch05-s2-p02` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p02.webp` | planned | - |  |
 | `ch05-s2-p03` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p03.webp` | planned | - |  |
