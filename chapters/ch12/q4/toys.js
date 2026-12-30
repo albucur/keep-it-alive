@@ -20,7 +20,7 @@
     c.strokeRect(18, 16, 604, 44);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = ok ? '#5be08c' : big ? '#3fe0cf' : '#ff6b6b';
-    c.fillText('CHOICE CHAMBER · N=' + st.n + ' · TAP #' + st.tap + ' · CLOCK ~24 h', 30, 44);
+    c.fillText('CHAMBER · N=' + st.n + ' · TAP #' + st.tap + ' · CLOCK ~24 h', 30, 44);
 
     // Left: Damp vs Dry dish
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 76, 300, 260);
@@ -55,9 +55,9 @@
 
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 352, 604, 70);
     c.fillStyle = '#eaf4f4';
-    var msg = !big ? 'FAULT: N=2 is too small — raise sample to N=12!'
-      : hab ? '10/12 choose damp + habituation verified + 24 h clock!'
-      : 'Woodlice prefer damp! Repeat tap (#5) to test habituation.';
+    var msg = !big ? 'FAULT: N=2 is too small — use N=12!'
+      : hab ? '10/12 choose damp; habituation verified!'
+      : 'Woodlice prefer damp! Repeat tap (#5).';
     c.fillText(msg, 30, 394);
   }
 

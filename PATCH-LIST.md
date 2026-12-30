@@ -1,5 +1,11 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.21 hotfix on `main` (2026-12-30)
+- [x] Chapter XIII and Finale hub headings no longer show Chapter XII's "Milliseconds Matter" caption.
+- [x] Finale F.2 Wet Lab labels and other right-edge canvas clipping from Chapter IV through the Finale fixed.
+- [ ] **Parked for later art re-roll (4 total):** `ch11-s1-p02.webp`, `ch11-s4-p06.webp`, `ch13-s1-p01.webp`, `fin-s2-p02.webp`.
+- [ ] **Parked for Alex:** Demo passcode mismatch. `admin.js` left unchanged.
+
 ## v2.20 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
 - [x] **Milestone 12 · Finale · Keep It Alive: The Living Web 100% complete** (`chapters/fin/` with parts `s1`–`s4`, `ch: 14` / `ride14` / `viable14` in `store.js`; 34 art assets including `fin-longnight.webp` backdrop; 24 story panels + vector SVG overlays; 4 zero-scroll Wet Labs; 4 Field Trials; 13 LIFE CODE cards [179 total]; 3 Specimen Drawer records [42 total]; 28 course-wide MIRA ASKS *The Long Night* items + Dawn course-complete ending with `fin-close.webp`, Mira's first full smile, and 13/13 tardigrade bonus; `kia-v2-20` / 813 SW PRE entries; 0 real QA failures).
 - [ ] **Parked for later art re-roll (4 total):**

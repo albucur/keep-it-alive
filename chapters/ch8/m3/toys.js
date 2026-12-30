@@ -127,7 +127,7 @@
 
     ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 356, 608, 68);
     ctx.strokeStyle = '#1f5468'; ctx.strokeRect(16, 356, 608, 68);
-    txt('Lower coverslip at 45°; stain lightly to reveal nuclei.', 28, 396, '#eaf4f4', 16);
+    txt('Lower coverslip at 45°; stain.', 28, 396, '#eaf4f4', 16);
   }
 
   function sync() {

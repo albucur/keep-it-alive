@@ -54,8 +54,8 @@
     c.strokeStyle = '#1b4a5e'; c.lineWidth = 2; c.strokeRect(18, 382, 604, 44);
     c.fillStyle = '#eaf4f4'; c.font = 'bold 16px "Plex Mono", monospace';
     var msg = st.selfOn ? 'FAULT: Autoimmune friendly fire — host cell targeted!'
-      : !st.tested ? 'Pick ANTIBODY & EXPOSURE, then click TEST BIND.'
-      : st.ab === 'B' ? 'Mismatch: Shape B cannot bind Antigen A.'
+      : !st.tested ? 'Pick antibody and exposure, TEST BIND.'
+      : st.ab === 'B' ? 'Mismatch: Shape B cannot bind A.'
       : st.exp === '1' ? 'Primary match: clonal selection builds memory after ~7d lag.'
       : st.exp === '2' ? 'Secondary surge: memory cells respond in ~2d at 10× height!'
       : 'Vaccine primes memory safely with zero disease!';

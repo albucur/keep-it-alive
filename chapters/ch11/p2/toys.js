@@ -16,7 +16,7 @@
     c.strokeRect(18, 16, 604, 44);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = ok ? '#5be08c' : '#f2b84b';
-    c.fillText('NEPHRON · ADH: ' + st.adh.toUpperCase() + ' · REABSORPTION: ' + (st.reabs === 'ok' ? '100%' : 'SPILL'), 30, 44);
+    c.fillText('NEPHRON · ADH: ' + st.adh.toUpperCase() + ' · REABS: ' + (st.reabs === 'ok' ? '100%' : 'SPILL'), 30, 44);
 
     // Left: Calibration curve plot (0..10 mM vs A=0..0.80)
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 76, 300, 260);
@@ -46,9 +46,9 @@
 
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 352, 604, 70);
     c.fillStyle = '#eaf4f4';
-    var msg = st.reabs === 'fail' ? 'FAULT: Glucose in urine signals reabsorption failure!'
-      : st.adh === 'low' ? 'Low ADH loses water — raise ADH to conserve on land.'
-      : 'ADH conserves water; Sample ' + st.sample + ' reads ' + sm.mM + ' mM on curve.';
+    var msg = st.reabs === 'fail' ? 'FAULT: Glucose in urine!'
+      : st.adh === 'low' ? 'Low ADH loses water — raise ADH.'
+      : 'ADH saves water; Sample ' + st.sample + ' reads ' + sm.mM + ' mM.';
     c.fillText(msg, 30, 394);
   }
 

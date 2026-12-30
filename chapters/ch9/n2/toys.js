@@ -91,7 +91,7 @@
 
     ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 358, 608, 66);
     ctx.strokeStyle = '#1f5468'; ctx.strokeRect(16, 358, 608, 66);
-    txt(ok ? 'Dolphins share lungs, milk, and mammal DNA — not shark ancestry.' : 'Convergent evolution: streamlined fins evolved independently!', 28, 398, '#eaf4f4', 16);
+    txt(ok ? 'Dolphins share mammal DNA, not sharks.' : 'Convergent fins evolved independently!', 28, 398, '#eaf4f4', 16);
   }
 
   function sync() {

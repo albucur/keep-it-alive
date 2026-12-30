@@ -32,7 +32,7 @@
     c.strokeRect(18, 14, 604, 42);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = st.viral ? '#ff6b6b' : '#3fe0cf';
-    c.fillText('OBSERVED PLATE · ' + dk.name + ' · ' + st.regime.toUpperCase() + ' · GEN ' + st.gen, 30, 41);
+    c.fillText('PLATE · ' + dk.name + ' · ' + st.regime.toUpperCase() + ' · GEN ' + st.gen, 30, 41);
 
     // Left: Observed agar plate
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 70, 290, 296);
@@ -75,9 +75,9 @@
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 382, 604, 44);
     c.fillStyle = '#eaf4f4';
     var msg = st.viral ? 'FAULT: Antibiotics do not kill viruses — misuse only selects resistance!'
-      : dk.res ? 'Colony inside clear zone = resistant variant surviving the drug!'
-      : st.regime === 'overuse' && st.gen === 10 ? 'Overuse selected 92% resistant bacteria by Gen 10!'
-      : 'Measure clear zones (A = πr²) and test OVERUSE at GEN 10.';
+      : dk.res ? 'Colony in a clear zone = resistant!'
+      : st.regime === 'overuse' && st.gen === 10 ? 'Overuse: 92% resistant by Gen 10!'
+      : 'Measure zones; test OVERUSE at GEN 10.';
     c.fillText(msg, 30, 410);
   }
 

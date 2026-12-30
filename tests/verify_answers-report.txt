@@ -1,5 +1,5 @@
 Keep It Alive v1 · verify_answers report
-seeds per item: 200 · items: 30 · checks passed: 61683 · failed: 1 · warnings: 2
+seeds per item: 200 · items: 30 · checks passed: 61888 · failed: 0 · warnings: 2
 
 C1T1  tide     tools   tol 0.02   units µm⁻¹,µm,µm²,µm³              seed1 answer = 2
 C1T2  tide     tools   tol 0.02   units no unit,nm,nm²,nm³           seed1 answer = 0.43813985771299674
@@ -31,7 +31,7 @@ C1D3  vent     argue   (no numeric part)
 C1D4  vent     argue   (no numeric part)
 C1D5  vent     commit  tol 0.02   units × (no unit),fL,osmol/L,µm³   seed1 answer = 2.033037061881603
 C1D6  vent     tools   tol 0.01   units lipids,nm²,nm³,mol           seed1 answer = 141555.67698125096
-LIFE CODE: 40 card equations strict-compiled with KaTeX 0.16.11
+LIFE CODE: 155 card equations strict-compiled with KaTeX 0.16.11
 C2T1  tide     mc      (no numeric part)
 C2T2  tide     mc      (no numeric part)
 C2T3  tide     tools   tol 0.02   units × (no unit),mol/L,pH units,nm seed1 answer = 1000
@@ -95,5 +95,4 @@ Chapter III model hooks: {'h1': ['meltwater', 'respRate', 'ICE_PER_G_CO2', 'stat
 
 WARN C1T7: a named-mistake value equals the integer answer in 62 of 200 seeds (harmless: the right answer is checked first, so the student is marked right)
 WARN C1S4: a named-mistake value equals the integer answer in 22 of 200 seeds (harmless: the right answer is checked first, so the student is marked right)
-FAIL expected 44 LIFE CODE cards (17 Chapter I + 16 Chapter II + 11 Chapter III)
-RESULT: FAIL
+RESULT: PASS

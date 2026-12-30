@@ -103,7 +103,7 @@
     ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 352, 608, 72);
     ctx.strokeStyle = col; ctx.strokeRect(16, 352, 608, 72);
     txt('GEN 0: p=0.50 → GEN 20: p=' + pEnd.toFixed(2) + ' (q=' + (1 - pEnd).toFixed(2) + ')', 28, 384, col, 17);
-    txt(E.sel === 'on' ? 'Selection favours dark moths across generations.' : (E.bag === 'small' ? 'Small N=10: random sampling swings p by luck.' : 'Large N=200, no selection: Hardy–Weinberg holds.'), 28, 412, '#eaf4f4', 16);
+    txt(E.sel === 'on' ? 'Selection favours dark moths.' : (E.bag === 'small' ? 'Small N=10: drift swings p by luck.' : 'Large N=200: Hardy–Weinberg holds.'), 28, 412, '#eaf4f4', 16);
   }
 
   function sync() {

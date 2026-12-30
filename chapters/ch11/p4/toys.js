@@ -17,7 +17,7 @@
     c.strokeRect(18, 16, 604, 44);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = ok ? '#5be08c' : '#f2b84b';
-    c.fillText('SIGNALLING · LOOP: ' + st.loop.toUpperCase() + ' · RECEPTOR: ' + st.rec.toUpperCase(), 30, 44);
+    c.fillText('SIGNAL · LOOP: ' + st.loop.toUpperCase() + ' · RECEPTOR: ' + st.rec.toUpperCase(), 30, 44);
 
     // Left: Blood glucose curve after meal
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 76, 300, 260);
@@ -49,10 +49,10 @@
 
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 352, 604, 70);
     c.fillStyle = '#eaf4f4';
-    var msg = st.loop === 'off' ? 'FAULT: Feedback OFF — post-meal glucose stays dangerously high!'
-      : st.rec === 'mismatch' ? 'FAULT: Mismatched receptor — target cells ignore insulin!'
+    var msg = st.loop === 'off' ? 'FAULT: Feedback OFF — glucose high!'
+      : st.rec === 'mismatch' ? 'FAULT: Receptor mismatch!'
       : !glow ? 'Low density: below quorum threshold. Raise density to HIGH!'
-      : 'Signals online: 5.0 mM glucose, matched receptor, quorum ON!';
+      : 'Signals online: quorum ON!';
     c.fillText(msg, 30, 394);
   }
 

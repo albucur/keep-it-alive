@@ -1,7 +1,7 @@
 (function () {
   var st = { fault: 'lung', fix: 'none', pip: false, ran: false, done: false };
   var MAPS = {
-    lung: { label: 'BLOCKED GAS EXCHANGE', fix: 'o2', steps: ['1. Alveolar O₂ intake drops', '2. Arterial O₂ delivery falls', '3. Cellular ATP drops → kidneys & nerves falter'] },
+    lung: { label: 'BLOCKED GAS EXCHANGE', fix: 'o2', steps: ['1. Alveolar O₂ intake drops', '2. Arterial O₂ delivery falls', '3. ATP drops → kidneys falter'] },
     decomp: { label: 'DECOMPOSERS LOST', fix: 'min', steps: ['1. Dead matter piles up unrecycled', '2. Mineral ions lock out producers', '3. Producer O₂ & consumer biomass crash'] },
     key: { label: 'KEYSTONE REMOVED', fix: 'pred', steps: ['1. Dominant competitor/grazer explodes', '2. Habitat producers get overrun', '3. Community diversity collapses'] }
   };
@@ -45,7 +45,7 @@
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 382, 604, 44);
     c.fillStyle = solved ? '#5be08c' : '#eaf4f4';
     var msg = st.pip ? 'FAULT: Random knob failed — match the root biological intervention!'
-      : solved ? 'STABILISED! Root link restored — all 5 biodome zones hold till Dawn!'
+      : solved ? 'STABILISED! All 5 zones hold till Dawn!'
       : 'Pick INTERVENTION, then SIMULATE.';
     c.fillText(msg, 30, 410);
   }

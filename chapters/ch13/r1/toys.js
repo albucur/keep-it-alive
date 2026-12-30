@@ -73,8 +73,8 @@
 
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 382, 604, 44);
     c.fillStyle = '#eaf4f4'; c.font = 'bold 16px "Plex Mono", monospace';
-    var msg = !sharp ? 'FAULT: Blurry focus hides nuclei — set SHARP 400×!'
-      : st.view === 'breach' ? (st.hist ? 'Histamine widened vessels — phagocytes engulf Spore!' : 'Breach open — press HISTAMINE to trigger inflammation.')
+    var msg = !sharp ? 'FAULT: Blurry focus — set SHARP 400×!'
+      : st.view === 'breach' ? (st.hist ? 'Histamine: phagocytes arrive!' : 'Breach open — press HISTAMINE to trigger inflammation.')
       : 'Selected Cell ' + cells[st.sel].id + ' · RBC:' + (st.rbc ? 'OK' : '—') + ' · PHAG:' + (st.phag ? 'OK' : '—');
     c.fillText(msg, 30, 410);
   }

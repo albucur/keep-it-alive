@@ -1,5 +1,11 @@
 # Keep It Alive · CHANGES
 
+## v2.21 hotfix on `main` (2026-12-30)
+- **Hub headings:** Chapter XIII hub heading is now **The Arms Race**, status `INVADERS: PRESENT · DEFENCES: UNAWARE`. Finale hub heading is now **Keep It Alive: The Living Web**, status `BIODOME: UNSTABLE`. Both had copied Chapter XII's **Milliseconds Matter** caption. Chapters I–XII hubs were checked and were already correct.
+- **Canvas labels:** `assets/js/shell.js` shifts canvas text back inside the right edge when the whole string fits. Long Wet Lab labels from Chapter IV through the Finale were shortened where the boosted 16 px font made them wider than the canvas. Finale F.2 pyramid labels were shortened so they stay inside their bars, and the right-side oxygen labels now fit.
+- **Answer check:** Restored the missing report-and-exit ending of `tests/verify_answers.py`, which had been dropped in v2.10, so the gate prints PASS/FAIL again.
+- **Offline:** `sw.js` bumped to `kia-v2-21` / `v2.21` (813 precached files).
+
 ## v2.20 on `build` branch (2026-12-30, unpublished — live `main` stays at v2.8)
 - **Finale · Keep It Alive: The Living Web 100% complete (4 parts, `chapters/fin/` with `s1`–`s4`, `ch: 14` internally):**
   - **Routing & folder choice:** `chapters/fin/` with parts `s1`–`s4` (`F.1 Populations and Limits`, `F.2 Webs and Cycles`, `F.3 Niches, Stability and Change`, `F.4 Synthesis · Keep It Alive`), `data-page="fin"`, `data-ride="fin"`, and `store.js` keys `ride14` / `viable14` / `chapter14Open` / `chapter14Done`, matching the app's existing chapter routing cleanly.

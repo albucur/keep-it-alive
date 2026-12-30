@@ -19,7 +19,7 @@
     c.strokeRect(18, 14, 604, 42);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = bad ? '#ff6b6b' : '#3fe0cf';
-    c.fillText('TRANSECT · ' + (st.samp === 'sys' ? 'SYSTEMATIC' : 'BIASED!') + ' · PISASTER: ' + (st.star ? 'PRESENT' : 'REMOVED!'), 30, 41);
+    c.fillText('TRANSECT · ' + (st.samp === 'sys' ? 'SYSTEMATIC' : 'BIASED') + ' · STAR: ' + (st.star ? 'PRESENT' : 'REMOVED'), 30, 41);
 
     // Left: Belt transect bars (0, 5, 10, 15, 20 m)
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 70, 344, 296);
@@ -50,9 +50,9 @@
 
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 382, 604, 44);
     c.fillStyle = '#eaf4f4';
-    var msg = st.samp === 'bias' ? 'FAULT: Biased sampling hides the 90%→15% moisture gradient!'
-      : !st.star ? 'Keystone Pisaster removed: mussels crowd rock (15 → 8 spp)!'
-      : 'Systematic transect tracks moisture; Pisaster holds 15 spp!';
+    var msg = st.samp === 'bias' ? 'FAULT: Biased sampling hides it!'
+      : !st.star ? 'Pisaster gone: mussels crowd rock!'
+      : 'Systematic: Pisaster holds 15 spp!';
     c.fillText(msg, 30, 410);
   }
 

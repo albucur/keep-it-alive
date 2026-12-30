@@ -23,7 +23,7 @@
     c.strokeRect(18, 16, 604, 44);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = ok ? '#5be08c' : '#ff6b6b';
-    c.fillText('THERMOSTAT · FEEDBACK: ' + st.fb.toUpperCase() + ' · ' + st.ins.toUpperCase() + ' · ' + st.size.toUpperCase(), 30, 44);
+    c.fillText('THERMO · FEEDBACK: ' + st.fb.toUpperCase() + ' · ' + st.ins.toUpperCase() + ' · ' + st.size.toUpperCase(), 30, 44);
 
     // Left: Temperature trace vs 37 °C set point
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 76, 300, 260);
@@ -62,9 +62,9 @@
 
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 352, 604, 70);
     c.fillStyle = '#eaf4f4';
-    var msg = st.fb === 'off' ? 'FAULT: Feedback OFF — core temperature drifts unchecked!'
-      : st.disturbed && st.ins === 'wool' ? 'Disturbance opposed — core snapped back to 37.0 °C!'
-      : 'Click DISTURB (-10 °C) to test negative-feedback recovery.';
+    var msg = st.fb === 'off' ? 'FAULT: Feedback OFF — core drifts!'
+      : st.disturbed && st.ins === 'wool' ? 'Core snapped back to 37.0 °C!'
+      : 'Click DISTURB (-10 °C) to test recovery.';
     c.fillText(msg, 30, 394);
   }
 

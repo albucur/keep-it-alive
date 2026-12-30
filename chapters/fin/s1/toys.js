@@ -20,7 +20,7 @@
     c.strokeRect(18, 14, 604, 42);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = st.washed ? '#ff6b6b' : '#3fe0cf';
-    c.fillText('POPULATION BENCH · ' + st.mode.toUpperCase() + (st.mode === 'growth' ? ' · DAY ' + st.day : (st.washed ? ' · WASHED MARKS!' : ' · VALID MARKS')), 30, 41);
+    c.fillText('POPULATION · ' + st.mode.toUpperCase() + (st.mode === 'growth' ? ' · DAY ' + st.day : (st.washed ? ' · WASHED MARKS!' : ' · VALID MARKS')), 30, 41);
 
     if (st.mode === 'growth') {
       c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 70, 604, 296);
@@ -62,8 +62,8 @@
     c.strokeStyle = '#1b4a5e'; c.lineWidth = 2; c.strokeRect(18, 382, 604, 44);
     c.fillStyle = '#eaf4f4'; c.font = 'bold 16px "Plex Mono", monospace';
     var msg = st.washed ? 'FAULT: Washed marks shrink R → falsely inflates N to 400!'
-      : st.mode === 'growth' ? 'Sample DAY 2 (early boom) and DAY 16 (plateaus at K = 200).'
-      : 'Lincoln index N = (40 × 50) / 10 = 200 crabs — click SAMPLE & LOCK IN!';
+      : st.mode === 'growth' ? 'Sample DAY 2 and DAY 16.'
+      : 'Lincoln N = 200 — LOCK IN!';
     c.fillText(msg, 30, 410);
   }
 

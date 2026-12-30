@@ -18,7 +18,7 @@
     c.strokeRect(18, 16, 604, 44);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = ok ? '#5be08c' : '#f2b84b';
-    var lbl = st.mode === 'flex' ? 'FLEXOR ONLY · STUCK BENT' : st.mode === 'ext' ? 'EXTENSOR ONLY · STUCK STRAIGHT' : 'ANTAGONISTIC PAIR · REVERSIBLE';
+    var lbl = st.mode === 'flex' ? 'FLEXOR ONLY · STUCK BENT' : st.mode === 'ext' ? 'EXTENSOR ONLY · STUCK' : 'ANTAGONISTIC PAIR';
     c.fillText('JOINT LEVER · ' + lbl, 30, 44);
 
     // Left: hinge lever diagram
@@ -61,10 +61,10 @@
     // Bottom status bar
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 352, 604, 70);
     c.fillStyle = '#eaf4f4';
-    var msg = st.mode === 'flex' ? 'Flexor pulled it bent — cannot push back open!'
-      : st.mode === 'ext' ? 'Extensor pulled it straight — needs flexor to bend!'
+    var msg = st.mode === 'flex' ? 'Flexor bent it — it cannot push open!'
+      : st.mode === 'ext' ? 'Extensor straightened it — needs flexor!'
       : st.squeezes >= 4 ? 'Paired pull reversible + fatigue curve logged!'
-      : 'Pair cycles smoothly — squeeze grip 4+ times to log fatigue.';
+      : 'Pair cycles smoothly — squeeze 4+ times.';
     c.fillText(msg, 30, 394);
   }
 

@@ -408,3 +408,15 @@ key3 = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], '
 json.dump(key3, open(os.path.join(HERE, 'answer-keys', 'ch3.json'), 'w'), indent=1, ensure_ascii=False)
 
 # ---------- answer key + report ----------
+key = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], 'seed1_params': it['seeds'][0]['p'], 'seed1_answer': it['seeds'][0].get('val'),
+       'unit': it['ask']['units'][0]['u'] if it.get('ask') else None, 'tol': (it['ask']['tol'] or cfg['tolDefault']) if it.get('ask') and not it['ask']['int'] else ('exact' if it.get('ask') else None),
+       'key_html': it['seeds'][0]['key']} for it in data['items']}
+os.makedirs(os.path.join(HERE, 'answer-keys'), exist_ok=True)
+json.dump(key, open(os.path.join(HERE, 'answer-keys', 'ch1.json'), 'w'), indent=1, ensure_ascii=False)
+rep = ['Keep It Alive v1 · verify_answers report', 'seeds per item: %d · items: %d · checks passed: %d · failed: %d · warnings: %d' % (SEEDS, len(data['items']), passes, len(fails), len(warns)), '']
+rep += lines + [''] + ['WARN ' + w for w in warns] + ['FAIL ' + f for f in fails[:200]]
+rep.append('RESULT: ' + ('PASS' if not fails else 'FAIL'))
+open(os.path.join(HERE, 'verify_answers-report.txt'), 'w').write('\n'.join(rep) + '\n')
+print('\n'.join(rep[:2])); [print('WARN', w) for w in warns]; [print('FAIL', f) for f in fails[:25]]
+print('RESULT:', 'PASS' if not fails else 'FAIL', '· report: tests/verify_answers-report.txt')
+sys.exit(0 if not fails else 1)

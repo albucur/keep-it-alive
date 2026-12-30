@@ -73,7 +73,27 @@
       });
       d.set.call(this, v);
     } });
-    var ft = P.fillText; P.fillText = function (s, x, y, m) { s = fill(s); return m === undefined ? ft.call(this, s, x, y) : ft.call(this, s, x, y, m); };
+    var ft = P.fillText; P.fillText = function (s, x, y, m) {
+      s = fill(s);
+      try {
+        var cv = this.canvas;
+        var tr = this.getTransform();
+        var scaleX = Math.hypot(tr.a, tr.b) || 1;
+        var logicalW = cv.width / scaleX;
+        var tw = this.measureText(String(s)).width;
+        var align = this.textAlign || 'start';
+        var left = x, right = x + tw;
+        if (align === 'center') { left = x - tw / 2; right = x + tw / 2; }
+        else if (align === 'right' || align === 'end') { left = x - tw; right = x; }
+        var logicalRight = (tr.a * right + tr.c * y + tr.e) / scaleX;
+        var logicalLeft = (tr.a * left + tr.c * y + tr.e) / scaleX;
+        if (tw <= logicalW && (logicalRight > logicalW || logicalLeft < 0)) {
+          if (logicalRight > logicalW) x -= (logicalRight - logicalW);
+          else if (logicalLeft < 0) x -= logicalLeft;
+        }
+      } catch (e) { }
+      return m === undefined ? ft.call(this, s, x, y) : ft.call(this, s, x, y, m);
+    };
   })();
   function svgPass() {
     [].forEach.call(doc.querySelectorAll('svg text'), function (t) {

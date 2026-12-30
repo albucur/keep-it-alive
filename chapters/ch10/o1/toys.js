@@ -5,8 +5,8 @@
   var SHAPES = {
     c1:   { name: '1 cm CUBE',    sa: 6,   v: 1,  sav: '6.0:1', reach: 100, col: '#5be08c', desc: '5-min soak reaches 100% of the core!' },
     c2:   { name: '2 cm CUBE',    sa: 24,  v: 8,  sav: '3.0:1', reach: 88,  col: '#f2b84b', desc: 'SA:V halves to 3:1 — small pale core.' },
-    c4:   { name: '4 cm CUBE',    sa: 96,  v: 64, sav: '1.5:1', reach: 58,  col: '#ff6b6b', desc: 'Big pale starved core — diffusion fails!' },
-    fold: { name: 'FOLDED SHEET', sa: 128, v: 64, sav: '4.0:1', reach: 100, col: '#3fe0cf', desc: 'Folding restores thin walls & 100% reach!' }
+    c4:   { name: '4 cm CUBE',    sa: 96,  v: 64, sav: '1.5:1', reach: 58,  col: '#ff6b6b', desc: 'Pale starved core — diffusion fails!' },
+    fold: { name: 'FOLDED SHEET', sa: 128, v: 64, sav: '4.0:1', reach: 100, col: '#3fe0cf', desc: 'Folding restores thin walls and reach!' }
   };
 
   var refs = KIACH.toyShell({

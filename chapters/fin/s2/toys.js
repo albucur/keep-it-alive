@@ -18,23 +18,23 @@
     c.strokeRect(18, 14, 604, 42);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = !st.decomp ? '#ff6b6b' : '#3fe0cf';
-    c.fillText('FOOD WEB & O₂ · ' + st.light.toUpperCase() + ' · DECOMPOSERS: ' + (st.decomp ? 'ON' : 'OFF'), 30, 41);
+    c.fillText('FOOD WEB · ' + st.light.toUpperCase() + ' · DECOMPOSERS: ' + (st.decomp ? 'ON' : 'OFF'), 30, 41);
 
     // Left: 10% Energy Pyramid
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 70, 290, 296);
     c.fillStyle = '#f2b84b'; c.font = 'bold 16px "Plex Mono", monospace';
     c.fillText('10% ENERGY PYRAMID', 48, 98);
     c.fillStyle = '#5be08c'; c.fillRect(46, 286, 234, 48);
-    c.fillStyle = '#071b24'; c.fillText('PRODUCERS: 20,000 kJ', 60, 316);
+    c.fillStyle = '#071b24'; c.fillText('20,000 kJ', 60, 316);
     c.fillStyle = '#3fe0cf'; c.fillRect(64, 222, 198, 48);
-    c.fillStyle = '#071b24'; c.fillText('1° CONS: 2,000 kJ', 76, 252);
+    c.fillStyle = '#071b24'; c.fillText('2,000 kJ', 76, 252);
     c.fillStyle = '#f2b84b'; c.fillRect(112, 158, 102, 48);
-    c.fillStyle = '#071b24'; c.fillText('2°: 200', 126, 188);
+    c.fillStyle = '#071b24'; c.fillText('200', 126, 188);
     c.fillStyle = '#ff6b6b'; c.fillText('~90% heat lost / step', 56, 134);
 
     // Right: Day-Night Dissolved O2 curve
     c.strokeStyle = '#1b4a5e'; c.strokeRect(322, 70, 300, 296);
-    c.fillStyle = '#3fe0cf'; c.fillText('DISSOLVED O₂ (mg/L)', 352, 98);
+    c.fillStyle = '#3fe0cf'; c.fillText('O₂ (mg/L)', 352, 98);
     c.strokeStyle = '#8fb8c9'; c.lineWidth = 2;
     c.beginPath(); c.moveTo(352, 330); c.lineTo(600, 330); c.moveTo(352, 330); c.lineTo(352, 120); c.stroke();
     c.strokeStyle = st.light === 'day' ? '#5be08c' : '#f2b84b'; c.lineWidth = 4;
@@ -47,9 +47,9 @@
 
     c.strokeStyle = '#1b4a5e'; c.lineWidth = 2; c.strokeRect(18, 382, 604, 44);
     c.fillStyle = '#eaf4f4';
-    var msg = !st.decomp ? 'FAULT: No decomposers — nutrients locked, producers failing!'
-      : st.light === 'night' ? 'Night: photosynthesis stops; respiration alone drains O₂!'
-      : 'Day: photosynthesis > respiration → O₂ climbs.';
+    var msg = !st.decomp ? 'FAULT: No decomposers!'
+      : st.light === 'night' ? 'Night: respiration alone drains O₂!'
+      : 'Day: photosynthesis raises O₂.';
     c.fillText(msg, 30, 410);
   }
 

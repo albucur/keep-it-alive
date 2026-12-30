@@ -76,7 +76,7 @@
     } else if (E.co2 === 'low') {
       txt('CO₂ LIMITED · NO NEW STARCH', 320, 210, '#061820', 16, 'center');
     }
-    txt('DESTARCH ' + E.destarch + ' h · CO₂ ' + E.co2.toUpperCase() + ' · ETHANOL ' + (E.ethanol ? 'ON' : 'OFF'), 320, 384, '#3fe0cf', 16, 'center');
+    txt('DESTARCH ' + E.destarch + 'h · CO₂ ' + E.co2.toUpperCase() + ' · ETH ' + (E.ethanol ? 'ON' : 'OFF'), 320, 384, '#3fe0cf', 16, 'center');
   }
   window.KIA_TOY_IV3 = { state: E, sync: sync };
   sync();

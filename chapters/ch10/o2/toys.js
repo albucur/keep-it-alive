@@ -86,7 +86,7 @@
     ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 298, 608, 126);
     ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.strokeRect(16, 298, 608, 126);
     txt('O₂ EXTRACTION: ' + pct, 28, 336, col, 22);
-    txt(dry ? 'Land animals keep lungs internal & moist.' : (cnt ? 'Opposing flow keeps a gradient end to end.' : 'Same-direction flow stalls at 50% equilibrium.'), 28, 386, '#eaf4f4', 16);
+    txt(dry ? 'Land lungs stay internal and moist.' : (cnt ? 'Opposing flow keeps a gradient.' : 'Same-direction flow stalls at 50%.'), 28, 386, '#eaf4f4', 16);
   }
 
   function sync() {

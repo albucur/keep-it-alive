@@ -63,9 +63,9 @@
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 352, 604, 70);
     c.fillStyle = '#eaf4f4';
     var msg = st.flat ? 'FAULT: Flat ion gradient — no action potential can fire!'
-      : st.stim === 'sub' ? 'Below −55 mV threshold — all-or-nothing means zero spike.'
-      : ok ? 'Strong stimulus = higher Hz (same +40 mV) at 100 m/s!'
-      : 'Full +40 mV spike fired! Try STRONG + MYELIN ON.';
+      : st.stim === 'sub' ? 'Below −55 mV: no spike.'
+      : ok ? 'Strong stimulus: higher Hz, same +40 mV!'
+      : 'Full +40 mV spike fired! Try myelin ON.';
     c.fillText(msg, 30, 394);
   }
 

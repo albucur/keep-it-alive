@@ -60,7 +60,7 @@
 
     ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 14, 608, 48);
     ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.strokeRect(16, 14, 608, 48);
-    txt('CLOSED CIRCULATION · HARVEY OUTPUT MONITOR', 28, 44, col, 18);
+    txt('CLOSED CIRCULATION · HARVEY OUTPUT', 28, 44, col, 18);
 
     // Loop diagram
     ctx.fillStyle = '#071f29'; ctx.fillRect(16, 76, 336, 266);
@@ -93,7 +93,7 @@
 
     ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 356, 608, 68);
     ctx.strokeStyle = '#1f5468'; ctx.strokeRect(16, 356, 608, 68);
-    txt(ok ? 'One-way valves drive continuous closed-loop flow.' : 'Broken valves cause backflow — circulation stalls!', 28, 396, '#eaf4f4', 16);
+    txt(ok ? 'One-way valves keep closed-loop flow.' : 'Broken valves cause backflow and stall.', 28, 396, '#eaf4f4', 16);
   }
 
   function sync() {

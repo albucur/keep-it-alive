@@ -110,8 +110,8 @@
 
     ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 328, 608, 96);
     ctx.strokeStyle = '#1f5468'; ctx.strokeRect(16, 328, 608, 96);
-    txt('Click any clue row or toggle presets, then press EVALUATE.', 28, 362, '#3fe0cf', 16);
-    txt('Five independent lines of evidence lock the endosymbiosis case.', 28, 398, '#eaf4f4', 16);
+    txt('Tap a clue or preset, then EVALUATE.', 28, 362, '#3fe0cf', 16);
+    txt('Five clues lock endosymbiosis.', 28, 398, '#eaf4f4', 16);
   }
 
   function sync() {

@@ -3,9 +3,9 @@
   'use strict';
   var E = { mission: 'M1', depth: 'surface', light: 'ok', mount: 'wet', didSurf: false, didMid: false, didSed: false, didFault: false };
   var ZONES = {
-    surface:  { title: 'SURFACE · DIATOMS & BACTERIA', dom: 'EUKARYA + BACTERIA', desc: 'Glassy boat-shaped diatoms & photosynthetic rods.' },
-    middle:   { title: 'MIDDLE · CILIATES (PROTISTS)', dom: 'EUKARYA (PROTISTS)', desc: 'Slipper-shaped ciliates swimming with fine hair fringes.' },
-    sediment: { title: 'SEDIMENT · AMOEBAE & ARCHAEA', dom: 'EUKARYA + ARCHAEA',  desc: 'Crawling amoebae (pseudopods) & methane-making archaea.' }
+    surface:  { title: 'SURFACE · DIATOMS & BACTERIA', dom: 'EUKARYA + BACTERIA', desc: 'Glassy diatoms and photosynthetic rods.' },
+    middle:   { title: 'MIDDLE · CILIATES (PROTISTS)', dom: 'EUKARYA (PROTISTS)', desc: 'Ciliates with fine hair fringes.' },
+    sediment: { title: 'SEDIMENT · AMOEBAE & ARCHAEA', dom: 'EUKARYA + ARCHAEA',  desc: 'Amoebae and methane-making archaea.' }
   };
 
   var refs = KIACH.toyShell({
