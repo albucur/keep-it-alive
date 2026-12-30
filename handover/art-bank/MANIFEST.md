@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **218 / 241** planned slots | Needs re-roll: **0** | Planned: **23** | Chapter IX complete; Pip consistency re-rolls done
+Updated: 2026-12-30 | Approved: **222 / 241** planned slots | Needs re-roll: **0** | Planned: **19** | round 16
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -221,14 +221,14 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch10-s3-thumb` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-thumb.webp` | approved | 33 | Try 1: prepared heart specimen shown as a frontal cutaway with chambers and great vessels, beside a stethoscope; non-gory. |
 | `ch10-s4-thumb` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-thumb.webp` | approved | 34 | Try 2: edge-to-edge microscope field of finger-like villi with brush borders, teal and warm tones, no vignette. |
 | `ch10-sd1` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd1.webp` | approved | 34 | Try 1: 1638 Galileo (elderly, white hair, white beard) compares a slender small bone with a huge thick bone; unlabelled bone sketches; teal bottle. |
-| `ch10-sd2` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd2.webp` | approved | 34 | Try 1: 1661 Malpighi (young, dark brown curly hair, moustache) at an early brass microscope; prepared lung specimen with branching vessels on the table; teal bottle. |
+| `ch10-sd2` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd2.webp` | approved | 36 | Try 2 (canon fix): 1661 Malpighi (dark brown curly hair, moustache) at an early brass microscope; a small whole frog specimen on the table with its two delicate lungs exposed, one spread flat showing a fine branching vessel network; non-gory. Replaces try 1, which showed a flat lung-like sheet with no frog. |
 | `ch10-sd3` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd3.webp` | approved | 34 | Try 1: 1628 Harvey (dark hair, pointed beard) with prepared heart specimen, pendulum, sheet of tally marks; teal bottle. |
-| `ch10-s1-p01` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p01.webp` | planned |  | Try 1 rejected: star patch on Mira's sleeve. Reject saved rejects/ch10-s1-p01-try1.jpg. Retry with stronger plain-clothing wording. |
-| `ch10-s1-p02` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p02.webp` | planned |  | Try 1 rejected: {P} holds a whole glowing cube, not a cut-open big cube with a pale centre; cubes read as glowing glass rather than indicator agar. Pip outfit is correct. Reject saved rejects/ch10-s1-p02-try1.jpg. |
+| `ch10-s1-p01` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p01.webp` | approved | 36 | Try 2: {P} (blue-streaked dark hair) and Mira (dark brown bun) at the physiology bench, concerned at the larger translucent Organism blob with a dark centre in the tank; completely plain clothing, no patches. |
+| `ch10-s1-p02` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p02.webp` | approved | 36 | Try 2: Pip (sandy-brown hair, cream coat, teal waders, sticky notes) shrugs beside magenta indicator agar cubes; {P} holds up a big agar cube cut open showing the pale undyed centre inside the purple rim; Mira unimpressed. |
 | `ch10-s1-p03` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p03.webp` | approved | 35 | Try 1: {P} (blue-streaked dark hair) and Mira (dark brown bun) compare a teal hologram of a small cube, a larger cube and a folded frilled sheet; plain clothing. |
-| `ch10-s1-p04` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s1-p05` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s1-p06` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-p04` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p04.webp` | approved | 36 | Try 1: 1638 Galileo (white hair, white beard) compares a tiny slender bone with a huge thick bone; unlabelled sketches; teal bottle. |
+| `ch10-s1-p05` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p05.webp` | planned |  | Try 1 rejected: the sheet beside the microscope shows an architectural floor plan, not a honeycomb of cork cells. Reject saved rejects/ch10-s1-p05-try1.jpg. |
+| `ch10-s1-p06` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p06.webp` | approved | 36 | Try 1: payoff; cut magenta agar cubes on the board, small ones purple throughout, big ones with pale centres; {P} smiles and points; Mira holds her blank teal tablet. |
 | `ch10-s2-p01` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s2-p02` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s2-p03` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
