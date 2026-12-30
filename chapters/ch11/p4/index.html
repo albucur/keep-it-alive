@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>XI.4 Slow Signals: Hormones & Signalling · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch11 p4">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER XI</a>
+<div class="tb-title"><small>XI.4 · CHAPTER XI · OUT OF WATER &amp; HOLDING STEADY</small>Slow Signals: Hormones & Signalling</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "p4",
+ "idx": 4,
+ "ch": 11,
+ "code": "XI.4",
+ "title": "Slow Signals: Hormones & Signalling",
+ "anchor": "Bayliss, Starling, Banting, Best & Auxin",
+ "crisis": "Organs drift out of sync and post-meal blood glucose stays dangerously high. COORDINATION: POOR.",
+ "nextLabel": "Chapter XI · MIRA ASKS",
+ "toy": {
+  "name": "HORMONE & SIGNALLING LAB",
+  "goal": "Restore blood glucose to 5 mM using insulin/glucagon feedback, match target receptors, trigger bacterial quorum sensing at high density, and test seedling phototropism.",
+  "fail": "With feedback OFF, post-meal glucose stays stuck high; mismatched receptors give zero response; capping the seedling tip stops bending.",
+  "controls": "Pick INSULIN LOOP (ON / OFF), RECEPTOR (MATCH / MISMATCH), and QUORUM DENSITY (LOW / HIGH), then LOCK IN.",
+  "constraints": "Set point = 5.0 mM blood glucose; quorum glow switches ON above threshold density.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Observe runaway glucose",
+    "ask": "Set INSULIN LOOP OFF to watch post-meal blood glucose stay at 11.5 mM."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Match target receptor",
+    "ask": "Set RECEPTOR to MATCH so target cells respond to the blood-borne hormone."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Hit quorum threshold",
+    "ask": "Set QUORUM DENSITY to HIGH so autoinducers switch bioluminescence ON."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Restore 5.0 mM set point",
+    "ask": "With INSULIN LOOP ON + MATCH + HIGH QUORUM, click LOCK IN."
+   }
+  ]
+ },
+ "field": {
+  "name": "GLUCOSE & AUXIN AUDIT",
+  "time": "3–4 min",
+  "brief": "Savanna deck signalling bench. Mira audits insulin/glucagon homeostasis, receptor specificity, and plant phototropism.",
+  "goal": "Enter normal blood glucose set point (~5 mM), pick which hormone lowers high glucose, and explain why auxin bends shoots toward light.",
+  "controls": "Enter set point (mM), pick both answers, and LOCK IN.",
+  "stars": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "pip": "Pip: “All body messages travel along nerves!” Mira: “Then how does a plant bend toward light?”"
+ },
+ "log": {
+  "name": "HORMONAL & CHEMICAL SIGNALLING ONLINE",
+  "summary": "Hormones ride the bloodstream to matching receptors; insulin and glucagon hold blood glucose near 5 mM; bacteria use quorum sensing and plants bend toward light via auxin.",
+  "next": "Chapter XI complete! Open MIRA ASKS · Chapter Rounds."
+ }
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

@@ -438,5 +438,47 @@ window.KIA_RECORDS = [
       'In the 1820s–30s, William Beaumont observed gastric digestion directly through Alexis St Martin’s healed stomach fistula, and Ivan Pavlov later mapped neural control of digestive secretions (1904 Nobel Prize).'
     ],
     hook: 'Mira: “Food only counts once enzymes break it small enough to cross the villi.”'
+  },
+  {
+    id: 'sd-anning-fossils',
+    gate: 'p1',
+    unlock: 'after Shift XI.1',
+    type: 'HISTORICAL SPECIMEN',
+    status: 'EARLY 1800s · LYME REGIS',
+    title: 'Mary Anning’s Marine-Reptile Fossils & Tiktaalik',
+    thumb: 'assets/art/ch11/ch11-sd1.webp',
+    body: [
+      'Around age twelve, Mary Anning and her brother Joseph uncovered the first correctly identified ichthyosaur skeleton in the cliffs at Lyme Regis, followed by complete plesiosaurs that helped establish extinction as a fact of Earth history.',
+      'Two centuries later (2004), Neil Shubin’s team discovered Tiktaalik on Ellesmere Island: a 375-million-year-old fossil fish with wrist-like fin bones and a mobile neck, capturing the structural transition to supporting weight on land.'
+    ],
+    hook: 'Mira: “Fossils keep the blueprints — bones and levers solved gravity long before we drew them.”'
+  },
+  {
+    id: 'sd-bernard-rabbits',
+    gate: 'p2',
+    unlock: 'after Shift XI.2',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1840s · PARIS',
+    title: 'Claude Bernard’s Rabbits & the Milieu Intérieur',
+    thumb: 'assets/art/ch11/ch11-sd2.webp',
+    body: [
+      'In 1840s Paris, Claude Bernard noticed market rabbits passing clear, acidic urine instead of the cloudy, alkaline urine of fed plant-eaters. Fasting forced them to metabolise their own tissues — waste chemistry revealed internal physiology.',
+      'Bernard went on to define the milieu intérieur (internal environment) bathing every cell, and Walter Cannon later coined the term homeostasis for the active feedback that holds it steady.'
+    ],
+    hook: 'Mira: “Waste is a receipt of what the body just had to spend to stay balanced.”'
+  },
+  {
+    id: 'sd-bayliss-starling',
+    gate: 'p4',
+    unlock: 'after Shift XI.4',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1902 · LONDON',
+    title: 'Bayliss & Starling’s Secretin (The First Hormone)',
+    thumb: 'assets/art/ch11/ch11-sd3.webp',
+    body: [
+      'In 1902, William Bayliss and Ernest Starling severed the nerves to a loop of intestine and still saw the pancreas secrete digestive juice when acid arrived — proving a blood-borne chemical messenger, secretin, carried the signal.',
+      'In 1905 Starling coined the word “hormone” (from Greek horman, to set in motion), opening the study of slow, body-wide chemical coordination alongside insulin (Banting & Best, 1921) and plant auxin (Darwin & Went).'
+    ],
+    hook: 'Mira: “Nerves aren’t the only mail service — hormones ride the bloodstream to every matching receptor.”'
   }
 ];

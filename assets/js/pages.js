@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -478,9 +478,49 @@
     }
     drawer(document.getElementById('drawer'), 'ch10');
   }
+
+  var LESSONS11 = [
+    { id: 'p1', code: 'XI.1', title: 'Standing Up and Pulling', anchor: 'Anning, Tiktaalik & Antagonistic Pairs', toy: 'BONE, JOINT & GRIP LAB', field: 'LEVER & PULL AUDIT', blurb: 'Muscles only pull — antagonistic pairs across skeletal levers hold up and move a land body.' },
+    { id: 'p2', code: 'XI.2', title: 'Water on Land', anchor: 'Bernard, Cannon & the Nephron', toy: 'KIDNEY & CALIBRATION LAB', field: 'NEPHRON & ADH AUDIT', blurb: 'Nephrons filter blood, selectively reabsorb 100% of glucose, and adjust water with ADH.' },
+    { id: 'p3', code: 'XI.3', title: 'Holding Temperature', anchor: 'Bernard, Cannon & Kleiber (1932)', toy: 'THERMOSTAT LAB', field: 'FEEDBACK & SCALING AUDIT', blurb: 'Negative feedback holds a dynamic set point while metabolic rate scales as mass to the 0.75 power.' },
+    { id: 'p4', code: 'XI.4', title: 'Slow Signals: Hormones & Signalling', anchor: 'Bayliss, Starling, Banting, Best & Auxin', toy: 'HORMONE & SIGNALLING LAB', field: 'GLUCOSE & AUXIN AUDIT', blurb: 'Hormones, target receptors, insulin/glucagon feedback, quorum sensing, and plant phototropism.' }
+  ];
+  function rideTile11(from) {
+    var open = K.chapter11Done() || K.preview();
+    var box = el('div', 'ride-box');
+    box.innerHTML = '<div><div class="sh-kicker">CHAPTER XI · MIRA ASKS</div><h2>Chapter Rounds · Out of Water &amp; Holding Steady</h2>' +
+      '<p class="muted" style="margin:6px 0 0">' + (K.viableOf(11) ? '<span class="stable">✓ STABLE</span> · Savanna Deck passed. Deep Vent unlocked.' : 'Tide Pool → Reef → Savanna Deck → Deep Vent.') + '</p></div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch11/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all four Shifts)</p>');
+    return box;
+  }
+  function ch11() {
+    var g = document.getElementById('lessons');
+    LESSONS11.forEach(function (l) {
+      var open = K.lessonOpen(l.id), st = K.lesson(l.id);
+      var a = document.createElement(open ? 'a' : 'div');
+      a.className = 'tile' + (open ? '' : ' locked');
+      if (open) a.href = l.id + '/index.html?from=ch11'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="t-thumb" src="../../assets/art/ch11/ch11-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864">' +
+        '<span class="t-badge">' + (st.done ? '<span class="stable">✓ STABLE</span>' : open ? 'OPEN' : 'SEALED') + '</span>' +
+        '<span class="t-code">' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<span class="t-meta">' + l.blurb + '</span>' +
+        '<span class="t-meta">' + stars(st.toy.stars) + ' · Wet Lab: ' + l.toy + '</span>';
+      g.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile11('ch11'));
+    var closeBox = document.getElementById('ch-close');
+    if (closeBox) {
+      var done = K.chapter11Done();
+      closeBox.innerHTML = done
+        ? '<img class="ch-close-img" src="../../assets/art/ch11/ch11-close.webp" alt="Chapter XI closing art: warm-bodied land vertebrate standing on savanna deck at sunset with glowing cutaway skeleton, kidney, and hormone glands" width="1152" height="864"><div><div class="sh-kicker">CHAPTER XI · CLOSING</div><h2>Staying Steady Is Automatic.</h2><p class="muted">“Staying steady is a full-time job. Luckily, it’s automatic.” Antagonistic levers, kidney osmoregulation, negative-feedback thermoregulation, and hormonal control are <span class="stable">✓ STABLE</span>.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER XI · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), 'ch11');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^p/.test(r.gate) ? '&from=ch11' : /^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -501,6 +541,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, ch11: ch11, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();
