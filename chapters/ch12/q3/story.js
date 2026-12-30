@@ -1,7 +1,7 @@
 window.KIA_STORY = [
  { n: 1, id: "XII.3 P01", img: "../../../assets/art/ch12/ch12-s3-p01.webp", set: "LAB",
    alt: "The Organism misses a threat at the edge of its visual field in the dim neuro lab while {P} and Mira inspect the sensory feed.",
-   overlay: "<svg viewBox=\"0 0 460 52\" width=\"100%\" style=\"display:block;max-height:60px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: awareness partial\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"44\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"32\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · AWARENESS: PARTIAL (DELAY &amp; GAPS)</text></svg>",
+   overlay: "<svg viewBox=\"0 0 460 52\" width=\"100%\" style=\"display:block;max-height:60px;font-family:'Plex Mono',monospace;font-weight:700\" role=\"img\" aria-label=\"Status alert: awareness partial\"><rect x=\"4\" y=\"4\" width=\"452\" height=\"44\" rx=\"8\" fill=\"#1a0d12\" stroke=\"#ff6b6b\" stroke-width=\"2\"/><text x=\"20\" y=\"32\" fill=\"#ff6b6b\" font-size=\"16\">STATUS · AWARENESS: PARTIAL</text></svg>",
    lines: [
      { w: "n", who: "NARRATOR", x: "", t: "TIDEWELL NEURO LAB. FAST AXONS ARE ONLINE, YET TOUCH AND VISION STILL LAG." },
      { w: "a", who: "{P}", x: "", t: "How does a body turn light or heat into spikes — and jerk back before you even think?" },
