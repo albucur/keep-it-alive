@@ -1,0 +1,39 @@
+{
+  "chapter": 6,
+  "title": "Splitting and Shuffling",
+  "field_trials": {
+    "k1": {
+      "formula": "50/200*100 = 25%; 10/200*24 = 1.2 h; alignment ensures 1 copy each",
+      "answers": {
+        "mitotic_index_pct": 25,
+        "metaphase_h": 1.2,
+        "purpose": "exact"
+      }
+    },
+    "k2": {
+      "formula": "2^5 = 32 cells; cyclins drive cycle; apoptosis clears unfixable damage",
+      "answers": {
+        "cells_5_doublings": 32,
+        "proteins": "cyclins",
+        "exit": "apoptosis"
+      }
+    },
+    "k3": {
+      "formula": "12/2 = 6 chromosomes; 2^6 = 64 combinations; crossing over in Prophase I",
+      "answers": {
+        "gamete_n": 6,
+        "assortment_combos": 64,
+        "stage": "p1"
+      }
+    }
+  },
+  "mira_asks": {
+    "total_items": 28,
+    "tiers": {
+      "1": 8,
+      "2": 8,
+      "3": 6,
+      "4": 6
+    }
+  }
+}

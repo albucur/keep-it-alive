@@ -38,6 +38,11 @@
     { id: 'j3', n: 3, title: 'Reading the Recipe', thumb: 'ch05-s3-thumb', sub: 'Beadle, Tatum and Nirenberg' },
     { id: 'j4', n: 4, title: 'Switches and Typos', thumb: 'ch05-s4-thumb', sub: 'Jacob, Monod and McClintock' }
   ];
+  var SH6 = [
+    { id: 'k1', n: 1, title: 'One Becomes Two', thumb: 'ch06-s1-thumb', sub: 'Flemming and Virchow' },
+    { id: 'k2', n: 2, title: 'Checkpoints', thumb: 'ch06-s2-thumb', sub: 'Boveri, Hartwell, Nurse and Hunt' },
+    { id: 'k3', n: 3, title: 'Shuffle the Deck', thumb: 'ch06-s3-thumb', sub: 'Weismann and van Beneden' }
+  ];
   var sel = 0;
   function $(s) { return document.querySelector(s); }
   function stars(n) { return '<span class="stars" aria-label="' + n + ' of 3 stars">' + '★★★'.slice(0, n) + '<span class="off">' + '★★★'.slice(n) + '</span></span>'; }
@@ -116,6 +121,7 @@
       rows += SH3.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT III.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch3/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       rows += SH4.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT IV.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch4/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       rows += SH5.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT V.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch5/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
+      rows += SH6.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT VI.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch6/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       S.popup({ kicker: 'LIBRARY', title: 'Discovery Files', html: rows });
     }
     if (k === 'notes') notes();

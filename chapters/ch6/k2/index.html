@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>VI.2 Checkpoints · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch6 k2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER VI</a>
+<div class="tb-title"><small>VI.2 · CHAPTER VI · SPLITTING AND SHUFFLING</small>Checkpoints</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "k2",
+ "idx": 2,
+ "ch": 6,
+ "code": "VI.2",
+ "title": "Checkpoints",
+ "anchor": "Boveri (1914) & Hartwell–Nurse–Hunt",
+ "crisis": "Seven damaged cells are dividing anyway. Pip says faster is better. DAMAGED CELLS DIVIDING: 7.",
+ "nextLabel": "VI.3 · Shuffle the Deck",
+ "toy": {
+  "name": "CHECKPOINT INSPECTOR",
+  "goal": "Test G1, G2, and M checkpoints under DNA damage and compare healthy pause-and-repair against runaway tumour proliferation.",
+  "fail": "Switching off checkpoints under DNA damage allows damaged cells to divide nonstop into a runaway cluster.",
+  "controls": "Toggle G1, G2, M gates, set DNA DAMAGE (LOW / HIGH), toggle REPAIR, click STEP CYCLE, then LOCK IN.",
+  "constraints": "Healthy control: all 3 gates ON + REPAIR ON holds damaged divisions at 0.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Halt damaged cells cleanly",
+    "goal": "Keep G1, G2, M ON with HIGH damage and REPAIR ON, then click STEP CYCLE."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Trigger apoptosis on unfixable damage",
+    "goal": "Turn REPAIR OFF with G1 ON and HIGH damage, then STEP CYCLE to watch orderly apoptosis clear damaged cells."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Observe a broken G1 checkpoint",
+    "goal": "Turn G1 OFF with HIGH damage and STEP CYCLE to see damaged cells slip into S phase."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Simulate runaway division",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Switch ALL checkpoints OFF with HIGH damage and STEP CYCLE to see uncontrolled proliferation."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "ALL CHECKPOINTS OFF",
+   "what": "Without G1, G2, and M gates, damaged cells divide uncontrollably into a tumour."
+  }
+ },
+ "field": {
+  "name": "RUNAWAY DIVISION",
+  "setting": "Microscopy room pathology monitor. Compare a normal biopsy against a checkpoint-deficient tissue sample.",
+  "goal": "Calculate cells after 5 unchecked doublings, identify the protein family driving the cycle, and choose the orderly fail-safe.",
+  "controls": "Enter cell count, pick both mechanism answers, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Faster is always better!” Mira: “Cells that skip the count don’t stop on their own.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v6.2",
+  "title": "Checkpoints & Cyclins Online.",
+  "entries": [
+   {
+    "tag": "GATES",
+    "t": "G1 (size/DNA damage), G2 (replication complete), M (spindle attachment) govern division."
+   },
+   {
+    "tag": "CYCLINS",
+    "t": "Hartwell, Nurse & Hunt (2001 Nobel): cyclins rise and fall to drive checkpoint transitions."
+   },
+   {
+    "tag": "CANCER",
+    "t": "Lost checkpoints + ignored apoptosis let damaged cells proliferate unchecked (Boveri 1914)."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Halve and shuffle chromosomes for sexual reproduction (VI.3)."
+   }
+  ],
+  "online": {
+   "card": "CHECKPOINTS · ONLINE",
+   "on": "G1/G2/M gates, cyclins, apoptosis, cancer mechanism.",
+   "off": "Meiosis halving & shuffling.",
+   "next": "VI.3 · Shuffle the Deck"
+  }
+ },
+ "cards": [
+  "checkpoints-cyclins",
+  "cancer-division"
+ ],
+ "prev": "../k1/index.html",
+ "next": "../k3/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

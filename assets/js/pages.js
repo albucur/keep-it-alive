@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['VI · Splitting and Shuffling', 'VII · Packets, Not Paint', 'VIII · The Merger', 'IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['VII · Packets, Not Paint', 'VIII · The Merger', 'IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -277,9 +277,49 @@
     drawer(document.getElementById('drawer'), true);
   }
   function gateOpen(r) { return K.preview() || K.lessonDone(r.gate); }
+  var LES6 = [
+    { id: 'k1', code: 'VI.1', title: 'One Becomes Two', anchor: 'Flemming (1882) & Virchow (1855)', toy: 'ROOT-TIP SQUASH', field: 'MITOTIC INDEX', blurb: 'Copy DNA first, line up chromosomes, and split sister chromatids cleanly.' },
+    { id: 'k2', code: 'VI.2', title: 'Checkpoints', anchor: 'Boveri (1914) & Hartwell–Nurse–Hunt', toy: 'CHECKPOINT INSPECTOR', field: 'RUNAWAY DIVISION', blurb: 'Check size, DNA copy, and attachment; failed checks let damaged cells divide.' },
+    { id: 'k3', code: 'VI.3', title: 'Shuffle the Deck', anchor: 'Weismann & van Beneden (1883)', toy: 'MEIOSIS SLIDES & COIN FLIPS', field: 'HALF & SHUFFLED', blurb: 'Meiosis halves chromosome count and shuffles traits by crossing over and independent assortment.' }
+  ];
+  function rideTile6(from) {
+    var open = K.tierOpen('tide', 6), st = K.state.ride6 || {};
+    var tiers = K.TIERS.map(function (t) {
+      var r = st[t] || {};
+      return '<span class="chip ' + (r.cleared ? 'ok' : K.tierOpen(t, 6) ? 'amber' : '') + '">' + t.toUpperCase() + (r.cleared ? ' ✓' : '') + '</span>';
+    }).join(' ');
+    return el('div', 'panel ride-tile' + (open ? '' : ' locked'),
+      '<div class="t-code">' + ico('ride') + 'MIRA ASKS · CHAPTER VI</div>' +
+      '<h2 style="margin:.25rem 0 .4rem">Splitting and Shuffling — Chapter Rounds</h2>' +
+      '<div style="margin:.4rem 0 .8rem">' + tiers + '</div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch6/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all three Shifts)</p>'));
+  }
+  function ch6() {
+    var g = document.getElementById('lessons');
+    LES6.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el('a', 'tile' + (open ? '' : ' locked'));
+      if (open) a.href = l.id + '/index.html?from=ch6'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<span class="t-code">' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<span class="t-sub">' + l.blurb + '</span>' +
+        '<span class="t-meta">' + (done ? '<span class="stable">✓ STABLE</span>' : open ? 'OPEN' : 'LOCKED') + ' · Wet Lab ' + stars(s.toy.stars) + ' · Field ' + stars(s.field.stars) + '</span>';
+      g.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile6('ch6'));
+    var cl = document.getElementById('ch-close');
+    if (cl) {
+      var done6 = K.chapter6Done() || K.preview();
+      cl.hidden = false;
+      cl.innerHTML = done6
+        ? '<img src="../../assets/art/ch06/ch06-close.webp" alt="Chapter VI closing art: paired screens of mitosis and meiosis beside Pip sticky notes" width="1152" height="864"><div><div class="sh-kicker">CHAPTER VI · CLOSING</div><h2>Same dance, different ending.</h2><p class="muted">Mitosis keeps the recipe intact for growth and repair; meiosis halves and shuffles it so daughters can adapt.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER VI · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all three Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), 'ch6');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -300,6 +340,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

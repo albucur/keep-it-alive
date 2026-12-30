@@ -187,3 +187,30 @@ ch05/ch05-s4-p03.webp      1152x864  Shift V.4 P03
 ch05/ch05-s4-p04.webp      1152x864  Shift V.4 P04
 ch05/ch05-s4-p05.webp      1152x864  Shift V.4 P05
 ch05/ch05-s4-p06.webp      1152x864  Shift V.4 P06
+# Chapter VI · Splitting and Shuffling (26 approved plates, v2.12)
+assets/art/ch06/ch06-close.webp
+assets/art/ch06/ch06-open.webp
+assets/art/ch06/ch06-s1-p01.webp
+assets/art/ch06/ch06-s1-p02.webp
+assets/art/ch06/ch06-s1-p03.webp
+assets/art/ch06/ch06-s1-p04.webp
+assets/art/ch06/ch06-s1-p05.webp
+assets/art/ch06/ch06-s1-p06.webp
+assets/art/ch06/ch06-s1-thumb.webp
+assets/art/ch06/ch06-s2-p01.webp
+assets/art/ch06/ch06-s2-p02.webp
+assets/art/ch06/ch06-s2-p03.webp
+assets/art/ch06/ch06-s2-p04.webp
+assets/art/ch06/ch06-s2-p05.webp
+assets/art/ch06/ch06-s2-p06.webp
+assets/art/ch06/ch06-s2-thumb.webp
+assets/art/ch06/ch06-s3-p01.webp
+assets/art/ch06/ch06-s3-p02.webp
+assets/art/ch06/ch06-s3-p03.webp
+assets/art/ch06/ch06-s3-p04.webp
+assets/art/ch06/ch06-s3-p05.webp
+assets/art/ch06/ch06-s3-p06.webp
+assets/art/ch06/ch06-s3-thumb.webp
+assets/art/ch06/ch06-sd1.webp
+assets/art/ch06/ch06-sd2.webp
+assets/art/ch06/ch06-sd3.webp
