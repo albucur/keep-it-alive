@@ -356,27 +356,45 @@ window.KIA_RECORDS = [
     hook: 'Mira: “Try running a recycling centre in the middle of a kitchen — that’s why eukaryotes built walls.”'
   },
   {
-    id: 'sd-darwin-tree', gate: 'n2', code: 'SD-IX.1', title: 'Darwin’s 1837 “I Think” Tree Sketch',
-    when: '1837 · London', who: 'Charles Darwin & Alfred Russel Wallace',
-    img: 'assets/art/ch09/ch09-sd1.webp',
-    alt: 'Specimen Drawer plate: 1837 naturalist notebook page with branching species tree diagram and finch beak studies',
-    summary: 'In Notebook B (1837), Darwin sketched a branching tree headed “I think.” Twenty-one years later, Wallace independently deduced natural selection in the Malay Archipelago, and their papers were read together at the Linnean Society on 1 July 1858.',
-    takeaway: 'Descent with modification is a branching tree, not a ladder — shared derived characters mark where branches split.'
+    id: 'sd-darwin-tree',
+    gate: 'n2',
+    unlock: 'after Shift IX.2',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1837–1858 · LONDON',
+    title: 'Darwin’s “I Think” Tree & Wallace’s Essay',
+    thumb: 'assets/art/ch09/ch09-sd1.webp',
+    body: [
+      'In Notebook B (1837), Charles Darwin sketched a branching tree headed “I think.” Twenty-one years later, Alfred Russel Wallace independently deduced natural selection during a fever in the Malay Archipelago, and their papers were read together at the Linnean Society on 1 July 1858.',
+      'Descent with modification is a branching tree, not a ladder — shared derived characters and DNA sequences mark where branches split.'
+    ],
+    hook: 'Charlie: “Even the biggest ideas begin as a tentative sketch on paper.”'
   },
   {
-    id: 'sd-woese-rrna', gate: 'n3', code: 'SD-IX.2', title: 'Woese & Fox Ribosomal RNA Tree',
-    when: '1977 · University of Illinois', who: 'Carl Woese & George Fox',
-    img: 'assets/art/ch09/ch09-sd2.webp',
-    alt: 'Specimen Drawer plate: 1977 ribosomal RNA fingerprint autoradiogram revealing Archaea as a separate third domain',
-    summary: 'By comparing 16S ribosomal RNA sequences across microbes, Woese and Fox proved that methanogens and other archaea were as distinct from true bacteria as bacteria are from eukaryotes.',
-    takeaway: 'Life splits into three domains — Bacteria, Archaea, and Eukarya — and molecular sequences reveal deep kinship invisible to the eye.'
+    id: 'sd-woese-rrna',
+    gate: 'n3',
+    unlock: 'after Shift IX.3',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1977 · ILLINOIS',
+    title: 'Woese & Fox Ribosomal RNA Tree',
+    thumb: 'assets/art/ch09/ch09-sd2.webp',
+    body: [
+      'By comparing 16S ribosomal RNA sequences across microbes, Carl Woese and George Fox proved that methanogens and other archaea were as distinct from true bacteria as bacteria are from eukaryotes.',
+      'Cellular life divides into three domains — Bacteria, Archaea, and Eukarya — revealing deep kinship invisible under a light microscope.'
+    ],
+    hook: 'Mira: “Most of life is invisible — and much of it isn’t bacteria.”'
   },
   {
-    id: 'sd-pasteur-flask', gate: 'n3', code: 'SD-IX.3', title: 'Pasteur’s Swan-Neck Flask',
-    when: '1860s · Paris', who: 'Louis Pasteur (after Redi & Spallanzani)',
-    img: 'assets/art/ch09/ch09-sd3.webp',
-    alt: 'Specimen Drawer plate: 1860s glass swan-neck flask with clear boiled broth and dust trapped in the curved bend',
-    summary: 'Pasteur boiled nutrient broth in flasks with long S-curved necks that admitted air while trapping airborne dust and microbes. Broth stayed clear until tilted to touch the trapped dust — settling spontaneous generation.',
-    takeaway: 'Biogenesis: living organisms arise from pre-existing living organisms, not from non-living broth or meat.'
+    id: 'sd-pasteur-flask',
+    gate: 'n3',
+    unlock: 'after Shift IX.3',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1860s · PARIS',
+    title: 'Pasteur’s Swan-Neck Flask',
+    thumb: 'assets/art/ch09/ch09-sd3.webp',
+    body: [
+      'Following Redi’s gauze-covered jars (1668) and Spallanzani’s sealed flasks (1765), Louis Pasteur boiled nutrient broth in flasks with long S-curved necks that admitted air while trapping airborne dust and microbes.',
+      'The broth stayed sterile until tilted to touch the trapped dust — proving biogenesis: living things arise only from pre-existing living things.'
+    ],
+    hook: 'Mira: “The shape of a piece of glass settled a two-hundred-year argument.”'
   }
 ];
