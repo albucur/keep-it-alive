@@ -228,5 +228,47 @@ window.KIA_RECORDS = [
   ],
   "hook": "Mira: “One synthetic tape of U’s, twenty tubes, and the cipher broke open.”",
   "status": ""
- }
+ },
+  {
+    id: 'sd-flemming',
+    gate: 'k1',
+    unlock: 'after Shift VI.1',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1882 · KIEL',
+    title: 'Flemming’s Salamander Mitosis Plates',
+    thumb: 'assets/art/ch06/ch06-sd1.webp',
+    body: [
+      'Using aniline dyes on transparent salamander-larva fins and gills, Walther Flemming resolved dark thread-like bodies inside dividing nuclei and named the dance <b>mitosis</b> (Greek <i>mitos</i>, thread) in 1882.',
+      'His drawings captured prophase, metaphase alignment, anaphase separation, and telophase — showing how every daughter cell receives an exact chromosome set.'
+    ],
+    hook: 'Mira: “Before anyone knew DNA existed, Flemming saw the threads line up so nothing got dropped.”'
+  },
+  {
+    id: 'sd-cyclins',
+    gate: 'k2',
+    unlock: 'after Shift VI.2',
+    type: 'LAB RECORD',
+    status: '1982 · WOODS HOLE',
+    title: 'Sea-Urchin Cyclin Oscillations',
+    thumb: 'assets/art/ch06/ch06-sd2.webp',
+    body: [
+      'Tracking newly made proteins in dividing sea-urchin eggs, Tim Hunt spotted a protein band that rose steadily before each mitosis and vanished sharply right after division — naming it <b>cyclin</b>.',
+      'Together with Leland Hartwell and Paul Nurse’s checkpoint genes (2001 Nobel Prize), cyclins explained how cells gate division — and how broken checkpoints allow uncontrolled tumour growth.'
+    ],
+    hook: 'Mira: “Sea-urchin eggs taught us both why cancer happens (Boveri, 1914) and what keeps the cell-cycle beat (Hunt, 1982).”'
+  },
+  {
+    id: 'sd-ascaris',
+    gate: 'k3',
+    unlock: 'after Shift VI.3',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1883 · LIÈGE',
+    title: 'van Beneden’s Ascaris Chromosome Count',
+    thumb: 'assets/art/ch06/ch06-sd3.webp',
+    body: [
+      'The roundworm <i>Ascaris</i> has only four large chromosomes in body cells — making it the ideal organism for Édouard van Beneden to prove in 1883 that eggs and sperm each carry exactly half (2) before fertilisation restores 4.',
+      'His counts confirmed August Weismann’s prediction that sexual reproduction must include a reduction division (meiosis) or chromosome numbers would double every generation.'
+    ],
+    hook: 'Mira: “Weismann predicted halving on paper; van Beneden counted it in a worm with four big threads.”'
+  }
 ];

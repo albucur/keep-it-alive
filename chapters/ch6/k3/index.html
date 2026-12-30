@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>VI.3 Shuffle the Deck · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch6 k3">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER VI</a>
+<div class="tb-title"><small>VI.3 · CHAPTER VI · SPLITTING AND SHUFFLING</small>Shuffle the Deck</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "k3",
+ "idx": 3,
+ "ch": 6,
+ "code": "VI.3",
+ "title": "Shuffle the Deck",
+ "anchor": "Weismann & van Beneden (1883)",
+ "crisis": "Identical clones all fail together when tank conditions shift. VARIATION: NONE · RISK: HIGH.",
+ "nextLabel": "Chapter VI · MIRA ASKS",
+ "toy": {
+  "name": "MEIOSIS SLIDES & COIN FLIPS",
+  "goal": "Run meiosis with halving, crossing over, and independent assortment (2ⁿ combinations) — and see why skipping halving doubles chromosomes every generation.",
+  "fail": "Skipping meiosis halving doubles chromosomes every generation (4 → 8 → 16 → 32).",
+  "controls": "Set PAIRS n (2–6), toggle HALVING (ON / OFF) and CROSSING OVER (ON / OFF), click DEAL GAMETES, then LOCK IN.",
+  "constraints": "Constant species count requires HALVING ON; variation climbs with 2ⁿ assortment + crossing over.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Keep chromosome count constant",
+    "goal": "Set HALVING ON, PAIRS n = 4, and click DEAL GAMETES to keep 2n = 8 constant across generations."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Add crossing over",
+    "goal": "Turn CROSSING OVER ON with HALVING ON and DEAL GAMETES to see recombinant chromatids appear."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Scale assortment (2ⁿ)",
+    "goal": "Raise PAIRS to n = 6 and DEAL GAMETES to see independent assortment reach 2⁶ = 64 combinations."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Skip halving (Pip’s bug)",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Turn HALVING OFF and DEAL GAMETES to watch chromosomes double each generation."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "NO HALVING",
+   "what": "Fusing unhalved diploid cells doubles chromosome count every generation (2n → 4n → 8n)."
+  }
+ },
+ "field": {
+  "name": "HALF & SHUFFLED",
+  "setting": "Microscopy room coin-flip ledger. Mira tests your meiosis counts on a 2n = 12 organism (n = 6 pairs).",
+  "goal": "Compute gamete chromosome count, compute 2ⁿ independent assortment combinations, and identify when crossing over occurs.",
+  "controls": "Enter both counts, pick the crossing-over stage, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Just divide normally and join up!” Mira: “Half, shuffled. That’s the trick.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v6.3",
+  "title": "Chapter VI Online. Same Dance, Different Ending.",
+  "entries": [
+   {
+    "tag": "MEIOSIS",
+    "t": "One DNA copy, two divisions → four haploid (n) varied gametes; fertilisation restores 2n."
+   },
+   {
+    "tag": "SHUFFLE",
+    "t": "Crossing over (Prophase I) + independent assortment (2ⁿ at Metaphase I) generate variation."
+   },
+   {
+    "tag": "HISTORY",
+    "t": "Weismann predicted halving; van Beneden (1883) counted 4 → 2 in roundworm Ascaris."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Step into Chapter VI MIRA ASKS to certify Splitting and Shuffling ✓ STABLE."
+   }
+  ],
+  "online": {
+   "card": "SPLITTING & SHUFFLING · ONLINE",
+   "on": "Mitosis, checkpoints, cyclins, meiosis, crossing over, assortment.",
+   "off": "Mendelian inheritance & genetics (Chapter VII).",
+   "next": "Chapter VI · MIRA ASKS"
+  }
+ },
+ "cards": [
+  "meiosis-halving",
+  "crossing-over",
+  "indep-assortment",
+  "hist-weismann"
+ ],
+ "prev": "../k2/index.html",
+ "next": "../ride.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>
