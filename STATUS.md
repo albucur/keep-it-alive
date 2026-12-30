@@ -2,7 +2,7 @@
 
 > Taking over with no context? Start at `README.md` (START HERE section), then `START-HERE.md`, `WORKFLOW-RULES.md`, `docs/HANDOVER.md`, `docs/OWNER-RULES-LEDGER.md`, and the Master Script and Art Plan in `docs/plans/`.
 
-**Updated:** 2026-12-30 (America/New_York) · **Branch `build` (unpublished):** v2.12 (Chapter VI · Splitting and Shuffling 100% complete — hub, Shifts VI.1–VI.3 with 18 dedicated story panels, 3 zero-scroll Wet Labs, 3 Field Trials, 10 LIFE CODE cards [78 total], 3 Specimen Drawer records [18 total], 28 MIRA ASKS items, 26 art plates; service-worker cache `kia-v2-12`) · **Live (`main`):** still v2.8 (`kia-v2-8`, holding publish until full build completes)
+**Updated:** 2026-12-30 (America/New_York) · **Branch `build` (unpublished):** v2.13 (Chapter VII · Packets, Not Paint 100% complete — hub, Shifts VII.1–VII.4 with 24 dedicated story panels + vector SVG overlays for all 11 re-specced diagram slots, 4 zero-scroll Wet Labs, 4 Field Trials, 12 LIFE CODE cards [90 total], 3 Specimen Drawer records [21 total], 28 MIRA ASKS items, 33 art plates; service-worker cache `kia-v2-13`) · **Live (`main`):** still v2.8 (`kia-v2-8`, holding publish until full build completes)
 **Previous:** v2.8 (Chapter III · Power Plant — core Shifts III.1–III.4, zero-scroll Wet Labs, MIRA ASKS, Specimen Drawer, and key art) · previous v2.7 (Chapter II complete) · service-worker cache kia-v2-8.
 **Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
 **Previous live build:** v2.7 (cache kia-v2-7).

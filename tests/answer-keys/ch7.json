@@ -1,0 +1,47 @@
+{
+  "chapter": 7,
+  "title": "Packets, Not Paint",
+  "field_trials": {
+    "l1": {
+      "formula": "400/4=100 expected yellow; chi2 = 64/300 + 64/100 = 0.85 < 3.84 -> fits 3:1",
+      "answers": {
+        "exp_yellow": 100,
+        "chi2": 0.85,
+        "fits": "yes"
+      }
+    },
+    "l2": {
+      "formula": "60/500*100 = 12% RF = 12 cM; XRXr x XRY -> 50% of sons affected",
+      "answers": {
+        "rf_pct": 12,
+        "map_cm": 12,
+        "affected_sons_pct": "50"
+      }
+    },
+    "l3": {
+      "formula": "Aa x Aa -> 25% aa; father->son rules out X-linked; skipped gen proves recessive",
+      "answers": {
+        "carrier_risk_pct": 25,
+        "ruled_out": "xlink",
+        "skipped": "rec"
+      }
+    },
+    "l4": {
+      "formula": "2(4)+1 = 9 classes; AB x O -> A or B only; pink x pink -> discrete packets",
+      "answers": {
+        "classes_k4": 9,
+        "ab_x_o": "aorb",
+        "pink_f2": "packets"
+      }
+    }
+  },
+  "mira_asks": {
+    "total_items": 28,
+    "tiers": {
+      "1": 8,
+      "2": 8,
+      "3": 6,
+      "4": 6
+    }
+  }
+}

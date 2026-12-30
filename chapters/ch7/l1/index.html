@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>VII.1 Pea Counts · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch7 l1">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER VII</a>
+<div class="tb-title"><small>VII.1 · CHAPTER VII · PACKETS, NOT PAINT</small>Pea Counts</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "l1",
+ "idx": 1,
+ "ch": 7,
+ "code": "VII.1",
+ "title": "Pea Counts",
+ "anchor": "Mendel (1866) & 1900 Rediscovery",
+ "crisis": "A useful wall trait skips a generation, then returns in 1 in 4. Pip bets on paint-blending. TRAIT LOG: PRESENT → ABSENT → 1 IN 4.",
+ "nextLabel": "VII.2 · Genes Ride Chromosomes",
+ "toy": {
+  "name": "COUNTING BENCH",
+  "goal": "Tally purple vs yellow corn kernels across small and large samples, build the Punnett square for Pp × Pp, and test goodness-of-fit with chi-square.",
+  "fail": "Small samples (N = 12) fluctuate wildly (like 5:1 or 1:1); only large samples settle reliably near 3:1.",
+  "controls": "Pick CROSS (Pp×Pp / Pp×pp), set SAMPLE N (12–400), click SAMPLE & TALLY, then LOCK IN.",
+  "constraints": "Pp × Pp expects 3:1 (75% purple, 25% yellow); Pp × pp test cross expects 1:1 (50% / 50%).",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Confirm 3:1 on a large cob",
+    "goal": "Select Pp × Pp and SAMPLE N = 400, then click TALLY to see the ratio settle near 3:1."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "See small-sample noise",
+    "goal": "Drop SAMPLE N to 12 on Pp × Pp and click TALLY to watch sampling noise distort the ratio."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Run a 1:1 test cross",
+    "goal": "Switch CROSS to Pp × pp (N = 400) and click TALLY to verify a 1:1 ratio."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Pass chi-square check",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Click TALLY on Pp × Pp at N = 400 and confirm χ² < 3.84 (fits 3:1 by chance)."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "TINY SAMPLE (N=8)",
+   "what": "Counting only 8 kernels produces noisy ratios like 7:1 or 1:1 that hide the true 3:1 probability."
+  }
+ },
+ "field": {
+  "name": "PUNNETT & CHI-SQUARE",
+  "setting": "Tidewell greenhouse bench. Mira hands you a 400-kernel Pp × Pp cob (308 purple, 92 yellow) for expected counts and chi-square verification.",
+  "goal": "Calculate expected yellow kernels (out of 400), compute χ² = Σ(O−E)²/E, and decide whether the cob fits 3:1.",
+  "controls": "Enter expected yellow and χ² (2 d.p.), pick the verdict, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Traits blend like paint!” Mira: “Count enough offspring and chance turns into a pattern.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v7.1",
+  "title": "Discrete Alleles Online.",
+  "entries": [
+   {
+    "tag": "PACKETS",
+    "t": "Traits travel as discrete alleles (Mendel 1866); dominant hides recessive without blending."
+   },
+   {
+    "tag": "PUNNETT",
+    "t": "Pp × Pp yields 1 PP : 2 Pp : 1 pp genotypes (3:1 phenotype); test cross Pp × pp yields 1:1."
+   },
+   {
+    "tag": "STATS",
+    "t": "Small samples look noisy; χ² = Σ(O−E)²/E < 3.84 (df=1, p=0.05) confirms fit."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Find where Mendel’s alleles physically sit on chromosomes (VII.2)."
+   }
+  ],
+  "online": {
+   "card": "MENDELIAN PACKETS · ONLINE",
+   "on": "Alleles, dominance, Punnett probability, chi-square.",
+   "off": "Chromosome linkage, pedigrees, non-Mendelian ratios.",
+   "next": "VII.2 · Genes Ride Chromosomes"
+  }
+ },
+ "cards": [
+  "alleles-dominance",
+  "punnett-prob",
+  "hist-mendel",
+  "dep-blending"
+ ],
+ "prev": null,
+ "next": "../l2/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

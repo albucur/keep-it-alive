@@ -87,3 +87,4 @@
 ## Milestone log note (2026-12-30)
 - **v2.11** pushed to single `build` branch (Ch V · The Code and the Copy 100% complete; `main` stays on v2.8 until full build completes; backups keep 2 newest: `v2.10.tar.gz`, `v2.11.tar.gz`).
 - **v2.12** pushed to single `build` branch (Ch VI · Splitting and Shuffling 100% complete; `main` stays on v2.8 until full build completes; backups keep 2 newest: `v2.11.tar.gz`, `v2.12.tar.gz`).
+- **v2.13** pushed to single `build` branch (Ch VII · Packets, Not Paint 100% complete with §11.6 vector overlays; `main` stays on v2.8 until full build completes; backups keep 2 newest: `v2.12.tar.gz`, `v2.13.tar.gz`).

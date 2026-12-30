@@ -12,7 +12,7 @@
       var head = document.createElement('div'); head.className = 'lc-head';
       head.innerHTML = '<h2>LIFE CODE · ' + cards[0].code + '</h2>';
       head.appendChild(DK.modeToggle(function () { render(false); }));
-      var a = document.createElement('a'); a.className = 'btn ghost small'; a.href = R + 'deck/index.html?from=' + (/^k/.test(lessonId) ? 'ch6' : /^j/.test(lessonId) ? 'ch5' : /^i/.test(lessonId) ? 'ch4' : /^h/.test(lessonId) ? 'ch3' : /^g/.test(lessonId) ? 'ch2' : 'ch1') + lessonId; a.textContent = 'OPEN VAULT'; a.onclick = function () { window.KIA_ADMIN && KIA_ADMIN.remember((/^k/.test(lessonId) ? 'ch6' : /^j/.test(lessonId) ? 'ch5' : /^i/.test(lessonId) ? 'ch4' : /^h/.test(lessonId) ? 'ch3' : /^g/.test(lessonId) ? 'ch2' : 'ch1') + lessonId); };
+      var a = document.createElement('a'); a.className = 'btn ghost small'; a.href = R + 'deck/index.html?from=' + (/^l/.test(lessonId) ? 'ch7' : /^k/.test(lessonId) ? 'ch6' : /^j/.test(lessonId) ? 'ch5' : /^i/.test(lessonId) ? 'ch4' : /^h/.test(lessonId) ? 'ch3' : /^g/.test(lessonId) ? 'ch2' : 'ch1') + lessonId; a.textContent = 'OPEN VAULT'; a.onclick = function () { window.KIA_ADMIN && KIA_ADMIN.remember((/^l/.test(lessonId) ? 'ch7' : /^k/.test(lessonId) ? 'ch6' : /^j/.test(lessonId) ? 'ch5' : /^i/.test(lessonId) ? 'ch4' : /^h/.test(lessonId) ? 'ch3' : /^g/.test(lessonId) ? 'ch2' : 'ch1') + lessonId); };
       head.appendChild(a); root.appendChild(head);
       if (open && anim) {
         var holo = document.createElement('div'); holo.className = 'mira-holo';
@@ -27,8 +27,8 @@
         list.appendChild(el);
         if (!open) return;
         var foot = el.querySelector('.lc-foot');
-        var link = document.createElement('a'); link.className = 'btn ghost small'; link.href = R + 'deck/index.html?from=' + (/^k/.test(lessonId) ? 'ch6' : /^j/.test(lessonId) ? 'ch5' : /^i/.test(lessonId) ? 'ch4' : /^h/.test(lessonId) ? 'ch3' : /^g/.test(lessonId) ? 'ch2' : 'ch1') + lessonId + '#' + c.id; link.textContent = 'IN VAULT ↗';
-        link.onclick = function () { window.KIA_ADMIN && KIA_ADMIN.remember((/^k/.test(lessonId) ? 'ch6' : /^j/.test(lessonId) ? 'ch5' : /^i/.test(lessonId) ? 'ch4' : /^h/.test(lessonId) ? 'ch3' : /^g/.test(lessonId) ? 'ch2' : 'ch1') + lessonId); };
+        var link = document.createElement('a'); link.className = 'btn ghost small'; link.href = R + 'deck/index.html?from=' + (/^l/.test(lessonId) ? 'ch7' : /^k/.test(lessonId) ? 'ch6' : /^j/.test(lessonId) ? 'ch5' : /^i/.test(lessonId) ? 'ch4' : /^h/.test(lessonId) ? 'ch3' : /^g/.test(lessonId) ? 'ch2' : 'ch1') + lessonId + '#' + c.id; link.textContent = 'IN VAULT ↗';
+        link.onclick = function () { window.KIA_ADMIN && KIA_ADMIN.remember((/^l/.test(lessonId) ? 'ch7' : /^k/.test(lessonId) ? 'ch6' : /^j/.test(lessonId) ? 'ch5' : /^i/.test(lessonId) ? 'ch4' : /^h/.test(lessonId) ? 'ch3' : /^g/.test(lessonId) ? 'ch2' : 'ch1') + lessonId); };
         if (l.filed[c.id]) { var t = document.createElement('span'); t.className = 'filed-tag'; t.textContent = 'FILED ✓'; foot.appendChild(t); }
         else {
           var b = document.createElement('button'); b.type = 'button'; b.className = 'btn teal small'; b.textContent = 'FILE IT';
