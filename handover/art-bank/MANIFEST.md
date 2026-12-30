@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **217 / 241** planned slots | Needs re-roll: **0** | Planned: **24** | Chapter IX complete; Pip consistency re-rolls done
+Updated: 2026-12-30 | Approved: **218 / 241** planned slots | Needs re-roll: **0** | Planned: **23** | Chapter IX complete; Pip consistency re-rolls done
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -223,9 +223,9 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch10-sd1` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd1.webp` | approved | 34 | Try 1: 1638 Galileo (elderly, white hair, white beard) compares a slender small bone with a huge thick bone; unlabelled bone sketches; teal bottle. |
 | `ch10-sd2` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd2.webp` | approved | 34 | Try 1: 1661 Malpighi (young, dark brown curly hair, moustache) at an early brass microscope; prepared lung specimen with branching vessels on the table; teal bottle. |
 | `ch10-sd3` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd3.webp` | approved | 34 | Try 1: 1628 Harvey (dark hair, pointed beard) with prepared heart specimen, pendulum, sheet of tally marks; teal bottle. |
-| `ch10-s1-p01` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s1-p02` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s1-p03` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s1-p01` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p01.webp` | planned |  | Try 1 rejected: star patch on Mira's sleeve. Reject saved rejects/ch10-s1-p01-try1.jpg. Retry with stronger plain-clothing wording. |
+| `ch10-s1-p02` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p02.webp` | planned |  | Try 1 rejected: {P} holds a whole glowing cube, not a cut-open big cube with a pale centre; cubes read as glowing glass rather than indicator agar. Pip outfit is correct. Reject saved rejects/ch10-s1-p02-try1.jpg. |
+| `ch10-s1-p03` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p03.webp` | approved | 35 | Try 1: {P} (blue-streaked dark hair) and Mira (dark brown bun) compare a teal hologram of a small cube, a larger cube and a folded frilled sheet; plain clothing. |
 | `ch10-s1-p04` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s1-p05` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s1-p06` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
