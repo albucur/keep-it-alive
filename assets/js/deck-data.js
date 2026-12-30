@@ -3461,7 +3461,7 @@ window.KIA_DECK_DATA = {
   id: 'hist-metchnikoff', lesson: 'r1', code: 'XIII.1', kind: 'HISTORY',
   title: '1882 · Élie Metchnikoff’s Starfish Larvae',
   plain: 'In a seaside room in Messina, Élie Metchnikoff pushed tiny rose thorns into transparent starfish larvae and watched mobile cells swarm and engulf the splinters — revealing phagocytosis.',
-  eq: '\\text{Thorn in transparent larva} \\longrightarrow \\text{Mobile cells swarm & engulf}',
+  eq: '\\text{Thorn in transparent larva} \\longrightarrow \\text{Mobile cells swarm and engulf}',
   eqp: 'Cellular innate immunity was first discovered in a tide-pool echinoderm larva.',
   sym: [{ s: '1882', t: 'Messina observation' }, { s: '1908', t: 'Nobel Prize (shared with Paul Ehrlich)' }],
   who: 'Élie Metchnikoff (1845–1916)',

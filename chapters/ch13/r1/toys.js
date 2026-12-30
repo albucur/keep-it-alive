@@ -1,9 +1,9 @@
 (function () {
   var st = { focus: 'sharp', mag: 400, view: 'smear', sel: 0, hist: false, blurry: false, rbc: false, phag: false, done: false };
   var cells = [
-    { id: 'A', type: 'RBC', x: 165, y: 185, r: 22 },
+    { id: 'A', type: 'RBC', x: 226, y: 180, r: 22 },
     { id: 'B', type: 'PHAG', x: 325, y: 205, r: 34 },
-    { id: 'C', type: 'LYMPH', x: 470, y: 180, r: 29 },
+    { id: 'C', type: 'LYMPH', x: 414, y: 184, r: 29 },
     { id: 'D', type: 'RBC', x: 245, y: 290, r: 22 }
   ];
   var refs = KIACH.toyShell({
