@@ -6007,9 +6007,9 @@
     "refs": [],
     "prompt": "",
     "characters": "Spore",
-    "batch": 54,
-    "status": "needs-reroll",
-    "notes": "NEEDS RE-ROLL (round 24): demoted because Spore has a cartoon face (eyes and smile), against the no-faces-on-creatures rule and the corrected faceless Spore lock in Art Plan 11.12. Demoted image kept in rejects/ch13-open-demoted-round24-cartoon-face.webp. Previous note: Approved try 2. Biosafety bench: stacked agar plates with colonies, plain incubator, brass microscope, tray of blood-smear slides; coral-peach Spore peeks from behind the incubator. Hidden tardigrade not visible at normal size (tiny or absent).",
+    "batch": 59,
+    "status": "approved",
+    "notes": "Approved try 3 (round 24, faceless Spore re-spec). Biosafety bench at night: stacked agar plates, incubator, brass microscope, tray of stained slides. Faceless glossy coral-peach Spore glows beside the incubator, smooth featureless surface, no eyes or mouth. Eyeball: Spore sits beside the incubator rather than peeking from behind it.",
     "created_date": "2026-12-30"
   },
   {
@@ -6026,7 +6026,7 @@
     "characters": "Spore",
     "batch": 55,
     "status": "needs-reroll",
-    "notes": "NEEDS RE-ROLL (round 24): demoted because Spore has a cartoon face (eyes and smile), against the no-faces-on-creatures rule and the corrected faceless Spore lock in Art Plan 11.12. Demoted image kept in rejects/ch13-close-demoted-round24-cartoon-face.webp. Previous note: PLACEHOLDER, re-roll later (round 23). Best of 3 tries: bench close-up, teal-rose Spore, front plate shows a colony inside a faint ring; but clear zones around the disks are not readable, and the savanna deck is barely visible. Try 1 had a dinosaur-skull shadow; try 2 plates lacked lawns and zones.",
+    "notes": "NEEDS RE-ROLL (round 24): demoted because Spore has a cartoon face. Try 4 (round 24) rejected: faceless teal Spore, but plates show disks on bare agar with no lawn and no clear zones. Earlier placeholder try 3 kept in rejects/ch13-close-demoted-round24-cartoon-face.webp (also had a face). Generation limit reached.",
     "created_date": "2026-12-30"
   },
   {
@@ -6149,10 +6149,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Spore, {P}, Mira",
-    "batch": null,
-    "status": "planned",
-    "placeholder": false,
-    "notes": "Planned. Try 1 rejected (round 23): Organism a tiny lump, Mira holds Spore. Try 2 rejected (round 24): faceless Spore hangs as a drip under the chest, not entering a flank scrape. Try 3 rejected: Spore sits on the neck like a growth. 3 tries used.",
+    "batch": 59,
+    "status": "approved",
+    "placeholder": true,
+    "notes": "PLACEHOLDER, re-roll later (round 24). Best of 3 tries: Organism, a small translucent land vertebrate, stands on the savanna deck; faceless lime-green Spore near its flank; {P} and Mira watch. Defect: Spore hangs as a drip under the chest rather than clearly squeezing through a scrape on the flank.",
     "created_date": "2026-12-30"
   },
   {
@@ -6437,10 +6437,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Barry Marshall, Robin Warren",
-    "batch": null,
-    "status": "planned",
+    "batch": 59,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 1 (round 24). Paired 1980s Perth lab: Robin Warren, grey hair, glasses, at microscope with stained biopsy slides; Barry Marshall, dark hair, moustache, holds beaker of cloudy broth. Teal bottles, blank papers.",
     "created_date": "2026-12-30"
   },
   {
@@ -6455,10 +6455,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Spore, {P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 59,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 1 (round 24). Agar plate with lawn, disks and clear zones; faceless teal-rose Spore blob at the bench edge; {P} smiles; Mira holds blank teal tablet. Eyeball: Mira looks thoughtful rather than faintly approving; colony inside a zone not obvious.",
     "created_date": "2026-12-30"
   },
   {

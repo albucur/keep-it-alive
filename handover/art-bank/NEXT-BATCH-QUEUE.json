@@ -1,67 +1,59 @@
 {
-  "queued_at": "2026-12-30 ET (round 23)",
-  "approved_total": "315 / 367 (307 earlier slots + 26 Chapter XIII + 34 Finale, added as planned in round 23)",
-  "chapter_xi": "33/33 approved, 2 placeholders: ch11-s1-p02 (try 6), ch11-s4-p06 (round 21 try 4).",
-  "chapter_xii": "33/33 approved. ch12-s3-p03 approved as scene re-spec (try 5).",
-  "chapter_xiii": "8/26 approved, of which ch13-close is a PLACEHOLDER (try 3, best of 3; clear zones around disks not readable). Remaining 18 story panels unpainted except XIII.1 p01, p02, p03, p06 which each have 1 rejected try.",
-  "finale": "0/34 painted. Specs in Art Plan 11.13.",
-  "placeholders": [
-    "ch11-s1-p02",
-    "ch11-s4-p06",
+ "queued_at": "2026-12-30 ET (round 24)",
+ "approved_total": "332 / 367",
+ "chapter_xiii": "25/26 approved, of which ch13-s1-p01 is a PLACEHOLDER (try 2, best of 3). ch13-close is needs-reroll.",
+ "finale": "0/34 painted. Specs in Art Plan 11.13.",
+ "placeholders": [
+  "ch11-s1-p02",
+  "ch11-s4-p06",
+  "ch13-s1-p01"
+ ],
+ "unreviewed_tries": [],
+ "spore_rule": "Spore is a glossy translucent blob with a smooth featureless surface, NO face, no eyes, no mouth; mood only through colour, glow and shape (Art Plan 11.12, round 24). Prompt wording: 'Spore is a glossy translucent blob with a smooth featureless surface, no face, no eyes, no mouth; its mood shows only through colour, glow and shape.'",
+ "jobs": [
+  {
+   "slots": [
     "ch13-close"
-  ],
-  "unreviewed_tries": [],
-  "jobs": [
-    {
-      "slots": [
-        "ch13-s1-p01"
-      ],
-      "status": "planned",
-      "tries_used": 1,
-      "note": "Try 1 rejected: Organism is a tiny glassy lump held by {P}; Mira holds Spore; no scrape entry. Retry: 'the Organism is a small translucent antelope-like land vertebrate standing on the sand, the same as ch12-close; lime-green Spore stretched thin squeezes through a small pale scuff on its flank; nobody touches Spore'. Refs: ch12-close, ch13-open."
-    },
-    {
-      "slots": [
-        "ch13-s1-p02"
-      ],
-      "status": "planned",
-      "tries_used": 1,
-      "note": "Try 1 rejected: bloody open wound on the model limb; {P} points at the film. Retry: 'a clean smooth plastic model arm with no wound, loosely wrapped in clear cling film; {P} points at the blood-smear slide on the microscope stage'."
-    },
-    {
-      "slots": [
-        "ch13-s1-p03"
-      ],
-      "status": "planned",
-      "tries_used": 1,
-      "note": "Try 1 rejected: no defender cells engulfing invaders; UI-like lines on bench. Retry: 'below the skin layers, large rounded pale defender cells wrap around and swallow small dark invading rods; plain bench surface'."
-    },
-    {
-      "slots": [
-        "ch13-s1-p06"
-      ],
-      "status": "planned",
-      "tries_used": 1,
-      "note": "Try 1 rejected: tablet shows UI graphics. Retry: 'Mira holds a tablet whose screen is one plain blank teal glow, nothing drawn on it'."
-    },
-    {
-      "slots": [
-        "ch13-s1-p04",
-        "ch13-s1-p05",
-        "ch13-s2",
-        "ch13-s3"
-      ],
-      "status": "planned",
-      "tries_used": 0,
-      "note": "Unpainted. Follow Art Plan 11.12."
-    },
-    {
-      "slots": [
-        "ch13-close"
-      ],
-      "status": "placeholder",
-      "note": "Placeholder try 3. Optional later re-roll: plates with clearly readable clear zones around disks and one colony inside a zone, savanna deck visible, teal-rose Spore."
-    }
-  ],
-  "resume_point": "Re-roll ch13-s1-p01, p02, p03, p06 (try 2), then ch13-s1-p04/p05 and XIII.2 onward, from Art Plan 11.12. Finale (11.13) after Chapter XIII."
+   ],
+   "status": "needs-reroll",
+   "tries_used": 1,
+   "note": "Demoted round 24 (cartoon face on Spore). Try 4 rejected: faceless teal Spore but disks on bare agar, no lawn, no clear zones. Retry wording: close-up from above of one large plate covered by a dense pale creamy bacterial lawn; five plain white disks; wide clear round transparent rings around four disks; the fifth ring smaller with one small colony inside it; flattened teal-rose faceless Spore beside the plate; savanna deck blurred behind at night. Refs: ch13-s3-thumb (zones), rejects/ch13-close-try4.jpg."
+  },
+  {
+   "slots": [
+    "fin-open",
+    "fin-close",
+    "fin-s1-thumb",
+    "fin-s2-thumb",
+    "fin-s3-thumb",
+    "fin-s4-thumb",
+    "fin-sd1",
+    "fin-sd2",
+    "fin-sd3",
+    "fin-longnight"
+   ],
+   "status": "planned",
+   "tries_used": 0,
+   "note": "Finale key art, thumbs, Specimen Drawer and Long Night backdrop first. Follow Art Plan 11.13."
+  },
+  {
+   "slots": [
+    "fin-s1",
+    "fin-s2",
+    "fin-s3",
+    "fin-s4"
+   ],
+   "status": "planned",
+   "tries_used": 0,
+   "note": "Finale story panels, 6 per part. Follow Art Plan 11.13."
+  },
+  {
+   "slots": [
+    "ch13-s1-p01"
+   ],
+   "status": "placeholder",
+   "note": "Optional later re-roll: lime-green Spore stretched thin squeezing through a small pale scuff on the Organism's flank (not hanging under the chest)."
+  }
+ ],
+ "resume_point": "Re-roll ch13-close (faceless Spore, readable clear zones), then Finale key art, thumbs, Specimen Drawer, Long Night, then Finale panels."
 }
