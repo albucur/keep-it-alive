@@ -1,7 +1,9 @@
 (function () {
   var st = { adh: 'low', reabs: 'ok', sample: 'A', done: false };
   var refs = KIACH.toyShell({
-    onReset: function () { st.adh = 'low'; st.reabs = 'ok'; st.sample = 'A'; render(); }
+    fx: 'lin',
+    onMission: function () { draw(); },
+    onBreak: function (on) { st.reabs = on ? 'fail' : 'ok'; if (on) refs.pass('M2'); render(); refs.console(on ? 'GLUCOSE SPILL: Reabsorption failed!' : '100% glucose reabsorption restored.', on ? 'bad' : 'good'); }
   });
   var cv = KIACH.canvas(refs.stage, 640, 440, 'Kidney nephron and colorimetric calibration curve');
   var c = cv.ctx;
@@ -71,15 +73,11 @@
         refs.pass('M1'); refs.pass('M2'); refs.pass('M3'); refs.pass('M4');
         KIACH.win(st, refs, 'Verified: HIGH ADH conserves water, 100% glucose reabsorbed, Sample B = 5.0 mM!');
       } else {
-        refs.log('Set ADH=HIGH, GLUCOSE=INTACT, UNKNOWN=SAMPLE B, then LOCK IN.');
+        refs.console('Set ADH=HIGH, GLUCOSE=INTACT, UNKNOWN=SAMPLE B, then LOCK IN.');
       }
       draw();
     };
-    var fail = document.createElement('label'); fail.className = 'fail-tog';
-    fail.innerHTML = '<input type="checkbox" ' + (st.reabs === 'fail' ? 'checked' : '') + '><span>WHAT IF IT FAILS? GLUCOSE SPILL</span>';
-    fail.querySelector('input').onchange = function (e) { st.reabs = e.target.checked ? 'fail' : 'ok'; if (e.target.checked) refs.pass('M2'); render(); };
-    refs.controls.appendChild(fail);
-    draw();
+        draw();
   }
   render();
 })();

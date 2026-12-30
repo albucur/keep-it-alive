@@ -1,7 +1,9 @@
 (function () {
   var st = { fb: 'on', ins: 'bare', size: 'mouse', disturbed: false, done: false };
   var refs = KIACH.toyShell({
-    onReset: function () { st.fb = 'on'; st.ins = 'bare'; st.size = 'mouse'; st.disturbed = false; render(); }
+    fx: 'lin',
+    onMission: function () { draw(); },
+    onBreak: function (on) { st.fb = on ? 'off' : 'on'; st.disturbed = true; if (on) refs.pass('M1'); render(); refs.console(on ? 'FEEDBACK OFF: Core temp drifts unchecked!' : 'Negative feedback restored.', on ? 'bad' : 'good'); }
   });
   var cv = KIACH.canvas(refs.stage, 640, 440, 'Thermostat negative-feedback and insulation lab');
   var c = cv.ctx;
@@ -85,7 +87,7 @@
     acts.querySelector('#dst').onclick = function () {
       st.disturbed = true;
       if (st.fb === 'off') refs.pass('M1');
-      refs.log('Cold pulse applied → core temp ' + coreTemp().toFixed(1) + ' °C.');
+      refs.console('Cold pulse applied → core temp ' + coreTemp().toFixed(1) + ' °C.');
       draw();
     };
     acts.querySelector('#lck').onclick = function () {
@@ -93,15 +95,11 @@
         refs.pass('M1'); refs.pass('M2'); refs.pass('M3'); refs.pass('M4');
         KIACH.win(st, refs, 'Verified: negative feedback + insulation restore 37.0 °C after cold shock!');
       } else {
-        refs.log('Set FEEDBACK=ON, WRAP=WOOL, click DISTURB (-10 °C), then LOCK IN.');
+        refs.console('Set FEEDBACK=ON, WRAP=WOOL, click DISTURB (-10 °C), then LOCK IN.');
       }
       draw();
     };
-    var fail = document.createElement('label'); fail.className = 'fail-tog';
-    fail.innerHTML = '<input type="checkbox" ' + (st.fb === 'off' ? 'checked' : '') + '><span>WHAT IF IT FAILS? FEEDBACK OFF</span>';
-    fail.querySelector('input').onchange = function (e) { st.fb = e.target.checked ? 'off' : 'on'; st.disturbed = true; if (e.target.checked) refs.pass('M1'); render(); };
-    refs.controls.appendChild(fail);
-    draw();
+        draw();
   }
   render();
 })();

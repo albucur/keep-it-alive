@@ -57,51 +57,85 @@ window.KIA_LESSON = {
  "nextLabel": "XI.3 · Holding Temperature",
  "toy": {
   "name": "KIDNEY & CALIBRATION LAB",
-  "goal": "Control nephron glucose reabsorption and ADH water conservation, and read an unknown urine sample’s glucose concentration from a dilution calibration curve.",
-  "fail": "When reabsorption fails (or blood glucose overflows), glucose spills into urine; with low ADH, dilute water is lost fast.",
-  "controls": "Pick REABSORPTION (INTACT / SPILL), ADH (LOW / HIGH), and UNKNOWN SAMPLE (A / B), then LOCK IN.",
-  "constraints": "Calibration standards run 0–10 mM (absorbance = 0.08 × mM).",
+  "goal": "Control nephron glucose reabsorption and ADH water conservation, and read an unknown urine sample from a calibration curve.",
+  "fail": "When reabsorption fails, glucose spills into urine; with low ADH, water is lost fast.",
+  "controls": "Pick ADH (LOW / HIGH), GLUCOSE (INTACT / SPILL), UNKNOWN (A / B), then LOCK IN.",
+  "constraints": "Calibration slope = 0.08 absorbance units per mM glucose.",
   "missions": [
    {
     "id": "M1",
     "label": "M1",
     "title": "Conserve water with ADH",
-    "ask": "Set ADH to HIGH and watch urine concentrate from pale to amber."
+    "goal": "Set ADH to HIGH to concentrate urine and save 99% of water."
    },
    {
     "id": "M2",
     "label": "M2",
-    "title": "Test glucose spill",
-    "ask": "Toggle REABSORPTION to SPILL to see glucose appear in urine."
+    "title": "Trigger glucose spill",
+    "goal": "Toggle GLUCOSE to SPILL to observe diagnostic glucose in urine."
    },
    {
     "id": "M3",
     "label": "M3",
     "title": "Restore 100% reabsorption",
-    "ask": "Set REABSORPTION to INTACT so healthy urine holds 0 mM glucose."
+    "goal": "Set GLUCOSE to INTACT so healthy urine holds 0 mM glucose."
    },
    {
     "id": "M4",
     "label": "M4 · APEX",
     "title": "Read calibration curve",
-    "ask": "Select SAMPLE B (A=0.40 → 5.0 mM) with INTACT + HIGH ADH, then LOCK IN."
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Select SAMPLE B (5.0 mM) with HIGH ADH + INTACT and LOCK IN!"
    }
-  ]
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "GLUCOSE SPILL",
+   "what": "Reabsorption failure leaks glucose directly into urine."
+  }
  },
  "field": {
   "name": "NEPHRON & ADH AUDIT",
-  "time": "3–4 min",
-  "brief": "Savanna deck kidney bench. Mira audits selective reabsorption, ADH osmoregulation, and urine diagnosis.",
-  "goal": "Enter % of filtered glucose reabsorbed in a healthy kidney, pick how ADH conserves water, and diagnose glucose in urine.",
+  "setting": "Savanna deck kidney bench. Mira audits selective reabsorption, ADH osmoregulation, and urine diagnosis.",
+  "goal": "Enter % filtered glucose reabsorbed in a healthy kidney, pick how ADH conserves water, and diagnose glucose in urine.",
   "controls": "Enter %, pick both answers, and LOCK IN.",
-  "stars": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
-  "pip": "Pip: “Just dump all the water out with the waste!” Mira: “On land, you’d dry out by noon.”"
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Just dump all the water out with the waste!” Mira: “On land, you’d dry out by noon.”",
+  "time": "3–4 min"
  },
  "log": {
-  "name": "KIDNEY OSMOREGULATION ONLINE",
-  "summary": "Nephrons filter blood at the glomerulus, selectively reabsorb 100% of glucose, and tune collecting-duct water uptake with ADH.",
-  "next": "Next Shift: XI.3 · Holding Temperature (Thermoregulation & Kleiber Scaling)."
- }
+  "version": "v11.2",
+  "title": "Kidney Osmoregulation Online.",
+  "entries": [
+   {
+    "tag": "NEPHRON",
+    "t": "Glomerulus filters blood; proximal tubule reabsorbs 100% of glucose."
+   },
+   {
+    "tag": "ADH",
+    "t": "Loop of Henle builds a medullary salt gradient; ADH opens aquaporins to save water."
+   },
+   {
+    "tag": "HISTORY",
+    "t": "Claude Bernard’s fasting rabbits & Walter Cannon’s homeostasis."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Hold 37 °C core temperature across hot days and cold nights (XI.3)."
+   }
+  ],
+  "online": {
+   "card": "NEPHRON · ONLINE",
+   "on": "Ultrafiltration, selective reabsorption, Loop of Henle, ADH.",
+   "off": "Thermoregulation.",
+   "next": "XI.3 · Holding Temperature"
+  }
+ },
+ "cards": [
+  "kidney-filtration",
+  "loop-of-henle"
+ ],
+ "prev": "../p1/index.html",
+ "next": "../p3/index.html"
 };
 </script>
 <script src="../../../assets/js/ch1lib.js"></script>

@@ -1,7 +1,9 @@
 (function () {
   var st = { loop: 'on', rec: 'match', quorum: 'high', done: false };
   var refs = KIACH.toyShell({
-    onReset: function () { st.loop = 'on'; st.rec = 'match'; st.quorum = 'high'; render(); }
+    fx: 'lin',
+    onMission: function () { draw(); },
+    onBreak: function (on) { st.loop = on ? 'off' : 'on'; if (on) refs.pass('M1'); render(); refs.console(on ? 'INSULIN LOOP OFF: Blood glucose stuck at 11.5 mM!' : 'Insulin negative feedback restored.', on ? 'bad' : 'good'); }
   });
   var cv = KIACH.canvas(refs.stage, 640, 440, 'Hormone feedback, receptor binding and quorum sensing lab');
   var c = cv.ctx;
@@ -75,15 +77,11 @@
         refs.pass('M1'); refs.pass('M2'); refs.pass('M3'); refs.pass('M4');
         KIACH.win(st, refs, 'Verified: insulin feedback + matching receptors restore 5.0 mM and quorum glow switches ON!');
       } else {
-        refs.log('Set INSULIN=LOOP ON, RECEPTOR=MATCH, QUORUM=CROWDED, then LOCK IN.');
+        refs.console('Set INSULIN=LOOP ON, RECEPTOR=MATCH, QUORUM=CROWDED, then LOCK IN.');
       }
       draw();
     };
-    var fail = document.createElement('label'); fail.className = 'fail-tog';
-    fail.innerHTML = '<input type="checkbox" ' + (st.loop === 'off' ? 'checked' : '') + '><span>WHAT IF IT FAILS? INSULIN LOOP OFF</span>';
-    fail.querySelector('input').onchange = function (e) { st.loop = e.target.checked ? 'off' : 'on'; if (e.target.checked) refs.pass('M1'); render(); };
-    refs.controls.appendChild(fail);
-    draw();
+        draw();
   }
   render();
 })();

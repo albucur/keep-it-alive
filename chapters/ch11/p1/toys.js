@@ -1,7 +1,9 @@
 (function () {
   var st = { mode: 'flex', squeezes: 0, angle: 42, done: false, log: 'ready.' };
   var refs = KIACH.toyShell({
-    onReset: function () { st.mode = 'flex'; st.squeezes = 0; st.angle = 42; render(); }
+    fx: 'lin',
+    onMission: function () { draw(); },
+    onBreak: function (on) { st.mode = on ? 'flex' : 'pair'; st.angle = on ? 115 : 65; render(); refs.console(on ? 'FLEXOR ONLY: Joint stuck bent — muscles cannot push!' : 'Antagonistic pair restored.', on ? 'bad' : 'good'); }
   });
   var cv = KIACH.canvas(refs.stage, 640, 440, 'Bone, joint lever and grip fatigue bench');
   var c = cv.ctx;
@@ -90,7 +92,7 @@
     acts.querySelector('#sqz').onclick = function () {
       st.squeezes = Math.min(6, st.squeezes + 1);
       if (st.mode === 'pair') st.angle = st.angle === 65 ? 115 : 65;
-      refs.log('Squeeze #' + st.squeezes + ': ' + gripForce() + ' kgf (ATP depleting).');
+      refs.console('Squeeze #' + st.squeezes + ': ' + gripForce() + ' kgf (ATP depleting).');
       draw();
     };
     acts.querySelector('#lck').onclick = function () {
@@ -98,16 +100,12 @@
         refs.pass('M1'); refs.pass('M2'); refs.pass('M3'); refs.pass('M4');
         KIACH.win(st, refs, 'Verified: muscles only pull (antagonistic pairs required) and repeated contractions fatigue!');
       } else {
-        refs.log('Switch to PAIR CYCLE and squeeze grip 4+ times, then LOCK IN.');
+        refs.console('Switch to PAIR CYCLE and squeeze grip 4+ times, then LOCK IN.');
       }
       draw();
     };
 
-    var fail = document.createElement('label'); fail.className = 'fail-tog';
-    fail.innerHTML = '<input type="checkbox" ' + (st.mode === 'flex' ? 'checked' : '') + '><span>WHAT IF IT FAILS? FLEXOR ONLY (STUCK)</span>';
-    fail.querySelector('input').onchange = function (e) { st.mode = e.target.checked ? 'flex' : 'pair'; st.angle = e.target.checked ? 115 : 65; render(); };
-    refs.controls.appendChild(fail);
-    draw();
+        draw();
   }
   render();
 })();

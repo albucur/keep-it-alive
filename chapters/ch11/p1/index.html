@@ -57,51 +57,88 @@ window.KIA_LESSON = {
  "nextLabel": "XI.2 · Water on Land",
  "toy": {
   "name": "BONE, JOINT & GRIP LAB",
-  "goal": "Test antagonistic muscle pairs across a skeletal hinge joint, verify why a single muscle gets stuck, and log grip-strength fatigue across repeated squeezes.",
+  "goal": "Test antagonistic muscle pairs across a skeletal hinge joint, verify why a single muscle gets stuck, and log grip-strength fatigue.",
   "fail": "With only the flexor active, the joint bends and cannot return — muscles can only pull, never push.",
-  "controls": "Pick MUSCLE MODE (FLEXOR / EXTENSOR / PAIR CYCLE), click SQUEEZE GRIP repeatedly, then LOCK IN.",
-  "constraints": "Bones act as rigid levers at a joint fulcrum; sarcomeres shorten only by pulling.",
+  "controls": "Pick MUSCLE (FLEXOR / EXTENSOR / PAIR CYCLE), click SQUEEZE GRIP 4+ times, then LOCK IN.",
+  "constraints": "Bones act as levers at a joint fulcrum; sarcomeres shorten only by pulling.",
   "missions": [
    {
     "id": "M1",
     "label": "M1",
     "title": "Bend with flexor",
-    "ask": "Activate FLEXOR ONLY and observe the joint angle lock in flexion."
+    "goal": "Select FLEXOR to bend the joint and see why it stays stuck."
    },
    {
     "id": "M2",
     "label": "M2",
     "title": "Straighten with extensor",
-    "ask": "Switch to EXTENSOR ONLY so the opposing muscle pulls the joint straight."
+    "goal": "Select EXTENSOR so the opposing muscle pulls the joint straight."
    },
    {
     "id": "M3",
     "label": "M3",
     "title": "Run antagonistic pair",
-    "ask": "Switch to PAIR CYCLE so flexor and extensor alternate smoothly."
+    "goal": "Select PAIR CYCLE so flexor and extensor alternate smoothly."
    },
    {
     "id": "M4",
     "label": "M4 · APEX",
     "title": "Log grip fatigue",
-    "ask": "Click SQUEEZE GRIP 4+ times in PAIR CYCLE to observe fatigue drop, then LOCK IN."
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Squeeze grip 4+ times in PAIR CYCLE and LOCK IN!"
    }
-  ]
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "FLEXOR ONLY (STUCK)",
+   "what": "Without an opposing extensor, the bent joint cannot straighten."
+  }
  },
  "field": {
   "name": "LEVER & PULL AUDIT",
-  "time": "3–4 min",
-  "brief": "Savanna deck bench. Mira checks your joint-lever torque math and antagonistic muscle logic.",
+  "setting": "Savanna deck bench. Mira checks your joint-lever torque math and antagonistic muscle logic.",
   "goal": "Compute effort force (N) for a 20 N load at 30 cm with a 5 cm effort arm, pick why muscles come in pairs, and pick what powers sliding filaments.",
   "controls": "Enter effort force (N), pick both answers, and LOCK IN.",
-  "stars": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
-  "pip": "Pip: “Muscles push and pull like little pistons!” Mira: “Pull only. Always.”"
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Muscles push and pull like little pistons!” Mira: “Pull only. Always.”",
+  "time": "3–4 min"
  },
  "log": {
-  "name": "SKELETON & ANTAGONISTIC MUSCLES ONLINE",
-  "summary": "Rigid endoskeleton resists gravity on land; opposing flexor/extensor pairs pull bones across joint levers via ATP-driven actin-myosin sliding.",
-  "next": "Next Shift: XI.2 · Water on Land (Kidney & Osmoregulation)."
- }
+  "version": "v11.1",
+  "title": "Skeleton & Antagonistic Pairs Online.",
+  "entries": [
+   {
+    "tag": "MECHANISM",
+    "t": "Muscles can only pull — opposing flexor/extensor pairs move every reversible joint."
+   },
+   {
+    "tag": "LEVERS",
+    "t": "Bones act as rigid levers pivoting at joint fulcrums (F_effort·d_effort = F_load·d_load)."
+   },
+   {
+    "tag": "HISTORY",
+    "t": "Mary Anning (Lyme Regis) & Tiktaalik (2004) trace vertebrate support onto land."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Stop land dehydration with nephron selective reabsorption & ADH (XI.2)."
+   }
+  ],
+  "online": {
+   "card": "SKELETON · ONLINE",
+   "on": "Endoskeleton, levers, antagonistic pairs, sliding filaments.",
+   "off": "Kidney osmoregulation.",
+   "next": "XI.2 · Water on Land"
+  }
+ },
+ "cards": [
+  "skeleton-support",
+  "levers-joints",
+  "antagonistic-muscles",
+  "sliding-filament",
+  "hist-anning"
+ ],
+ "prev": null,
+ "next": "../p2/index.html"
 };
 </script>
 <script src="../../../assets/js/ch1lib.js"></script>

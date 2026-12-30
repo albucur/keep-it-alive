@@ -57,51 +57,85 @@ window.KIA_LESSON = {
  "nextLabel": "XI.4 · Slow Signals: Hormones & Signalling",
  "toy": {
   "name": "THERMOSTAT LAB",
-  "goal": "Compare insulation wraps, test negative-feedback thermoregulation against cold/heat disturbances, and verify how body size (SA:V & Kleiber’s 0.75 law) drives heat loss.",
-  "fail": "With negative feedback OFF, core temperature drifts away from 37 °C without correction; small bodies with thin insulation cool fastest.",
-  "controls": "Pick FEEDBACK (ON / OFF), INSULATION (BARE / WOOL), and BODY SIZE (MOUSE / DEER), click DISTURB (-10 °C), then LOCK IN.",
-  "constraints": "Target set point is 37.0 °C; metabolic rate scales as M^0.75.",
+  "goal": "Test negative-feedback thermoregulation and insulation against cold shock, and compare Kleiber’s M^0.75 scaling.",
+  "fail": "With feedback OFF, core temperature drifts unchecked away from 37 °C.",
+  "controls": "Pick FEEDBACK (ON / OFF), WRAP (BARE / WOOL), BODY (MOUSE / DEER), click DISTURB (-10 °C), then LOCK IN.",
+  "constraints": "Set point = 37.0 °C; BMR scales as M^0.75.",
   "missions": [
    {
     "id": "M1",
     "label": "M1",
     "title": "Break the loop",
-    "ask": "Set FEEDBACK OFF and click DISTURB to see core temperature drift."
+    "goal": "Set FEEDBACK OFF and click DISTURB to see unchecked temperature drift."
    },
    {
     "id": "M2",
     "label": "M2",
     "title": "Restore negative feedback",
-    "ask": "Turn FEEDBACK ON so effectors oppose drift and pull back to 37 °C."
+    "goal": "Set FEEDBACK ON so effectors oppose the cold shock."
    },
    {
     "id": "M3",
     "label": "M3",
     "title": "Insulate the core",
-    "ask": "Switch INSULATION from BARE to WOOL to cut heat loss rate."
+    "goal": "Switch WRAP to WOOL to slow surface heat loss."
    },
    {
     "id": "M4",
     "label": "M4 · APEX",
-    "title": "Hold steady in the cold",
-    "ask": "With FEEDBACK ON + WOOL + DEER, click DISTURB to verify return to 37.0 °C, then LOCK IN."
+    "title": "Hold 37.0 °C",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> With FEEDBACK ON + WOOL + DISTURB, verify 37.0 °C and LOCK IN!"
    }
-  ]
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "FEEDBACK OFF",
+   "what": "Without negative feedback, effectors never oppose core drift."
+  }
  },
  "field": {
   "name": "FEEDBACK & SCALING AUDIT",
-  "time": "3–4 min",
-  "brief": "Savanna deck thermostat bench. Mira checks Kleiber’s scaling exponent and negative-feedback thermoregulation.",
+  "setting": "Savanna deck thermostat bench. Mira checks Kleiber’s scaling exponent and negative-feedback thermoregulation.",
   "goal": "Enter Kleiber’s metabolic scaling exponent (0.75), pick what negative feedback does, and explain why small endotherms eat more per kg.",
   "controls": "Enter exponent, pick both answers, and LOCK IN.",
-  "stars": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
-  "pip": "Pip: “Warm-blooded means always hot, no matter what!” Mira: “Steady means correcting, constantly.”"
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Warm-blooded means always hot, no matter what!” Mira: “Steady means correcting, constantly.”",
+  "time": "3–4 min"
  },
  "log": {
-  "name": "NEGATIVE-FEEDBACK THERMOREGULATION ONLINE",
-  "summary": "Receptors, hypothalamus set point (37 °C), and effectors (shivering, sweating, vasomotion) hold steady core temperature while Kleiber’s M^0.75 law governs metabolic cost.",
-  "next": "Next Shift: XI.4 · Slow Signals: Hormones & Signalling."
- }
+  "version": "v11.3",
+  "title": "Thermoregulation & Kleiber Scaling Online.",
+  "entries": [
+   {
+    "tag": "FEEDBACK",
+    "t": "Receptors → Hypothalamus (37 °C set point) → Effectors oppose drift."
+   },
+   {
+    "tag": "SCALING",
+    "t": "Max Kleiber (1932): BMR ∝ M^0.75; small endotherms burn more per kg."
+   },
+   {
+    "tag": "INSULATION",
+    "t": "Fur, feathers, vasoconstriction, and countercurrent heat exchange cut heat loss."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Coordinate distant organs with hormones & cell signalling (XI.4)."
+   }
+  ],
+  "online": {
+   "card": "THERMOSTAT · ONLINE",
+   "on": "Negative feedback, 37 °C set point, Kleiber M^0.75 scaling.",
+   "off": "Hormonal signalling.",
+   "next": "XI.4 · Slow Signals"
+  }
+ },
+ "cards": [
+  "thermoregulation-feedback",
+  "metabolic-scaling"
+ ],
+ "prev": "../p2/index.html",
+ "next": "../p4/index.html"
 };
 </script>
 <script src="../../../assets/js/ch1lib.js"></script>

@@ -57,51 +57,87 @@ window.KIA_LESSON = {
  "nextLabel": "Chapter XI · MIRA ASKS",
  "toy": {
   "name": "HORMONE & SIGNALLING LAB",
-  "goal": "Restore blood glucose to 5 mM using insulin/glucagon feedback, match target receptors, trigger bacterial quorum sensing at high density, and test seedling phototropism.",
-  "fail": "With feedback OFF, post-meal glucose stays stuck high; mismatched receptors give zero response; capping the seedling tip stops bending.",
-  "controls": "Pick INSULIN LOOP (ON / OFF), RECEPTOR (MATCH / MISMATCH), and QUORUM DENSITY (LOW / HIGH), then LOCK IN.",
-  "constraints": "Set point = 5.0 mM blood glucose; quorum glow switches ON above threshold density.",
+  "goal": "Restore blood glucose to 5 mM using insulin feedback, match target receptors, and trigger quorum sensing.",
+  "fail": "With insulin feedback OFF or mismatched receptors, blood glucose stays stuck at 11.5 mM.",
+  "controls": "Pick INSULIN (LOOP ON / OFF), RECEPTOR (MATCH / MISMATCH), QUORUM (SPARSE / CROWDED), then LOCK IN.",
+  "constraints": "Blood glucose set point = 5.0 mM; quorum glow switches ON at high density.",
   "missions": [
    {
     "id": "M1",
     "label": "M1",
     "title": "Observe runaway glucose",
-    "ask": "Set INSULIN LOOP OFF to watch post-meal blood glucose stay at 11.5 mM."
+    "goal": "Set INSULIN to LOOP OFF to see post-meal glucose stay high."
    },
    {
     "id": "M2",
     "label": "M2",
     "title": "Match target receptor",
-    "ask": "Set RECEPTOR to MATCH so target cells respond to the blood-borne hormone."
+    "goal": "Set RECEPTOR to MATCH so target cells respond to insulin."
    },
    {
     "id": "M3",
     "label": "M3",
     "title": "Hit quorum threshold",
-    "ask": "Set QUORUM DENSITY to HIGH so autoinducers switch bioluminescence ON."
+    "goal": "Set QUORUM to CROWDED so bacterial colonies switch glow ON."
    },
    {
     "id": "M4",
     "label": "M4 · APEX",
     "title": "Restore 5.0 mM set point",
-    "ask": "With INSULIN LOOP ON + MATCH + HIGH QUORUM, click LOCK IN."
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> With LOOP ON + MATCH + CROWDED, LOCK IN!"
    }
-  ]
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "INSULIN LOOP OFF",
+   "what": "Broken hormonal feedback leaves blood glucose dangerously high."
+  }
  },
  "field": {
   "name": "GLUCOSE & AUXIN AUDIT",
-  "time": "3–4 min",
-  "brief": "Savanna deck signalling bench. Mira audits insulin/glucagon homeostasis, receptor specificity, and plant phototropism.",
+  "setting": "Savanna deck signalling bench. Mira audits insulin/glucagon homeostasis, receptor specificity, and plant phototropism.",
   "goal": "Enter normal blood glucose set point (~5 mM), pick which hormone lowers high glucose, and explain why auxin bends shoots toward light.",
   "controls": "Enter set point (mM), pick both answers, and LOCK IN.",
-  "stars": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
-  "pip": "Pip: “All body messages travel along nerves!” Mira: “Then how does a plant bend toward light?”"
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “All body messages travel along nerves!” Mira: “Then how does a plant bend toward light?”",
+  "time": "3–4 min"
  },
  "log": {
-  "name": "HORMONAL & CHEMICAL SIGNALLING ONLINE",
-  "summary": "Hormones ride the bloodstream to matching receptors; insulin and glucagon hold blood glucose near 5 mM; bacteria use quorum sensing and plants bend toward light via auxin.",
-  "next": "Chapter XI complete! Open MIRA ASKS · Chapter Rounds."
- }
+  "version": "v11.4",
+  "title": "Hormones, Quorum Sensing & Phototropism Online.",
+  "entries": [
+   {
+    "tag": "ENDOCRINE",
+    "t": "Hormones travel in blood to any target cell with matching receptors."
+   },
+   {
+    "tag": "GLUCOSE",
+    "t": "Insulin lowers high glucose; glucagon raises low glucose around ~5 mM."
+   },
+   {
+    "tag": "HISTORY",
+    "t": "Bayliss & Starling (1902), Banting & Best (1921), Darwin & Went (auxin)."
+   },
+   {
+    "tag": "NEXT",
+    "t": "All four Chapter XI Shifts complete — open MIRA ASKS · Chapter Rounds!"
+   }
+  ],
+  "online": {
+   "card": "SIGNALLING · ONLINE",
+   "on": "Hormones, receptors, insulin/glucagon, quorum sensing, auxin.",
+   "off": "Fast neural spikes (Ch XII).",
+   "next": "Chapter XI · MIRA ASKS"
+  }
+ },
+ "cards": [
+  "hormones-receptors",
+  "blood-glucose-control",
+  "quorum-sensing",
+  "hist-banting-best"
+ ],
+ "prev": "../p3/index.html",
+ "next": "../ride.html"
 };
 </script>
 <script src="../../../assets/js/ch1lib.js"></script>
