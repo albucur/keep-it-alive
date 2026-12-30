@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **150 / 175** planned slots | Needs re-roll: **0**
+Updated: 2026-12-30 | Approved: **164 / 175** planned slots | Needs re-roll: **1**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -155,23 +155,23 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch07-s4-p04` | ch07 | VII.4 | HISTORICAL | HIST | `assets/art/ch07/ch07-s4-p04.webp` | approved | 25 | Approved on try 1: 1901 Vienna Karl Landsteiner (clean-shaven, early thirties, dark suit) with red serum flask and glass dishes showing grainy clumping vs smooth pools; teal bottle, tally marks only. |
 | `ch07-s4-p05` | ch07 | VII.4 | HISTORICAL | HIST | `assets/art/ch07/ch07-s4-p05.webp` | approved | 25 | Approved on try 1: 1909 Svalöv Herman Nilsson-Ehle in tweed suit arranging wheat ears & kernels from white through pink to deep red; teal bottle, tally marks only. (Eyeball note: hair reads silvery-grey rather than mid-30s brown.) |
 | `ch07-s4-p06` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p06.webp` | approved | 25 | Approved on try 1 (re-specced): {P} holding clean white porcelain 3-well blood-typing slide (2 smooth ruby drops, 1 grainy clumped drop, zero text), Mira with blank teal tablet, flower tray; DFN greenhouse. |
-| `ch08-open` | ch08 | Key Art | LAB | DFN | `assets/art/ch08/ch08-open.webp` | planned |  | Try 1 rejected: tiny UI/text sidebar lines along left/right edges of the monitor screen. 2 tries left (request full-bleed edge-to-edge cell image on monitor, zero UI bars). |
-| `ch08-close` | ch08 | Key Art | LAB | DFN | `assets/art/ch08/ch08-close.webp` | planned |  |  |
-| `ch08-s1-thumb` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-thumb.webp` | planned |  |  |
-| `ch08-s2-thumb` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-thumb.webp` | planned |  |  |
+| `ch08-open` | ch08 | Key Art | LAB | DFN | `assets/art/ch08/ch08-open.webp` | approved | 28 | Approved on try 2: full-bleed cutaway cell on monitor with no UI sidebars; tall brass EM column, sample-grid case, subtle tardigrade on side micrograph; DFN, zero text. |
+| `ch08-close` | ch08 | Key Art | LAB | DFN | `assets/art/ch08/ch08-close.webp` | needs-reroll | 28 | Needs re-roll: 3 tries failed. Try 1 text-like labels on monitor; try 2 lettered chest patch on vest; try 3 star patch on Mira sleeve plus vest patch. Next: fresh approach, e.g. view from behind so clothing fronts are hidden, monitor shows only wordless cell paintings. |
+| `ch08-s1-thumb` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-thumb.webp` | approved | 28 | Approved on try 1: darkfield lens view, tiny teal rod bacteria beside one much larger eukaryotic cell with nucleus; scale is app overlay; zero text. |
+| `ch08-s2-thumb` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-thumb.webp` | approved | 28 | Approved on try 1: lengthwise-cut mitochondrion with double membrane and folded cristae in silver-teal light; zero text. |
 | `ch08-s3-thumb` | ch08 | VIII.3 | LAB | DFN | `assets/art/ch08/ch08-s3-thumb.webp` | approved | 27 | Approved on try 1: methylene-blue stained cheek cells with crisp cobalt-blue nuclei on glass slide, dropper bottles, brass microscope objective; DFN, zero text. |
-| `ch08-sd1` | ch08 | Specimen Drawer | HIST | HIST | `assets/art/ch08/ch08-sd1.webp` | planned |  |  |
-| `ch08-sd2` | ch08 | Specimen Drawer | HIST | HIST | `assets/art/ch08/ch08-sd2.webp` | planned |  |  |
-| `ch08-sd3` | ch08 | Specimen Drawer | HIST | HIST | `assets/art/ch08/ch08-sd3.webp` | planned |  |  |
-| `ch08-s1-p01` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p01.webp` | planned |  |  |
-| `ch08-s1-p02` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p02.webp` | planned |  |  |
-| `ch08-s1-p03` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p03.webp` | planned |  |  |
-| `ch08-s1-p04` | ch08 | VIII.1 | HIST | HIST | `assets/art/ch08/ch08-s1-p04.webp` | planned |  |  |
-| `ch08-s1-p05` | ch08 | VIII.1 | HIST | HIST | `assets/art/ch08/ch08-s1-p05.webp` | planned |  |  |
-| `ch08-s1-p06` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p06.webp` | planned |  |  |
-| `ch08-s2-p01` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-p01.webp` | planned |  |  |
-| `ch08-s2-p02` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-p02.webp` | planned |  |  |
-| `ch08-s2-p03` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-p03.webp` | planned |  |  |
+| `ch08-sd1` | ch08 | Specimen Drawer | HIST | HIST | `assets/art/ch08/ch08-sd1.webp` | approved | 28 | Approved on try 3: Lynn Margulis, late twenties, dark wavy hair, cardigan, microscope and mitochondria micrograph prints, blank papers, teal bottle. Tries 1-2 rejected for faint tally/stamp marks and a handwritten wall chart. |
+| `ch08-sd2` | ch08 | Specimen Drawer | HIST | HIST | `assets/art/ch08/ch08-sd2.webp` | approved | 28 | Approved on try 2: young Schleiden and Schwann (dark hair), two brass microscopes, plant slides, blank notebooks, teal bottle. Try 1 rejected for letter-like marks in the notebook. |
+| `ch08-sd3` | ch08 | Specimen Drawer | HIST | HIST | `assets/art/ch08/ch08-sd3.webp` | approved | 28 | Approved on try 3: George Palade, early forties, dark hair, lab coat, towering EM column, membrane micrograph plate, teal bottle. Tries 1-2 rejected for ruled notebook lines and letter-like marks on the column. |
+| `ch08-s1-p01` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p01.webp` | approved | 28 | Approved on try 2: {P} and Mira concerned before the monitor showing the Organism sphere with stalled teal buds; plain vest. Try 1 rejected for a lettered chest patch on the vest. |
+| `ch08-s1-p02` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p02.webp` | approved | 28 | Approved on try 1: Pip shrugging dismissively, {P} frowning, Mira unimpressed; bench monitor shows tiny bacteria beside a larger cell; DFN. |
+| `ch08-s1-p03` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p03.webp` | approved | 28 | Approved on try 1: small bright-rimmed sphere and giant pale sphere hologram over a glowing bench panel, {P} and Mira studying; zero text. |
+| `ch08-s1-p04` | ch08 | VIII.1 | HIST | HIST | `assets/art/ch08/ch08-s1-p04.webp` | approved | 28 | Approved on try 1: 1967 Lynn Margulis (late twenties, dark wavy hair, cardigan) at typewriter with blank sheet and blank manuscript stacks; zero text. |
+| `ch08-s1-p05` | ch08 | VIII.1 | HIST | HIST | `assets/art/ch08/ch08-s1-p05.webp` | approved | 28 | Approved on try 1: two dark-haired biochemists comparing a bacterium micrograph with a mitochondrion-packed cell micrograph; blank papers; zero text. |
+| `ch08-s1-p06` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p06.webp` | approved | 28 | Approved on try 1: {P} smiling with realisation beside the compound microscope, Mira holding blank teal tablet; DFN. |
+| `ch08-s2-p01` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-p01.webp` | approved | 28 | Approved on try 1: monitor shows a translucent host cell holding a glowing amber bacterium pinching in two; {P} surprised, Mira watchful; zero text. |
+| `ch08-s2-p02` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-p02.webp` | planned |  | Try 1 rejected: Pip has blue streaks in his hair (only {P} may have blue). 2 tries left; stress Pip hair is plain curly brown with zero blue. |
+| `ch08-s2-p03` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-p03.webp` | approved | 28 | Approved on try 1: hologram of a cut-open mitochondrion with a glowing golden circular DNA ring, {P} and Mira studying it; zero text. |
 | `ch08-s2-p04` | ch08 | VIII.2 | HIST | HIST | `assets/art/ch08/ch08-s2-p04.webp` | planned |  |  |
 | `ch08-s2-p05` | ch08 | VIII.2 | HIST | HIST | `assets/art/ch08/ch08-s2-p05.webp` | planned |  |  |
 | `ch08-s2-p06` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-p06.webp` | planned |  |  |
