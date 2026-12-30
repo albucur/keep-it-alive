@@ -5233,8 +5233,9 @@
     "status": "approved",
     "batch": 42,
     "created_date": null,
-    "notes": "Approved try 2. Teal hologram of the Organism as a small land vertebrate with glowing dots along its body; the skin-to-core ring reads as a dotted line (overlay carries the loop).",
-    "characters": "{P}, Mira"
+    "notes": "Approved try 2. Teal hologram of the Organism as a small land vertebrate with glowing dots along its body; the skin-to-core ring reads as a dotted line (overlay carries the loop). | Round 28: kept, re-roll not better (try 2: wavy bead chain inside the body, not a closed skin-to-core loop).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch11-s3-p04",
@@ -5434,10 +5435,11 @@
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
     "status": "approved",
-    "batch": 44,
+    "batch": 65,
     "created_date": null,
-    "notes": "Approved try 1. Savanna deck at night, DFN; translucent antelope-like Organism mid-leap with glowing teal nerve pathway, segmented brighter along the spine; predator shadow (crocodile-like) on the sand; no people, no text.",
-    "characters": "None"
+    "notes": "Round 28 edit pass: the predator shadow is now a big-cat shape with no teeth and no crocodile jaws. Clearly better.",
+    "characters": "None",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch12-s1-thumb",
@@ -5482,10 +5484,11 @@
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
     "status": "approved",
-    "batch": 44,
+    "batch": 65,
     "created_date": null,
-    "notes": "Approved try 1. Model brain, eye model and reflex hammer on the neuro-lab bench; warm lamp, cool fill; no text.",
-    "characters": "None"
+    "notes": "Round 28 re-roll (try 2): the eye model is now a cutaway hemisphere showing lens, inside and retina, with the brain and reflex hammer kept. Clearly better (previously a whole eyeball).",
+    "characters": "None",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch12-s4-thumb",
@@ -5498,10 +5501,11 @@
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
     "status": "approved",
-    "batch": 44,
+    "batch": 65,
     "created_date": null,
-    "notes": "Approved try 1. Choice chamber, damp dark left side and dry lit right side, realistic woodlice; no text.",
-    "characters": "None"
+    "notes": "Round 28 re-roll: a dense crowd of woodlice on the damp dark side and a single woodlouse on the dry lit side. Clearly better (previously woodlice on both sides).",
+    "characters": "None",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch12-sd1",
@@ -5721,10 +5725,11 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "status": "approved",
-    "batch": 50,
+    "batch": 65,
     "created_date": null,
-    "notes": "Approved try 2. Hologram of two nerve-ending tips facing each other across a clear empty gap, golden messenger spheres crossing; {P} and Mira study it. Mira sleeveless olive vest, plain. Eyeball: receptor cups on the far side are subtle.",
-    "characters": "{P}, Mira"
+    "notes": "Round 28 re-roll: the right nerve ending now shows clear cup-shaped receptor pockets with the golden messenger spheres settling into them. Clearly better on the noted flaw (receptor cups subtle). Eyeball: Mira is sleeveless here, as in the previous image.",
+    "characters": "{P}, Mira",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch12-s2-p04",
@@ -5773,10 +5778,11 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "status": "approved",
-    "batch": 50,
+    "batch": 65,
     "created_date": null,
-    "notes": "Approved try 1. Two-heart flasks on the bench; {P} smiles tapping a rhythm; Mira holds blank teal tablet. Eyeball: Mira looks neutral/serious rather than faintly approving.",
-    "characters": "{P}, Mira"
+    "notes": "Round 28 edit pass: same composition, flasks and boy; Mira now has a faint approving closed-mouth smile and wears long olive sleeves. Clearly better.",
+    "characters": "{P}, Mira",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch12-s3-p01",
@@ -5793,10 +5799,11 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "status": "approved",
-    "batch": 51,
+    "batch": 65,
     "created_date": null,
-    "notes": "Approved try 3. Open savanna at night: leopard crouches in grass behind-left; the Organism, a translucent young antelope, stands with its back to the leopard, head turned right, unaware; dry twig at its hind flank; {P} and Mira watch behind a rail, worried. Eyeball: Organism reads as a young antelope; twig lies near rather than clearly touching the flank.",
-    "characters": "{P}, Mira"
+    "notes": "Round 28 re-roll: the dry twig now touches the Organism's hind flank; leopard crouching at left, {P} and Mira watching from the rail. Clearly better on the noted flaw (twig near but not touching).",
+    "characters": "{P}, Mira",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch12-s3-p02",
@@ -5908,8 +5915,9 @@
     "status": "approved",
     "batch": 51,
     "created_date": null,
-    "notes": "Approved try 1. Organism hesitates at the mouth of a sheltered rock hollow, open sand to the right; {P} and Mira lean in, concerned. Eyeball: glow flicker is subtle.",
-    "characters": "{P}, Mira"
+    "notes": "Approved try 1. Organism hesitates at the mouth of a sheltered rock hollow, open sand to the right; {P} and Mira lean in, concerned. Eyeball: glow flicker is subtle. | Round 28: kept, re-roll not better (glow still fairly even, flicker not clearer).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch12-s4-p02",
@@ -5999,10 +6007,11 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "status": "approved",
-    "batch": 52,
+    "batch": 65,
     "created_date": null,
-    "notes": "Approved try 1. Choice chamber with woodlice on the damp side; {P} smiles; Mira holds blank teal tablet. Eyeball: Mira looks serious rather than faintly approving.",
-    "characters": "{P}, Mira"
+    "notes": "Round 28 edit pass: same composition and choice chamber; Mira now has a faint approving smile. Clearly better.",
+    "characters": "{P}, Mira",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch13-open",
@@ -6018,8 +6027,9 @@
     "characters": "Spore",
     "batch": 59,
     "status": "approved",
-    "notes": "Approved try 3 (round 24, faceless Spore re-spec). Biosafety bench at night: stacked agar plates, incubator, brass microscope, tray of stained slides. Faceless glossy coral-peach Spore glows beside the incubator, smooth featureless surface, no eyes or mouth. Eyeball: Spore sits beside the incubator rather than peeking from behind it.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 3 (round 24, faceless Spore re-spec). Biosafety bench at night: stacked agar plates, incubator, brass microscope, tray of stained slides. Faceless glossy coral-peach Spore glows beside the incubator, smooth featureless surface, no eyes or mouth. Eyeball: Spore sits beside the incubator rather than peeking from behind it. | Round 28: kept, re-roll not better (Spore still beside the incubator, no tardigrade visible).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch13-close",
@@ -6035,8 +6045,9 @@
     "characters": "Spore",
     "batch": 60,
     "status": "approved",
-    "notes": "Approved try 5 (round 25, faceless Spore). Close-up of one agar plate with a pale bacterial lawn, five plain white disks, clear round zones around them; flattened faceless teal Spore beside the plate; savanna and acacias behind at night. Eyeball: the fifth disk is small but no colony is visible inside its zone.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 5 (round 25, faceless Spore). Close-up of one agar plate with a pale bacterial lawn, five plain white disks, clear round zones around them; flattened faceless teal Spore beside the plate; savanna and acacias behind at night. Eyeball: the fifth disk is small but no colony is visible inside its zone. | Round 28: kept, re-roll not better (fifth disk now full size but Spore became a flat blue disk and colonies in the zone are not clear).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch13-s1-thumb",
@@ -6320,11 +6331,12 @@
     "refs": [],
     "prompt": "",
     "characters": "Edward Jenner, James Phipps, Sarah Nelmes",
-    "batch": 58,
+    "batch": 65,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Jenner, boy James Phipps seated, milkmaid Sarah Nelmes; vials, lancet laid down, teal bottle. Eyeball: Sarah does not clearly show her hand; the boy looks a little older than eight.",
-    "created_date": "2026-12-30"
+    "notes": "Round 28 edit pass: Sarah's hand is now visible on the table beside the bottle. Clearly better.",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch13-s2-p05",
