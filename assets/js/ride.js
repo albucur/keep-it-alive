@@ -63,9 +63,10 @@
   window.KIA_RIDE_ENGINE = { rng: rng, draw: draw, params: params, stagesFor: stagesFor, checkNum: checkNum, correctFor: correctFor, keyFor: keyFor, parseNum: parseNum, hash: hash };
   var root = document.getElementById('ride-root');
   /* v2.5: one engine serves every chapter; the page's data-ride names the chapter (ch1 default). */
-  var CHL = CHN === 2 ? 'CHAPTER II' : 'CHAPTER I';
   if (!root) return;
-  var _ra = document.documentElement && document.documentElement.getAttribute('data-ride'); var CHN = _ra === 'ch3' ? 3 : _ra === 'ch2' ? 2 : 1;
+  var _ra = document.documentElement && document.documentElement.getAttribute('data-ride');
+  var CHN = _ra === 'ch4' ? 4 : _ra === 'ch3' ? 3 : _ra === 'ch2' ? 2 : 1;
+  var CHL = CHN === 4 ? 'CHAPTER IV' : CHN === 3 ? 'CHAPTER III' : CHN === 2 ? 'CHAPTER II' : 'CHAPTER I';
   /* ---------------- page UI ---------------- */
   var R = K.root(), RUN = null;
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }

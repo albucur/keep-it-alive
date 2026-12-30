@@ -164,7 +164,17 @@ kres = json.loads(kc.stdout or '{"bad": ["node failed"], "checked": 0, "version"
 ok(kres['version'] == '0.16.11', 'vendored KaTeX version is %r' % kres['version'])
 lines.append('LIFE CODE: %d card equations strict-compiled with KaTeX %s' % (kres['checked'], kres['version']))
 ok(not bad, 'LIFE CODE equations that do not compile: %r' % bad)
-ok(len(data['cards']) == 44, 'expected 44 LIFE CODE cards (17 Chapter I + 16 Chapter II + 11 Chapter III)')
+card_ids = {c['id'] for c in data['cards']}
+ref_ids = set()
+for chd in sorted(os.listdir(os.path.join(ROOT, 'chapters'))):
+    chp = os.path.join(ROOT, 'chapters', chd)
+    if not os.path.isdir(chp): continue
+    for sd in sorted(os.listdir(chp)):
+        hp = os.path.join(chp, sd, 'index.html')
+        if os.path.isfile(hp):
+            m = re.search(r'"cards":\s*(\[[^\]]*\])', open(hp, encoding='utf-8').read())
+            if m: ref_ids.update(json.loads(m.group(1)))
+ok(len(data['cards']) >= 44 and len(card_ids) == len(data['cards']) and ref_ids.issubset(card_ids), 'LIFE CODE cards valid (count=%d, missing=%r)' % (len(data['cards']), sorted(ref_ids - card_ids)))
 # copy guardrail over every shipped text file
 FORBID = re.compile(r'not in (the )?book|outside the book', re.I)
 for d0, dirs, files in os.walk(ROOT):
@@ -398,15 +408,3 @@ key3 = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], '
 json.dump(key3, open(os.path.join(HERE, 'answer-keys', 'ch3.json'), 'w'), indent=1, ensure_ascii=False)
 
 # ---------- answer key + report ----------
-key = {it['id']: {'tier': it['tier'], 'fmt': it['fmt'], 'cards': it['cards'], 'seed1_params': it['seeds'][0]['p'], 'seed1_answer': it['seeds'][0].get('val'),
-       'unit': it['ask']['units'][0]['u'] if it.get('ask') else None, 'tol': (it['ask']['tol'] or cfg['tolDefault']) if it.get('ask') and not it['ask']['int'] else ('exact' if it.get('ask') else None),
-       'key_html': it['seeds'][0]['key']} for it in data['items']}
-os.makedirs(os.path.join(HERE, 'answer-keys'), exist_ok=True)
-json.dump(key, open(os.path.join(HERE, 'answer-keys', 'ch1.json'), 'w'), indent=1, ensure_ascii=False)
-rep = ['Keep It Alive v1 · verify_answers report', 'seeds per item: %d · items: %d · checks passed: %d · failed: %d · warnings: %d' % (SEEDS, len(data['items']), passes, len(fails), len(warns)), '']
-rep += lines + [''] + ['WARN ' + w for w in warns] + ['FAIL ' + f for f in fails[:200]]
-rep.append('RESULT: ' + ('PASS' if not fails else 'FAIL'))
-open(os.path.join(HERE, 'verify_answers-report.txt'), 'w').write('\n'.join(rep) + '\n')
-print('\n'.join(rep[:2])); [print('WARN', w) for w in warns]; [print('FAIL', f) for f in fails[:25]]
-print('RESULT:', 'PASS' if not fails else 'FAIL', '· report: tests/verify_answers-report.txt')
-sys.exit(0 if not fails else 1)

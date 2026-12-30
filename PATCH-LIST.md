@@ -1,5 +1,9 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.10 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
+- [x] **Chapter IV · Catching Light 100% complete** (33 art assets, 4 Shifts, 4 zero-scroll Wet Labs, 4 Field Trials, 13 LIFE CODE cards, 3 Specimen Drawer records, 28 MIRA ASKS items).
+- [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match `DEMO_HASH` in `assets/js/admin.js` (verified no match across raw/strip/lower/upper/nospace variants). Left `admin.js` untouched; please confirm which passcode is right.
+
 ## v2.9 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
 - [x] **Chapter III dedicated story panels wired (24/24)** across Shifts III.1–III.4, plus fixed missing `KIACH.mountStory` call and Pip's speaker class (`"f"`).
 - [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match the SHA-256 `DEMO_HASH` stored in `assets/js/admin.js` (causing 3 `demo-unlock` checks in `tools/test_v2.py` to fail). `admin.js` was left unchanged so Alex's iPad passcode stays intact.

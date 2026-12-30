@@ -28,7 +28,7 @@
     sol: function () { return ['Atmospheric CO₂ supplies the carbon backbone of plant dry mass.']; } },
 
   { id: 'C4T2', tier: 'tide', fmt: 'tools', title: 'Chromatography Rf value', cards: ['pigments-rf'], heavy: 0,
-    gen: function (R) { var front = [80, 100][Math.floor(R() * 2)]; var rf = [0.30, 0.45, 0.65, 0.90][Math.floor(R() * 4)]; var d = Math.round(front * rf); return { d: d, front: front, rf: d / front }; },
+    gen: function (R) { var front = [80, 100][Math.floor(R.next() * 2)]; var rf = [0.30, 0.45, 0.65, 0.90][Math.floor(R.next() * 4)]; var d = Math.round(front * rf); return { d: d, front: front, rf: d / front }; },
     text: function (p) { return 'On a leaf chromatogram, a pigment band travelled ' + p.d + ' mm from the origin while the solvent front travelled ' + p.front + ' mm. Compute its Rf value.'; },
     mira: 'Divide pigment distance by solvent-front distance.',
     ask: { label: 'Rf', units: U.rf, val: function (p) { return p.rf; }, tol: 0.02, dp: 2 },
@@ -114,42 +114,42 @@
 
   /* ===================== REEF (8 seeded items, draw 4, pass 3) ===================== */
   { id: 'C4R1', tier: 'reef', fmt: 'tools', title: 'Potometer water uptake rate', cards: ['cohesion-tension'], heavy: 1,
-    gen: function (R) { var dx = 12 + Math.floor(R() * 25); var dt = 2 + Math.floor(R() * 5); return { dx: dx, dt: dt, q: Math.PI * 1 * 1 * dx / dt }; },
+    gen: function (R) { var dx = 12 + Math.floor(R.next() * 25); var dt = 2 + Math.floor(R.next() * 5); return { dx: dx, dt: dt, q: Math.PI * 1 * 1 * dx / dt }; },
     text: function (p) { return 'In a bubble potometer with capillary inner radius r = 1 mm, the air bubble moves ' + p.dx + ' mm in ' + p.dt + ' min. Compute the water uptake rate Q = π·r²·Δx / Δt in mm³/min.'; },
     mira: 'Cylinder volume is π·r²·Δx, then divide by time.',
     ask: { label: 'Q', units: U.mm3m, val: function (p) { return p.q; }, tol: 0.5, dp: 2 },
     sol: function (p) { return ['Q = π × 1² × ' + p.dx + ' / ' + p.dt + ' = ' + F(p.q, 2) + ' mm³/min.']; } },
 
   { id: 'C4R2', tier: 'reef', fmt: 'tools', title: 'Stomatal density from a peel', cards: ['stomata-tradeoff'], heavy: 1,
-    gen: function (R) { var n = 20 + Math.floor(R() * 41); var a = [0.20, 0.25, 0.50][Math.floor(R() * 3)]; return { n: n, a: a, rho: n / a }; },
+    gen: function (R) { var n = 20 + Math.floor(R.next() * 41); var a = [0.20, 0.25, 0.50][Math.floor(R.next() * 3)]; return { n: n, a: a, rho: n / a }; },
     text: function (p) { return 'You count ' + p.n + ' stomata inside a lower-epidermis microscope field of area ' + F(p.a, 2) + ' mm². Compute stomatal density in mm⁻².'; },
     mira: 'Density = count / area.',
     ask: { label: 'Density', units: U.invmm2, val: function (p) { return p.rho; }, tol: 2, dp: 1 },
     sol: function (p) { return ['ρ = ' + p.n + ' / ' + F(p.a, 2) + ' = ' + F(p.rho, 1) + ' mm⁻².']; } },
 
   { id: 'C4R3', tier: 'reef', fmt: 'tools', title: 'Leaf-disk flotation rate (1 / ET₅₀)', cards: ['action-spectrum'], heavy: 1,
-    gen: function (R) { var et = [4, 5, 8, 10, 20][Math.floor(R() * 5)]; return { et: et, rate: 1 / et }; },
+    gen: function (R) { var et = [4, 5, 8, 10, 20][Math.floor(R.next() * 5)]; return { et: et, rate: 1 / et }; },
     text: function (p) { return 'Under red light, half of the vacuum-sunk leaf disks float in ET₅₀ = ' + p.et + ' min. Compute the relative photosynthetic rate 1 / ET₅₀ in min⁻¹.'; },
     mira: 'Take the reciprocal of ET₅₀.',
     ask: { label: 'Rate', units: U.invmin, val: function (p) { return p.rate; }, tol: 0.01, dp: 2 },
     sol: function (p) { return ['Rate = 1 / ' + p.et + ' = ' + F(p.rate, 2) + ' min⁻¹.']; } },
 
   { id: 'C4R4', tier: 'reef', fmt: 'tools', title: 'Total O₂ bubbles at a plateau', cards: ['limiting-factors'], heavy: 1,
-    gen: function (R) { var r = 8 + Math.floor(R() * 15); var t = 5 + Math.floor(R() * 16); return { r: r, t: t, tot: r * t }; },
+    gen: function (R) { var r = 8 + Math.floor(R.next() * 15); var t = 5 + Math.floor(R.next() * 16); return { r: r, t: t, tot: r * t }; },
     text: function (p) { return 'At a CO₂-limited plateau, sunlit pondweed releases ' + p.r + ' O₂ bubbles per minute. How many bubbles does it release in ' + p.t + ' minutes?'; },
     mira: 'Multiply rate by elapsed time.',
     ask: { label: 'Total bubbles', units: U.bub, val: function (p) { return p.tot; }, tol: 0.5, dp: 0 },
     sol: function (p) { return [p.r + ' × ' + p.t + ' = ' + p.tot + ' bubbles.']; } },
 
   { id: 'C4R5', tier: 'reef', fmt: 'tools', title: 'Palisade-to-spongy chloroplast ratio', cards: ['leaf-structure'], heavy: 1,
-    gen: function (R) { var sp = 10 + Math.floor(R() * 8); var k = [2, 3, 4][Math.floor(R() * 3)]; return { pal: sp * k, sp: sp, k: k }; },
+    gen: function (R) { var sp = 10 + Math.floor(R.next() * 8); var k = [2, 3, 4][Math.floor(R.next() * 3)]; return { pal: sp * k, sp: sp, k: k }; },
     text: function (p) { return 'A sharp leaf section shows ' + p.pal + ' chloroplasts per palisade cell and ' + p.sp + ' per spongy cell. How many times denser is the palisade layer?'; },
     mira: 'Divide palisade count by spongy count.',
     ask: { label: 'Ratio', units: U.x, val: function (p) { return p.k; }, tol: 0.05, dp: 1 },
     sol: function (p) { return [p.pal + ' / ' + p.sp + ' = ' + p.k + '×.']; } },
 
   { id: 'C4R6', tier: 'reef', fmt: 'tools', title: 'Pigment travel from Rf', cards: ['pigments-rf'], heavy: 1,
-    gen: function (R) { var front = [60, 80, 100][Math.floor(R() * 3)]; var rf = [0.40, 0.50, 0.65, 0.85][Math.floor(R() * 4)]; return { front: front, rf: rf, d: front * rf }; },
+    gen: function (R) { var front = [60, 80, 100][Math.floor(R.next() * 3)]; var rf = [0.40, 0.50, 0.65, 0.85][Math.floor(R.next() * 4)]; return { front: front, rf: rf, d: front * rf }; },
     text: function (p) { return 'A carotenoid pigment has Rf = ' + F(p.rf, 2) + '. If the solvent front travels ' + p.front + ' mm, how far (in mm) did the pigment band travel?'; },
     mira: 'Rearrange Rf = d / front.',
     ask: { label: 'Distance', units: [{ u: 'mm', k: 1 }, { u: 'cm', k: 0.1 }, { u: 'no unit' }, { u: 'min' }], val: function (p) { return p.d; }, tol: 0.5, dp: 1 },
@@ -169,7 +169,7 @@
     sol: function () { return ['Once light is abundant, scarce CO₂ caps the overall rate until CO₂ is raised.']; } },
 
   { id: 'C4R8', tier: 'reef', fmt: 'tools', title: 'Humidity drop in transpiration', cards: ['cohesion-tension', 'stomata-tradeoff'], heavy: 1,
-    gen: function (R) { var open = 16 + Math.floor(R() * 17); var bag = open * 0.25; return { open: open, bag: bag }; },
+    gen: function (R) { var open = 16 + Math.floor(R.next() * 17); var bag = open * 0.25; return { open: open, bag: bag }; },
     text: function (p) { return 'A leafy shoot pulls its potometer bubble at ' + p.open + ' mm/min in dry breeze. Placing a humid bag over the shoot cuts transpiration to 25% of the open rate. What is the new bubble speed in mm/min?'; },
     mira: 'Multiply the open speed by 0.25.',
     ask: { label: 'Speed', units: [{ u: 'mm/min', k: 1 }, { u: 'mm' }, { u: 'min' }, { u: '%' }], val: function (p) { return p.bag; }, tol: 0.2, dp: 2 },
@@ -334,5 +334,12 @@
     sol: function () { return ['Dead, lignified hollow pipes minimize resistance, withstand negative pressure, and cost zero metabolic ATP.']; } }
   ];
 
-  window.KIA_RIDE_ITEMS = items;
+  window.KIA_RIDE_DATA = {
+    ch: 4, part: 'CATCHING LIGHT', items: items,
+    homeLine: 'Food stores are empty. Prove the Organism can eat light.',
+    certLine: 'CATCHING LIGHT: STABLE. Indirectly, expensively, brilliantly.',
+    perfectLine: 'Savanna Deck passed. Something deep just showed up on the sonar.',
+    topLine: 'Cleared the Deep Vent. Oxygen rises from the kelp tank.',
+    pipLine: 'Pip Osmo: convinced plants eat dirt and love green lamps. Check his bench controls.'
+  };
 })();
