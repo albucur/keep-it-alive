@@ -1,39 +1,58 @@
 {
-  "queued_at": "2026-12-30 ET (round 21)",
-  "approved_total": "286 / 307",
-  "chapter_xi": "33/33 approved, of which 2 are placeholders marked 'placeholder, re-roll later': ch11-s1-p02 (try 6) and ch11-s4-p06 (round 21 try 4).",
-  "chapter_xii": "13/33 approved (ch12-open, ch12-close, ch12-s1..s4-thumb, ch12-sd1..sd3, ch12-s1-p02, ch12-s1-p03, ch12-s1-p04). needs-reroll: ch12-s1-p01. Unpainted: 19 story panels.",
+  "queued_at": "2026-12-30 ET (round 22)",
+  "approved_total": "303 / 307",
+  "chapter_xi": "33/33 approved, of which 2 are placeholders marked 'placeholder, re-roll later': ch11-s1-p02 (try 6) and ch11-s4-p06 (round 21 try 4, accepted by Alex in round 22).",
+  "chapter_xii": "29/33 approved. Remaining 4: ch12-s3-p03 (needs-reroll), ch12-s4-p02 and ch12-s4-p03 (planned, try 1 rejected), ch12-s4-p06 (unpainted).",
+  "chapter_xiii_and_finale": "Not included in the 307 total. Only high-level beats exist (Art Plan 5.13 and 5.14); no 11.12 / 11.13 slot specs yet.",
   "unreviewed_tries": [],
   "jobs": [
     {
-      "slots": ["ch12-s1-p01"],
+      "slots": [
+        "ch12-s3-p03"
+      ],
       "status": "needs-reroll",
       "tries_used": 2,
-      "note": "Both tries put a star patch on Mira's sleeve; try 2 also shows the Organism walking, not frozen. Reword: 'Mira's olive jacket is plain fabric with bare sleeves, no emblem of any kind'; 'the Organism stands rigid, legs locked, frozen mid-step'. Tries in store rejects/."
+      "note": "Reflex-arc hologram. Try 1 drew the path on {P}'s own arm. Try 2 shows the path from fingertip to spinal cord but continuing down the cord, not looping back out to the arm muscle. Retry: 'the golden line goes up the arm to the spinal cord, makes a U-turn at the cord, and comes back out along the arm to the biceps; it never reaches the brain'. Tries in store rejects/."
     },
     {
-      "slots": ["ch12-s1-p05", "ch12-s1-p06", "ch12-s2-p01", "ch12-s2-p02", "ch12-s2-p03", "ch12-s2-p04"],
+      "slots": [
+        "ch12-s4-p02"
+      ],
+      "status": "planned",
+      "tries_used": 1,
+      "note": "Try 1 rejected: dark tattoo-like marks (circle, stars) on Mira's bare upper arm. Otherwise good. Retry with 'Mira wears a long-sleeved olive jacket, arms fully covered, plain fabric'. Try in store rejects/."
+    },
+    {
+      "slots": [
+        "ch12-s4-p03"
+      ],
+      "status": "planned",
+      "tries_used": 1,
+      "note": "Try 1 rejected: chick pecks a red spot on the glowing ground, not on a gull's bill; faint UI-like lines on the bench panel. Retry: 'the adult gull's head and yellow bill with a red spot are clearly shown beside the chick, the chick's beak touching the red spot'. Try in store rejects/."
+    },
+    {
+      "slots": [
+        "ch12-s4-p06"
+      ],
       "status": "planned",
       "tries_used": 0,
-      "note": "Resume point. Specs Art Plan 11.11. Avoid instrument dials, labels and glyphs; papers blank or absent; clothing completely plain (star patches keep appearing on Mira)."
+      "note": "Unpainted. Choice chamber with woodlice on the damp side; {P} smiles; Mira with blank teal tablet, faint approving look. Use ch12-s4-thumb / ch12-s4-p02 try 1 as chamber reference."
     },
     {
-      "slots": ["ch12-s2-p05", "ch12-s2-p06", "ch12-s3-p01", "ch12-s3-p02", "ch12-s3-p03", "ch12-s3-p04", "ch12-s3-p05", "ch12-s3-p06"],
-      "status": "planned",
-      "tries_used": 0,
-      "note": "Then XII.3. ch12-s3-p02 has a plain card with one cross and one dot (simple shapes only)."
+      "slots": [
+        "ch13 spec (Art Plan 11.12)"
+      ],
+      "status": "not started",
+      "note": "After Ch XII is complete, write and push the Ch XIII spec (matching master script Ch XIII and 11 standards) before painting any Ch XIII art."
     },
     {
-      "slots": ["ch12-s4-p01", "ch12-s4-p02", "ch12-s4-p03", "ch12-s4-p04", "ch12-s4-p05", "ch12-s4-p06"],
-      "status": "planned",
-      "tries_used": 0,
-      "note": "Then XII.4."
-    },
-    {
-      "slots": ["ch11-s1-p02", "ch11-s4-p06"],
+      "slots": [
+        "ch11-s1-p02",
+        "ch11-s4-p06"
+      ],
       "status": "placeholder, re-roll later",
       "tries_used": 8,
-      "note": "Approved as placeholders per round 21 decision. ch11-s1-p02 = try 6 (hands rest on the knee model, bands read as straps). ch11-s4-p06 = round 21 try 4 (shoots lean only slightly toward the lamp). Re-roll when a better approach is available."
+      "note": "Approved placeholders per round 21 decision."
     }
   ]
 }

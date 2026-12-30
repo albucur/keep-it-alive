@@ -5783,10 +5783,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 51,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 3. Open savanna at night: leopard crouches in grass behind-left; the Organism, a translucent young antelope, stands with its back to the leopard, head turned right, unaware; dry twig at its hind flank; {P} and Mira watch behind a rail, worried. Eyeball: Organism reads as a young antelope; twig lies near rather than clearly touching the flank.",
     "characters": "{P}, Mira"
   },
   {
@@ -5804,10 +5804,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 51,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Pip holds cutaway eye model, gesturing broadly; {P} holds plain card with a black cross and a black dot, questioning; Mira raises an eyebrow. Pip sandy-brown hair, cream coat, sticky notes, teal waders. Clothing plain.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5824,10 +5824,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
+    "status": "needs-reroll",
     "batch": null,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Needs re-roll (round 22). Try 1: reflex path drawn on {P}'s own arm, no loop. Try 2: hologram path runs from fingertip to spinal cord and down the cord, but does not loop back out to the arm muscle. Tries in rejects/.",
     "characters": "{P}, Mira"
   },
   {
@@ -5840,10 +5840,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s3-p04.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 51,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Muller (about 25, dark brown hair, clean-shaven, dark coat) eyes closed, fingertip pressing one closed eyelid; warm lamp; teal bottle; blank papers.",
     "characters": "Johannes Peter Müller"
   },
   {
@@ -5856,10 +5856,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s3-p05.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 51,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Paired scene: left Cajal (dark hair, full dark beard) at microscope with slides of faint branching cells; right Golgi (grey hair, grey beard) with slides of a denser dark network; teal bottle each side.",
     "characters": "Santiago Ramón y Cajal, Camillo Golgi"
   },
   {
@@ -5876,10 +5876,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 51,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Eye model, reflex hammer and plain card with cross and dot on the bench; {P} smiles glancing sideways; Mira holds blank teal tablet, sleeveless plain.",
     "characters": "{P}, Mira"
   },
   {
@@ -5896,10 +5896,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 51,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Organism hesitates at the mouth of a sheltered rock hollow, open sand to the right; {P} and Mira lean in, concerned. Eyeball: glow flicker is subtle.",
     "characters": "{P}, Mira"
   },
   {
@@ -5920,7 +5920,7 @@
     "status": "planned",
     "batch": null,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Not approved (round 22 try 1): Mira has dark tattoo-like marks (circle, stars) on her bare upper arm; otherwise good (woodlice on damp side, Pip waving, {P} pointing). Re-roll with long sleeves / plain arms. Try in rejects/.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5940,7 +5940,7 @@
     "status": "planned",
     "batch": null,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Not approved (round 22 try 1): chick pecks a red spot on the glowing ground, not on a gull's bill; faint UI-like lines on the bench panel. Ring of stones is good. Try in rejects/.",
     "characters": "{P}, Mira"
   },
   {
@@ -5953,10 +5953,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s4-p04.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 51,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Tinbergen (light brown hair, clean-shaven, plain field jacket) lies low in 1950s dunes watching gull chicks peck the red spot on a cardboard gull-head model; teal flask.",
     "characters": "Niko Tinbergen"
   },
   {
@@ -5969,10 +5969,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s4-p05.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 51,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Siffre (dark brown hair, short beard, plain caving clothes, helmet lamp) writes at a camp table in a canvas tent in the cave, camp bed nearby, no clock; teal flask; blank paper.",
     "characters": "Michel Siffre"
   },
   {
