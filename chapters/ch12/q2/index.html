@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>XII.2 Across the Gap · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch12 q2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER XII</a>
+<div class="tb-title"><small>XII.2 · CHAPTER XII · FAST SIGNALS</small>Across the Gap</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "q2",
+ "idx": 2,
+ "ch": 12,
+ "code": "XII.2",
+ "title": "Across the Gap",
+ "anchor": "Loewi’s Frog Hearts & Sherrington",
+ "crisis": "The electrical spike reaches the end of the axon and hits a microscopic gap. HANDOFF: FAILING.",
+ "nextLabel": "XII.3 · Senses and the Control Room",
+ "toy": {
+  "name": "SYNAPSE WET LAB",
+  "goal": "Replay Loewi’s fluid transfer and test spatial/temporal summation of excitatory (+EPSP) and inhibitory (−IPSP) synaptic inputs against the −55 mV threshold.",
+  "fail": "Strong inhibition blocks firing even when excitatory inputs arrive; blocking neurotransmitter release stops transmission across the cleft.",
+  "controls": "Pick EXCITATORY (+10/+20/+30 mV), INHIBITORY (0/−15 mV), and LOEWI TRANSFER (OFF / ON), then LOCK IN.",
+  "constraints": "Resting = −70 mV; threshold = −55 mV (needs net +15 mV to fire).",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Transfer Loewi’s fluid",
+    "goal": "Toggle LOEWI TRANSFER ON to verify chemical transmission slows Heart 2."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Block with inhibition",
+    "goal": "Set EXCITATORY +20 mV and INHIBITORY −15 mV (net +5 mV → NO FIRE)."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Sum past threshold",
+    "goal": "Set EXCITATORY +30 mV with INHIBITORY −15 mV (net +15 mV → −55 mV FIRE)."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Fire + Loewi verified",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Sum past −55 mV with LOEWI TRANSFER ON, then LOCK IN!"
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "CLEFT BLOCKED",
+   "what": "Blocking neurotransmitter receptors halts all synaptic handoff."
+  }
+ },
+ "field": {
+  "name": "SYNAPSE & SUMMATION AUDIT",
+  "setting": "Tidewell neuro bench. Mira checks net postsynaptic summation (EPSP + IPSP) and Loewi’s proof.",
+  "goal": "Compute net voltage (−70 + 25 − 10 = −55 mV), pick what crosses the cleft, and explain Loewi’s second heart.",
+  "controls": "Enter net voltage (mV), pick both answers, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “The spark just jumps straight across the gap!” Mira: “Sparks stop. Chemicals cross.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v12.2",
+  "title": "Chemical Synapses & Summation Online.",
+  "entries": [
+   {
+    "tag": "SYNAPSE",
+    "t": "Vesicles release neurotransmitter across the ~20 nm cleft to bind postsynaptic receptors."
+   },
+   {
+    "tag": "SUMMATION",
+    "t": "Neurones sum excitatory (+EPSP) and inhibitory (−IPSP) inputs against −55 mV."
+   },
+   {
+    "tag": "HISTORY",
+    "t": "Sherrington named the synapse (1897); Loewi’s two frog hearts proved chemical handoff (1921)."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Wire sensory receptors, blind spot, and fast spinal reflex arcs (XII.3)."
+   }
+  ],
+  "online": {
+   "card": "SYNAPSE · ONLINE",
+   "on": "Neurotransmitters, EPSP/IPSP summation, one-way valves.",
+   "off": "Reflex arc.",
+   "next": "XII.3 · Senses and the Control Room"
+  }
+ },
+ "cards": [
+  "synapse-neurotransmitters",
+  "summation",
+  "hist-loewi"
+ ],
+ "prev": "../q1/index.html",
+ "next": "../q3/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

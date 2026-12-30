@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>XII.1 Frog Legs and the Spike · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch12 q1">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER XII</a>
+<div class="tb-title"><small>XII.1 · CHAPTER XII · FAST SIGNALS</small>Frog Legs and the Spike</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "q1",
+ "idx": 1,
+ "ch": 12,
+ "code": "XII.1",
+ "title": "Frog Legs and the Spike",
+ "anchor": "Galvani, Volta, Hodgkin & Huxley",
+ "crisis": "A predator’s shadow crosses the deck; hormones lag far behind. SIGNAL DELAY: HIGH.",
+ "nextLabel": "XII.2 · Across the Gap",
+ "toy": {
+  "name": "REACTION TIMER & SPIKE MODEL",
+  "goal": "Test stimulus strength against the −55 mV threshold, verify all-or-nothing firing (higher frequency, same +40 mV height), and toggle myelin for 100 m/s saltatory conduction.",
+  "fail": "Below −55 mV no spike fires; flattening ion gradients blocks depolarisation completely.",
+  "controls": "Pick STIMULUS (SUB / THRESH / STRONG) and AXON (BARE / MYELIN), click FIRE PULSE, then LOCK IN.",
+  "constraints": "Resting potential = −70 mV; threshold = −55 mV; peak = +40 mV.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Test sub-threshold",
+    "goal": "Select SUB (−62 mV) and FIRE PULSE to verify zero action potential."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Cross threshold",
+    "goal": "Select THRESH (−50 mV) and FIRE PULSE to trigger a full +40 mV spike."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Encode intensity",
+    "goal": "Select STRONG to verify identical +40 mV height at higher firing frequency."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Accelerate with myelin",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Turn MYELIN ON with STRONG stimulus, FIRE PULSE, and LOCK IN!"
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "FLAT ION GRADIENT",
+   "what": "Without Na⁺/K⁺ gradients, membrane voltage cannot spike."
+  }
+ },
+ "field": {
+  "name": "ACTION POTENTIAL AUDIT",
+  "setting": "Tidewell neuro bench. Mira checks resting potential, all-or-nothing frequency coding, and myelin speed.",
+  "goal": "Enter resting potential (−70 mV), pick how stronger stimuli are coded, and explain why myelin speeds conduction.",
+  "controls": "Enter voltage (mV), pick both answers, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Nerves carry fluid like tiny pipes!” Mira: “All or nothing. No half spikes.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v12.1",
+  "title": "All-or-Nothing Action Potentials Online.",
+  "entries": [
+   {
+    "tag": "SPIKE",
+    "t": "Crossing −55 mV opens Na⁺ channels (+40 mV); K⁺ efflux resets −70 mV."
+   },
+   {
+    "tag": "CODING",
+    "t": "Stronger stimuli increase firing frequency (Hz), never spike height."
+   },
+   {
+    "tag": "MYELIN",
+    "t": "Saltatory conduction jumps between Nodes of Ranvier up to ~100 m/s."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Bridge the synaptic gap with chemical neurotransmitters (XII.2)."
+   }
+  ],
+  "online": {
+   "card": "SPIKE · ONLINE",
+   "on": "Resting potential, threshold, action potential, myelin.",
+   "off": "Synaptic handoff.",
+   "next": "XII.2 · Across the Gap"
+  }
+ },
+ "cards": [
+  "resting-potential",
+  "action-potential",
+  "threshold-all-or-nothing",
+  "myelin-speed",
+  "hist-galvani-volta",
+  "dep-nerves-fluid"
+ ],
+ "prev": null,
+ "next": "../q2/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>
