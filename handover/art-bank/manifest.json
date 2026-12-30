@@ -1954,9 +1954,9 @@
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
   "status": "approved",
-  "batch": 19,
+  "batch": 22,
   "created_date": null,
-  "notes": "Approved on try 3: Pip, {P} and Mira; one dish with a healthy glowing cell holding a full set of violet chromosomes between two smaller, dim, uneven half-cells holding only a few. Pip holds two small broken tubes rather than miming a split with bare hands; acceptable. Tries 1-2 showed loose chromosome shapes instead of half-cells. Alex asked (round 6) for a re-roll with bare-hand mime: three replacement tries (rr1-rr3) failed, Pip's empty hands read as presenting or shrugging, and the half-cells became brown lumps or loose chromosomes. Keeper unchanged; replacements in rejects/ch06-s1-p02-rr1..rr3.jpg.",
+  "notes": "Alex's requested re-roll landed (round 7, rr4): Pip's two hands are bare and empty, raised at chest height and drawing apart as if pulling an invisible ball into two halves; no tubes or props. Pip, {P} and Mira; one dish with a healthy glowing cell holding a full set of violet chromosomes between two smaller, dim, uneven half-cells. Previous keeper archived as rejects/ch06-s1-p02-superseded.jpg. rr5 (alternate wording) also passed but rr4 is the keeper; rr5 in rejects/.",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -2059,10 +2059,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "needs-reroll",
-  "batch": 20,
+  "status": "approved",
+  "batch": 22,
   "created_date": null,
-  "notes": "Needs re-roll after 3 tries. Try 1 added Pip. Try 2 (prompt said exactly two people) dropped Pip, but the daughters became coral-like blobs, not damaged cells mid-division. Try 3: {P} and Mira only; daughters are round cells with dark damaged patches, but none is caught mid-division and Mira lifts two cells out of the tray. All tries in rejects/.",
+  "notes": "Approved on try 6: exactly {P} and Mira; the tray holds the amber Organism and round translucent daughter cells, several damaged with dark torn membrane patches, and the damaged daughters are stretched into dumbbell/figure-eight shapes mid-division. Tries 4-5 still showed coral-like or undivided cells; in rejects/ with tries 1-3.",
   "characters": "{P}, Mira"
  },
  {
@@ -2377,10 +2377,10 @@
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
   "prompt": "No people in this image. Stereo-microscope view of fruit flies on a white dish: red-eyed and white-eyed flies, males and females, beside a sorting brush and glass vials. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": 21,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "Try 1 rejected: two fuzzy cartoon pom-pom creatures with big eyes instead of realistic fruit flies. 2 tries left.",
+  "notes": "Approved on try 3: realistic red-eyed and white-eyed fruit flies on a white dish, sorting brush and vials, blank paper bags. Try 1 cartoon pom-poms; try 2 flies acceptable but paper bags carried writing. Both in rejects/.",
   "characters": "None"
  },
  {
@@ -2417,10 +2417,10 @@
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
   "prompt": "No people in this image. A simulated blood-typing card with three round wells on the bench, some wells showing realistic grainy red clumping and others smooth, with glass droppers beside it (no letters on the card). Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1: three-well blood-typing card, grainy red clumping in some wells, smooth in others, glass droppers, no letters.",
   "characters": "None"
  },
  {
@@ -2437,10 +2437,10 @@
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
   "prompt": "Exactly one person in this image: Gregor Mendel. No other people. 1860s Brno abbey garden and greenhouse. Gregor Mendel, an Augustinian friar in his forties with round spectacles, in a black cassock, tends rows of pea plants, tying a small paper bag over a blossom, with tweezers and a notebook of tally marks only, warm daylight, one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or tally marks; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1: Gregor Mendel, friar in his forties with round spectacles, black cassock, 1860s abbey garden, tying a paper bag over a pea blossom; notebook shows tally marks only.",
   "characters": "Gregor Mendel (1856–1866)"
  },
  {
@@ -2457,10 +2457,10 @@
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
   "prompt": "Exactly one person in this image: Thomas Hunt Morgan. No other people. 1910 Columbia University \"Fly Room\". Thomas Hunt Morgan, a moustached American zoologist in his mid-forties, in a dark suit, examines milk bottles crowded with fruit flies and bananas at a cluttered bench with a brass microscope, warm window daylight, one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or tally marks; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 2: Thomas Hunt Morgan, moustached, mid-forties, dark suit, 1910 Fly Room with milk bottles of fruit flies and bananas, brass microscope, one teal bottle. Try 1 had writing on papers; in rejects/.",
   "characters": "Thomas Hunt Morgan (1910)"
  },
  {
@@ -2477,10 +2477,10 @@
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
   "prompt": "Exactly one person in this image: Karl Landsteiner. No other people. 1900 Vienna pathological institute. Karl Landsteiner, a clean-shaven Austrian physician in his early thirties, in a dark suit, studies rows of small glass dishes and test tubes in which drops of blood serum and red cells show fine grainy clumping, warm window daylight, one small teal bottle; papers blank. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or tally marks; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 3: Karl Landsteiner, clean-shaven, early thirties, 1900 Vienna, glass dishes of blood showing grainy clumping and smooth pools, pipette, no papers. Tries 1-2 had writing on papers; in rejects/.",
   "characters": "Karl Landsteiner (1900–1901)"
  },
  {
@@ -2499,10 +2499,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
   "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch. Three shallow glass trays in a row show three generations of the Organism: the first tray holds daughters with a thick, bright rim of teal membrane beads (the useful wall); the second holds their offspring with thin, plain rims; the third holds the next generation, mostly thin-rimmed with about one in four showing the thick bright rim again. {P} looks puzzled; Mira studies the trays. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 2: three dishes of round cells, thick bright rims, thin faint rims, and a mix; blank paper bags. Try 1 rejected (cell detail unclear); in rejects/.",
   "characters": "{P}, Mira"
  },
  {
@@ -2522,10 +2522,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
   "prompt": "Exactly three people in this image: Pip, a young lab assistant with messy sandy-brown hair, an oversized cream lab coat over teal waders and blank sticky notes on his sleeves; {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Bench demo. Pip confidently mixes purple and white paint on a palette into a uniform pale lilac, insisting traits mix like paint. Beside the palette, a tray of pea flowers shows only pure purple and pure white blooms, none lilac. {P} looks doubtful; Mira raises a sceptical eyebrow at Pip. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1.",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -2544,10 +2544,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
   "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Hologram above the bench: a pea-flower family tree in three tiers. Top: a purple-flowered pea and a white-flowered pea. Middle: their offspring, all purple-flowered. Bottom: the next generation, purple and white flowers mixed, about three purple for every one white. Small glowing packets inside the stems hint that traits travel as discrete units. {P} and Mira study the hologram. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 2: hologram rows of pea plants, bottom row three purple to one white. Try 1 rejected (ratio off); in rejects/.",
   "characters": "{P}, Mira"
  },
  {
@@ -2564,10 +2564,10 @@
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
   "prompt": "Exactly one person in this image: Gregor Mendel. No other people. 1860s Brno abbey garden. Gregor Mendel, an Augustinian friar in his forties with round spectacles, in a black cassock, cross-pollinates a pea blossom with fine tweezers, paper bags tied over nearby blossoms, rows of pea plants with purple and white flowers, warm daylight, one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or tally marks; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1.",
   "characters": "Gregor Mendel"
  },
  {
@@ -2584,10 +2584,10 @@
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
   "prompt": "Exactly three people in this image: Hugo de Vries, Carl Correns, Erich von Tschermak. No other people. 1900. Three botanists shown as a triptych-like single composition of three adjoining studies: Hugo de Vries (Dutch, bearded, around fifty) with evening-primrose pots; Carl Correns (German, bearded, around thirty-six) with maize cobs and pea plants; Erich von Tschermak (Austrian, moustached, around twenty-nine) with pea plants; each has an old printed booklet lying closed or showing blank pages, warm lamps, one small teal bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or tally marks; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 22,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Approved on try 1: triptych of the three 1900 rediscoverers with evening primrose, maize and peas; books blank.",
   "characters": "Hugo de Vries, Carl Correns, Erich von Tschermak"
  },
  {
@@ -2609,7 +2609,7 @@
   "status": "planned",
   "batch": null,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Try 1 rejected: all five potted plants have purple/lavender flowers, none white, so the three-purple-to-one-white ratio is missing. In rejects/. 2 tries left.",
   "characters": "{P}, Mira"
  },
  {
@@ -2631,7 +2631,7 @@
   "status": "planned",
   "batch": null,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Try 1 rejected: paper bags carry cursive handwriting; fish traits (paired stripe and long tail, dark spot) not clearly readable. In rejects/. 2 tries left.",
   "characters": "{P}, Mira"
  },
  {
@@ -2654,7 +2654,7 @@
   "status": "planned",
   "batch": null,
   "created_date": "2026-12-29",
-  "notes": "",
+  "notes": "Try 1 rejected: the dish holds star-shaped specks instead of fruit flies. In rejects/. 2 tries left.",
   "characters": "Pip, {P}, Mira"
  },
  {
