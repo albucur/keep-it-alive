@@ -4,7 +4,7 @@
 
 **You are a new bot taking over Keep It Alive, with no prior context. Everything you need is in this repo.** Read these, in this order, before changing anything:
 
-1. `START-HERE.md` — what the app is, who it is for, where it stands (**v2.19** on unpublished `build` branch; live `main` remains **v2.8**), repo map.
+1. `START-HERE.md` — what the app is, who it is for, where it stands (**v2.20** on unpublished `build` branch; live `main` remains **v2.8**), repo map.
 2. `WORKFLOW-RULES.md` — Alex's non-negotiable rules (current v2 rules first; older v1 rules kept below for history).
 3. `STATUS.md` — live state, QA results, the "★ ALEX: PLEASE TEST ON iPAD" list, queued review items, next milestones.
 4. `docs/HANDOVER.md` — zero-start setup on a fresh computer, GitHub push with a token, architecture and file map, build / test / publish procedure, next milestones.

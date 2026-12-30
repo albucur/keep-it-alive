@@ -25,7 +25,7 @@
     c.strokeRect(18, 14, 604, 42);
     c.font = 'bold 17px "Plex Mono", monospace';
     c.fillStyle = st.pip ? '#ff6b6b' : solved ? '#5be08c' : '#3fe0cf';
-    c.fillText('CASCADE PREDICTOR · ' + (solved ? 'DAWN ✓ STABLE' : mp.label), 30, 41);
+    c.fillText('CASCADE · ' + (solved ? 'DAWN ✓ STABLE' : mp.label), 30, 41);
 
     c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 70, 604, 296);
     c.font = 'bold 16px "Plex Mono", monospace';
@@ -46,7 +46,7 @@
     c.fillStyle = solved ? '#5be08c' : '#eaf4f4';
     var msg = st.pip ? 'FAULT: Random knob failed — match the root biological intervention!'
       : solved ? 'STABILISED! Root link restored — all 5 biodome zones hold till Dawn!'
-      : 'Pick matching INTERVENTION & click SIMULATE.';
+      : 'Pick INTERVENTION, then SIMULATE.';
     c.fillText(msg, 30, 410);
   }
 

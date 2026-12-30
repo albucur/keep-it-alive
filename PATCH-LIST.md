@@ -1,5 +1,14 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.20 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
+- [x] **Milestone 12 · Finale · Keep It Alive: The Living Web 100% complete** (`chapters/fin/` with parts `s1`–`s4`, `ch: 14` / `ride14` / `viable14` in `store.js`; 34 art assets including `fin-longnight.webp` backdrop; 24 story panels + vector SVG overlays; 4 zero-scroll Wet Labs; 4 Field Trials; 13 LIFE CODE cards [179 total]; 3 Specimen Drawer records [42 total]; 28 course-wide MIRA ASKS *The Long Night* items + Dawn course-complete ending with `fin-close.webp`, Mira's first full smile, and 13/13 tardigrade bonus; `kia-v2-20` / 813 SW PRE entries; 0 real QA failures).
+- [ ] **Parked for later art re-roll (4 total):**
+  - `assets/art/ch11/ch11-s1-p02.webp`
+  - `assets/art/ch11/ch11-s4-p06.webp`
+  - `assets/art/ch13/ch13-s1-p01.webp`
+  - `assets/art/fin/fin-s2-p02.webp` (placeholder art; wired with carbon/nutrient-cycle circle vs one-way energy flow SVG teaching overlay)
+- [ ] **Next:** Final review & merge/publish `build` → `main` (do not publish until Alex approves).
+
 ## v2.19 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
 - [x] **Chapter XIII · The Arms Race 100% complete** (26 art assets, 3 Shifts `r1`–`r3` with vector SVG overlays for all manifest `App overlay:` slots + geometric clear-zone & resistant-colony ring SVG overlay on `ch13-close.webp`, 3 zero-scroll Wet Labs, 3 Field Trials, 14 LIFE CODE cards [166 total], 3 Specimen Drawer records [39 total], 28 MIRA ASKS items, `kia-v2-19` / 759 SW PRE entries, 28,645/28,648 QA checks PASS with 0 real failures).
 - [ ] **Parked for later art re-roll:** `assets/art/ch13/ch13-s1-p01.webp` (placeholder art; wired normally with `BREACH · ALARM: OFF` + skin-barrier-broken overlay), alongside `assets/art/ch11/ch11-s1-p02.webp` and `assets/art/ch11/ch11-s4-p06.webp`.
