@@ -622,6 +622,9 @@ def main():
             for o_id in ('o1', 'o2', 'o3', 'o4'):
                 for t in ('story', 'toy', 'code', 'field', 'notes', 'log'):
                     page_checks(vp, page, watch2, 'demo-%s-%s' % (o_id, t), 'chapters/ch10/%s/index.html#%s' % (o_id, t), shotdir)
+            for p_id in ('p1', 'p2', 'p3', 'p4'):
+                for t in ('story', 'toy', 'code', 'field', 'notes', 'log'):
+                    page_checks(vp, page, watch2, 'demo-%s-%s' % (p_id, t), 'chapters/ch11/%s/index.html#%s' % (p_id, t), shotdir)
             for rid in recs: page_checks(vp, page, watch2, 'record-' + rid, 'archive/record.html?id=%s&from=archive' % rid, shotdir)
             check(vp, 'specimen records present', len(recs) >= 3, str(recs))
             ctx.close()

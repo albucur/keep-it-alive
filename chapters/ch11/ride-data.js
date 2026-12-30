@@ -1,8 +1,11 @@
-window.KIA_RIDE = {
-  chapter: 11,
-  title: 'Out of Water & Holding Steady',
-  quote: '“Out of Water & Holding Steady certified — levers, nephron, negative feedback & hormones are ✓ STABLE.”',
-  pip: 'Okay, okay — muscles only pull, and staying steady means correcting constantly!',
+window.KIA_RIDE_DATA = {
+  ch: 11,
+  part: 'CHAPTER XI · OUT OF WATER & HOLDING STEADY',
+  homeLine: 'Out of Water & Holding Steady certified — levers, nephron, negative feedback & hormones are ✓ STABLE.',
+  certLine: 'XI · OUT OF WATER & HOLDING STEADY ✓ STABLE',
+  perfectLine: 'Every lever, every nephron, every set point, every receptor — 100% locked in.',
+  topLine: 'Chapter XI Rounds · Skeletons, Kidneys, Thermoregulation & Hormones',
+  pipLine: 'Okay, okay — muscles only pull, and staying steady means correcting constantly!',
   items: [
     // Tide Pool (8)
     { id:'p-tp1', tier:'tide', lesson:'p1', card:'antagonistic-muscles', kind:'mc',

@@ -496,23 +496,22 @@
   function ch11() {
     var g = document.getElementById('lessons');
     LESSONS11.forEach(function (l) {
-      var open = K.lessonOpen(l.id), st = K.lesson(l.id);
-      var a = document.createElement(open ? 'a' : 'div');
-      a.className = 'tile' + (open ? '' : ' locked');
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile lesson-tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
       if (open) a.href = l.id + '/index.html?from=ch11'; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img class="t-thumb" src="../../assets/art/ch11/ch11-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864">' +
-        '<span class="t-badge">' + (st.done ? '<span class="stable">✓ STABLE</span>' : open ? 'OPEN' : 'SEALED') + '</span>' +
+        '<span class="t-badge">' + (done ? '✓ STABLE' : open ? 'OPEN' : 'SEALED') + '</span>' +
         '<span class="t-code">' + l.code + ' · ' + l.anchor + '</span>' +
         '<span class="t-title">' + l.title + '</span>' +
-        '<span class="t-meta">' + l.blurb + '</span>' +
-        '<span class="t-meta">' + stars(st.toy.stars) + ' · Wet Lab: ' + l.toy + '</span>';
+        '<p class="muted" style="margin:.35rem 0 0">' + l.blurb + '</p>' + stars(s.toy.stars);
       g.appendChild(a);
     });
     document.getElementById('ride').appendChild(rideTile11('ch11'));
-    var closeBox = document.getElementById('ch-close');
-    if (closeBox) {
-      var done = K.chapter11Done();
-      closeBox.innerHTML = done
+    var cl = document.getElementById('ch-close');
+    if (cl) {
+      var done11 = K.chapter11Done() || K.preview();
+      cl.hidden = false;
+      cl.innerHTML = done11
         ? '<img class="ch-close-img" src="../../assets/art/ch11/ch11-close.webp" alt="Chapter XI closing art: warm-bodied land vertebrate standing on savanna deck at sunset with glowing cutaway skeleton, kidney, and hormone glands" width="1152" height="864"><div><div class="sh-kicker">CHAPTER XI · CLOSING</div><h2>Staying Steady Is Automatic.</h2><p class="muted">“Staying steady is a full-time job. Luckily, it’s automatic.” Antagonistic levers, kidney osmoregulation, negative-feedback thermoregulation, and hormonal control are <span class="stable">✓ STABLE</span>.</p></div>'
         : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER XI · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
     }
