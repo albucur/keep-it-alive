@@ -1768,6 +1768,244 @@ window.KIA_DECK_DATA = {
     "deep": "Mutations are the raw variation on which natural selection acts (Chapter IX).",
     "badge": "CONCEPT",
     "vec": 0
+  },
+  {
+    "id": "cell-cycle",
+    "lesson": "k1",
+    "code": "VI.1",
+    "kind": "CONCEPT",
+    "title": "Cell Cycle",
+    "plain": "A cell grows in G1, copies its entire DNA in S phase, checks and prepares in G2, then divides its nucleus (mitosis) and cytoplasm (cytokinesis) in M phase.",
+    "eq": "\\text{Interphase }(G_1 + S + G_2) \\longrightarrow \\text{M phase (Mitosis + Cytokinesis)}",
+    "eqp": "G1 → S (DNA copy) → G2 → M (Mitosis + Cytokinesis)",
+    "sym": [
+      {
+        "s": "S",
+        "m": "DNA synthesis phase",
+        "u": "phase"
+      }
+    ],
+    "who": "Howard & Pelc (1953)",
+    "when": "1953",
+    "limits": "Mitosis is NOT most of a cell’s life — cells spend ~85–95% of the cycle in interphase.",
+    "stack": "Chapter VI · VI.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Non-dividing cells such as mature neurons can exit into G0.",
+    "deep": "Copying DNA before dividing guarantees each daughter gets a complete genome.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "mitosis-stages",
+    "lesson": "k1",
+    "code": "VI.1",
+    "kind": "MECHANISM",
+    "title": "Mitosis Stages",
+    "plain": "Chromosomes condense (Prophase), line up single-file at the equator (Metaphase), sister chromatids are pulled to opposite poles (Anaphase), and two identical nuclei re-form (Telophase).",
+    "eq": "2n \\xrightarrow{\\text{S phase}} 2n\\text{ (chromatids)} \\xrightarrow{\\text{PMAT}} 2n + 2n",
+    "eqp": "Prophase → Metaphase → Anaphase → Telophase (2n → 2n + 2n)",
+    "sym": [
+      {
+        "s": "2n",
+        "m": "diploid chromosome count",
+        "u": "chromosomes"
+      }
+    ],
+    "who": "Walther Flemming",
+    "when": "1882",
+    "limits": "Lining up at metaphase is not decorative — it ensures each daughter receives one exact copy of every chromosome.",
+    "stack": "Chapter VI · VI.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Plant cells build a cell plate during cytokinesis rather than pinching a cleavage furrow.",
+    "deep": "Exact distribution keeps tissues genetically uniform during growth and repair.",
+    "badge": "MECHANISM",
+    "vec": 0
+  },
+  {
+    "id": "mitotic-index",
+    "lesson": "k1",
+    "code": "VI.1",
+    "kind": "FORMULA",
+    "title": "Mitotic Index",
+    "plain": "The mitotic index is the fraction (or percentage) of cells in a tissue sample showing visible dividing chromosomes (P+M+A+T). Stage duration scales with its share of counted cells.",
+    "eq": "\\text{MI} = \\frac{N_{\\text{dividing}}}{N_{\\text{total}}},\\quad t_{\\text{stage}} = \\frac{N_{\\text{stage}}}{N_{\\text{total}}} \\times T_{\\text{cycle}}",
+    "eqp": "MI = dividing cells / total cells; stage time = (stage share) × cycle time",
+    "sym": [
+      {
+        "s": "MI",
+        "m": "mitotic index",
+        "u": "ratio or %"
+      }
+    ],
+    "who": "Cytology & AQA Practical 2",
+    "when": "20th century",
+    "limits": "Counting only the outer edge of a root tip biases MI low — sample representative fields across the meristem.",
+    "stack": "Chapter VI · VI.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Pathologists use mitotic index to help grade tumour proliferation rates.",
+    "deep": "A snapshot of many cells at once reveals how long each stage takes.",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "checkpoints-cyclins",
+    "lesson": "k2",
+    "code": "VI.2",
+    "kind": "MECHANISM",
+    "title": "Checkpoints and Cyclins",
+    "plain": "Rising and falling cyclin proteins activate CDK enzymes to drive the cell past three main checkpoints: G1 (size & DNA damage), G2 (complete DNA copy), and M (spindle attachment).",
+    "eq": "\\text{Cyclin} + \\text{CDK} \\longrightarrow \\text{Active Checkpoint Complex}",
+    "eqp": "Cyclin + CDK → gate transition (G1, G2, M checkpoints)",
+    "sym": [
+      {
+        "s": "CDK",
+        "m": "cyclin-dependent kinase",
+        "u": "enzyme"
+      }
+    ],
+    "who": "Hartwell, Nurse & Hunt",
+    "when": "1970s–1980s (Nobel 2001)",
+    "limits": "If DNA damage cannot be fixed at a checkpoint, the cell triggers apoptosis rather than dividing.",
+    "stack": "Chapter VI · VI.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Tim Hunt named cyclins in 1982 after seeing their levels cycle in sea-urchin eggs.",
+    "deep": "Cyclins must be degraded after mitosis so the cell can reset into G1.",
+    "badge": "MECHANISM",
+    "vec": 0
+  },
+  {
+    "id": "cancer-division",
+    "lesson": "k2",
+    "code": "VI.2",
+    "kind": "CONCEPT",
+    "title": "Cancer as Uncontrolled Division",
+    "plain": "Cancer develops when mutations disable cell-cycle checkpoints and apoptosis, allowing damaged cells to divide without stopping and accumulate chromosome errors.",
+    "eq": "\\text{Lost Checkpoints} + \\text{DNA Damage} \\longrightarrow \\text{Uncontrolled Proliferation (Tumour)}",
+    "eqp": "Broken checkpoints + failed apoptosis → uncontrolled division (tumour)",
+    "sym": [
+      {
+        "s": "2^d",
+        "m": "cell count after d doublings",
+        "u": "cells"
+      }
+    ],
+    "who": "Theodor Boveri (1914)",
+    "when": "1914–present",
+    "limits": "Multiple redundant safeguards normally back each other up, so cancer usually requires several accumulated mutations.",
+    "stack": "Chapter VI · VI.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Normal cells also obey contact inhibition; cancer cells pile up instead of stopping.",
+    "deep": "Boveri’s 1914 sea-urchin egg experiments linked abnormal chromosome sets to cancer.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "meiosis-halving",
+    "lesson": "k3",
+    "code": "VI.3",
+    "kind": "MECHANISM",
+    "title": "Meiosis and Halving",
+    "plain": "Meiosis copies DNA once and divides twice: Meiosis I separates homologous pairs (2n → n) and Meiosis II separates sister chromatids, producing four varied haploid gametes.",
+    "eq": "2n \\xrightarrow{\\text{Meiosis I}} n \\xrightarrow{\\text{Meiosis II}} 4 \\times n \\quad (n + n \\to 2n)",
+    "eqp": "2n → Meiosis I → n → Meiosis II → 4 haploid gametes; fertilisation restores 2n",
+    "sym": [
+      {
+        "s": "n",
+        "m": "haploid chromosome count",
+        "u": "chromosomes"
+      }
+    ],
+    "who": "Weismann & van Beneden",
+    "when": "1880s",
+    "limits": "Without meiotic halving, fertilisation would double chromosome count every generation (2n → 4n → 8n).",
+    "stack": "Chapter VI · VI.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Nondisjunction in Meiosis I yields gametes with n+1 and n−1 chromosomes.",
+    "deep": "Meiosis is NOT mitosis twice — it has one S phase and pairs homologous chromosomes.",
+    "badge": "MECHANISM",
+    "vec": 0
+  },
+  {
+    "id": "crossing-over",
+    "lesson": "k3",
+    "code": "VI.3",
+    "kind": "MECHANISM",
+    "title": "Crossing Over",
+    "plain": "During Prophase I of meiosis, paired homologous chromosomes exchange matching DNA segments at chiasmata, creating recombinant chromatids with new allele combinations.",
+    "eq": "\\text{Homologous Pair (Prophase I)} \\xrightarrow{\\text{Chiasmata}} \\text{Recombinant Chromatids}",
+    "eqp": "Homologs pair in Prophase I → swap matching segments → recombinant chromatids",
+    "sym": [
+      {
+        "s": "P\\text{ I}",
+        "m": "Prophase I",
+        "u": "stage"
+      }
+    ],
+    "who": "Janssens (1909), Morgan (1911)",
+    "when": "1909–1911",
+    "limits": "Crossing over swaps matching segments between homologous chromosomes — it does not randomly delete genes.",
+    "stack": "Chapter VI · VI.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Recombination frequency between genes lets geneticists map chromosome positions (Chapter VII).",
+    "deep": "Crossing over breaks up linked alleles along the same chromosome.",
+    "badge": "MECHANISM",
+    "vec": 0
+  },
+  {
+    "id": "indep-assortment",
+    "lesson": "k3",
+    "code": "VI.3",
+    "kind": "FORMULA",
+    "title": "Independent Assortment",
+    "plain": "At Metaphase I, each homologous chromosome pair aligns independently of every other pair, creating 2^n possible maternal/paternal combinations per gamete.",
+    "eq": "\\text{Gamete Types} = 2^n,\\quad \\text{Zygote Types} = 2^n \\times 2^n = 4^n",
+    "eqp": "Gamete combinations = 2^n; random fertilisation = 4^n (before crossing over)",
+    "sym": [
+      {
+        "s": "n",
+        "m": "haploid number of chromosome pairs",
+        "u": "pairs"
+      }
+    ],
+    "who": "Mendel (1866), Sutton & Boveri (1902)",
+    "when": "1866–1902",
+    "limits": "In humans (n = 23), independent assortment alone gives 2^23 ≈ 8.4 million gamete types even before crossing over.",
+    "stack": "Chapter VI · VI.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Variation is biological insurance when tank or environmental conditions shift.",
+    "deep": "Random orientation at Metaphase I shuffles whole chromosomes like dealing a deck.",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "hist-flemming",
+    "lesson": "k1",
+    "code": "VI.1",
+    "kind": "HISTORY",
+    "title": "HISTORY: Flemming and Virchow",
+    "plain": "Rudolf Virchow popularised “omnis cellula e cellula” (every cell from a cell, 1855), and Walther Flemming used aniline dyes on salamander-larva fins to draw and name mitosis (1882).",
+    "eq": "",
+    "eqp": "",
+    "sym": [],
+    "who": "Rudolf Virchow (1855); Walther Flemming (1882)",
+    "when": "1855–1882",
+    "limits": "Robert Remak and others stated cell continuity before Virchow popularised the Latin phrase.",
+    "stack": "Chapter VI · VI.1",
+    "bonus": "",
+    "deep": "",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "hist-weismann",
+    "lesson": "k3",
+    "code": "VI.3",
+    "kind": "HISTORY",
+    "title": "HISTORY: Weismann and van Beneden",
+    "plain": "August Weismann predicted on paper that gametes must halve chromosomes to avoid generational doubling; Édouard van Beneden confirmed it in 1883 in the roundworm Ascaris (4 → 2).",
+    "eq": "",
+    "eqp": "",
+    "sym": [],
+    "who": "August Weismann (1880s); Édouard van Beneden (1883)",
+    "when": "1880s",
+    "limits": "Ascaris had only four large chromosomes, making the halving count crystal clear.",
+    "stack": "Chapter VI · VI.3",
+    "bonus": "",
+    "deep": "",
+    "badge": "SCALAR",
+    "vec": 0
   }
 ]
 };

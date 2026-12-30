@@ -1,6 +1,6 @@
 # START HERE · Keep It Alive
 
-*For a bot that knows nothing about this app. Updated 2026-12-30 (America/New_York) — `build` branch is at **v2.11** (unpublished); live `main` remains **v2.8**. Everything you need is in this repo. Read this file, then `WORKFLOW-RULES.md`, then `docs/HANDOVER.md`.*
+*For a bot that knows nothing about this app. Updated 2026-12-30 (America/New_York) — `build` branch is at **v2.12** (unpublished); live `main` remains **v2.8**. Everything you need is in this repo. Read this file, then `WORKFLOW-RULES.md`, then `docs/HANDOVER.md`.*
 
 > Older sections of the v1 handover (v1.2.1, 2026-12-13) are superseded wherever they conflict with this file. In particular: the theme is **Palette B · Tank Water** (not Navy); the bot pushes to GitHub itself with the token Alex provides (no cloud-agent publish job); Alex approved autonomous milestone work from the Master Script and Art Plan (no per-chapter approval gate); the course is **13 chapters + Finale** (not 9).
 

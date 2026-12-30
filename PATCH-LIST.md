@@ -1,5 +1,9 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.12 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
+- [x] **Chapter VI · Splitting and Shuffling 100% complete** (26 art assets, 3 Shifts, 3 zero-scroll Wet Labs, 3 Field Trials, 10 LIFE CODE cards, 3 Specimen Drawer records, 28 MIRA ASKS items).
+- [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match `DEMO_HASH` in `assets/js/admin.js`. Left `admin.js` untouched; please confirm which passcode is right.
+
 ## v2.11 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
 - [x] **Chapter V · The Code and the Copy 100% complete** (33 art assets, 4 Shifts, 4 zero-scroll Wet Labs, 4 Field Trials, 11 LIFE CODE cards, 3 Specimen Drawer records, 28 MIRA ASKS items).
 - [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match `DEMO_HASH` in `assets/js/admin.js`. Left `admin.js` untouched; please confirm which passcode is right.
