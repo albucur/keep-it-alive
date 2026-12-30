@@ -1,0 +1,26 @@
+{
+  "chapter": 12,
+  "name": "Chapter XII · Fast Signals",
+  "checks": [
+    {
+      "id": "q1-resting-mv",
+      "expr": "-70",
+      "expected": -70
+    },
+    {
+      "id": "q2-net-summation",
+      "expr": "-70 + 25 - 10",
+      "expected": -55
+    },
+    {
+      "id": "q3-reflex-neurones",
+      "expr": "3",
+      "expected": 3
+    },
+    {
+      "id": "q4-circadian-hours",
+      "expr": "24",
+      "expected": 24
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>XII.4 Behaviour and Clocks · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch12 q4">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER XII</a>
+<div class="tb-title"><small>XII.4 · CHAPTER XII · FAST SIGNALS</small>Behaviour and Clocks</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "q4",
+ "idx": 4,
+ "ch": 12,
+ "code": "XII.4",
+ "title": "Behaviour and Clocks",
+ "anchor": "Tinbergen, Siffre & Hamilton",
+ "crisis": "The Organism must choose where to shelter and when to forage. DECISIONS: RANDOM.",
+ "nextLabel": "Chapter XII · MIRA ASKS",
+ "toy": {
+  "name": "CHOICE CHAMBER LAB",
+  "goal": "Run a woodlice damp-vs-dry choice chamber with sufficient sample size (N=12), test habituation to a repeated harmless tap, and verify the ~24-hour internal circadian clock.",
+  "fail": "Too few animals (N=2) give noisy inconclusive counts; constant tapping causes habituation, not muscle fatigue.",
+  "controls": "Pick SAMPLE (N=2 / N=12), HARMLESS TAP (1st / 5th), and CAVE CLOCK (DARK 24h), then LOCK IN.",
+  "constraints": "Woodlice avoid desiccation by gathering on the damp side; free-running clock ≈ 24 h.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Spot noisy small N",
+    "goal": "Run N=2 to see why too few animals give an unreliable 1:1 split."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Gather damp-side data",
+    "goal": "Switch to N=12 to see 10/12 woodlice settle on the damp side."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Observe habituation",
+    "goal": "Set HARMLESS TAP to 5th to watch withdrawal drop while novel cues still fire."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Full behaviour & clock online",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> With N=12 + 5th TAP (habituated), click LOCK IN!"
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "TINY SAMPLE (N=2)",
+   "what": "Too few animals produce random noise instead of a clear preference."
+  }
+ },
+ "field": {
+  "name": "BEHAVIOUR & CLOCKS AUDIT",
+  "setting": "Tidewell ethology bench. Mira audits circadian period, Tinbergen’s sign stimuli, and habituation vs fatigue.",
+  "goal": "Enter approximate circadian period (24 h), pick why gull chicks peck red spots, and distinguish habituation from fatigue.",
+  "controls": "Enter period (hours), pick both answers, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Animals just wander randomly!” Mira: “Behaviour is biology too.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v12.4",
+  "title": "Innate Behaviour, Habituation & Circadian Clocks Online.",
+  "entries": [
+   {
+    "tag": "INNATE",
+    "t": "Tinbergen’s gull chicks peck red bill spots — sign stimuli release pre-wired behaviour."
+   },
+   {
+    "tag": "LEARNED",
+    "t": "Habituation filters repeated harmless cues at central synapses (distinct from fatigue)."
+   },
+   {
+    "tag": "CLOCK",
+    "t": "Michel Siffre’s 1962 cave stay proved endogenous ~24-hour circadian rhythms."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Chapter XII complete — open MIRA ASKS · Chapter Rounds!"
+   }
+  ],
+  "online": {
+   "card": "BEHAVIOUR · ONLINE",
+   "on": "Innate sign stimuli, choice chamber, habituation, circadian clock.",
+   "off": "Immune arms race (Ch XIII).",
+   "next": "Chapter XII · MIRA ASKS"
+  }
+ },
+ "cards": [
+  "innate-learned-behaviour",
+  "habituation",
+  "circadian-rhythm"
+ ],
+ "prev": "../q3/index.html",
+ "next": "../ride.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>
