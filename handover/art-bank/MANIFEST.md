@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **46 / 90** planned slots | Needs re-roll: **5**
+Updated: 2026-12-29 | Approved: **57 / 90** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -46,23 +46,23 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch04-s1-p05` | ch04 | IV.1 | HISTORICAL | HIST | `assets/art/ch04/ch04-s1-p05.webp` | generated | 6 | 1862 Julius von Sachs at brass microscope with iodine-stained leaf dishes; HIST. |
 | `ch04-s1-p06` | ch04 | IV.1 | LAB | DAY | `assets/art/ch04/ch04-s1-p06.webp` | generated | 6 | {P} holds glowing backlit leaf while Mira logs on tablet; DAY. |
 | `ch04-s2-p01` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p01.webp` | approved | 7 | Night kelp bay, bubble-free pondweed, dim Organism; Pip points at plain gas cylinder; Mira arms folded; DFN. |
-| `ch04-s2-p02` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p02.webp` | needs-reroll | 7 | Needs re-roll: 3 tries, green-lit beaker always shows leaf disks floating at the surface as well as sunk (should be sunk only); red/blue float correctly. |
+| `ch04-s2-p02` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p02.webp` | approved | 9 | Re-roll try 4 (round 3): red and blue beakers show disks floating at the surface, green beaker shows all disks sunk on the bottom; DFN; no text. |
 | `ch04-s2-p03` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p03.webp` | approved | 7 | Try 2: DFN chloroplast hologram, red/blue/green beams from above onto thylakoid stacks, O2 bubbles rising; try 1 rejected (daylight, beams rising from stacks). |
 | `ch04-s2-p04` | ch04 | IV.2 | HISTORICAL | HIST | `assets/art/ch04/ch04-s2-p04.webp` | approved | 7 | 1882 Engelmann at brass microscope, prism spectrum onto green algal filament; papers illegible scribble; HIST. |
 | `ch04-s2-p05` | ch04 | IV.2 | HISTORICAL | HIST | `assets/art/ch04/ch04-s2-p05.webp` | approved | 7 | 1941 Ruben & Kamen at glass vacuum manifold, round flasks, spectrometer tube; HIST. |
 | `ch04-s2-p06` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p06.webp` | approved | 7 | {P} holds 4-band chromatogram, Mira with blank tablet, bubbles from lit pondweed; DFN. |
-| `ch04-s3-p01` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p01.webp` | needs-reroll | 8 | Needs re-roll: try 1 cabinet interior is crushed black at the top and no oxygen bubbles rise from the pondweed; generation cap reached before retry. |
-| `ch04-s3-p02` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p02.webp` | needs-reroll | 8 | Needs re-roll: try 1 leaf showed no pale covered strip; try 2 had the right blue-black/golden strip but a plain beige studio backdrop instead of the Tidewell lab; cap reached before try 3. |
+| `ch04-s3-p01` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p01.webp` | approved | 9 | Re-roll try 3: exactly three characters, cabinet interior lit by warm lamp and readable, oxygen bubbles rising in the tank, empty tray beside the Organism; try 2 rejected (two blue-haired boys). |
+| `ch04-s3-p02` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p02.webp` | approved | 9 | Re-roll try 3: Tidewell lab background, leaf blue-black with pale golden-brown foil stripe, foil being lifted; DFN. |
 | `ch04-s3-p03` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p03.webp` | approved | 8 | Try 2: chloroplast hologram, thylakoid stacks sending golden sparks to stroma where sugar rings assemble; plain teal backdrop, no text. Try 1 rejected (wall sign with text). |
-| `ch04-s3-p04` | ch04 | IV.3 | HISTORICAL | HIST | `assets/art/ch04/ch04-s3-p04.webp` | needs-reroll | 8 | Needs re-roll: try 1 flask holds a green leaf-like spiral instead of a cloudy green chloroplast suspension; cap reached before retry. |
-| `ch04-s3-p05` | ch04 | IV.3 | HISTORICAL | HIST | `assets/art/ch04/ch04-s3-p05.webp` | needs-reroll | 8 | Needs re-roll: try 1 shows a round flask with a plant sprig, not the flat lollipop vessel; cap reached before retry. |
+| `ch04-s3-p04` | ch04 | IV.3 | HISTORICAL | HIST | `assets/art/ch04/ch04-s3-p04.webp` | approved | 9 | Re-roll try 3: flask of uniform cloudy green chloroplast suspension, no leaves; gas tube, amber bottle, teal bottle; HIST. Try 2 rejected (leaves in flask). |
+| `ch04-s3-p05` | ch04 | IV.3 | HISTORICAL | HIST | `assets/art/ch04/ch04-s3-p05.webp` | approved | 9 | Re-roll try 3: flat round disc lollipop vessel with cloudy green culture above a beaker, spotted chromatography sheet; HIST. Try 2 rejected (plant sprigs in vessel). |
 | `ch04-s3-p06` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p06.webp` | approved | 8 | Try 2: {P} grins holding blue-black iodine-stained leaf with golden stripe on tile; Mira with blank tablet; Organism glowing; DFN. Stripe reads metallic gold (for review). Try 1 rejected (decorative gold-leaf look). |
-| `ch04-s4-p01` | ch04 | IV.4 | LAB | DAY | `assets/art/ch04/ch04-s4-p01.webp` | planned | - |  |
-| `ch04-s4-p02` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p02.webp` | planned | - |  |
-| `ch04-s4-p03` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p03.webp` | planned | - |  |
-| `ch04-s4-p04` | ch04 | IV.4 | HISTORICAL | HIST | `assets/art/ch04/ch04-s4-p04.webp` | planned | - |  |
-| `ch04-s4-p05` | ch04 | IV.4 | HISTORICAL | HIST | `assets/art/ch04/ch04-s4-p05.webp` | planned | - |  |
-| `ch04-s4-p06` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p06.webp` | planned | - |  |
+| `ch04-s4-p01` | ch04 | IV.4 | LAB | DAY | `assets/art/ch04/ch04-s4-p01.webp` | approved | 10 | Try 1: sunlit deck, saplings drooping at crowns, Pip crouching by roots with hands on chest, Mira and {P} looking on; DAY. |
+| `ch04-s4-p02` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p02.webp` | approved | 10 | Try 2: potometer with leafy shoot in water-filled tube, horizontal capillary with air bubble, brass fan, Pip scratching head; DFN. Try 1 rejected (shoot in a bottle, odd apparatus). |
+| `ch04-s4-p03` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p03.webp` | approved | 10 | Try 2: holographic plant cutaway with vertical bead columns in the stem and inset of paired guard cells; DFN. Try 1 rejected (dangling bead chains, no stem cutaway). |
+| `ch04-s4-p04` | ch04 | IV.4 | HISTORICAL | HIST | `assets/art/ch04/ch04-s4-p04.webp` | approved | 10 | Try 3: Darwin and Francis at leaded window, oat seedlings bending to light, one black-capped seedling upright; HIST. Tries 1-2 rejected (mature oats with seed heads; no capped seedling). |
+| `ch04-s4-p05` | ch04 | IV.4 | HISTORICAL | HIST | `assets/art/ch04/ch04-s4-p05.webp` | approved | 10 | Try 2: Went placing agar cube on coleoptile tip, pale coleoptiles in dishes, one curved, amber lamp, teal bottle; HIST. Try 1 rejected (mature oat stalks with seed heads). |
+| `ch04-s4-p06` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p06.webp` | approved | 10 | Try 1: dusk, {P} sipping through a glass straw, Mira with blank teal tablet and subtle half-smile, upright plants; DFN. Potometer not visible in frame. |
 | `ch05-open` | ch05 | Key Art | LAB | DFN | `assets/art/ch05/ch05-open.webp` | planned | - |  |
 | `ch05-close` | ch05 | Key Art | LAB | DAY | `assets/art/ch05/ch05-close.webp` | planned | - |  |
 | `ch05-s1-thumb` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-thumb.webp` | planned | - |  |
