@@ -1071,12 +1071,16 @@
   "beat": "Chapter V Opening: Darkened molecular lab, strawberry DNA, X-shaped diffraction plate on light box; Mira studies it.",
   "target_repo_path": "assets/art/ch05/ch05-open.webp",
   "code_ref": "chapters/ch5/index.html (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
+  "prompt": "Darkened molecular biology bay of the Tidewell biodome at night, lit by bioluminescent teal glow and warm amber bench lamps. On the dark wet-lab bench: a brass-and-steel bench centrifuge, and a chilled glass tube holding dark red mashed strawberry extract at the bottom with a clear layer of cold ethanol above it; white threadlike, fibrous DNA strands rise from the boundary between the red layer and the clear layer. Beside it a glowing darkroom light box shows a crisp dark X-shaped cross of diffraction spots on a grey film. Mira, a 17-year-old young woman with dark brown hair in a messy bun, sharp dark brows, olive-green field jacket over heather grey t-shirt, studies the X pattern intently. No blue hair anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
+  "status": "approved",
+  "batch": 11,
   "created_date": null,
-  "notes": ""
+  "notes": "Try 1: Mira studies a bold dark X on a glowing light box; cylinder of red strawberry extract with white fibrous DNA strands; brass centrifuge; DFN, no text. The X is a solid painted cross rather than fuzzy diffraction dashes."
  },
  {
   "slot_id": "ch05-close",
@@ -1087,12 +1091,15 @@
   "beat": "Chapter V Closing: Dawn molecular lab; double-helix hologram unzipping into two strands beside ribosome model.",
   "target_repo_path": "assets/art/ch05/ch05-close.webp",
   "code_ref": "chapters/ch5/index.html (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
+  "prompt": "Molecular biology lab of the Tidewell biodome at cool-gold dawn. A luminous teal-and-coral DNA double helix hologram floats above the bench, gently unzipping down the middle into two separate strands, each assembling a matching new partner strand. Beside it a detailed realistic brass-and-glass physical model of a ribosome (two rounded subunits). No people.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
+  ],
+  "status": "needs-reroll",
+  "batch": 11,
   "created_date": null,
-  "notes": ""
+  "notes": "Needs re-roll: try 1 shows a helix lying flat and broken in the middle, not unzipping into two strands with new partner strands; the ribosome model is a clockwork gear mechanism under a glass dome. Generation cap reached before retry."
  },
  {
   "slot_id": "ch05-s1-thumb",
@@ -1103,12 +1110,15 @@
   "beat": "Shift V.1 Thumbnail: Pearly white DNA spool lifted on glass rod from strawberry-ethanol boundary.",
   "target_repo_path": "assets/art/ch05/ch05-s1-thumb.webp",
   "code_ref": "chapters/ch5/index.html (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
+  "prompt": "Close-up on the Tidewell wet-lab bench at night: a slender glass stirring rod lifting a delicate spool of pearly-white, fibrous DNA strands wound around the rod, out of the boundary between dark red strawberry extract below and chilled clear ethanol above, in a tall glass cylinder.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
+  ],
+  "status": "approved",
+  "batch": 11,
   "created_date": null,
-  "notes": ""
+  "notes": "Try 1: glass rod lifting a spool of pearly-white fibrous strands from the red strawberry / clear ethanol boundary; DFN, no text."
  },
  {
   "slot_id": "ch05-s2-thumb",
@@ -1119,12 +1129,15 @@
   "beat": "Shift V.2 Thumbnail: Painted recreation of cross-shaped X-ray diffraction plate on darkroom light box.",
   "target_repo_path": "assets/art/ch05/ch05-s2-thumb.webp",
   "code_ref": "chapters/ch5/index.html (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
+  "prompt": "Painted recreation of a glowing X-ray diffraction photograph plate on a warm-rimmed darkroom light box on the Tidewell wet-lab bench at night: a crisp dark X-shaped cross of short fuzzy dashes in concentric arcs on luminous misty grey-teal film.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
+  ],
+  "status": "approved",
+  "batch": 11,
   "created_date": null,
-  "notes": ""
+  "notes": "Try 1: dark X of short dashes with concentric arcs on a glowing light box; DFN, no text."
  },
  {
   "slot_id": "ch05-s3-thumb",
@@ -1140,7 +1153,7 @@
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": ""
+  "notes": "Not generated in Batch 11: generation cap reached before this slot was attempted. Still planned."
  },
  {
   "slot_id": "ch05-s4-thumb",
@@ -1151,12 +1164,15 @@
   "beat": "Shift V.4 Thumbnail: Bacterial agar plates side by side — cream off-state vs vivid turquoise reporter on-state.",
   "target_repo_path": "assets/art/ch05/ch05-s4-thumb.webp",
   "code_ref": "chapters/ch5/index.html (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.4)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
+  "prompt": "Two round glass petri dishes of agar side by side on the dark Tidewell wet-lab bench under cool-teal and warm-amber light: left dish small round pale cream bacterial colonies, right dish small round colonies glowing vivid turquoise-blue.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
+  ],
+  "status": "approved",
+  "batch": 11,
   "created_date": null,
-  "notes": ""
+  "notes": "Try 1: left dish pale cream colonies, right dish vivid turquoise glowing colonies; DFN, no text. Colonies read a little bead-like."
  },
  {
   "slot_id": "ch05-sd1",

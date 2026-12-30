@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **57 / 90** planned slots | Needs re-roll: **0**
+Updated: 2026-12-29 | Approved: **61 / 90** planned slots | Needs re-roll: **1**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -63,12 +63,12 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch04-s4-p04` | ch04 | IV.4 | HISTORICAL | HIST | `assets/art/ch04/ch04-s4-p04.webp` | approved | 10 | Try 3: Darwin and Francis at leaded window, oat seedlings bending to light, one black-capped seedling upright; HIST. Tries 1-2 rejected (mature oats with seed heads; no capped seedling). |
 | `ch04-s4-p05` | ch04 | IV.4 | HISTORICAL | HIST | `assets/art/ch04/ch04-s4-p05.webp` | approved | 10 | Try 2: Went placing agar cube on coleoptile tip, pale coleoptiles in dishes, one curved, amber lamp, teal bottle; HIST. Try 1 rejected (mature oat stalks with seed heads). |
 | `ch04-s4-p06` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p06.webp` | approved | 10 | Try 1: dusk, {P} sipping through a glass straw, Mira with blank teal tablet and subtle half-smile, upright plants; DFN. Potometer not visible in frame. |
-| `ch05-open` | ch05 | Key Art | LAB | DFN | `assets/art/ch05/ch05-open.webp` | planned | - |  |
-| `ch05-close` | ch05 | Key Art | LAB | DAY | `assets/art/ch05/ch05-close.webp` | planned | - |  |
-| `ch05-s1-thumb` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-thumb.webp` | planned | - |  |
-| `ch05-s2-thumb` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-thumb.webp` | planned | - |  |
-| `ch05-s3-thumb` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-thumb.webp` | planned | - |  |
-| `ch05-s4-thumb` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-thumb.webp` | planned | - |  |
+| `ch05-open` | ch05 | Key Art | LAB | DFN | `assets/art/ch05/ch05-open.webp` | approved | 11 | Try 1: Mira studies a bold dark X on a glowing light box; cylinder of red strawberry extract with white fibrous DNA strands; brass centrifuge; DFN, no text. The X is a solid painted cross rather than fuzzy diffraction dashes. |
+| `ch05-close` | ch05 | Key Art | LAB | DAY | `assets/art/ch05/ch05-close.webp` | needs-reroll | 11 | Needs re-roll: try 1 shows a helix lying flat and broken in the middle, not unzipping into two strands with new partner strands; the ribosome model is a clockwork gear mechanism under a glass dome. Generation cap reached before retry. |
+| `ch05-s1-thumb` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-thumb.webp` | approved | 11 | Try 1: glass rod lifting a spool of pearly-white fibrous strands from the red strawberry / clear ethanol boundary; DFN, no text. |
+| `ch05-s2-thumb` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-thumb.webp` | approved | 11 | Try 1: dark X of short dashes with concentric arcs on a glowing light box; DFN, no text. |
+| `ch05-s3-thumb` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-thumb.webp` | planned | - | Not generated in Batch 11: generation cap reached before this slot was attempted. Still planned. |
+| `ch05-s4-thumb` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-thumb.webp` | approved | 11 | Try 1: left dish pale cream colonies, right dish vivid turquoise glowing colonies; DFN, no text. Colonies read a little bead-like. |
 | `ch05-sd1` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd1.webp` | planned | - |  |
 | `ch05-sd2` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd2.webp` | planned | - |  |
 | `ch05-sd3` | ch05 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch05/ch05-sd3.webp` | planned | - |  |
