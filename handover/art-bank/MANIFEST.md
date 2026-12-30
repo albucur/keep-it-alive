@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **250 / 274** planned slots | Needs re-roll: **0** | Planned: **24** | round 17
+Updated: 2026-12-30 | Approved: **250 / 307** planned slots | Needs re-roll: **0** | Planned: **57** | round 18
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -280,3 +280,36 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch11-s4-p04` | ch11 | XI.4 | HIST | HIST | `assets/art/ch11/ch11-s4-p04.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
 | `ch11-s4-p05` | ch11 | XI.4 | HIST | HIST | `assets/art/ch11/ch11-s4-p05.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
 | `ch11-s4-p06` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
+| `ch12-open` | ch12 | Key Art | LAB | DFN | `assets/art/ch12/ch12-open.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-close` | ch12 | Key Art | LAB | DFN | `assets/art/ch12/ch12-close.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s1-thumb` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-thumb.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s2-thumb` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-thumb.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s3-thumb` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-thumb.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s4-thumb` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-thumb.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-sd1` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd1.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-sd2` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd2.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-sd3` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd3.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s1-p01` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p01.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s1-p02` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p02.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s1-p03` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p03.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s1-p04` | ch12 | XII.1 | HIST | HIST | `assets/art/ch12/ch12-s1-p04.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s1-p05` | ch12 | XII.1 | HIST | HIST | `assets/art/ch12/ch12-s1-p05.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s1-p06` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p06.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s2-p01` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p01.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s2-p02` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p02.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s2-p03` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p03.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s2-p04` | ch12 | XII.2 | HIST | HIST | `assets/art/ch12/ch12-s2-p04.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s2-p05` | ch12 | XII.2 | HIST | HIST | `assets/art/ch12/ch12-s2-p05.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s2-p06` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p06.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s3-p01` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p01.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s3-p02` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p02.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s3-p03` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p03.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s3-p04` | ch12 | XII.3 | HIST | HIST | `assets/art/ch12/ch12-s3-p04.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s3-p05` | ch12 | XII.3 | HIST | HIST | `assets/art/ch12/ch12-s3-p05.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s3-p06` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p06.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s4-p01` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p01.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s4-p02` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p02.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s4-p03` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p03.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s4-p04` | ch12 | XII.4 | HIST | HIST | `assets/art/ch12/ch12-s4-p04.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s4-p05` | ch12 | XII.4 | HIST | HIST | `assets/art/ch12/ch12-s4-p05.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s4-p06` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p06.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |

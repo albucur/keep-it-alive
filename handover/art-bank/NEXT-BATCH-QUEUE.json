@@ -1,6 +1,6 @@
 {
-  "queued_at": "2026-12-30 ET (round 17)",
-  "approved_total": "250 / 274",
+  "queued_at": "2026-12-30 ET (round 18)",
+  "approved_total": "250 / 307",
   "chapter_x": "Complete (33/33), Batch 39.",
   "chapter_xi": "Specs Art Plan 11.10 pushed. Key art, 4 thumbnails and 3 Specimen Drawer plates approved (Batch 40): 9/33.",
   "unreviewed_tries": [],
@@ -34,7 +34,7 @@
       ],
       "status": "planned",
       "tries_used": 0,
-      "note": "24 story panels, specs Art Plan 11.10. Use /workspace/kia-round17/refs copies: ch11 approved key art for the deck look (convert ready webp to /workspace jpg). Organism in XI.1-XI.3 panels is the smooth blob with no legs, face or eyes (see ch11-open); XI.4 p01 is a small land vertebrate. Strong plain-clothing clause. Pip: sandy-brown hair, cream lab coat over teal waders, sticky notes, no glasses. generateImage allows at most 8 calls per cell."
+      "note": "24 story panels, specs Art Plan 11.10. Use /workspace/kia-round17/refs copies: ch11 approved key art for the deck look (convert ready webp to /workspace jpg). Organism in XI.1-XI.3 panels is the smooth blob with no legs, face or eyes (see ch11-open); XI.4 p01 is a small land vertebrate. Strong plain-clothing clause. Pip: sandy-brown hair, cream lab coat over teal waders, sticky notes, no glasses. generateImage allows at most 8 calls per cell. Round 18 prepared prompt ingredients in /workspace/kia-round18/refs (ch11-open, ch11-close, ch11-s1-thumb, ch11-sd1..3, ch10-s4-p02, ch10-s1-p06, pip and mira sheets)."
     }
   ],
   "after_chapter_xi": "Write Chapter XII (Fast Signals) specs as Art Plan 11.11 and push before painting.",
@@ -48,5 +48,7 @@
   ],
   "notes": [
     "Round-17 tries in /workspace/kia-round17/. Reference images must be under /workspace."
-  ]
+  ],
+  "chapter_xii": "Specs Art Plan 11.11 written and pushed (33 planned slots). Not yet painted. After the Chapter XI story panels, paint ch12-open, ch12-close, ch12-s1..s4-thumb, ch12-sd1..sd3 first.",
+  "round_18_note": "No images generated in round 18: the run had already reached its 24 generateImage limit. No unreviewed tries."
 }
