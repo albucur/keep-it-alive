@@ -5824,10 +5824,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "needs-reroll",
-    "batch": null,
+    "status": "approved",
+    "batch": 53,
     "created_date": null,
-    "notes": "Needs re-spec (round 23). Tries 1-4 all failed to draw the reflex loop: try 3 has a star patch on Mira and the path runs down the cord; try 4 bends the arm/cord into an odd hook with a single line. Re-spec as a scene (hand jerking back from a hot spot); app overlay draws the loop.",
+    "notes": "Approved try 5 (round 23), scene re-spec: {P} jerks his hand back from the warm glass of a lit bench lamp, startled; Mira watches the reflex. No painted loop; app overlay draws the reflex loop.",
     "characters": "{P}, Mira"
   },
   {
@@ -6007,10 +6007,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Spore",
-    "batch": null,
-    "status": "planned",
+    "batch": 54,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 2. Biosafety bench: stacked agar plates with colonies, plain incubator, brass microscope, tray of blood-smear slides; coral-peach Spore peeks from behind the incubator. Hidden tardigrade not visible at normal size (tiny or absent).",
     "created_date": "2026-12-30"
   },
   {
@@ -6025,16 +6025,16 @@
     "refs": [],
     "prompt": "",
     "characters": "Spore",
-    "batch": null,
-    "status": "planned",
-    "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "batch": 55,
+    "status": "approved",
+    "placeholder": true,
+    "notes": "PLACEHOLDER, re-roll later (round 23). Best of 3 tries: bench close-up, teal-rose Spore, front plate shows a colony inside a faint ring; but clear zones around the disks are not readable, and the savanna deck is barely visible. Try 1 had a dinosaur-skull shadow; try 2 plates lacked lawns and zones.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-s1-thumb",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Close-up of a stained blood-smear slide on the microscope stage: many pale pink disc-shaped red blood cells and a few larger white blood cells with purple-stained nuclei of different shapes; warm lamp, cool teal fill. App overlay: barrier and inflammation model.",
@@ -6043,16 +6043,16 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 53,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 1. Stained blood smear on the microscope stage: pink-red cells and larger white cells with purple nuclei. Eyeball: painted, slightly stylised rather than strict brightfield.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-s2-thumb",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Close-up on the bench: a set of smooth sculptural molecular models, Y-shaped antibody forms and small antigen shapes, some fitting together like matching pieces, some not; no faces, no labels. App overlay: shape-matching, clonal selection.",
@@ -6061,16 +6061,16 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 54,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 2. Teal Y-shaped antibody models with amber antigen balls, some seated in the notch, others unmatched.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-s3-thumb",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Photo-style close-up of an agar plate with a pale bacterial lawn, small plain white antimicrobial disks, clear round zones around most disks, and one colony growing inside a clear zone. App overlay: resistance over generations.",
@@ -6079,16 +6079,16 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 54,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 2. Creamy bacterial lawn, white disks, clear zones, one small colony inside the upper-right clear zone.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-sd1",
     "chapter": "ch13",
-    "shift": "XIII.d",
+    "shift": "XIII",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1882 Messina, a rented seaside room used as a laboratory. Élie Metchnikoff (about 37, dark brown hair, full dark beard, dark jacket) studies a glass dish of tiny transparent starfish larvae under a brass microscope, a small thorn beside the dish; window daylight, one small teal bottle; larvae calm, non-gory; papers blank.",
@@ -6097,16 +6097,16 @@
     "refs": [],
     "prompt": "",
     "characters": "Élie Metchnikoff",
-    "batch": null,
-    "status": "planned",
+    "batch": 53,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 1. Metchnikoff, 1882 Messina seaside room, brass microscope, dish of tiny starfish larvae, teal bottle, blank papers. Eyeball: a small spiny larva-like creature lies on the bench.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-sd2",
     "chapter": "ch13",
-    "shift": "XIII.d",
+    "shift": "XIII",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1796 English country surgery. Edward Jenner (about 47, grey-brown hair, clean-shaven, dark coat and waistcoat) at a wooden table with small glass vials, a cowpox crust in a small dish and a lancet laid down on the table; warm window light, one small teal bottle; no patient shown; papers blank.",
@@ -6115,16 +6115,16 @@
     "refs": [],
     "prompt": "",
     "characters": "Edward Jenner",
-    "batch": null,
-    "status": "planned",
+    "batch": 54,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 1. Jenner, 1796 country surgery, vials, lancet laid down, teal bottle, blank papers, no patient.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-sd3",
     "chapter": "ch13",
-    "shift": "XIII.d",
+    "shift": "XIII",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1928 London laboratory at St Mary's. Alexander Fleming (about 47, short greying hair, clean-shaven, white lab coat) examines an agar plate with bacterial colonies and a patch of blue-green mould surrounded by a clear ring; warm lamp, one small teal bottle; papers blank.",
@@ -6133,16 +6133,16 @@
     "refs": [],
     "prompt": "",
     "characters": "Alexander Fleming",
-    "batch": null,
-    "status": "planned",
+    "batch": 53,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Approved try 1. Fleming, 1928, holding an agar plate with colonies and a blue-green mould patch with a clear ring; teal bottle; blank papers.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-s1-p01",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Savanna deck at night. Spore, a small glossy lime-green translucent blob with a simple friendly face, stretched thin, slips through a small pale scuff on the skin of the Organism, a small translucent land vertebrate that looks dull and droops slightly. {P} and Mira look worried. App overlay: status (BREACH · ALARM: OFF).",
@@ -6154,13 +6154,13 @@
     "batch": null,
     "status": "planned",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Planned. Try 1 rejected: the Organism is a tiny glassy lump held by {P}, not the land vertebrate; Mira holds Spore in her hands; Spore is not slipping through a skin scrape. Retry next round.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-s1-p02",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Biosafety bench demo. Pip holds up a sheet of clear cling film and wraps it loosely around a model limb, insisting skin is just wrapping. {P} points at a stained blood-smear slide under the microscope, questioning; Mira is unimpressed with Pip.",
@@ -6172,13 +6172,13 @@
     "batch": null,
     "status": "planned",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Planned. Try 1 rejected: the model limb has a bloody open wound (gory); {P} points at the cling film, not at a blood-smear slide. Retry next round.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-s1-p03",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Above the bench floats a luminous teal hologram: a cut-through of skin as a layered barrier, and below a small breach where rounded defender cells gather and engulf small plain invading shapes; sculptural, no faces, no labels. {P} and Mira study it. App overlay: barriers, inflammation, phagocytosis.",
@@ -6190,13 +6190,13 @@
     "batch": null,
     "status": "planned",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Planned. Try 1 rejected: hologram is a skin block with a crack and loose blocks below; no defender cells engulfing invaders; faint UI-like lines on the bench. Retry next round.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-s1-p04",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.1",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1882 Messina seaside laboratory. Élie Metchnikoff (about 37, dark brown hair, full dark beard, dark jacket) bends over a brass microscope looking at tiny transparent starfish larvae in a glass dish, a small thorn beside it; window daylight on the sea outside, one small teal bottle; non-gory; papers blank.",
@@ -6214,7 +6214,7 @@
   {
     "slot_id": "ch13-s1-p05",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.1",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1860s Paris laboratory. Louis Pasteur (about 40, dark hair, neat dark beard, dark frock coat) examines a row of glass flasks with long curved swan necks, some broth clear, one cloudy; warm window light, one small teal bottle; papers blank.",
@@ -6232,7 +6232,7 @@
   {
     "slot_id": "ch13-s1-p06",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Biosafety bench payoff. The stained blood-smear slide and the microscope on the bench; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. App overlay: named terms (barriers, inflammation, phagocytosis, innate immunity).",
@@ -6244,13 +6244,13 @@
     "batch": null,
     "status": "planned",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.12; not yet painted.",
+    "notes": "Planned. Try 1 rejected: Mira's tablet shows UI-like graphics and lines instead of a blank teal glow; otherwise good. Retry next round.",
     "created_date": "2026-12-30"
   },
   {
     "slot_id": "ch13-s2-p01",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Savanna deck at night. Spore, now a small glossy violet translucent blob with a simple friendly face and a slightly lobed outline, returns and hovers near the Organism, a small translucent land vertebrate, which looks wary but steadier. {P} and Mira watch closely. App overlay: status (SECOND EXPOSURE).",
@@ -6268,7 +6268,7 @@
   {
     "slot_id": "ch13-s2-p02",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Biosafety bench demo. Pip resets a row of identical plain glass tubes to the start, insisting every infection hits just as hard and the body starts from scratch. {P} points at two sculptural antibody models on the bench, one small group and one large cluster, questioning; Mira raises an eyebrow.",
@@ -6286,7 +6286,7 @@
   {
     "slot_id": "ch13-s2-p03",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Above the bench floats a luminous teal hologram: a few rounded lymphocyte shapes, each with a different small receptor shape, and one matching a spiky antigen shape and multiplying into a cluster, with a few calm memory cells set aside; sculptural, no faces, no labels. {P} and Mira study it. App overlay: clonal selection, memory, antibody graph.",
@@ -6304,7 +6304,7 @@
   {
     "slot_id": "ch13-s2-p04",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.2",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1796 English country surgery. Edward Jenner (about 47, grey-brown hair, clean-shaven, dark coat) stands beside eight-year-old James Phipps (light brown hair, plain shirt) seated calmly on a stool, while milkmaid Sarah Nelmes (about 20, brown hair under a linen cap, plain country dress) shows her hand; small glass vials on the table; warm window light, one small teal bottle; no needles in skin, no illness; papers blank.",
@@ -6322,7 +6322,7 @@
   {
     "slot_id": "ch13-s2-p05",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.2",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1950s Melbourne laboratory. Macfarlane Burnet (about 57, grey hair, clean-shaven, white lab coat) at a desk with a microscope and glass slides, thinking over faint unlabelled sketches of rounded cells; warm lamp, one small teal bottle; papers blank.",
@@ -6340,7 +6340,7 @@
   {
     "slot_id": "ch13-s2-p06",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Biosafety bench payoff. The sculptural antibody and antigen models on the bench; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. App overlay: named terms (adaptive immunity, antigen, antibody, clonal selection, memory, vaccination).",
@@ -6358,7 +6358,7 @@
   {
     "slot_id": "ch13-s3-p01",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Savanna deck at night. Spore, now a small glossy amber-gold translucent blob with a simple friendly face and a spiky-edged outline, has changed again beside the Organism, a small translucent land vertebrate that looks dull and unwell; a dish of plain white antimicrobial disks sits unused nearby. {P} and Mira look concerned. App overlay: status (RESISTANCE: RISING).",
@@ -6376,7 +6376,7 @@
   {
     "slot_id": "ch13-s3-p02",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Biosafety bench demo. Pip tips a large heap of plain white antimicrobial disks onto an agar plate, insisting medicines always work if you use enough. {P} points at a colony growing inside a clear zone on another plate, questioning; Mira is unimpressed with Pip.",
@@ -6394,7 +6394,7 @@
   {
     "slot_id": "ch13-s3-p03",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Above the bench floats a luminous hologram of three agar plates in a row: the first lawn mostly cleared around its disks, the second with a few colonies inside the clear zones, the third crowded with colonies inside the zones; sculptural, realistic colonies, no faces, no labels. {P} and Mira study it. App overlay: selection for resistance over generations.",
@@ -6412,7 +6412,7 @@
   {
     "slot_id": "ch13-s3-p04",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.3",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1928 London laboratory. Alexander Fleming (about 47, short greying hair, clean-shaven, white lab coat) holds up an agar plate with bacterial colonies and a patch of blue-green mould surrounded by a clear ring, surprised and attentive; warm lamp, one small teal bottle; papers blank.",
@@ -6430,7 +6430,7 @@
   {
     "slot_id": "ch13-s3-p05",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.3",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "Paired composition of two adjoining historical scenes, 1980s Perth. Left: Robin Warren (about 47, grey hair, glasses, white lab coat) studies stained stomach-biopsy slides at a microscope. Right: Barry Marshall (about 33, dark brown hair, moustache, white lab coat) holds a small glass beaker of cloudy broth at a bench. Warm light, one small teal bottle in each scene; no illness shown; papers blank.",
@@ -6448,7 +6448,7 @@
   {
     "slot_id": "ch13-s3-p06",
     "chapter": "ch13",
-    "shift": "XIII",
+    "shift": "XIII.3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Biosafety bench payoff. Agar plates with clear zones and one colony growing inside a zone on the bench; Spore, teal-rose, sits at the edge of the bench, still present; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. App overlay: named terms (antibiotic resistance, selection, antigenic change, infectious disease).",
@@ -6502,7 +6502,7 @@
   {
     "slot_id": "fin-s1-thumb",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Close-up on a bench: a row of glass jars of duckweed and cloudy yeast cultures at different densities, suggesting days passing; no labels. App overlay: growth curves, mark–release–recapture.",
@@ -6520,7 +6520,7 @@
   {
     "slot_id": "fin-s2-thumb",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "A planted tank with green water plants, small fish and snails, and a plain dissolved-oxygen probe in the water; cool teal fill, warm lamp. App overlay: food web, day–night oxygen curve.",
@@ -6538,7 +6538,7 @@
   {
     "slot_id": "fin-s3-thumb",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "A rocky shore transect: a plain tape (no numerals) laid across wet rocks with mussels, barnacles, seaweed and an ochre starfish, and a plain square quadrat frame. App overlay: distribution plot.",
@@ -6556,7 +6556,7 @@
   {
     "slot_id": "fin-s4-thumb",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F4",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "The whole biodome web seen from the control room at night: all zones visible and linked by faint glowing teal threads through the glass; no text. App overlay: cascade predictor.",
@@ -6574,7 +6574,7 @@
   {
     "slot_id": "fin-sd1",
     "chapter": "fin",
-    "shift": "Fd",
+    "shift": "Finale",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "Early-1930s Moscow laboratory. Georgy Gause (about 23, dark hair, clean-shaven, white lab coat) studies rows of small glass culture tubes and flasks of yeast and paramecia; warm window light, one small teal bottle; papers blank.",
@@ -6592,7 +6592,7 @@
   {
     "slot_id": "fin-sd2",
     "chapter": "fin",
-    "shift": "Fd",
+    "shift": "Finale",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "About 1941, Cedar Bog Lake, Minnesota. Raymond Lindeman (about 26, dark hair, clean-shaven, plain field clothes) in a small boat among reeds and water lilies, collecting a water sample in a glass jar; soft daylight, one small teal flask in the boat; notebook blank.",
@@ -6610,7 +6610,7 @@
   {
     "slot_id": "fin-sd3",
     "chapter": "fin",
-    "shift": "Fd",
+    "shift": "Finale",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1960s Pacific rocky shore at low tide. Robert Paine (about 33, dark hair, clean-shaven, plain field jacket and rubber boots) crouches on wet rocks covered with mussels, barnacles and seaweed, beside a tide pool with an ochre starfish; overcast daylight, one small teal flask; notebook blank.",
@@ -6646,7 +6646,7 @@
   {
     "slot_id": "fin-s1-p01",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Tank bench at night. A crowded culture jar thick with growth beside a second jar that has gone thin and nearly clear, a boom followed by a crash; the Organism, a small translucent land vertebrate, watches from the deck edge. {P} and Mira look worried. App overlay: status (POPULATION: SWINGING).",
@@ -6664,7 +6664,7 @@
   {
     "slot_id": "fin-s1-p02",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Tank bench demo. Pip pours food into a jar already packed with duckweed, insisting populations grow forever as long as there is food somewhere. {P} points at a jar where the duckweed has stopped spreading, questioning; Mira is unimpressed with Pip.",
@@ -6682,7 +6682,7 @@
   {
     "slot_id": "fin-s1-p03",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Above the bench floats a luminous teal hologram: a tank filling with small glowing organisms, sparse at first, then crowded, then steady at a full level; beside it a few small creatures in a dish, some with a tiny plain colour dot; sculptural, no labels. {P} and Mira study it. App overlay: logistic curve, carrying capacity, Lincoln index.",
@@ -6700,7 +6700,7 @@
   {
     "slot_id": "fin-s1-p04",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F1",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "Early-1930s Moscow laboratory. Georgy Gause (about 23, dark hair, clean-shaven, white lab coat) compares glass tubes of yeast and paramecium cultures, some thriving, some thinning; warm lamp, one small teal bottle; papers blank.",
@@ -6718,7 +6718,7 @@
   {
     "slot_id": "fin-s1-p05",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F1",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1838 Brussels study. Pierre François Verhulst (about 34, dark hair, sideburns, dark coat) at a desk with blank sheets and a quill, thinking; warm window light, one small teal bottle; papers blank or faint unlabelled curves only.",
@@ -6736,7 +6736,7 @@
   {
     "slot_id": "fin-s1-p06",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F1",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Tank bench payoff. The row of culture jars on the bench; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. App overlay: named terms (exponential growth, carrying capacity, logistic growth, competition, Lincoln index).",
@@ -6754,7 +6754,7 @@
   {
     "slot_id": "fin-s2-p01",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "The planted tank at night, lights low. Small fish hang listless near the surface, the plants still; a plain oxygen probe in the water. {P} and Mira look concerned. App overlay: status (NIGHT O₂: LOW).",
@@ -6772,7 +6772,7 @@
   {
     "slot_id": "fin-s2-p02",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Kelp-forest deck demo at night. Pip traces a circle in the air with his finger, insisting energy cycles round and round like nutrients. {P} points up at the dark dome glass where no light comes in, questioning; Mira raises an eyebrow.",
@@ -6790,7 +6790,7 @@
   {
     "slot_id": "fin-s2-p03",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Above the bench floats a luminous hologram of a small sculptural food web: water plants, snails, small fish and a larger fish linked by plain glowing lines, with fallen leaves and small decomposers at the bottom returning faint glowing specks to the plants; no labels, no arrows with text. {P} and Mira study it. App overlay: trophic levels, energy flow, nutrient cycles.",
@@ -6808,7 +6808,7 @@
   {
     "slot_id": "fin-s2-p04",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F2",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "About 1941, a lakeside field station at Cedar Bog Lake. Raymond Lindeman (about 26, dark hair, clean-shaven, plain shirt) at a wooden table with sample jars of lake water and plants, looking out at the reedy lake; soft daylight, one small teal bottle; papers blank.",
@@ -6826,7 +6826,7 @@
   {
     "slot_id": "fin-s2-p05",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F2",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1997 British Columbia forest. Suzanne Simard (about 37, brown hair, plain field clothes) kneels at the forest floor between a paper birch and a Douglas fir, carefully sampling soil near their roots with small glass vials; soft daylight through the trees, one small teal flask; notebook blank.",
@@ -6844,7 +6844,7 @@
   {
     "slot_id": "fin-s2-p06",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F2",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Planted-tank payoff, lights back on. The planted tank healthy, plants and fish lively; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. App overlay: named terms (food web, trophic levels, energy flow, nutrient cycles, decomposers).",
@@ -6862,7 +6862,7 @@
   {
     "slot_id": "fin-s3-p01",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Rocky shore and tide pool at night. Mussels crowd the rocks, other small shore creatures are scarce, and no starfish is in sight. {P} and Mira look worried. App overlay: status (DIVERSITY: FALLING).",
@@ -6880,7 +6880,7 @@
   {
     "slot_id": "fin-s3-p02",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Rocky-shore deck demo. Pip holds up two similar small shore crabs and pushes them apart, insisting similar species cannot share a habitat. {P} points at the rocks where different creatures live at different heights, questioning; Mira is unimpressed with Pip.",
@@ -6898,7 +6898,7 @@
   {
     "slot_id": "fin-s3-p03",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Above the bench floats a luminous hologram of a tall conifer with several small warblers feeding in different parts of the tree, and beside it a tide-pool rock with an ochre starfish among mussels, barnacles and anemones; sculptural, natural animals, no labels. {P} and Mira study it. App overlay: niche, resource partitioning, keystone species.",
@@ -6916,7 +6916,7 @@
   {
     "slot_id": "fin-s3-p04",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F3",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1958 northeastern conifer forest. Robert MacArthur (about 28, dark hair, clean-shaven, plain field clothes) stands with binoculars watching small warblers feeding in different parts of a tall spruce; soft daylight, one small teal flask; notebook blank.",
@@ -6934,7 +6934,7 @@
   {
     "slot_id": "fin-s3-p05",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F3",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1960s Pacific rocky shore at low tide. Robert Paine (about 33, dark hair, clean-shaven, plain field jacket and rubber boots) crouches beside a tide pool, gently lifting an ochre starfish from the rocks; mussels, barnacles and seaweed around; overcast daylight, one small teal flask; notebook blank.",
@@ -6952,7 +6952,7 @@
   {
     "slot_id": "fin-s3-p06",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F3",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Rocky-shore payoff. A diverse tide pool with starfish, mussels, anemones, barnacles and seaweed, a plain transect tape across the rocks; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. App overlay: named terms (niche, resource partitioning, keystone species, stability, distribution).",
@@ -6970,7 +6970,7 @@
   {
     "slot_id": "fin-s4-p01",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F4",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Biodome control room at night. Several zones wobble at once through the glass: the planted tank dim, plants thinning, a predator missing from the shore; plain indicator panels drifting in colour. The Organism, a small translucent land vertebrate, looks unsteady. {P} and Mira look alarmed. App overlay: status (CASCADE RISK).",
@@ -6988,7 +6988,7 @@
   {
     "slot_id": "fin-s4-p02",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F4",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Control room demo. Pip confidently turns one plain knob on the console, insisting fixing one thing sorts out everything else. {P} points at the other zones through the glass, questioning; Mira raises an eyebrow.",
@@ -7006,7 +7006,7 @@
   {
     "slot_id": "fin-s4-p03",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F4",
     "set": "LAB",
     "lighting": "DFN",
     "beat": "Above the console floats a luminous hologram: the biodome zones as a sculptural web of faint glowing threads, with the Organism's translucent body beside it showing simple glowing outlines of lungs, heart and kidneys, threads linking body and web; no labels. {P} and Mira study it. App overlay: cascade predictor, body-systems map.",
@@ -7024,7 +7024,7 @@
   {
     "slot_id": "fin-s4-p04",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F4",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "1953 Chicago laboratory. Stanley Miller (about 23, dark hair, clean-shaven, white lab coat) adjusts a sealed glass apparatus of flasks and tubes with two electrodes, while Harold Urey (about 60, grey hair, clean-shaven, dark suit) watches; a small violet spark glows inside the glass; warm lamp, one small teal bottle; papers blank.",
@@ -7042,7 +7042,7 @@
   {
     "slot_id": "fin-s4-p05",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F4",
     "set": "HIST",
     "lighting": "HIST",
     "beat": "Open questions. A quiet historical-style still life, no people: a sealed glass flask of early-atmosphere gases on a wooden bench beside blank notebooks, a window opening onto a starry night sky; warm lamp, one small teal bottle.",
@@ -7060,7 +7060,7 @@
   {
     "slot_id": "fin-s4-p06",
     "chapter": "fin",
-    "shift": "Finale",
+    "shift": "F4",
     "set": "LAB",
     "lighting": "DAY",
     "beat": "Dawn payoff in the control room. All zones stable through the glass, the Organism alive among the web; {P} smiles; Mira gives her first full smile. App overlay: named terms (systems thinking, interdependence, feedback across scales).",

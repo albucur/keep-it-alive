@@ -1,58 +1,67 @@
 {
-  "queued_at": "2026-12-30 ET (round 22)",
-  "approved_total": "303 / 307",
-  "chapter_xi": "33/33 approved, of which 2 are placeholders marked 'placeholder, re-roll later': ch11-s1-p02 (try 6) and ch11-s4-p06 (round 21 try 4, accepted by Alex in round 22).",
-  "chapter_xii": "29/33 approved. Remaining 4: ch12-s3-p03 (needs-reroll), ch12-s4-p02 and ch12-s4-p03 (planned, try 1 rejected), ch12-s4-p06 (unpainted).",
-  "chapter_xiii_and_finale": "Not included in the 307 total. Only high-level beats exist (Art Plan 5.13 and 5.14); no 11.12 / 11.13 slot specs yet.",
+  "queued_at": "2026-12-30 ET (round 23)",
+  "approved_total": "315 / 367 (307 earlier slots + 26 Chapter XIII + 34 Finale, added as planned in round 23)",
+  "chapter_xi": "33/33 approved, 2 placeholders: ch11-s1-p02 (try 6), ch11-s4-p06 (round 21 try 4).",
+  "chapter_xii": "33/33 approved. ch12-s3-p03 approved as scene re-spec (try 5).",
+  "chapter_xiii": "8/26 approved, of which ch13-close is a PLACEHOLDER (try 3, best of 3; clear zones around disks not readable). Remaining 18 story panels unpainted except XIII.1 p01, p02, p03, p06 which each have 1 rejected try.",
+  "finale": "0/34 painted. Specs in Art Plan 11.13.",
+  "placeholders": [
+    "ch11-s1-p02",
+    "ch11-s4-p06",
+    "ch13-close"
+  ],
   "unreviewed_tries": [],
   "jobs": [
     {
       "slots": [
-        "ch12-s3-p03"
-      ],
-      "status": "needs-reroll",
-      "tries_used": 2,
-      "note": "Reflex-arc hologram. Try 1 drew the path on {P}'s own arm. Try 2 shows the path from fingertip to spinal cord but continuing down the cord, not looping back out to the arm muscle. Retry: 'the golden line goes up the arm to the spinal cord, makes a U-turn at the cord, and comes back out along the arm to the biceps; it never reaches the brain'. Tries in store rejects/."
-    },
-    {
-      "slots": [
-        "ch12-s4-p02"
+        "ch13-s1-p01"
       ],
       "status": "planned",
       "tries_used": 1,
-      "note": "Try 1 rejected: dark tattoo-like marks (circle, stars) on Mira's bare upper arm. Otherwise good. Retry with 'Mira wears a long-sleeved olive jacket, arms fully covered, plain fabric'. Try in store rejects/."
+      "note": "Try 1 rejected: Organism is a tiny glassy lump held by {P}; Mira holds Spore; no scrape entry. Retry: 'the Organism is a small translucent antelope-like land vertebrate standing on the sand, the same as ch12-close; lime-green Spore stretched thin squeezes through a small pale scuff on its flank; nobody touches Spore'. Refs: ch12-close, ch13-open."
     },
     {
       "slots": [
-        "ch12-s4-p03"
+        "ch13-s1-p02"
       ],
       "status": "planned",
       "tries_used": 1,
-      "note": "Try 1 rejected: chick pecks a red spot on the glowing ground, not on a gull's bill; faint UI-like lines on the bench panel. Retry: 'the adult gull's head and yellow bill with a red spot are clearly shown beside the chick, the chick's beak touching the red spot'. Try in store rejects/."
+      "note": "Try 1 rejected: bloody open wound on the model limb; {P} points at the film. Retry: 'a clean smooth plastic model arm with no wound, loosely wrapped in clear cling film; {P} points at the blood-smear slide on the microscope stage'."
     },
     {
       "slots": [
-        "ch12-s4-p06"
+        "ch13-s1-p03"
+      ],
+      "status": "planned",
+      "tries_used": 1,
+      "note": "Try 1 rejected: no defender cells engulfing invaders; UI-like lines on bench. Retry: 'below the skin layers, large rounded pale defender cells wrap around and swallow small dark invading rods; plain bench surface'."
+    },
+    {
+      "slots": [
+        "ch13-s1-p06"
+      ],
+      "status": "planned",
+      "tries_used": 1,
+      "note": "Try 1 rejected: tablet shows UI graphics. Retry: 'Mira holds a tablet whose screen is one plain blank teal glow, nothing drawn on it'."
+    },
+    {
+      "slots": [
+        "ch13-s1-p04",
+        "ch13-s1-p05",
+        "ch13-s2",
+        "ch13-s3"
       ],
       "status": "planned",
       "tries_used": 0,
-      "note": "Unpainted. Choice chamber with woodlice on the damp side; {P} smiles; Mira with blank teal tablet, faint approving look. Use ch12-s4-thumb / ch12-s4-p02 try 1 as chamber reference."
+      "note": "Unpainted. Follow Art Plan 11.12."
     },
     {
       "slots": [
-        "ch13 spec (Art Plan 11.12)"
+        "ch13-close"
       ],
-      "status": "not started",
-      "note": "After Ch XII is complete, write and push the Ch XIII spec (matching master script Ch XIII and 11 standards) before painting any Ch XIII art."
-    },
-    {
-      "slots": [
-        "ch11-s1-p02",
-        "ch11-s4-p06"
-      ],
-      "status": "placeholder, re-roll later",
-      "tries_used": 8,
-      "note": "Approved placeholders per round 21 decision."
+      "status": "placeholder",
+      "note": "Placeholder try 3. Optional later re-roll: plates with clearly readable clear zones around disks and one colony inside a zone, savanna deck visible, teal-rose Spore."
     }
-  ]
+  ],
+  "resume_point": "Re-roll ch13-s1-p01, p02, p03, p06 (try 2), then ch13-s1-p04/p05 and XIII.2 onward, from Art Plan 11.12. Finale (11.13) after Chapter XIII."
 }
