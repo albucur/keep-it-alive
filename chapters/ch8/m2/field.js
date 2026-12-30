@@ -1,58 +1,47 @@
-/* Keep It Alive · VIII.2 · Field Trial: ENDOSYMBIOSIS CASE. */
-(function(){
+/* Keep It Alive · VIII.2 · FIELD TRIAL (window.KIA_FIELD_VIII2). Endosymbiosis Case. */
+(function () {
   'use strict';
-  var root = document.getElementById('field-root');
-  if(!root || !window.KIACH) return;
-  var cfg = window.KIA_LESSON;
-  var tries = 0;
+  var R = KIACH.fieldShell({ fx: 'lin' });
+  var cv = KIACH.canvas(R.stage, 640, 400, 'Endosymbiosis evidence verification for mitochondria and chloroplasts');
+  var ctx = cv.ctx;
+  function txt(s, x, y, col, size, align) { ctx.font = '700 ' + (size || 16) + 'px "Plex Mono", monospace'; ctx.fillStyle = col || '#eaf4f4'; ctx.textAlign = align || 'left'; ctx.fillText(s, x, y); ctx.textAlign = 'left'; }
+  function bg() { var g = ctx.createLinearGradient(0, 0, 0, 400); g.addColorStop(0, '#0c2630'); g.addColorStop(1, '#061820'); ctx.fillStyle = g; ctx.fillRect(0, 0, 640, 400); }
 
-  var refs = KIACH.fieldShell(root, cfg, {
-    w:640, h:400,
-    form:
-      '<div class="frow"><label for="f1">1. How many membranes surround a mitochondrion (inner bacterial + outer engulfment)?</label>' +
-      '<input id="f1" type="number" step="1" placeholder="e.g. 2"></div>' +
-      '<div class="frow"><label for="f2">2. Which ribosome size inside mitochondria matches bacteria?</label>' +
-      '<select id="f2"><option value="">— choose —</option>' +
-      '<option value="70S">70S ribosomes (bacterial size)</option>' +
-      '<option value="80S">80S ribosomes (eukaryotic cytosol)</option></select></div>' +
-      '<div class="frow"><label for="f3">3. Chloroplasts descend from which ancient bacterial group?</label>' +
-      '<select id="f3"><option value="">— choose —</option>' +
-      '<option value="cyano">Photosynthetic cyanobacteria</option>' +
-      '<option value="archaea">Methanogenic archaea</option>' +
-      '<option value="virus">Bacteriophage viruses</option></select></div>' +
-      '<div class="tctrl"><button class="btn pri" id="f-go" type="button">LOCK IN</button></div>' +
-      '<div id="f-msg" class="muted" style="margin-top:.5rem"></div>'
-  });
+  var tries = 0, ribAns = null, chlAns = null;
+  var c = KIACH.el('div', 'panel'); R.ctrl.appendChild(c);
+  c.innerHTML =
+    '<div class="ctrl-row"><label for="m2f-m">MITOCHONDRION MEMBRANES</label><input id="m2f-m" class="inp" type="text" inputmode="numeric" autocomplete="off"></div>' +
+    '<div class="ctrl-row"><label>MITO RIBOSOME SIZE</label><div class="seg"><button type="button" data-rb="70S">70S (BACT)</button><button type="button" data-rb="80S">80S (EUK)</button></div></div>' +
+    '<div class="ctrl-row"><label>CHLOROPLAST ANCESTOR</label><div class="seg"><button type="button" data-ch="cyano">CYANOBACTERIA</button><button type="button" data-ch="virus">VIRUS</button></div></div>' +
+    '<div class="ctrl-row"><button type="button" class="btn amber" data-lock>LOCK IN</button></div>';
 
-  var cv = refs.canvas, ctx = cv.getContext('2d');
-  function draw(msg, ok){
-    ctx.fillStyle = '#061820'; ctx.fillRect(0,0,640,400);
-    ctx.fillStyle = '#0b2531'; ctx.fillRect(20,20,600,360);
-    ctx.strokeStyle = ok ? '#5be08c' : '#f2b84b'; ctx.lineWidth = 2; ctx.strokeRect(20,20,600,360);
-    ctx.fillStyle = '#f2b84b'; ctx.font = 'bold 20px "Plex Mono",monospace';
-    ctx.fillText('FIELD TRIAL · ENDOSYMBIOSIS CASE', 40, 64);
-    ctx.fillStyle = '#eaf4f4'; ctx.font = 'bold 18px "Plex Mono",monospace';
-    ctx.fillText('• Double membrane + circular DNA', 40, 122);
-    ctx.fillText('• Bacterial 70S ribosomes + binary fission', 40, 164);
-    ctx.fillText('• Mitochondria (α-proteobacteria) · Chloroplasts (cyano)', 40, 206);
-    ctx.fillStyle = '#3fe0cf'; ctx.font = 'bold 17px "Plex Mono",monospace';
-    ctx.fillText(msg || 'Lock in all three lines of endosymbiosis evidence.', 40, 286);
+  c.querySelectorAll('[data-rb]').forEach(function (b) { b.onclick = function () { ribAns = b.getAttribute('data-rb'); sync(); }; });
+  c.querySelectorAll('[data-ch]').forEach(function (b) { b.onclick = function () { chlAns = b.getAttribute('data-ch'); sync(); }; });
+  function sync() {
+    c.querySelectorAll('[data-rb]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-rb') === ribAns ? 'true' : 'false'); });
+    c.querySelectorAll('[data-ch]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-ch') === chlAns ? 'true' : 'false'); });
+    draw();
   }
-  draw('', false);
-
-  root.querySelector('#f-go').onclick = function(){
+  function draw() {
+    bg();
+    txt('ENDOSYMBIOSIS EVIDENCE AUDIT', 320, 44, '#f2b84b', 18, 'center');
+    txt('1. How many membranes surround a mitochondrion?', 36, 114, '#eaf4f4', 16);
+    txt('2. Mitochondrial ribosome size (matches bacteria):', 36, 184, '#eaf4f4', 16);
+    txt('   Selection: ' + (ribAns || '—'), 36, 214, '#3fe0cf', 16);
+    txt('3. Ancient bacterial ancestor of chloroplasts:', 36, 278, '#eaf4f4', 16);
+    txt('   Selection: ' + (chlAns ? chlAns.toUpperCase() : '—'), 36, 308, '#5be08c', 16);
+  }
+  c.querySelector('[data-lock]').onclick = function () { solve(false); };
+  function solve(auto) {
+    if (auto) { c.querySelector('#m2f-m').value = '2'; ribAns = '70S'; chlAns = 'cyano'; }
     tries++;
-    var r1 = Number(root.querySelector('#f1').value) === 2;
-    var r2 = root.querySelector('#f2').value === '70S';
-    var r3 = root.querySelector('#f3').value === 'cyano';
-    var n = (r1?1:0) + (r2?1:0) + (r3?1:0);
-    var stars = n === 3 ? (tries === 1 ? 3 : 2) : (n >= 1 ? 1 : 0);
-    var txt = n + '/3 right: 2 membranes, 70S bacterial ribosomes, cyanobacteria → chloroplasts.';
-    root.querySelector('#f-msg').textContent = txt;
-    draw(txt, n === 3);
-    if(n >= 2) KIACH.fieldDone(cfg.id, stars, refs);
-  };
-
-  window.KIA_FIELD_VIII2 = { id:'m2', answers:{ membranes:2, ribosomes:'70S', chloro_ancestor:'cyano' } };
-  window.KIA_QZ = window.KIA_QZ || {}; window.KIA_QZ.field = window.KIA_FIELD_VIII2;
+    var g1 = parseFloat(c.querySelector('#m2f-m').value);
+    var n = (g1 === 2 ? 1 : 0) + (ribAns === '70S' ? 1 : 0) + (chlAns === 'cyano' ? 1 : 0);
+    var st = n === 3 ? (tries === 1 ? 3 : 2) : n >= 2 ? 2 : n >= 1 ? 1 : 0;
+    KIACH.fieldDone(st, R, n === 3 ? 'Verified: 2 membranes, 70S bacterial ribosomes, cyanobacteria → chloroplasts!' : 'Check: 2 membranes, 70S ribosomes, cyanobacteria.', 'Review the five endosymbiosis clues.');
+    sync();
+  }
+  window.KIA_FIELD_VIII2 = { solve: function () { solve(true); } };
+  window.KIA_QZ = window.KIA_QZ || {}; window.KIA_QZ.field = { hook: 'KIA_FIELD_VIII2', answer: '2 membranes; 70S; Cyanobacteria.' };
+  sync();
 })();

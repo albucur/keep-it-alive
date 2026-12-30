@@ -1,148 +1,129 @@
-/* Keep It Alive · VIII.1 · Wet Lab: SCALE COMPARISON (640x440, >=16px). */
-(function(){
+/* Keep It Alive · VIII.1 · SCALE COMPARISON (window.KIA_TOY_VIII1). */
+(function () {
   'use strict';
-  var root = document.getElementById('toy-root');
-  if(!root || !window.KIACH) return;
-  var cfg = window.KIA_LESSON;
-  var st = { id:'m1', cal:true, cell:'bact', measured:false, won:false, pass:{}, last:'' };
-
+  var E = { mission: 'M1', cal: true, cell: 'bact', didBact: false, didGiant: false, didEuk: false, didFault: false };
   var CELLS = {
-    bact:  { name:'BACTERIUM (2 µm)',   diam:2,  sav:3.0,  epg:'1× (OPTIMAL)',  ok:true,  col:'#3fe0cf', desc:'Outer membrane powers ~4,000 genes cleanly.' },
-    giant: { name:'GIANT BACT (20 µm)', diam:20, sav:0.3,  epg:'0.1× (STARVED)',ok:false, col:'#ff6b6b', desc:'10× wider → 1,000× volume, only 100× membrane!' },
-    euk:   { name:'EUKARYOTE (20 µm)',  diam:20, sav:18.0, epg:'5,000× (RICH)', ok:true,  col:'#5be08c', desc:'Internal mitochondria fold huge cristae area!' }
+    bact:  { name: 'BACTERIUM (2 µm)',   diam: 2,  sav: 3.0,  epg: '1× (OPTIMAL)',   col: '#3fe0cf', desc: 'Outer membrane powers ~4,000 genes cleanly.' },
+    giant: { name: 'GIANT BACT (20 µm)', diam: 20, sav: 0.3,  epg: '0.1× (STARVED)', col: '#ff6b6b', desc: '10× wider → 1,000× volume, only 100× membrane!' },
+    euk:   { name: 'EUKARYOTE (20 µm)',  diam: 20, sav: 18.0, epg: '5,000× (RICH)',  col: '#5be08c', desc: 'Internal mitochondria fold huge cristae area!' }
   };
 
-  var refs = KIACH.toyShell(root, cfg, {
-    w:640, h:440,
-    controls:
-      '<div class="tctrl">' +
-      '<button class="btn" id="b-cal" type="button">CALIBRATE: ON</button>' +
-      '<button class="btn" id="b-cell" type="button">CELL: BACTERIUM (2 µm)</button>' +
-      '<button class="btn pri" id="b-go" type="button">MEASURE</button>' +
-      '<button class="btn" id="b-lock" type="button">LOCK IN</button>' +
-      '</div>'
+  var refs = KIACH.toyShell({
+    fx: 'lin',
+    onMission: function (id) { E.mission = id; sync(); },
+    onBreak: function (on) {
+      E.cal = !on;
+      sync();
+      refs.console(on ? 'UNCALIBRATED: eyepiece graticule readings are off by 10×!' : 'Graticule calibrated (1 unit = 2.5 µm).', on ? 'bad' : 'good');
+    }
+  });
+  var cv = KIACH.canvas(refs.stage, 640, 440, 'Graticule calibration and prokaryotic vs eukaryotic scale comparison');
+  var ctx = cv.ctx;
+  function txt(s, x, y, col, size, align) { ctx.font = '700 ' + (size || 16) + 'px "Plex Mono", monospace'; ctx.fillStyle = col || '#eaf4f4'; ctx.textAlign = align || 'left'; ctx.fillText(s, x, y); ctx.textAlign = 'left'; }
+
+  var c = refs.controls;
+  c.innerHTML =
+    '<div class="ctrl-row"><label>CELL</label><div class="seg"><button type="button" data-cell="bact">BACT 2µm</button><button type="button" data-cell="giant">GIANT 20µm</button><button type="button" data-cell="euk">EUK 20µm</button></div></div>' +
+    '<div class="ctrl-row"><label>CALIBRATE</label><div class="seg"><button type="button" data-cal="1">ON (2.5 µm)</button><button type="button" data-cal="0">OFF (10× ERR)</button></div></div>' +
+    '<div class="ctrl-row readout" data-read></div>' +
+    '<div class="ctrl-row"><button type="button" class="btn teal" data-run>MEASURE</button><button type="button" class="btn amber" data-lock>LOCK IN</button></div>';
+
+  c.querySelectorAll('[data-cell]').forEach(function (b) { b.onclick = function () { E.cell = b.getAttribute('data-cell'); sync(); }; });
+  c.querySelectorAll('[data-cal]').forEach(function (b) {
+    b.onclick = function () {
+      E.cal = b.getAttribute('data-cal') === '1';
+      refs.breakInput.checked = !E.cal;
+      sync();
+    };
   });
 
-  var cv = refs.canvas, ctx = cv.getContext('2d');
-  var bCal = root.querySelector('#b-cal'), bCell = root.querySelector('#b-cell');
-  var bGo = root.querySelector('#b-go'), bLock = root.querySelector('#b-lock');
-  var ORDER = ['bact','giant','euk'];
+  c.querySelector('[data-run]').onclick = function () {
+    KIA.toyRun(KIACH.cfg.id);
+    if (!E.cal) {
+      E.didFault = true; refs.pass('M4');
+      refs.console('FAULT CAUGHT: Uncalibrated graticule is off by 10×!', 'bad');
+    } else if (E.cell === 'bact') {
+      E.didBact = true; refs.pass('M1');
+      refs.console('CALIBRATED: 2 µm bacterium keeps high SA:V and full ATP/gene.', 'good');
+    } else if (E.cell === 'giant') {
+      E.didGiant = true; refs.pass('M2');
+      refs.console('WALL HIT: 20 µm bacterium drops SA:V 10× — energy/gene starves!', 'bad');
+    } else {
+      E.didEuk = true; refs.pass('M3');
+      refs.console('WALL BROKEN: Internal mitochondria deliver 5,000× energy/gene!', 'good');
+    }
+    sync();
+  };
 
-  function draw(){
-    ctx.fillStyle = '#061820'; ctx.fillRect(0,0,640,440);
-    var c = CELLS[st.cell];
-    var shownDiam = st.cal ? c.diam : c.diam * 10;
+  c.querySelector('[data-lock]').onclick = function () {
+    var st = (E.didBact && E.didGiant && E.didEuk && E.didFault) ? 3 : (E.didBact && E.didGiant && E.didEuk) ? 2 : E.didBact ? 1 : 0;
+    if (st > 0) KIACH.win(st, refs, 'Scale & energy-per-gene ceiling mapped! Internal mitochondria break the SA:V wall.');
+    else refs.console('Measure calibrated BACT 2µm (M1) first before locking in.', 'bad');
+  };
 
-    ctx.fillStyle = '#0b2531'; ctx.fillRect(16,16,608,52);
-    ctx.strokeStyle = '#1f5468'; ctx.lineWidth = 2; ctx.strokeRect(16,16,608,52);
-    ctx.fillStyle = '#3fe0cf'; ctx.font = 'bold 18px "Plex Mono",monospace';
-    ctx.fillText('GRATICULE SCALE LAB', 30, 48);
-    ctx.fillStyle = st.cal ? '#5be08c' : '#ff6b6b';
-    ctx.fillText(st.cal ? 'CAL: 1 UNIT = 2.5 µm' : 'UNCALIBRATED (10× ERR)', 325, 48);
+  function draw() {
+    ctx.fillStyle = '#061820'; ctx.fillRect(0, 0, 640, 440);
+    var d = CELLS[E.cell];
+    var shown = E.cal ? d.diam : d.diam * 10;
 
-    // Microscope field circle
+    ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 16, 608, 48);
+    ctx.strokeStyle = '#1f5468'; ctx.lineWidth = 2; ctx.strokeRect(16, 16, 608, 48);
+    txt('GRATICULE SCALE LAB', 30, 46, '#3fe0cf', 18);
+    txt(E.cal ? 'CAL: 1 UNIT = 2.5 µm' : 'UNCALIBRATED (10× ERR)', 610, 46, E.cal ? '#5be08c' : '#ff6b6b', 16, 'right');
+
     ctx.save();
-    ctx.beginPath(); ctx.arc(176, 224, 126, 0, Math.PI*2);
+    ctx.beginPath(); ctx.arc(176, 224, 122, 0, Math.PI * 2);
     ctx.fillStyle = '#071f29'; ctx.fill();
     ctx.strokeStyle = '#2c6d84'; ctx.lineWidth = 3; ctx.stroke();
     ctx.clip();
-
-    // Graticule ticks
     ctx.strokeStyle = '#3fe0cf66'; ctx.lineWidth = 1.5;
-    ctx.beginPath(); ctx.moveTo(50, 224); ctx.lineTo(302, 224); ctx.stroke();
-    for(var i=0;i<=10;i++){
-      var gx = 76 + i*20;
+    ctx.beginPath(); ctx.moveTo(54, 224); ctx.lineTo(298, 224); ctx.stroke();
+    for (var i = 0; i <= 10; i++) {
+      var gx = 76 + i * 20;
       ctx.beginPath(); ctx.moveTo(gx, 214); ctx.lineTo(gx, 234); ctx.stroke();
     }
-
-    // Cell graphic
-    if(st.cell === 'bact'){
+    if (E.cell === 'bact') {
       ctx.fillStyle = '#3fe0cf44'; ctx.strokeStyle = '#3fe0cf'; ctx.lineWidth = 3;
       ctx.beginPath(); ctx.roundRect(154, 212, 44, 24, 12); ctx.fill(); ctx.stroke();
-    } else if(st.cell === 'giant'){
+    } else if (E.cell === 'giant') {
       ctx.fillStyle = '#ff6b6b28'; ctx.strokeStyle = '#ff6b6b'; ctx.lineWidth = 4;
-      ctx.beginPath(); ctx.arc(176, 224, 82, 0, Math.PI*2); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = '#ff6b6b'; ctx.font = 'bold 16px "Plex Mono",monospace';
-      ctx.fillText('LOW SA:V', 132, 230);
+      ctx.beginPath(); ctx.arc(176, 224, 80, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      txt('LOW SA:V', 176, 230, '#ff6b6b', 16, 'center');
     } else {
       ctx.fillStyle = '#5be08c22'; ctx.strokeStyle = '#5be08c'; ctx.lineWidth = 4;
-      ctx.beginPath(); ctx.arc(176, 224, 82, 0, Math.PI*2); ctx.fill(); ctx.stroke();
-      // Nucleus + mitochondria
+      ctx.beginPath(); ctx.arc(176, 224, 80, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
       ctx.fillStyle = '#f2b84b44'; ctx.strokeStyle = '#f2b84b'; ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.arc(154, 206, 24, 0, Math.PI*2); ctx.fill(); ctx.stroke();
-      var mpos = [[212,188],[216,246],[150,264],[124,234],[196,216]];
-      for(var k=0;k<mpos.length;k++){
+      ctx.beginPath(); ctx.arc(154, 206, 24, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      var mpos = [[212, 188], [216, 246], [150, 264], [124, 234], [196, 216]];
+      for (var k = 0; k < mpos.length; k++) {
         ctx.fillStyle = '#ff6b6b88'; ctx.strokeStyle = '#f2b84b'; ctx.lineWidth = 2;
-        ctx.beginPath(); ctx.ellipse(mpos[k][0], mpos[k][1], 14, 7, 0.4*k, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+        ctx.beginPath(); ctx.ellipse(mpos[k][0], mpos[k][1], 14, 7, 0.4 * k, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
       }
     }
     ctx.restore();
 
-    // Readout box on right
-    ctx.fillStyle = '#0b2531'; ctx.fillRect(326, 92, 298, 260);
-    ctx.strokeStyle = c.col; ctx.lineWidth = 2; ctx.strokeRect(326, 92, 298, 260);
+    ctx.fillStyle = '#0b2531'; ctx.fillRect(326, 86, 298, 268);
+    ctx.strokeStyle = d.col; ctx.lineWidth = 2; ctx.strokeRect(326, 86, 298, 268);
+    txt(d.name, 342, 120, '#eaf4f4', 18);
+    txt('MEASURED DIAMETER:', 342, 160, '#93aeb6', 16);
+    txt(shown + ' µm' + (E.cal ? '' : ' (10× OFF)'), 342, 188, E.cal ? '#eaf4f4' : '#ff6b6b', 20);
+    txt('EFFECTIVE MEMBRANE SA:V:', 342, 228, '#93aeb6', 16);
+    txt(d.sav.toFixed(1) + ' µm⁻¹', 342, 256, d.col, 20);
+    txt('ENERGY PER GENE:', 342, 296, '#93aeb6', 16);
+    txt(d.epg, 342, 324, d.col, 20);
 
-    ctx.fillStyle = '#eaf4f4'; ctx.font = 'bold 18px "Plex Mono",monospace';
-    ctx.fillText(c.name, 342, 126);
-
-    ctx.fillStyle = '#93aeb6'; ctx.font = 'bold 16px "Plex Mono",monospace';
-    ctx.fillText('MEASURED DIAMETER:', 342, 166);
-    ctx.fillStyle = st.cal ? '#eaf4f4' : '#ff6b6b';
-    ctx.font = 'bold 22px "Plex Mono",monospace';
-    ctx.fillText(shownDiam + ' µm' + (st.cal ? '' : ' (10× OFF!)'), 342, 194);
-
-    ctx.fillStyle = '#93aeb6'; ctx.font = 'bold 16px "Plex Mono",monospace';
-    ctx.fillText('EFFECTIVE MEMBRANE SA:V:', 342, 232);
-    ctx.fillStyle = c.col; ctx.font = 'bold 20px "Plex Mono",monospace';
-    ctx.fillText(c.sav.toFixed(1) + ' µm⁻¹', 342, 258);
-
-    ctx.fillStyle = '#93aeb6'; ctx.font = 'bold 16px "Plex Mono",monospace';
-    ctx.fillText('ENERGY PER GENE:', 342, 296);
-    ctx.fillStyle = c.col; ctx.font = 'bold 20px "Plex Mono",monospace';
-    ctx.fillText(c.epg, 342, 324);
-
-    // Status bar
     ctx.fillStyle = '#0b2531'; ctx.fillRect(16, 370, 608, 54);
     ctx.strokeStyle = '#1f5468'; ctx.strokeRect(16, 370, 608, 54);
-    ctx.fillStyle = '#eaf4f4'; ctx.font = 'bold 16px "Plex Mono",monospace';
-    ctx.fillText(st.last || c.desc, 28, 403);
+    txt(d.desc, 28, 403, '#eaf4f4', 16);
   }
 
-  bCal.onclick = function(){
-    st.cal = !st.cal;
-    bCal.textContent = 'CALIBRATE: ' + (st.cal ? 'ON' : 'OFF');
+  function sync() {
+    c.querySelectorAll('[data-cell]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-cell') === E.cell ? 'true' : 'false'); });
+    c.querySelectorAll('[data-cal]').forEach(function (b) { b.setAttribute('aria-pressed', (b.getAttribute('data-cal') === '1') === E.cal ? 'true' : 'false'); });
+    var d = CELLS[E.cell];
+    c.querySelector('[data-read]').textContent = d.name + ' · SA:V ' + d.sav.toFixed(1) + ' · ' + d.epg;
     draw();
-  };
-  bCell.onclick = function(){
-    var idx = (ORDER.indexOf(st.cell) + 1) % ORDER.length;
-    st.cell = ORDER[idx];
-    bCell.textContent = 'CELL: ' + CELLS[st.cell].name;
-    draw();
-  };
-  bGo.onclick = function(){
-    st.measured = true;
-    if(!st.cal){
-      st.pass.M4 = true; refs.pass('M4');
-      st.last = 'FAULT CAUGHT: Uncalibrated graticule is off by 10×!';
-    } else if(st.cell === 'bact'){
-      st.pass.M1 = true; refs.pass('M1');
-      st.last = 'CALIBRATED: 2 µm bacterium keeps high SA:V and full ATP/gene.';
-    } else if(st.cell === 'giant'){
-      st.pass.M2 = true; refs.pass('M2');
-      st.last = 'WALL HIT: 20 µm bacterium drops SA:V 10× — energy/gene starves!';
-    } else {
-      st.pass.M3 = true; refs.pass('M3');
-      st.last = 'WALL BROKEN: Internal mitochondria deliver 5,000× energy/gene!';
-    }
-    draw();
-  };
-  bLock.onclick = function(){
-    if(st.pass.M1){
-      KIACH.win(st, refs, 'Scale & energy-per-gene ceiling mapped! Internal mitochondria break the SA:V wall.');
-    } else {
-      st.last = 'Measure calibrated BACTERIUM (M1) first before locking in.';
-      draw();
-    }
-  };
-  draw();
+  }
+  window.KIA_TOY_VIII1 = { state: E, sync: sync };
+  sync();
 })();

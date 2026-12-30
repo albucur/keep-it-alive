@@ -1,58 +1,47 @@
-/* Keep It Alive · VIII.3 · Field Trial: CELL POSTAL SERVICE. */
-(function(){
+/* Keep It Alive · VIII.3 · FIELD TRIAL (window.KIA_FIELD_VIII3). Cell Postal Service. */
+(function () {
   'use strict';
-  var root = document.getElementById('field-root');
-  if(!root || !window.KIACH) return;
-  var cfg = window.KIA_LESSON;
-  var tries = 0;
+  var R = KIACH.fieldShell({ fx: 'lin' });
+  var cv = KIACH.canvas(R.stage, 640, 400, 'Compartmentalisation pH difference and Palade secretory pathway');
+  var ctx = cv.ctx;
+  function txt(s, x, y, col, size, align) { ctx.font = '700 ' + (size || 16) + 'px "Plex Mono", monospace'; ctx.fillStyle = col || '#eaf4f4'; ctx.textAlign = align || 'left'; ctx.fillText(s, x, y); ctx.textAlign = 'left'; }
+  function bg() { var g = ctx.createLinearGradient(0, 0, 0, 400); g.addColorStop(0, '#0c2630'); g.addColorStop(1, '#061820'); ctx.fillStyle = g; ctx.fillRect(0, 0, 640, 400); }
 
-  var refs = KIACH.fieldShell(root, cfg, {
-    w:640, h:400,
-    form:
-      '<div class="frow"><label for="f1">1. Cytosol is pH 7.2 and lysosome lumen is pH 4.8. What is the pH difference (ΔpH)?</label>' +
-      '<input id="f1" type="number" step="0.1" placeholder="e.g. 2.4"></div>' +
-      '<div class="frow"><label for="f2">2. Palade’s protein export route (the cell’s postal service):</label>' +
-      '<select id="f2"><option value="">— choose —</option>' +
-      '<option value="er-golgi-ves">Rough ER → Golgi apparatus → Secretory vesicles</option>' +
-      '<option value="lyso-nuc">Lysosome → Nucleus → Cell wall</option></select></div>' +
-      '<div class="frow"><label for="f3">3. Which set of structures is found in plant cells but NOT animal cells?</label>' +
-      '<select id="f3"><option value="">— choose —</option>' +
-      '<option value="plant">Cell wall, chloroplasts, and large central vacuole</option>' +
-      '<option value="mito">Mitochondria, ribosomes, and plasma membrane</option></select></div>' +
-      '<div class="tctrl"><button class="btn pri" id="f-go" type="button">LOCK IN</button></div>' +
-      '<div id="f-msg" class="muted" style="margin-top:.5rem"></div>'
-  });
+  var tries = 0, rtAns = null, plAns = null;
+  var c = KIACH.el('div', 'panel'); R.ctrl.appendChild(c);
+  c.innerHTML =
+    '<div class="ctrl-row"><label for="m3f-ph">ΔpH (CYTOSOL 7.2 − LYSO 4.8)</label><input id="m3f-ph" class="inp" type="text" inputmode="decimal" autocomplete="off"></div>' +
+    '<div class="ctrl-row"><label>PALADE EXPORT ROUTE</label><div class="seg"><button type="button" data-rt="ok">ER → GOLGI → VES</button><button type="button" data-rt="bad">LYSO → NUC</button></div></div>' +
+    '<div class="ctrl-row"><label>PLANT-ONLY EXTRAS</label><div class="seg"><button type="button" data-pl="plant">WALL+CHLORO+VAC</button><button type="button" data-pl="mito">MITO+RIBO</button></div></div>' +
+    '<div class="ctrl-row"><button type="button" class="btn amber" data-lock>LOCK IN</button></div>';
 
-  var cv = refs.canvas, ctx = cv.getContext('2d');
-  function draw(msg, ok){
-    ctx.fillStyle = '#061820'; ctx.fillRect(0,0,640,400);
-    ctx.fillStyle = '#0b2531'; ctx.fillRect(20,20,600,360);
-    ctx.strokeStyle = ok ? '#5be08c' : '#3fe0cf'; ctx.lineWidth = 2; ctx.strokeRect(20,20,600,360);
-    ctx.fillStyle = '#5be08c'; ctx.font = 'bold 20px "Plex Mono",monospace';
-    ctx.fillText('FIELD TRIAL · CELL POSTAL SERVICE', 40, 64);
-    ctx.fillStyle = '#eaf4f4'; ctx.font = 'bold 18px "Plex Mono",monospace';
-    ctx.fillText('• Cytosol pH 7.2 vs Lysosome pH 4.8', 40, 122);
-    ctx.fillText('• Palade (1974): Rough ER → Golgi → Vesicles', 40, 164);
-    ctx.fillText('• Plant extras: Cell wall + Chloroplasts + Vacuole', 40, 206);
-    ctx.fillStyle = '#f2b84b'; ctx.font = 'bold 17px "Plex Mono",monospace';
-    ctx.fillText(msg || 'Verify compartmentalisation and Palade’s secretory route.', 40, 286);
+  c.querySelectorAll('[data-rt]').forEach(function (b) { b.onclick = function () { rtAns = b.getAttribute('data-rt'); sync(); }; });
+  c.querySelectorAll('[data-pl]').forEach(function (b) { b.onclick = function () { plAns = b.getAttribute('data-pl'); sync(); }; });
+  function sync() {
+    c.querySelectorAll('[data-rt]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-rt') === rtAns ? 'true' : 'false'); });
+    c.querySelectorAll('[data-pl]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-pl') === plAns ? 'true' : 'false'); });
+    draw();
   }
-  draw('', false);
-
-  root.querySelector('#f-go').onclick = function(){
+  function draw() {
+    bg();
+    txt('CELL POSTAL SERVICE & COMPARTMENTS', 320, 44, '#5be08c', 18, 'center');
+    txt('1. Cytosol is pH 7.2; lysosome lumen is pH 4.8. Compute ΔpH:', 36, 114, '#eaf4f4', 16);
+    txt('2. Palade (1974 Nobel) secretory protein export order:', 36, 184, '#eaf4f4', 16);
+    txt('   Selection: ' + (rtAns === 'ok' ? 'ROUGH ER → GOLGI → VESICLES' : rtAns ? 'LYSO → NUC' : '—'), 36, 214, '#3fe0cf', 16);
+    txt('3. Structures found in plant cells but NOT animal cells:', 36, 278, '#eaf4f4', 16);
+    txt('   Selection: ' + (plAns === 'plant' ? 'WALL + CHLOROPLASTS + VACUOLE' : plAns ? 'MITO + RIBO' : '—'), 36, 308, '#f2b84b', 16);
+  }
+  c.querySelector('[data-lock]').onclick = function () { solve(false); };
+  function solve(auto) {
+    if (auto) { c.querySelector('#m3f-ph').value = '2.4'; rtAns = 'ok'; plAns = 'plant'; }
     tries++;
-    var a1 = Number(root.querySelector('#f1').value);
-    var r1 = Math.abs(a1 - 2.4) < 0.05;
-    var r2 = root.querySelector('#f2').value === 'er-golgi-ves';
-    var r3 = root.querySelector('#f3').value === 'plant';
-    var n = (r1?1:0) + (r2?1:0) + (r3?1:0);
-    var stars = n === 3 ? (tries === 1 ? 3 : 2) : (n >= 1 ? 1 : 0);
-    var txt = n + '/3 right: ΔpH = 2.4; Rough ER → Golgi → Vesicles; Wall + Chloroplasts + Vacuole.';
-    root.querySelector('#f-msg').textContent = txt;
-    draw(txt, n === 3);
-    if(n >= 2) KIACH.fieldDone(cfg.id, stars, refs);
-  };
-
-  window.KIA_FIELD_VIII3 = { id:'m3', answers:{ delta_ph:2.4, route:'er-golgi-ves', plant_only:'plant' } };
-  window.KIA_QZ = window.KIA_QZ || {}; window.KIA_QZ.field = window.KIA_FIELD_VIII3;
+    var g1 = parseFloat(c.querySelector('#m3f-ph').value);
+    var n = (isFinite(g1) && Math.abs(g1 - 2.4) <= 0.05 ? 1 : 0) + (rtAns === 'ok' ? 1 : 0) + (plAns === 'plant' ? 1 : 0);
+    var st = n === 3 ? (tries === 1 ? 3 : 2) : n >= 2 ? 2 : n >= 1 ? 1 : 0;
+    KIACH.fieldDone(st, R, n === 3 ? 'Verified: ΔpH = 2.4, Rough ER → Golgi → Vesicles, Wall + Chloroplasts + Vacuole!' : 'Check: 7.2 − 4.8 = 2.4; ER → Golgi → Vesicles; Wall + Chloroplasts + Vacuole.', 'Compartments isolate local chemistry.');
+    sync();
+  }
+  window.KIA_FIELD_VIII3 = { solve: function () { solve(true); } };
+  window.KIA_QZ = window.KIA_QZ || {}; window.KIA_QZ.field = { hook: 'KIA_FIELD_VIII3', answer: '2.4; Rough ER → Golgi → Vesicles; Wall + Chloroplasts + Vacuole.' };
+  sync();
 })();
