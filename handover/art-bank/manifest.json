@@ -2654,7 +2654,7 @@
     "status": "planned",
     "batch": null,
     "created_date": "2026-12-29",
-    "notes": "Re-specced try 1 rejected: letter 'P' patches on Pip and {P} clothing + oversized wasp-like fly. Retrying.",
+    "notes": "Re-specced try 2 rejected: {P} held a brass handbell instead of a magnifying glass. Retrying (try 3).",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -2865,10 +2865,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch. {P} holds a wooden clipboard angled naturally against his forearm so only the wooden back and brass clip are visible (no chart facing the camera), smiling with quiet detective satisfaction while tapping a brass stylus; Mira stands beside him holding her blank dark teal tablet, and the biodome tank fish glide calmly in the softly glowing backlit aquarium behind them. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 25,
     "created_date": "2026-12-29",
-    "notes": "Re-specced try 1 rejected: letter-like scribble marks on bottom-left paper bags. Retrying.",
+    "notes": "Approved on try 2 (re-specced): {P} holding wooden clipboard angled so blank back shows, smiling with brass stylus, Mira with blank teal tablet, fish tank behind, plain unmarked paper bags; Shift VII.3 complete.",
     "characters": "{P}, Mira"
   },
   {
@@ -2887,10 +2887,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch. In the foreground, a brightly lit glass aquarium holds three distinct, clearly visible biodome fish: one deep crimson-red fish, one pale silvery-white fish, and a soft rose-pink fish swimming right between them. Right beside the tank on the wooden bench sit just two contrasting terracotta pots: one holding a very short compact leafy shore plant and the other holding a noticeably tall leafy shore plant twice its height. {P} leans in toward the tank with a puzzled expression; Mira studies the rose-pink fish. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 25,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): tank with crimson, silver and rose-pink fish beside two pots (clearly short vs tall shore plant); {P} puzzled, Mira studying; DFN greenhouse, zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -2913,7 +2913,7 @@
     "status": "planned",
     "batch": null,
     "created_date": "2026-12-29",
-    "notes": "",
+    "notes": "Try 1 rejected: Pip off-model (missing round glasses, white lab coat over denim overalls instead of teal-and-cream coat over ochre sweater). Retrying (try 2).",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -2932,10 +2932,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch. Floating in mid-air above the wooden bench is a single large, serene bioluminescent hologram of a translucent botanical blossom glowing softly with blended crimson, white, and rose-pink light surrounded by drifting warm amber and cool teal light motes (one unified poetic holographic image, no split panels, no charts, no diagrams, no symbols). {P} and Mira stand side by side gazing up at the glowing holographic blossom in quiet focus. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 25,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): single glowing translucent holographic botanical blossom in blended crimson-white-pink light with amber/teal motes; {P} and Mira gazing up; DFN greenhouse, zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -2952,10 +2952,10 @@
       "/workspace/kia-round4/refs/ch04-sd1.webp"
     ],
     "prompt": "Exactly one person in this image: Karl Landsteiner. No other people. 1901 Vienna pathological institute. Karl Landsteiner, a clean-shaven Austrian physician in his early thirties, in a dark suit, mixes drops of blood serum and red cells in small glass dishes and watches fine grainy clumping in some dishes and smooth red pools in others, warm window daylight, one small teal bottle; papers blank. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or tally marks; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 25,
     "created_date": "2026-12-29",
-    "notes": "",
+    "notes": "Approved on try 1: 1901 Vienna Karl Landsteiner (clean-shaven, early thirties, dark suit) with red serum flask and glass dishes showing grainy clumping vs smooth pools; teal bottle, tally marks only.",
     "characters": "Karl Landsteiner"
   },
   {
@@ -2972,10 +2972,10 @@
       "/workspace/kia-round4/refs/ch04-sd1.webp"
     ],
     "prompt": "Exactly one person in this image: Herman Nilsson-Ehle. No other people. 1909 Swedish plant-breeding station at Svalöv. Herman Nilsson-Ehle, a Swedish agronomist in his mid-thirties with a neat moustache, in a tweed suit, lays out wheat ears and loose kernels in a row of shades from white through pale pink and light red to deep red, on a wooden bench, warm window daylight, one small teal bottle; papers blank. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or tally marks; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 25,
     "created_date": "2026-12-29",
-    "notes": "",
+    "notes": "Approved on try 1: 1909 Svalöv Herman Nilsson-Ehle in tweed suit arranging wheat ears & kernels from white through pink to deep red; teal bottle, tally marks only. (Eyeball note: hair reads silvery-grey rather than mid-30s brown.)",
     "characters": "Herman Nilsson-Ehle"
   },
   {
@@ -2994,10 +2994,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch. Under the warm golden pool of a brass bench lamp, {P} holds up a clean white porcelain three-well blood-typing slide with three round recessed wells holding red liquid drops — two smooth ruby-red droplets and one visibly grainy clumped dark-red droplet (completely blank white porcelain, zero letters, zero numbers, zero labels) — smiling with quiet satisfaction. A small tray of red, pink, and white greenhouse blossoms sits softly out of focus on the wooden bench beside him, and Mira stands at his shoulder holding her blank dark teal tablet. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 25,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): {P} holding clean white porcelain 3-well blood-typing slide (2 smooth ruby drops, 1 grainy clumped drop, zero text), Mira with blank teal tablet, flower tray; DFN greenhouse.",
     "characters": "{P}, Mira"
   }
 ]
