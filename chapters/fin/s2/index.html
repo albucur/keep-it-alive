@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>F.2 Webs and Cycles · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson fin s2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← FINALE</a>
+<div class="tb-title"><small>F.2 · FINALE · THE LIVING WEB</small>Webs and Cycles</div>
+</div></header>
+<nav class="ltabs" aria-label="Part sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "s2",
+ "idx": 2,
+ "ch": 14,
+ "code": "F.2",
+ "title": "Webs and Cycles",
+ "anchor": "Lindeman, Simard & O₂ Curves",
+ "crisis": "Oxygen in the planted tank drops sharply at night. NIGHT O₂: LOW.",
+ "nextLabel": "F.3 · Niches, Stability and Change",
+ "toy": {
+  "name": "FOOD WEB & OXYGEN LAB",
+  "goal": "Trace the ~10% trophic energy pyramid from 20,000 kJ producers, compare day vs night dissolved O₂, and verify why decomposers keep nutrient cycles turning.",
+  "fail": "Removing decomposers locks up dead organic matter and starves producers; cutting light pauses photosynthesis while respiration drains O₂.",
+  "controls": "Set LIGHT (DAY / NIGHT), toggle DECOMPOSERS (ON / OFF), click LOG READING, then LOCK IN.",
+  "constraints": "Producers: 20,000 kJ → Primary: 2,000 kJ (10%) → Secondary: 200 kJ (10%).",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Daytime O₂ rise",
+    "goal": "Set LIGHT=DAY and DECOMPOSERS=ON, then click LOG READING (O₂ = 10.5 mg/L)."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Night O₂ drop",
+    "goal": "Set LIGHT=NIGHT and click LOG READING to see respiration pull O₂ down to 4.2 mg/L."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Verify 10% energy flow",
+    "goal": "Observe 20,000 → 2,000 → 200 kJ (10% transfer, ~90% heat loss)."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Balance web & cycles",
+    "goal": "Restore LIGHT=DAY + DECOMPOSERS=ON, click LOG READING, then LOCK IN."
+   }
+  ],
+  "par": 5,
+  "breakrule": {
+   "name": "Remove Decomposers",
+   "what": "Toggle BREAK RULE to wipe out decomposers — dead matter piles up and mineral nutrients lock out producers!"
+  }
+ },
+ "field": {
+  "name": "ENERGY & CYCLES AUDIT",
+  "setting": "Tidewell planted tank · 3 energy-and-matter checks",
+  "goal": "Calculate trophic efficiency, diagnose night O₂ drops, and separate energy flow from nutrient cycling.",
+  "controls": "Enter trophic transfer efficiency (%) and pick the exact ecosystem mechanisms, then LOCK IN.",
+  "scoring": "3★ = 3/3 · 2★ = 2/3 · 1★ = 1/3",
+  "lines": [
+   "Energy flows through. Matter goes round."
+  ],
+  "time": 45
+ },
+ "log": {
+  "version": "v2.20",
+  "title": "FINALE PART 2 · WEBS & CYCLES ONLINE",
+  "entries": [
+   {
+    "tag": "10% RULE",
+    "t": "Roughly 10% of energy passes to the next trophic level; ~90% dissipates as heat and waste."
+   },
+   {
+    "tag": "NIGHT O₂",
+    "t": "At night photosynthesis pauses while respiration continues, pulling dissolved O₂ downward."
+   },
+   {
+    "tag": "CYCLES",
+    "t": "Decomposers return carbon and mineral ions to soil and water so producers can reuse them."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Investigate niches, transects, and keystone predators (F.3)."
+   }
+  ],
+  "online": {
+   "card": "ENERGY & CYCLES · ONLINE",
+   "on": "Trophic 10% flow, day–night O₂, decomposers.",
+   "off": "Niches & keystones.",
+   "next": "F.3 · Niches, Stability and Change"
+  }
+ },
+ "cards": [
+  "energy-trophic",
+  "nutrient-cycles",
+  "decomposers",
+  "hist-lindeman"
+ ],
+ "prev": "../s1/index.html",
+ "next": "../s3/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>
