@@ -4416,10 +4416,10 @@
     "refs": [
       "/workspace/keep-it-alive/refs/model-sheets/hooke-historical-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 37,
     "created_date": null,
-    "notes": "Try 1 rejected: the sheet beside the microscope shows an architectural floor plan, not a honeycomb of cork cells. Reject saved rejects/ch10-s1-p05-try1.jpg.",
+    "notes": "Try 2: 1665 Hooke (long dark-brown hair) at his microscope; sheet shows a honeycomb of tiny cork pores; cork stopper, knife, oil lamp, teal bottle.",
     "characters": "Robert Hooke",
     "prompt": "Historical-only scene. People in this image: Robert Hooke. 1665 London, callback to the cork cold case. Robert Hooke (30, long dark-brown hair, clean-shaven, dark coat) looks through his leather-and-gilt microscope at a thin cork slice, with a cork stopper and a small knife beside it; the view is a honeycomb of tiny empty rooms, shapes only; oil-lamp light, one small teal bottle. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate, non-gory. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere."
   },
@@ -4458,10 +4458,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 37,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1: {P} and Mira worried beside the tank where the large translucent Organism blob glows weakly; plain clothing.",
     "characters": "{P}, Mira",
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Physiology bench beside the tank. The larger Organism in the tank breathes hard, its glow flickering low; {P} leans toward the glass, worried; Mira watches closely. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
   },
@@ -4480,10 +4480,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 37,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1: Pip (cream coat, teal waders, sticky notes) waves a hand over the fish specimen with exposed red gill filaments; {P} gestures both ways; Mira raises an eyebrow.",
     "characters": "Pip, {P}, Mira",
     "prompt": "Exactly three people in this image: Pip Osmo, a lanky 19-year-old intern with messy sandy-brown hair (zero blue hair), an oversized cream lab coat over teal chest-high rubber waders, blank pastel sticky notes on the sleeves, no glasses; the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Bench demo. Pip waves a hand dismissively over a fish specimen with its gill cover lifted, insisting gills just need to be big and flow direction doesn't matter. {P} gestures as if to try it both ways; Mira raises an eyebrow. Non-gory. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
   },
@@ -4501,10 +4501,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 37,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1: hologram of two feathery gill filaments, one teal and one amber, with soft opposing streams of light; {P} and Mira point.",
     "characters": "{P}, Mira",
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Above the bench floats a luminous hologram of a feathery gill arch with fine filaments, with two soft streams of light flowing past each other in opposite directions, one teal and one warm amber; no arrows with text, no labels. {P} and Mira study it. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
   },
@@ -4521,7 +4521,7 @@
     "status": "planned",
     "batch": null,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1 rejected: specimen on the table is a flat lung-like sheet, no frog visible. Reject saved rejects/ch10-s2-p04-try1.jpg.",
     "characters": "Marcello Malpighi",
     "prompt": "Historical-only scene. People in this image: Marcello Malpighi. 1661 Bologna. Marcello Malpighi (33, dark brown hair, thin moustache, dark 17th-century coat) examines a frog lung under an early microscope; a fine capillary network is visible in the lung tissue; a pinned insect rests nearby on a card; warm window light, one small teal bottle; non-gory. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate, non-gory. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere."
   },
@@ -4538,7 +4538,7 @@
     "status": "planned",
     "batch": null,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1 rejected: dish holds pale tangled tubes, not a recognisable fish gill preparation. Reject saved rejects/ch10-s2-p05-try1.jpg.",
     "characters": "None",
     "prompt": "Historical-only scene. No people in this image. Mid-20th-century physiology laboratory, no people. A fish gill preparation in a shallow glass dish under a bench lamp, connected to fine glass tubes carrying water past it, with a brass microscope and blank papers; warm lamp light, one small teal bottle; no text. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate, non-gory. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere."
   },
@@ -4559,7 +4559,7 @@
     "status": "planned",
     "batch": null,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1 rejected: star patches on the vest of {P} and on Mira sleeve, plus a round badge on her sleeve. Reject saved rejects/ch10-s2-p06-try1.jpg.",
     "characters": "{P}, Mira",
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Physiology bench payoff. The fish specimen with lifted gill cover rests on its tray; {P} smiles; Mira holds her blank teal tablet. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
   },
@@ -4577,10 +4577,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 37,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1: heart specimen jar in front of the tank with the Organism blob glowing unevenly; {P} and Mira puzzled; plain clothing.",
     "characters": "{P}, Mira",
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Physiology bench. The heart specimen jar sits in front of the tank, where the Organism's glow pulses unevenly, as if flow has stalled. {P} and Mira look puzzled. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
   },
@@ -4599,10 +4599,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 37,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1: Pip stirs a shallow tray of water like a tide; heart specimen on its tray; Mira points skeptically; {P} between them.",
     "characters": "Pip, {P}, Mira",
     "prompt": "Exactly three people in this image: Pip Osmo, a lanky 19-year-old intern with messy sandy-brown hair (zero blue hair), an oversized cream lab coat over teal chest-high rubber waders, blank pastel sticky notes on the sleeves, no glasses; the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Bench demo. Pip rocks a shallow tray of water back and forth like a tide, insisting blood ebbs and flows out and back in the same pipes. The heart specimen sits on its tray nearby; Mira points at it skeptically; {P} looks between them. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
   },
@@ -4620,10 +4620,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 37,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.9 (round 14). Not yet painted.",
+    "notes": "Try 1: teal hologram of a heart joined to a closed loop of vessels; {P} and Mira point.",
     "characters": "{P}, Mira",
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Above the bench floats a luminous teal hologram of a heart with its chambers and delicate valve flaps visible, joined to a loop of vessels that narrow into a fine branching capillary web; soft light flows one way around the loop; no labels. {P} and Mira trace it with their eyes. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
   },

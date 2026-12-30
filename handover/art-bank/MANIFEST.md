@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **222 / 241** planned slots | Needs re-roll: **0** | Planned: **19** | round 16
+Updated: 2026-12-30 | Approved: **229 / 241** planned slots | Needs re-roll: **0** | Planned: **12** | round 16
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -227,17 +227,17 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch10-s1-p02` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p02.webp` | approved | 36 | Try 2: Pip (sandy-brown hair, cream coat, teal waders, sticky notes) shrugs beside magenta indicator agar cubes; {P} holds up a big agar cube cut open showing the pale undyed centre inside the purple rim; Mira unimpressed. |
 | `ch10-s1-p03` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p03.webp` | approved | 35 | Try 1: {P} (blue-streaked dark hair) and Mira (dark brown bun) compare a teal hologram of a small cube, a larger cube and a folded frilled sheet; plain clothing. |
 | `ch10-s1-p04` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p04.webp` | approved | 36 | Try 1: 1638 Galileo (white hair, white beard) compares a tiny slender bone with a huge thick bone; unlabelled sketches; teal bottle. |
-| `ch10-s1-p05` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p05.webp` | planned |  | Try 1 rejected: the sheet beside the microscope shows an architectural floor plan, not a honeycomb of cork cells. Reject saved rejects/ch10-s1-p05-try1.jpg. |
+| `ch10-s1-p05` | ch10 | X.1 | HIST | HIST | `assets/art/ch10/ch10-s1-p05.webp` | approved | 37 | Try 2: 1665 Hooke (long dark-brown hair) at his microscope; sheet shows a honeycomb of tiny cork pores; cork stopper, knife, oil lamp, teal bottle. |
 | `ch10-s1-p06` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p06.webp` | approved | 36 | Try 1: payoff; cut magenta agar cubes on the board, small ones purple throughout, big ones with pale centres; {P} smiles and points; Mira holds her blank teal tablet. |
-| `ch10-s2-p01` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s2-p02` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s2-p03` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s2-p04` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s2-p05` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s2-p06` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s3-p01` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s3-p02` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s3-p03` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s2-p01` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p01.webp` | approved | 37 | Try 1: {P} and Mira worried beside the tank where the large translucent Organism blob glows weakly; plain clothing. |
+| `ch10-s2-p02` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p02.webp` | approved | 37 | Try 1: Pip (cream coat, teal waders, sticky notes) waves a hand over the fish specimen with exposed red gill filaments; {P} gestures both ways; Mira raises an eyebrow. |
+| `ch10-s2-p03` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p03.webp` | approved | 37 | Try 1: hologram of two feathery gill filaments, one teal and one amber, with soft opposing streams of light; {P} and Mira point. |
+| `ch10-s2-p04` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p04.webp` | planned |  | Try 1 rejected: specimen on the table is a flat lung-like sheet, no frog visible. Reject saved rejects/ch10-s2-p04-try1.jpg. |
+| `ch10-s2-p05` | ch10 | X.2 | HIST | HIST | `assets/art/ch10/ch10-s2-p05.webp` | planned |  | Try 1 rejected: dish holds pale tangled tubes, not a recognisable fish gill preparation. Reject saved rejects/ch10-s2-p05-try1.jpg. |
+| `ch10-s2-p06` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-p06.webp` | planned |  | Try 1 rejected: star patches on the vest of {P} and on Mira sleeve, plus a round badge on her sleeve. Reject saved rejects/ch10-s2-p06-try1.jpg. |
+| `ch10-s3-p01` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p01.webp` | approved | 37 | Try 1: heart specimen jar in front of the tank with the Organism blob glowing unevenly; {P} and Mira puzzled; plain clothing. |
+| `ch10-s3-p02` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p02.webp` | approved | 37 | Try 1: Pip stirs a shallow tray of water like a tide; heart specimen on its tray; Mira points skeptically; {P} between them. |
+| `ch10-s3-p03` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p03.webp` | approved | 37 | Try 1: teal hologram of a heart joined to a closed loop of vessels; {P} and Mira point. |
 | `ch10-s3-p04` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s3-p05` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s3-p06` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
