@@ -1,6 +1,8 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **0 / 90** planned slots
+Updated: 2026-12-29 | Approved: **44 / 90** planned slots | Needs re-roll: **1**
+
+Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
 | Slot ID | Ch | Shift | Set | Light | Target Repo Path | Status | Batch | Notes |
 |---|---|---|---|---|---|---|---|---|
@@ -43,12 +45,12 @@ Updated: 2026-12-29 | Approved: **0 / 90** planned slots
 | `ch04-s1-p04` | ch04 | IV.1 | HISTORICAL | HIST | `assets/art/ch04/ch04-s1-p04.webp` | generated | 6 | 1648 van Helmont willow pot & brass beam balance; HIST. |
 | `ch04-s1-p05` | ch04 | IV.1 | HISTORICAL | HIST | `assets/art/ch04/ch04-s1-p05.webp` | generated | 6 | 1862 Julius von Sachs at brass microscope with iodine-stained leaf dishes; HIST. |
 | `ch04-s1-p06` | ch04 | IV.1 | LAB | DAY | `assets/art/ch04/ch04-s1-p06.webp` | generated | 6 | {P} holds glowing backlit leaf while Mira logs on tablet; DAY. |
-| `ch04-s2-p01` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p01.webp` | planned | - |  |
-| `ch04-s2-p02` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p02.webp` | planned | - |  |
-| `ch04-s2-p03` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p03.webp` | planned | - |  |
-| `ch04-s2-p04` | ch04 | IV.2 | HISTORICAL | HIST | `assets/art/ch04/ch04-s2-p04.webp` | planned | - |  |
-| `ch04-s2-p05` | ch04 | IV.2 | HISTORICAL | HIST | `assets/art/ch04/ch04-s2-p05.webp` | planned | - |  |
-| `ch04-s2-p06` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p06.webp` | planned | - |  |
+| `ch04-s2-p01` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p01.webp` | approved | 7 | Night kelp bay, bubble-free pondweed, dim Organism; Pip points at plain gas cylinder; Mira arms folded; DFN. |
+| `ch04-s2-p02` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p02.webp` | needs-reroll | 7 | Needs re-roll: 3 tries, green-lit beaker always shows leaf disks floating at the surface as well as sunk (should be sunk only); red/blue float correctly. |
+| `ch04-s2-p03` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p03.webp` | approved | 7 | Try 2: DFN chloroplast hologram, red/blue/green beams from above onto thylakoid stacks, O2 bubbles rising; try 1 rejected (daylight, beams rising from stacks). |
+| `ch04-s2-p04` | ch04 | IV.2 | HISTORICAL | HIST | `assets/art/ch04/ch04-s2-p04.webp` | approved | 7 | 1882 Engelmann at brass microscope, prism spectrum onto green algal filament; papers illegible scribble; HIST. |
+| `ch04-s2-p05` | ch04 | IV.2 | HISTORICAL | HIST | `assets/art/ch04/ch04-s2-p05.webp` | approved | 7 | 1941 Ruben & Kamen at glass vacuum manifold, round flasks, spectrometer tube; HIST. |
+| `ch04-s2-p06` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p06.webp` | approved | 7 | {P} holds 4-band chromatogram, Mira with blank tablet, bubbles from lit pondweed; DFN. |
 | `ch04-s3-p01` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p01.webp` | planned | - |  |
 | `ch04-s3-p02` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p02.webp` | planned | - |  |
 | `ch04-s3-p03` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p03.webp` | planned | - |  |
