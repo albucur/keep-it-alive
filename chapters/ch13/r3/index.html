@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>XIII.3 Infection and Resistance · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch13 r3">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER XIII</a>
+<div class="tb-title"><small>XIII.3 · CHAPTER XIII · THE ARMS RACE</small>Infection and Resistance</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "r3",
+ "idx": 3,
+ "ch": 13,
+ "code": "XIII.3",
+ "title": "Infection and Resistance",
+ "anchor": "Fleming, Marshall & Selection",
+ "crisis": "Spore changes again; a treatment that worked before fails. RESISTANCE: RISING.",
+ "nextLabel": "CHAPTER XIII · MIRA ASKS",
+ "toy": {
+  "name": "ANTIMICROBIAL PLATES LAB",
+  "goal": "Measure observed clear-zone diameters and areas (A = πr²), identify resistant colonies inside a clear zone, and model how antibiotic overuse selects for resistant strains over generations.",
+  "fail": "Confusing bacterial lawn growth with a clear inhibition zone or misusing antibiotics on viral infections accelerates resistance without curing the patient.",
+  "controls": "Pick DISK (A 24mm / B 14mm / C RESIST), set REGIME (WISE / OVERUSE) and GEN (1 / 5 / 10), click MEASURE, then LOCK IN.",
+  "constraints": "Observed results only (no culturing taught). Zone area A = πr² = πd²/4.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Measure strong zone",
+    "goal": "Select DISK A (d = 24 mm) and click MEASURE to read A ≈ 452 mm²."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Compare weaker disk",
+    "goal": "Select DISK B (d = 14 mm) and click MEASURE to read A ≈ 154 mm²."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Spot resistant colony",
+    "goal": "Select DISK C (RESIST) to identify colonies surviving inside the clear zone."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Model selection",
+    "goal": "Set REGIME=OVERUSE and GEN=10, click MEASURE to verify resistant share climbs to 92%, then LOCK IN."
+   }
+  ],
+  "par": 5,
+  "breakrule": {
+   "name": "Antibiotics for a Virus",
+   "what": "Toggle BREAK RULE to prescribe antibiotics for a viral infection — zero effect on the virus, while selecting resistant bystander bacteria."
+  }
+ },
+ "field": {
+  "name": "RESISTANCE & SELECTION AUDIT",
+  "setting": "Tidewell biosafety bench · 3 antimicrobial-stewardship checks",
+  "goal": "Calculate clear-zone area, explain selection for resistance, and diagnose viral vs bacterial treatment.",
+  "controls": "Calculate zone area for d = 20 mm and select the exact evolutionary and clinical calls, then LOCK IN.",
+  "scoring": "3★ = 3/3 · 2★ = 2/3 · 1★ = 1/3",
+  "lines": [
+   "Use it wisely, or lose it. We win rounds — never the whole war."
+  ],
+  "time": 45
+ },
+ "log": {
+  "version": "v2.19",
+  "title": "SHIFT XIII.3 · STEWARDSHIP ONLINE",
+  "entries": [
+   {
+    "tag": "ZONES",
+    "t": "Clear zones of inhibition measure antimicrobial effectiveness: A = πr² = πd²/4."
+   },
+   {
+    "tag": "SELECTION",
+    "t": "Antibiotics kill susceptible bacteria, leaving pre-existing resistant variants to multiply."
+   },
+   {
+    "tag": "VIRUSES",
+    "t": "Antibiotics target bacterial structures and have zero effect on viruses."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Enter Chapter XIII MIRA ASKS — 4 rounds to certify The Arms Race ✓ STABLE."
+   }
+  ],
+  "online": {
+   "card": "STEWARDSHIP · ONLINE",
+   "on": "Zones of inhibition, resistance selection, antigenic change.",
+   "off": "Chapter XIII Rounds.",
+   "next": "CHAPTER XIII · MIRA ASKS"
+  }
+ },
+ "cards": [
+  "antibiotics-resistance",
+  "hist-fleming"
+ ],
+ "prev": "../r2/index.html",
+ "next": "../ride.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

@@ -1,167 +1,101 @@
-/* Keep It Alive · Shift XIII.2 (r2) · Shape-Matching Model & Adaptive Memory Audit */
 (function () {
-  'use strict';
-  var L = window.KIACH;
+  var st = { ab: 'B', exp: '1', selfOn: false, tested: false, m1: false, m2: false, m3: false, m4: false, done: false };
+  var refs = KIACH.toyShell({
+    fx: 'lin',
+    onMission: function () { draw(); },
+    onBreak: function (on) {
+      st.selfOn = on; render();
+      refs.console(on ? 'AUTOIMMUNE FRIENDLY FIRE: Self-reactive receptor attacks host tissue!' : 'Self-tolerance restored — host antigens ignored.', on ? 'bad' : 'good');
+    }
+  });
+  var cv = KIACH.canvas(refs.stage, 640, 440, 'Antibody shape-matching and primary vs secondary curve');
+  var c = cv.ctx;
 
-  function buildToy() {
-    var ab = 'A', exp = '1ST', tested = false;
-    var m1 = false, m2 = false, m3 = false, m4 = false, selfHit = false;
+  function draw() {
+    c.clearRect(0, 0, 640, 440);
+    c.fillStyle = '#071b24'; c.fillRect(0, 0, 640, 440);
+    c.strokeStyle = st.selfOn ? '#ff6b6b' : '#3fe0cf'; c.lineWidth = 2;
+    c.strokeRect(18, 14, 604, 42);
+    c.font = 'bold 17px "Plex Mono", monospace';
+    c.fillStyle = st.selfOn ? '#ff6b6b' : '#3fe0cf';
+    c.fillText('SHAPE MODEL · AB=' + st.ab + ' · EXP=' + (st.exp === 'vac' ? 'VACCINE' : st.exp + 'X') + (st.selfOn ? ' · SELF-ATTACK!' : ''), 30, 41);
 
-    var refs = L.toyShell({
-      fx: 'lin',
-      onMission: function (m) {
-        if (m === 'M1') return m1;
-        if (m === 'M2') return m2;
-        if (m === 'M3') return m3;
-        if (m === 'M4') return m4;
-        return false;
-      },
-      onBreak: function () { return selfHit; }
-    });
+    // Left box: Antigen & Y-antibody
+    c.strokeStyle = '#1b4a5e'; c.strokeRect(18, 70, 276, 296);
+    c.beginPath(); c.arc(156, 150, 44, 0, Math.PI * 2);
+    c.fillStyle = st.selfOn ? '#3e7cb1' : '#8b5cf6'; c.fill();
+    c.fillStyle = '#ffffff'; c.font = 'bold 16px "Plex Mono", monospace';
+    c.fillText(st.selfOn ? 'SELF' : (st.exp === 'vac' ? 'VAX' : 'SPORE'), 132, 156);
+    c.fillStyle = '#f2b84b';
+    c.beginPath(); c.moveTo(140, 194); c.lineTo(172, 194); c.lineTo(156, 218); c.closePath(); c.fill();
 
-    var cv = L.canvas(refs.stage, 640, 440, 'Antibody shape-matching and primary vs secondary curve');
-    var ctx = cv.ctx;
+    var yOff = st.tested && (st.ab === 'A' || st.selfOn) ? 222 : 262;
+    c.strokeStyle = st.selfOn ? '#ff6b6b' : st.ab === 'A' ? '#5be08c' : '#f2b84b';
+    c.lineWidth = 7; c.lineCap = 'round';
+    c.beginPath(); c.moveTo(156, yOff + 76); c.lineTo(156, yOff + 32); c.lineTo(132, yOff);
+    c.moveTo(156, yOff + 32); c.lineTo(180, yOff); c.stroke();
 
-    function rowBtn(parent, txt, fn) {
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'btn ghost small'; b.textContent = txt;
-      b.onclick = fn; parent.appendChild(b); return b;
+    // Right box: Antibody graph
+    c.strokeStyle = '#1b4a5e'; c.lineWidth = 2; c.strokeRect(308, 70, 314, 296);
+    c.fillStyle = '#f2b84b'; c.font = 'bold 16px "Plex Mono", monospace';
+    c.fillText('ANTIBODY LEVEL vs DAYS', 330, 98);
+    c.strokeStyle = '#8fb8c9'; c.beginPath(); c.moveTo(336, 336); c.lineTo(602, 336); c.moveTo(336, 336); c.lineTo(336, 120); c.stroke();
+    if (st.tested && st.ab === 'A' && !st.selfOn) {
+      c.strokeStyle = '#3fe0cf'; c.lineWidth = 4;
+      c.beginPath(); c.moveTo(336, 336); c.quadraticCurveTo(380, 334, 412, 266); c.quadraticCurveTo(444, 326, 476, 322); c.stroke();
+      c.fillStyle = '#3fe0cf'; c.fillText('1st (~7d)', 352, 250);
+      if (st.exp === '2' || st.exp === 'vac') {
+        c.strokeStyle = '#f2b84b'; c.lineWidth = 5;
+        c.beginPath(); c.moveTo(476, 322); c.quadraticCurveTo(498, 134, 526, 140); c.quadraticCurveTo(560, 158, 598, 214); c.stroke();
+        c.fillStyle = '#f2b84b'; c.fillText(st.exp === 'vac' ? 'Vax Memory' : '2nd (~2d, 10×)', 456, 132);
+      }
     }
 
-    var ctrl = refs.ctrl;
-    var r1 = document.createElement('div'); r1.className = 'ctl-row'; ctrl.appendChild(r1);
-    var bA = rowBtn(r1, 'ANTIBODY A (MATCH)', function () { ab = 'A'; tested = false; sync(); });
-    var bB = rowBtn(r1, 'ANTIBODY B (MISMATCH)', function () { ab = 'B'; tested = false; sync(); });
-    var bSelf = rowBtn(r1, 'SELF-REACTIVE', function () { ab = 'SELF'; tested = false; sync(); });
+    c.strokeStyle = '#1b4a5e'; c.lineWidth = 2; c.strokeRect(18, 382, 604, 44);
+    c.fillStyle = '#eaf4f4'; c.font = 'bold 16px "Plex Mono", monospace';
+    var msg = st.selfOn ? 'FAULT: Autoimmune friendly fire — host cell targeted!'
+      : !st.tested ? 'Pick ANTIBODY & EXPOSURE, then click TEST BIND.'
+      : st.ab === 'B' ? 'Mismatch: Shape B cannot bind Antigen A.'
+      : st.exp === '1' ? 'Primary match: clonal selection builds memory after ~7d lag.'
+      : st.exp === '2' ? 'Secondary surge: memory cells respond in ~2d at 10× height!'
+      : 'Vaccine primes memory safely with zero disease!';
+    c.fillText(msg, 30, 410);
+  }
 
-    var r2 = document.createElement('div'); r2.className = 'ctl-row'; ctrl.appendChild(r2);
-    var b1 = rowBtn(r2, '1ST EXPOSURE', function () { exp = '1ST'; tested = false; sync(); });
-    var b2 = rowBtn(r2, '2ND EXPOSURE', function () { exp = '2ND'; tested = false; sync(); });
-    var bV = rowBtn(r2, 'VACCINE', function () { exp = 'VAC'; tested = false; sync(); });
-    var bGo = rowBtn(r2, 'TEST BIND', runTest);
-    bGo.classList.add('amber');
-
-    function runTest() {
-      tested = true;
-      if (ab === 'SELF') {
-        selfHit = true;
-        refs.console('Autoimmune friendly fire! Self-reactive receptor binds host cell — Break Rule triggered!', 'bad');
-        refs.check(); draw(); return;
-      }
-      if (ab === 'B') {
-        m1 = true;
-        refs.console('Shape B fails to fit Antigen A — no clonal selection triggered. M1 cleared!', 'good');
-        refs.check(); draw(); return;
-      }
-      if (exp === '1ST') {
-        m2 = true;
-        refs.console('Primary match! Clonal selection builds effectors + memory cells after a ~7-day lag. M2 cleared!', 'good');
-      } else if (exp === '2ND') {
-        m3 = true;
-        refs.console('Secondary surge! Memory cells launch a rapid, 10× higher antibody peak in ~2 days. M3 cleared!', 'good');
-      } else {
-        m4 = true;
-        refs.console('Vaccine primes memory cells safely with harmless antigens — ready for fast secondary defence! M4 cleared!', 'good');
-      }
-      refs.check(); draw();
+  function render() {
+    refs.controls.innerHTML = '';
+    function seg(lbl, val, opts, cb) {
+      var r = document.createElement('div'); r.className = 'ctl-row';
+      r.innerHTML = '<span class="ctl-lbl">' + lbl + '</span><div class="seg">' +
+        opts.map(function (o) { return '<button type="button" data-v="' + o[0] + '" class="' + (val === o[0] ? 'on' : '') + '">' + o[1] + '</button>'; }).join('') + '</div>';
+      refs.controls.appendChild(r);
+      r.querySelectorAll('button').forEach(function (b) { b.onclick = function () { cb(b.dataset.v); render(); }; });
     }
+    seg('ANTIBODY', st.ab, [['A', 'MATCH A'], ['B', 'MISMATCH B']], function (v) { st.ab = v; st.tested = false; });
+    seg('EXPOSURE', st.exp, [['1', '1ST'], ['2', '2ND'], ['vac', 'VACCINE']], function (v) { st.exp = v; st.tested = false; });
 
-    function sync() {
-      bA.classList.toggle('teal', ab === 'A');
-      bB.classList.toggle('teal', ab === 'B');
-      bSelf.classList.toggle('amber', ab === 'SELF');
-      b1.classList.toggle('teal', exp === '1ST');
-      b2.classList.toggle('teal', exp === '2ND');
-      bV.classList.toggle('teal', exp === 'VAC');
+    var acts = document.createElement('div'); acts.className = 'ctl-acts';
+    acts.innerHTML = '<button type="button" class="btn teal" id="bind">TEST BIND</button><button type="button" class="btn amber" id="lck">LOCK IN</button>';
+    refs.controls.appendChild(acts);
+    acts.querySelector('#bind').onclick = function () {
+      st.tested = true;
+      if (st.selfOn) { refs.console('Autoimmune friendly fire! Turn off Break Rule first.', 'bad'); draw(); return; }
+      if (st.ab === 'B') { st.m1 = true; refs.pass('M1'); refs.console('Shape B fails to bind Antigen A — specificity confirmed!', 'good'); }
+      else if (st.exp === '1') { st.m2 = true; refs.pass('M2'); refs.console('Primary clonal selection: slow ~7d lag, memory cells formed.', 'good'); }
+      else if (st.exp === '2') { st.m3 = true; refs.pass('M3'); refs.console('Secondary response: memory cells launch fast 10× surge!', 'good'); }
+      else { st.m4 = true; refs.pass('M4'); refs.console('Vaccine builds memory safely without disease!', 'good'); }
       draw();
-    }
-
-    function draw() {
-      ctx.clearRect(0, 0, 640, 440);
-      ctx.fillStyle = '#071722'; ctx.fillRect(0, 0, 640, 440);
-
-      ctx.fillStyle = '#e8f7fa'; ctx.font = 'bold 18px system-ui,sans-serif';
-      ctx.fillText('SHAPE-MATCHING & ANTIBODY MEMORY', 20, 32);
-
-      // Left panel: Antigen & Y-shaped Antibody
-      ctx.strokeStyle = '#254a60'; ctx.lineWidth = 2;
-      ctx.strokeRect(20, 52, 280, 360);
-
-      // Target cell (Pathogen or Self)
-      var isSelf = ab === 'SELF';
-      ctx.beginPath(); ctx.arc(160, 145, 48, 0, Math.PI * 2);
-      ctx.fillStyle = isSelf ? '#3e7cb1' : '#8b5cf6'; ctx.fill();
-      ctx.fillStyle = '#ffffff'; ctx.font = 'bold 16px system-ui,sans-serif';
-      ctx.fillText(isSelf ? 'HOST CELL' : (exp === 'VAC' ? 'VACCINE' : 'SPORE'), isSelf ? 116 : 128, 151);
-
-      // Antigen triangular notch on bottom of cell
-      ctx.fillStyle = '#ffd166';
-      ctx.beginPath(); ctx.moveTo(142, 192); ctx.lineTo(178, 192); ctx.lineTo(160, 218); ctx.closePath(); ctx.fill();
-
-      // Y-shaped antibody below
-      var yOff = tested && (ab === 'A' || ab === 'SELF') ? 226 : 268;
-      ctx.strokeStyle = ab === 'A' ? '#5ce1e6' : ab === 'B' ? '#ff8a65' : '#ff6b6b';
-      ctx.lineWidth = 8; ctx.lineCap = 'round';
-      ctx.beginPath();
-      ctx.moveTo(160, yOff + 86); ctx.lineTo(160, yOff + 36);
-      ctx.lineTo(132, yOff);
-      ctx.moveTo(160, yOff + 36); ctx.lineTo(188, yOff);
-      ctx.stroke();
-
-      ctx.fillStyle = '#e8f7fa'; ctx.font = 'bold 16px system-ui,sans-serif';
-      var st = !tested ? 'PRESS TEST BIND' : (ab === 'SELF' ? 'FRIENDLY FIRE!' : ab === 'B' ? 'NO FIT (MISMATCH)' : 'LOCKED FIT · CLONE!');
-      ctx.fillText(st, 52, 392);
-
-      // Right panel: Antibody Concentration vs Days graph
-      ctx.strokeStyle = '#254a60'; ctx.lineWidth = 2;
-      ctx.strokeRect(320, 52, 300, 360);
-      ctx.fillStyle = '#ffd166'; ctx.font = 'bold 16px system-ui,sans-serif';
-      ctx.fillText('ANTIBODY LEVEL vs DAYS', 342, 82);
-
-      // Axes
-      ctx.strokeStyle = '#8fb8c9'; ctx.lineWidth = 2.5;
-      ctx.beginPath(); ctx.moveTo(352, 354); ctx.lineTo(600, 354); ctx.moveTo(352, 354); ctx.lineTo(352, 110); ctx.stroke();
-      ctx.fillStyle = '#9cc0d0'; ctx.font = 'bold 16px system-ui,sans-serif';
-      ctx.fillText('Days', 550, 384);
-
-      if (tested && ab === 'A') {
-        // Primary curve
-        ctx.strokeStyle = '#5ce1e6'; ctx.lineWidth = 4;
-        ctx.beginPath();
-        ctx.moveTo(352, 354);
-        ctx.quadraticCurveTo(395, 352, 424, 282);
-        ctx.quadraticCurveTo(454, 344, 488, 340);
-        ctx.stroke();
-        ctx.fillStyle = '#5ce1e6'; ctx.fillText('1st (lag ~7d)', 366, 266);
-
-        if (exp === '2ND' || exp === 'VAC') {
-          ctx.strokeStyle = '#ffd166'; ctx.lineWidth = 5;
-          ctx.beginPath();
-          ctx.moveTo(488, 340);
-          ctx.quadraticCurveTo(510, 130, 536, 136);
-          ctx.quadraticCurveTo(568, 152, 598, 224);
-          ctx.stroke();
-          ctx.fillStyle = '#ffd166'; ctx.fillText(exp === 'VAC' ? 'Memory ready!' : '2nd (fast, 10×)', 470, 126);
-        }
+    };
+    acts.querySelector('#lck').onclick = function () {
+      if (!st.selfOn && st.ab === 'A' && st.exp === 'vac' && st.tested) {
+        refs.pass('M1'); refs.pass('M2'); refs.pass('M3'); refs.pass('M4');
+        KIACH.win(st, refs, 'Verified: complementary antibodies, clonal selection, fast memory, and safe vaccination!');
       } else {
-        ctx.fillStyle = '#9cc0d0'; ctx.font = 'bold 16px system-ui,sans-serif';
-        ctx.fillText(ab === 'SELF' && tested ? 'Self-tolerance failed!' : 'Run TEST BIND to plot', 382, 236);
+        refs.console('Select MATCH A + VACCINE, click TEST BIND, then LOCK IN.', 'bad');
       }
-    }
-
-    sync();
+      draw();
+    };
+    draw();
   }
-
-  function buildField() {
-    var qs = [
-      { title: 'CLONAL SELECTION', prompt: 'How does the body get thousands of antibodies that fit a brand-new pathogen antigen?', opts: ['Pre-existing lymphocyte with matching receptor multiplies', 'Antibodies reshape themselves on contact', 'Red blood cells mutate into lymphocytes'], ans: 0 },
-      { title: 'SECONDARY RESPONSE', prompt: 'Compared with a first infection, how does a second exposure to the same antigen look on an antibody graph?', opts: ['Shorter lag time and a much higher, longer-lasting peak', 'Identical lag and identical peak', 'Slower start and lower peak'], ans: 0 },
-      { title: 'VACCINATION MECHANISM', prompt: 'Why does a vaccine protect against a dangerous disease without causing it?', opts: ['Safe antigens trigger clonal selection and memory cells first', 'Vaccines act as permanent antibiotics in blood', 'Vaccines seal skin permanently'], ans: 0 },
-      { title: 'AUTOIMMUNITY', prompt: 'What happens if self-reactive lymphocytes are not deleted or silenced?', opts: ['Autoimmune attack against the body’s own healthy cells', 'Faster phagocytosis of bacteria only', 'Complete immunity to all viruses'], ans: 0 },
-      { title: 'WHY COLDS RETURN', prompt: 'If immune memory lasts years, why can you catch another cold next winter?', opts: ['Different strains carry altered surface antigens', 'Memory cells disappear after 24 hours', 'Innate barriers stop working in winter'], ans: 0 }
-    ];
-    L.fieldQuiz(qs);
-  }
-
-  L.register({ toy: buildToy, field: buildField });
+  render();
 })();
