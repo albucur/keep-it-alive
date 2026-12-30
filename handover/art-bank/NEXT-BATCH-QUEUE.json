@@ -1,61 +1,43 @@
 {
-  "queued_at": "2026-12-30 ET (round 19)",
-  "approved_total": "266 / 307",
-  "chapter_xi": "25/33 approved. Key art, thumbs, Specimen Drawer (Batch 40); story panels Batches 41-42. One needs-reroll: ch11-s1-p02. Seven unpainted: ch11-s3-p06, ch11-s4-p01..p06.",
+  "queued_at": "2026-12-30 ET (round 20)",
+  "approved_total": "274 / 307",
+  "chapter_xi": "30/33 approved. Three needs-reroll: ch11-s1-p02, ch11-s4-p02, ch11-s4-p06.",
+  "chapter_xii": "3/33 approved (ch12-close, ch12-s3-thumb, ch12-s4-thumb). Three needs-reroll: ch12-open, ch12-s1-thumb, ch12-s2-thumb. Unpainted: ch12-sd1..sd3 and 24 story panels.",
   "unreviewed_tries": [],
   "jobs": [
     {
-      "slots": [
-        "ch11-s3-p06",
-        "ch11-s4-p01",
-        "ch11-s4-p02",
-        "ch11-s4-p03",
-        "ch11-s4-p04",
-        "ch11-s4-p05",
-        "ch11-s4-p06"
-      ],
-      "status": "planned",
-      "tries_used": 0,
-      "note": "Specs Art Plan 11.10. XI.4 p01: the Organism is now a small land vertebrate (match ch11-close.jpg). Refs in /workspace/kia-round19/refs/. Strong plain-clothing clause. Pip: sandy-brown hair, cream lab coat over teal waders, sticky notes, no glasses. generateImage allows at most 8 calls per cell."
-    },
-    {
-      "slots": [
-        "ch11-s1-p02"
-      ],
+      "slots": ["ch12-open", "ch12-s1-thumb", "ch12-s2-thumb"],
       "status": "needs-reroll",
-      "tries_used": 3,
-      "note": "3 tries failed: Pip never pushes the joint model's elastic bands like pistons (stretches a loose band, holds bones). Consider a plan clarification first, e.g. 'Pip presses both palms inward on the two elastic bands attached to the knee model on the bench, squeezing them like pistons', push it, then retry. Tries in store rejects/ch11-s1-p02-try1..3.jpg."
+      "tries_used": 1,
+      "note": "ch12-open: oscilloscope panel/screen had tick marks and glyph-like markings; chamber held large tardigrade-like animals, not woodlice; no tiny hidden tardigrade. ch12-s1-thumb: specimen was a whole small skinned animal with hands and feet, not frog legs. ch12-s2-thumb: flasks held frog heads with eyes, not hearts. Reword: 'oscilloscope screen completely blank except one smooth green curve, front panel plain with no markings'; 'two pale frog hind legs only, joined at the pelvis, no body, no head, no front limbs'; 'each chamber holds one small smooth rounded reddish frog heart, no head, no eyes, no animal body'. Tries in store rejects/."
     },
     {
-      "slots": [
-        "ch12-open",
-        "ch12-close",
-        "ch12-s1-thumb",
-        "ch12-s2-thumb",
-        "ch12-s3-thumb",
-        "ch12-s4-thumb",
-        "ch12-sd1",
-        "ch12-sd2",
-        "ch12-sd3"
-      ],
+      "slots": ["ch12-sd1", "ch12-sd2", "ch12-sd3"],
       "status": "planned",
       "tries_used": 0,
-      "note": "Chapter XII key art, thumbs, Specimen Drawer. Specs Art Plan 11.11."
+      "note": "Chapter XII Specimen Drawer, specs Art Plan 11.11. sd1 Galvani, sd2 Loewi, sd3 Tinbergen."
     },
     {
-      "slots": [
-        "ch12-s1-p01..ch12-s4-p06"
-      ],
+      "slots": ["ch11-s1-p02", "ch11-s4-p02", "ch11-s4-p06"],
+      "status": "needs-reroll",
+      "tries_used": {"ch11-s1-p02": 6, "ch11-s4-p02": 3, "ch11-s4-p06": 3},
+      "note": "ch11-s1-p02: spec clarified in 11.10 this round, but tries 4-6 still failed (palms in the air; bands between two separate bones; hands resting on the bone shaft). Consider a reference-image edit or accepting the closest try. ch11-s4-p02 and ch11-s4-p06: seedlings never bend toward the lamp. Suggest prompt: 'grass seedlings leaning sideways at a clear angle toward the lamp, curved stems pointing at the light'. Tries in store rejects/."
+    },
+    {
+      "slots": ["ch12-s1-p01..ch12-s4-p06"],
       "status": "planned",
       "tries_used": 0,
       "note": "24 Chapter XII story panels, specs Art Plan 11.11."
     }
   ],
   "eyeball": [
-    "ch11-s1-p03: the opposing muscle pair on the arm hologram is not clearly separated (overlay carries it).",
-    "ch11-s3-p03: the skin-to-core feedback ring reads as a dotted line along the body.",
-    "ch11-s2-p02: Pip framed waist-up.",
-    "ch11-open: the Organism blob is nearly clear with only a faint glow."
+    "ch11-s4-p03: the hologram reads as a branching teal form with glowing cubes inside it; the messenger shapes reaching matching receptors on distant cells are not clearly shown (overlay carries the detail).",
+    "ch11-s4-p01: the Organism has its head down eating from the dish; the patchy glow is subtle.",
+    "ch11-s3-p06: Mira looks down at her tablet, serious rather than faintly approving.",
+    "ch11-s4-p05: the seedlings have dark tip caps but are mostly upright, not clearly bending toward the window.",
+    "ch12-s3-thumb: the eye model is a whole eyeball with lids, not a cutaway.",
+    "ch12-s4-thumb: woodlice are on both sides, though more are crowded on the damp dark side.",
+    "ch12-close: the predator shadow is crocodile-like, with visible teeth."
   ],
-  "round_19_note": "24 image generations used. Batches 41 and 42 pushed. No unreviewed tries."
+  "round_20_note": "24 image generations used. Plan edit for ch11-s1-p02 and Batches 43-44 pushed to main. No unreviewed tries."
 }

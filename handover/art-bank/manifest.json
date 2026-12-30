@@ -4981,9 +4981,9 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "status": "needs-reroll",
-    "batch": 42,
+    "batch": 43,
     "created_date": null,
-    "notes": "Needs re-roll after 3 tries: Pip never pushes the joint model's elastic bands like pistons (try 1 stretches a loose band in the air; try 2 holds a bone model; try 3 holds two bones between his palms). Cast, clothing and lighting were fine. Tries kept in store rejects/.",
+    "notes": "Needs re-roll. Spec clarified in Art Plan 11.10 (round 20). Three more tries this round still failed: try 4 Pip holds his palms up in the air; try 5 bands stretch between two separate bone pieces; try 6 Pip rests his hands on the bone shaft, bands read as straps. Six tries total. Cast, clothing and lighting fine.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5278,10 +5278,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 43,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 2. Insulated warm-water tubes (wool, felt, foil, twine, bare) with plain blank thermometers; {P} smiles; Mira holds blank teal tablet.",
     "characters": "{P}, Mira"
   },
   {
@@ -5298,10 +5298,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 43,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 3. Small translucent land vertebrate Organism with head lowered to a dish of food, patchy teal glow; {P} and Mira concerned. Try 1: food dish tiny. Try 2 rejected: {P} held a pen against the Organism.",
     "characters": "{P}, Mira"
   },
   {
@@ -5319,10 +5319,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "needs-reroll",
+    "batch": 43,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Needs re-roll after 3 tries: the seedlings never bend toward the lamp (upright or wilted), and Pip holds a pen in try 2. Cast and clothing fine.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5339,10 +5339,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 43,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 2. Teal hologram of a branching vessel with glowing messenger cubes ending at rounded cell shapes. Try 1 rejected: hologram was a tree of little human figures.",
     "characters": "{P}, Mira"
   },
   {
@@ -5355,10 +5355,10 @@
     "target_repo_path": "assets/art/ch11/ch11-s4-p04.webp",
     "code_ref": "chapters/ch11/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 43,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Banting and Best (dark hair, clean-shaven, white coats) at a 1921 bench with flasks, ice and a calm resting dog; blank papers; teal bottle.",
     "characters": "Frederick Banting, Charles Best"
   },
   {
@@ -5371,10 +5371,10 @@
     "target_repo_path": "assets/art/ch11/ch11-s4-p05.webp",
     "code_ref": "chapters/ch11/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 43,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Paired: Darwin (bald crown, white beard) and Francis Darwin (brown hair, brown beard) with capped seedlings; Went (dark hair) with seedlings under a lamp; blank papers; teal bottles.",
     "characters": "Charles Darwin, Francis Darwin, Frits Went"
   },
   {
@@ -5391,10 +5391,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "needs-reroll",
+    "batch": 43,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Needs re-roll after 3 tries: the seedlings stay upright instead of bending toward the lamp; try 2 also put a glowing blob dome on the sand.",
     "characters": "{P}, Mira"
   },
   {
@@ -5407,10 +5407,10 @@
     "target_repo_path": "assets/art/ch12/ch12-open.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "needs-reroll",
+    "batch": 44,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Needs re-roll after 1 try (generation budget for the round ran out): the oscilloscope front panel and screen carry small tick marks and glyph-like markings; the choice chamber reads as a tray of large tardigrade-like animals rather than woodlice; no tiny hidden tardigrade visible.",
     "characters": "None"
   },
   {
@@ -5423,10 +5423,10 @@
     "target_repo_path": "assets/art/ch12/ch12-close.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 44,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Savanna deck at night, DFN; translucent antelope-like Organism mid-leap with glowing teal nerve pathway, segmented brighter along the spine; predator shadow (crocodile-like) on the sand; no people, no text.",
     "characters": "None"
   },
   {
@@ -5439,10 +5439,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s1-thumb.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "needs-reroll",
+    "batch": 44,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Needs re-roll after 1 try (budget ran out): the specimen on the brass apparatus is a whole small skinned animal with hands and feet, not a prepared pair of frog legs, and reads slightly gory; the ruler shows tick marks.",
     "characters": "None"
   },
   {
@@ -5455,10 +5455,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s2-thumb.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "needs-reroll",
+    "batch": 44,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Needs re-roll after 1 try (budget ran out): each flask holds a frog head with eyes instead of a calm frog heart.",
     "characters": "None"
   },
   {
@@ -5471,10 +5471,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s3-thumb.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 44,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Model brain, eye model and reflex hammer on the neuro-lab bench; warm lamp, cool fill; no text.",
     "characters": "None"
   },
   {
@@ -5487,10 +5487,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s4-thumb.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 44,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Choice chamber, damp dark left side and dry lit right side, realistic woodlice; no text.",
     "characters": "None"
   },
   {

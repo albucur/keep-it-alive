@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **266 / 307** planned slots | Needs re-roll: **1** | Planned: **40** | Batch 42
+Updated: 2026-12-30 | Approved: **274 / 307** planned slots | Needs re-roll: **6** | Planned: **27** | Batch 44
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -257,7 +257,7 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch11-sd2` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd2.webp` | approved | 40 | Try 1: 1840s Bernard (dark hair, short beard) with calm rabbits, meat and greens, clear and cloudy dishes; blank papers. |
 | `ch11-sd3` | ch11 | Key Art | HIST | HIST | `assets/art/ch11/ch11-sd3.webp` | approved | 40 | Try 1: 1902 Bayliss (dark beard, dark suit) and Starling (moustache, white coat) at glass apparatus; blank papers; no animals. |
 | `ch11-s1-p01` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p01.webp` | approved | 41 | Approved try 1. Blob Organism slumped on sand; {P} crouches worried; Mira watches. Plain clothing, DFN. |
-| `ch11-s1-p02` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p02.webp` | needs-reroll | 42 | Needs re-roll after 3 tries: Pip never pushes the joint model's elastic bands like pistons (try 1 stretches a loose band in the air; try 2 holds a bone model; try 3 holds two bones between his palms). Cast, clothing and lighting were fine. Tries kept in store rejects/. |
+| `ch11-s1-p02` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p02.webp` | needs-reroll | 43 | Needs re-roll. Spec clarified in Art Plan 11.10 (round 20). Three more tries this round still failed: try 4 Pip holds his palms up in the air; try 5 bands stretch between two separate bone pieces; try 6 Pip rests his hands on the bone shaft, bands read as straps. Six tries total. Cast, clothing and lighting fine. |
 | `ch11-s1-p03` | ch11 | XI.1 | LAB | DFN | `assets/art/ch11/ch11-s1-p03.webp` | approved | 41 | Approved try 2. Teal hologram of arm skeleton bent at the elbow with a glowing muscle band on the upper arm; opposing pair not clearly separated (overlay carries detail). |
 | `ch11-s1-p04` | ch11 | XI.1 | HIST | HIST | `assets/art/ch11/ch11-s1-p04.webp` | approved | 41 | Approved try 1. Mary Anning brushes the fossil; Joseph holds a lantern; teal bottle. |
 | `ch11-s1-p05` | ch11 | XI.1 | HIST | HIST | `assets/art/ch11/ch11-s1-p05.webp` | approved | 41 | Approved try 1. Neil Shubin brushes a fossil skull and fin on Ellesmere rock; teal flask. |
@@ -273,19 +273,19 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch11-s3-p03` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p03.webp` | approved | 42 | Approved try 2. Teal hologram of the Organism as a small land vertebrate with glowing dots along its body; the skin-to-core ring reads as a dotted line (overlay carries the loop). |
 | `ch11-s3-p04` | ch11 | XI.3 | HIST | HIST | `assets/art/ch11/ch11-s3-p04.webp` | approved | 42 | Approved try 1. Paired: Bernard (greying temples, dark beard) in his lab; Cannon (grey hair, grey moustache) beside a calm cat in a warm box. |
 | `ch11-s3-p05` | ch11 | XI.3 | HIST | HIST | `assets/art/ch11/ch11-s3-p05.webp` | approved | 42 | Approved try 1. Max Kleiber (dark hair, clean-shaven) between a rat in a glass chamber and a calm cow. |
-| `ch11-s3-p06` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s4-p01` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p01.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s4-p02` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p02.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s4-p03` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p03.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s4-p04` | ch11 | XI.4 | HIST | HIST | `assets/art/ch11/ch11-s4-p04.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s4-p05` | ch11 | XI.4 | HIST | HIST | `assets/art/ch11/ch11-s4-p05.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch11-s4-p06` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p06.webp` | planned |  | Spec: Art Plan 11.10 (round 17). Not yet painted. |
-| `ch12-open` | ch12 | Key Art | LAB | DFN | `assets/art/ch12/ch12-open.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-close` | ch12 | Key Art | LAB | DFN | `assets/art/ch12/ch12-close.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s1-thumb` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-thumb.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s2-thumb` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-thumb.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s3-thumb` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-thumb.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s4-thumb` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-thumb.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch11-s3-p06` | ch11 | XI.3 | LAB | DFN | `assets/art/ch11/ch11-s3-p06.webp` | approved | 43 | Approved try 2. Insulated warm-water tubes (wool, felt, foil, twine, bare) with plain blank thermometers; {P} smiles; Mira holds blank teal tablet. |
+| `ch11-s4-p01` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p01.webp` | approved | 43 | Approved try 3. Small translucent land vertebrate Organism with head lowered to a dish of food, patchy teal glow; {P} and Mira concerned. Try 1: food dish tiny. Try 2 rejected: {P} held a pen against the Organism. |
+| `ch11-s4-p02` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p02.webp` | needs-reroll | 43 | Needs re-roll after 3 tries: the seedlings never bend toward the lamp (upright or wilted), and Pip holds a pen in try 2. Cast and clothing fine. |
+| `ch11-s4-p03` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p03.webp` | approved | 43 | Approved try 2. Teal hologram of a branching vessel with glowing messenger cubes ending at rounded cell shapes. Try 1 rejected: hologram was a tree of little human figures. |
+| `ch11-s4-p04` | ch11 | XI.4 | HIST | HIST | `assets/art/ch11/ch11-s4-p04.webp` | approved | 43 | Approved try 1. Banting and Best (dark hair, clean-shaven, white coats) at a 1921 bench with flasks, ice and a calm resting dog; blank papers; teal bottle. |
+| `ch11-s4-p05` | ch11 | XI.4 | HIST | HIST | `assets/art/ch11/ch11-s4-p05.webp` | approved | 43 | Approved try 1. Paired: Darwin (bald crown, white beard) and Francis Darwin (brown hair, brown beard) with capped seedlings; Went (dark hair) with seedlings under a lamp; blank papers; teal bottles. |
+| `ch11-s4-p06` | ch11 | XI.4 | LAB | DFN | `assets/art/ch11/ch11-s4-p06.webp` | needs-reroll | 43 | Needs re-roll after 3 tries: the seedlings stay upright instead of bending toward the lamp; try 2 also put a glowing blob dome on the sand. |
+| `ch12-open` | ch12 | Key Art | LAB | DFN | `assets/art/ch12/ch12-open.webp` | needs-reroll | 44 | Needs re-roll after 1 try (generation budget for the round ran out): the oscilloscope front panel and screen carry small tick marks and glyph-like markings; the choice chamber reads as a tray of large tardigrade-like animals rather than woodlice; no tiny hidden tardigrade visible. |
+| `ch12-close` | ch12 | Key Art | LAB | DFN | `assets/art/ch12/ch12-close.webp` | approved | 44 | Approved try 1. Savanna deck at night, DFN; translucent antelope-like Organism mid-leap with glowing teal nerve pathway, segmented brighter along the spine; predator shadow (crocodile-like) on the sand; no people, no text. |
+| `ch12-s1-thumb` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-thumb.webp` | needs-reroll | 44 | Needs re-roll after 1 try (budget ran out): the specimen on the brass apparatus is a whole small skinned animal with hands and feet, not a prepared pair of frog legs, and reads slightly gory; the ruler shows tick marks. |
+| `ch12-s2-thumb` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-thumb.webp` | needs-reroll | 44 | Needs re-roll after 1 try (budget ran out): each flask holds a frog head with eyes instead of a calm frog heart. |
+| `ch12-s3-thumb` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-thumb.webp` | approved | 44 | Approved try 1. Model brain, eye model and reflex hammer on the neuro-lab bench; warm lamp, cool fill; no text. |
+| `ch12-s4-thumb` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-thumb.webp` | approved | 44 | Approved try 1. Choice chamber, damp dark left side and dry lit right side, realistic woodlice; no text. |
 | `ch12-sd1` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd1.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
 | `ch12-sd2` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd2.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
 | `ch12-sd3` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd3.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
