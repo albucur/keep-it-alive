@@ -79,3 +79,7 @@
 37. **Zero-start handover:** after v2.8, prepare a handover for a bot on another account with no context and no files: everything pushed to GitHub, README / STATUS / handover docs current, the full Master Script and Art Plan in the repo, a refreshed cumulative review PDF (assuming nothing since v2.0 has been reviewed yet), and a ready-to-paste prompt for the new bot.
 38. **Hashed passcodes only:** the Demo/Professor passcode exists in the repo only as a SHA-256 hash, never plaintext in any file, comment, test or doc.
 39. **Clean success reports:** omit commit SHAs and branch names unless something failed.
+
+## Overnight build & branch rules (Alex, 2026-12-30)
+- **Markdown reports allowed:** Reports, plans, and review packs may be sent as `.md` (readers improved).
+- **Single `build` branch:** Never create per-milestone branches. Push every tested milestone to the single `build` branch while keeping `main` (live site) at v2.8 until the full build is ready to publish. `build-wip` is temporary only and must be deleted from remote once its work lands on `build`.

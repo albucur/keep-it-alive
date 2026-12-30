@@ -2,7 +2,8 @@
 
 > Taking over with no context? Start at `README.md` (START HERE section), then `START-HERE.md`, `WORKFLOW-RULES.md`, `docs/HANDOVER.md`, `docs/OWNER-RULES-LEDGER.md`, and the Master Script and Art Plan in `docs/plans/`.
 
-**Updated:** 2026-12-29 (America/New_York) · **Build:** v2.8 (Chapter III · Power Plant — core Shifts III.1–III.4, zero-scroll Wet Labs, MIRA ASKS, Specimen Drawer, and key art) · previous v2.7 (Chapter II complete) · service-worker cache kia-v2-8.
+**Updated:** 2026-12-30 (America/New_York) · **Branch `build` (unpublished):** v2.9 (Chapter III · Power Plant 100% complete — all 24 dedicated story panels wired into Shifts III.1–III.4, plus `KIACH.mountStory` fix; service-worker cache `kia-v2-9`) · **Live (`main`):** still v2.8 (`kia-v2-8`, holding publish until full build completes)
+**Previous:** v2.8 (Chapter III · Power Plant — core Shifts III.1–III.4, zero-scroll Wet Labs, MIRA ASKS, Specimen Drawer, and key art) · previous v2.7 (Chapter II complete) · service-worker cache kia-v2-8.
 **Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
 **Previous live build:** v2.7 (cache kia-v2-7).
 **Release archive:** v2.8.tar.gz in the owner bot store backups/keep-it-alive/ (last two backups kept: v2.7.tar.gz, v2.8.tar.gz). Tag v2.8.

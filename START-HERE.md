@@ -1,6 +1,6 @@
 # START HERE · Keep It Alive
 
-*For a bot that knows nothing about this app. Updated 2026-12-29 (America/New_York) for the v2.8 zero-start handover. Everything you need is in this repo. Read this file, then `WORKFLOW-RULES.md`, then `docs/HANDOVER.md`.*
+*For a bot that knows nothing about this app. Updated 2026-12-30 (America/New_York) — `build` branch is at **v2.9** (unpublished); live `main` remains **v2.8**. Everything you need is in this repo. Read this file, then `WORKFLOW-RULES.md`, then `docs/HANDOVER.md`.*
 
 > Older sections of the v1 handover (v1.2.1, 2026-12-13) are superseded wherever they conflict with this file. In particular: the theme is **Palette B · Tank Water** (not Navy); the bot pushes to GitHub itself with the token Alex provides (no cloud-agent publish job); Alex approved autonomous milestone work from the Master Script and Art Plan (no per-chapter approval gate); the course is **13 chapters + Finale** (not 9).
 
@@ -23,7 +23,7 @@
 |---|---|
 | Chapter I · The Leaky Bubble (Shifts I.1–I.3) | **100% complete**: Story with 25 dedicated Tank Water panels, zero-scroll Wet Labs, LIFE CODE, Field Trials, Margin Notes, Specimen Drawer (3 records, day-for-night repaints), 4-round MIRA ASKS with zone intro art |
 | Chapter II · The Chemical Workshop (Shifts II.1–II.4) | **100% complete**: 34 dedicated story panels, 4 zero-scroll Wet Labs (Water Bench, Food Test Bench, Catalyst Bench, Membrane Permeability Rig), Margin Notes, 3 Specimen records, 28 MIRA ASKS items, 9 key/Specimen plates |
-| Chapter III · Power Plant (Shifts III.1–III.4) | **Core complete (v2.8)**: 4 Shifts, 4 zero-scroll Wet Labs (Calorimeter Replay, ATP Glow Test, Proton Dam, Yeast Respirometer), Margin Notes, 3 Specimen records, 28 MIRA ASKS items, 9 key art/Specimen plates. Story panels temporarily reuse Chapter III key art |
+| Chapter III · Power Plant (Shifts III.1–III.4) | **100% complete on `build` (v2.9)**: 24 dedicated story panels wired (`h1`–`h4`), plus v2.8 core: 4 Shifts, 4 zero-scroll Wet Labs (Calorimeter Replay, ATP Glow Test, Proton Dam, Yeast Respirometer), Margin Notes, 3 Specimen records, 28 MIRA ASKS items, 9 key art/Specimen plates. Story panels temporarily reuse Chapter III key art |
 | Chapters IV–XIII + Finale · The Living Web | **Planned** in `docs/plans/keep-it-alive-master-script.md` and `docs/plans/keep-it-alive-art-plan.md`; build milestone by milestone |
 
 **Next milestones:** `v2.9` Chapter III story panels for Shifts III.1 and III.2 → `v2.10` Chapter III story panels for Shifts III.3 and III.4 → Chapter IV · Catching Light core → its story panels, and so on. Fold in any art re-rolls Alex requests from the review list in `STATUS.md`.

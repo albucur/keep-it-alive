@@ -1,5 +1,9 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.9 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
+- [x] **Chapter III dedicated story panels wired (24/24)** across Shifts III.1–III.4, plus fixed missing `KIACH.mountStory` call and Pip's speaker class (`"f"`).
+- [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match the SHA-256 `DEMO_HASH` stored in `assets/js/admin.js` (causing 3 `demo-unlock` checks in `tools/test_v2.py` to fail). `admin.js` was left unchanged so Alex's iPad passcode stays intact.
+
 ## v2.8 status (2026-12-29)
 - [ ] **Queued for Alex's review (re-roll only if Alex asks):**
   - Chapter I: I.2 p05 (tardigrade a bit cute / easy to spot), I.3 p02 (swollen Organism on a shallow tray rather than submerged), I.3 p04 (stylized membrane hologram), I.3 p05 (salty side slightly ambiguous, extra beaker).
