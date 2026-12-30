@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **229 / 241** planned slots | Needs re-roll: **0** | Planned: **12** | round 16
+Updated: 2026-12-30 | Approved: **230 / 241** planned slots | Needs re-roll: **0** | Planned: **11** | round 16
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -242,7 +242,7 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch10-s3-p05` | ch10 | X.3 | HIST | HIST | `assets/art/ch10/ch10-s3-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s3-p06` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-p06.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s4-p01` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-s4-p02` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-p02` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p02.webp` | approved | 38 | Try 1: Pip (sandy-brown hair, cream coat, teal waders) grinds food in a stone mortar; starch tubes and a white spot tile on the bench; {P} doubtful; Mira unimpressed. Pip sticky notes not visible (arms cropped by coat). |
 | `ch10-s4-p03` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s4-p04` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p04.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s4-p05` | ch10 | X.4 | HIST | HIST | `assets/art/ch10/ch10-s4-p05.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |

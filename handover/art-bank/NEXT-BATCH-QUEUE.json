@@ -1,42 +1,40 @@
 {
-  "queued_at": "2026-12-30 ET (round 15)",
-  "reason": "Image-generation limit (24) reached during Chapter X story panels. Chapter IX is complete and all five Pip consistency re-rolls landed.",
-  "approved_total": "218 / 241",
+  "queued_at": "2026-12-30 ET (round 16)",
+  "reason": "Image-generation limit (24 calls) reached during Chapter X story panels.",
+  "approved_total": "230 / 241",
+  "canon_check": {
+    "ch10-close": "On-model: Master Script Ch X closing beat and Art Plan 5.10 both specify 'The Organism, now a small fish-like vertebrate'. Kept, no re-roll.",
+    "ch10-sd2": "Was off: flat lung-like sheet, no frog. Re-rolled in Batch 36; old image archived rejects/ch10-sd2-superseded.jpg."
+  },
   "unreviewed_tries": [],
   "jobs": [
     {
-      "slot": "ch10-s1-p01",
+      "slot": "ch10-s2-p04",
       "status": "planned",
       "tries_used": 1,
       "next_try": 2,
-      "note": "Try 1 rejected: star patch on Mira's sleeve. Reject in store rejects/ch10-s1-p01-try1.jpg. Add: every garment completely plain, no patches, stars or badges anywhere."
+      "note": "Try 1 rejected: flat lung-like sheet, no frog. Reject in store rejects/ch10-s2-p04-try1.jpg. Use approved ch10-sd2 (workspace copy /workspace/kia-round16/refs/ch10-sd2.jpg) as reference; require a small whole frog with its delicate lung spread out."
     },
     {
-      "slot": "ch10-s1-p02",
+      "slot": "ch10-s2-p05",
       "status": "planned",
       "tries_used": 1,
       "next_try": 2,
-      "note": "Try 1 rejected: {P} holds a whole glowing cube instead of a cut-open big agar cube with a pale centre. Pip outfit correct. Reject in store rejects/ch10-s1-p02-try1.jpg. Say: indicator agar cubes, the big one sliced in half showing a pale unstained centre."
+      "note": "Try 1 rejected: dish holds pale tangled tubes, not gills. Reject in store rejects/ch10-s2-p05-try1.jpg. Use ch10-s2-thumb as reference: whole fish with flank opened showing red feathery gill filaments in a glass dish."
+    },
+    {
+      "slot": "ch10-s2-p06",
+      "status": "planned",
+      "tries_used": 1,
+      "next_try": 2,
+      "note": "Try 1 rejected: star patches on vest of {P} and Mira sleeve plus round sleeve badge. Reject in store rejects/ch10-s2-p06-try1.jpg. Reference approved plain-clothing ch10-s1-p06 and ch10-s2-thumb."
     },
     {
       "slots": [
-        "ch10-s1-p04",
-        "ch10-s1-p05",
-        "ch10-s1-p06",
-        "ch10-s2-p01",
-        "ch10-s2-p02",
-        "ch10-s2-p03",
-        "ch10-s2-p04",
-        "ch10-s2-p05",
-        "ch10-s2-p06",
-        "ch10-s3-p01",
-        "ch10-s3-p02",
-        "ch10-s3-p03",
         "ch10-s3-p04",
         "ch10-s3-p05",
         "ch10-s3-p06",
         "ch10-s4-p01",
-        "ch10-s4-p02",
         "ch10-s4-p03",
         "ch10-s4-p04",
         "ch10-s4-p05",
@@ -44,12 +42,13 @@
       ],
       "status": "planned",
       "tries_used": 0,
-      "note": "Not yet painted. Prompts in /workspace/kia-round15/prompts10.json (copy of /workspace/kia-round14/prompts10.json); specs Art Plan 11.9."
+      "note": "Not yet painted (generation limit). Prompts in /workspace/kia-round16/prompts10.json; specs Art Plan 11.9. For ch10-s3-p05 use ch10-sd2 as reference so the frog is visible. Add strong plain-clothing clause; star patches recurred on ch10-s2-p06."
     }
   ],
-  "after_chapter_x": "Write Chapter XI (Out of Water & Holding Steady) specs as Art Plan 11.10 and push before painting.",
+  "after_chapter_x": "Write Chapter XI (Out of Water & Holding Steady) specs as Art Plan 11.10, add manifest entries, push BEFORE painting; then key art/thumbs/Specimen Drawer first.",
   "notes": [
-    "Round-15 tries are in /workspace/kia-round15/. Keepers in originals/, rejects in rejects/ (store only).",
-    "Star patches on Mira's sleeve keep recurring; keep the plain-clothing clause in every modern-cast prompt."
+    "Round-16 tries are in /workspace/kia-round16/. Keepers in originals/, rejects in rejects/ (store only).",
+    "Reference images for generateImage must be under /workspace; store paths are refused.",
+    "ch10-s4-p02: Pip sticky notes not visible; eyeball optional."
   ]
 }
