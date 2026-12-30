@@ -38,7 +38,7 @@
     c.beginPath(); c.moveTo(96, 258); c.lineTo(168, 260); c.stroke();
     c.font = 'bold 16px "Plex Mono", monospace';
     c.fillStyle = '#5be08c'; c.fillText('FLEXOR (PULLS ↑)', 32, 108);
-    c.fillStyle = '#3fe0cf'; c.fillText('EXTENSOR (PULLS ↓)', 32, 316);
+    c.fillStyle = '#3fe0cf'; c.fillText('EXTENSOR ↓', 32, 316);
     c.fillStyle = '#f2b84b'; c.fillText('ANGLE: ' + st.angle + '°', 196, 316);
 
     // Right: Grip fatigue readout

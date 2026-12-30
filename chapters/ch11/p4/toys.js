@@ -52,7 +52,7 @@
     var msg = st.loop === 'off' ? 'FAULT: Feedback OFF — post-meal glucose stays dangerously high!'
       : st.rec === 'mismatch' ? 'FAULT: Mismatched receptor — target cells ignore insulin!'
       : !glow ? 'Low density: below quorum threshold. Raise density to HIGH!'
-      : 'All signals online: 5.0 mM glucose, matched receptor, quorum glow ON!';
+      : 'Signals online: 5.0 mM glucose, matched receptor, quorum ON!';
     c.fillText(msg, 30, 394);
   }
 

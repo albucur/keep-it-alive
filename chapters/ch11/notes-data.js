@@ -1,22 +1,43 @@
+/* Keep It Alive · Chapter XI · Discovery Stories + Margin Notes (Master Script, Chapter XI). */
 window.KIA_NOTES = {
-  p1: [
-    { t: 'Twelve and famous', b: 'Mary Anning was about twelve when she and her brother Joseph uncovered the first correctly identified ichthyosaur skeleton at Lyme Regis. Her fossil finds helped establish that extinction is real.' },
-    { t: 'A fish with a neck', b: 'Tiktaalik (found 2004 on Ellesmere Island by Neil Shubin’s team, described 2006) had fins with wrist-like bones and a mobile neck that let it prop its weight up in shallow water.' },
-    { t: 'Skating stride', b: 'On the ice, every skating push relies on antagonistic muscle pairs: one group pulls the leg back while its partner resets it forward. Pull only — always.' }
+ "p1": {
+  "stories": [
+   { "when": "Early 1800s", "who": "Mary Anning", "t": "Mary Anning collected marine-reptile fossils from the cliffs at Lyme Regis. At about age twelve she and her brother Joseph uncovered the first correctly identified ichthyosaur skeleton, helping establish that extinction is real." },
+   { "when": "2004–2006", "who": "Neil Shubin & Tiktaalik", "t": "Found in 2004 on Ellesmere Island and described in 2006, Tiktaalik is a 375-million-year-old fossil fish with wrist-like fin bones and a mobile neck — a structural bridge to supporting weight on land." }
   ],
-  p2: [
-    { t: 'Rabbits that lived off themselves', b: 'In 1840s Paris, Claude Bernard saw fasting market rabbits passing clear, acidic urine instead of the cloudy, alkaline urine of fed plant-eaters — they were metabolising their own tissues.' },
-    { t: 'Clear or cloudy', b: 'Urine colour and acidity told Bernard what the animal had or had not been eating. Waste chemistry is a direct receipt of internal physiology.' },
-    { t: 'Post-game hydration', b: 'After a hard skate, sweat drops blood water potential; ADH rises so the kidney’s collecting duct reabsorbs more water and urine turns darker amber.' }
-  ],
-  p3: [
-    { t: 'The three-quarter power', b: 'In 1932 Max Kleiber plotted mammals from rats to cattle and found basal metabolic rate rises with body mass to about the 0.75 power — big animals burn less energy per kilogram.' },
-    { t: 'Small and hungry', b: 'Small warm-blooded animals have a huge surface-area-to-volume ratio and lose heat fast, so many must eat constantly just to hold core temperature.' },
-    { t: 'Bench jacket', b: 'Cold rink, warm body: shivering, skin blood-flow constriction, and a jacket on the bench between shifts all reduce net heat loss around the 37 °C set point.' }
-  ],
-  p4: [
-    { t: 'A prize split twice', b: 'When Charles Best was left out of the 1923 Nobel Prize for insulin, Frederick Banting shared his prize money with Best, and J. J. R. Macleod shared his with biochemist J. B. Collip.' },
-    { t: 'Bacteria vote with chemicals', b: 'Quorum-sensing bacteria release autoinducer molecules and switch on group behaviours — like bioluminescence — only once enough neighbours crowd together.' },
-    { t: 'Pre-game adrenaline', b: 'Hormones travel slower than nerves, but a single surge of adrenaline in the bloodstream reaches heart, lungs, and muscles all at once.' }
+  "notes": [
+   { "title": "Twelve and famous", "t": "Anning was about twelve when the ichthyosaur skeleton was found, and went on to become one of the great fossil collectors of her time." },
+   { "title": "A fish with a neck", "t": "Tiktaalik’s wrist-like fins and mobile neck let it prop its weight up in shallow water." }
   ]
+ },
+ "p2": {
+  "stories": [
+   { "when": "1840s", "who": "Claude Bernard’s Rabbits", "t": "In Paris, Bernard noticed fasting market rabbits passed clear, acidic urine instead of the cloudy, alkaline urine of fed plant-eaters — proving fasting animals metabolise their own tissues and waste records internal physiology." },
+   { "when": "1865 & 1926", "who": "Bernard & Walter Cannon", "t": "Bernard defined the stable internal environment (milieu intérieur) bathing every cell; Walter Cannon later coined the word “homeostasis” for actively holding that internal state steady." }
+  ],
+  "notes": [
+   { "title": "Rabbits that lived off themselves", "t": "Bernard’s fasting rabbits were burning their own tissues; urine chemistry gave away what they had or had not eaten." },
+   { "title": "Clear or cloudy", "t": "Urine colour and concentration track hydration and diet — ADH deepens urine from pale to amber when conserving water." }
+  ]
+ },
+ "p3": {
+  "stories": [
+   { "when": "19th–20th c.", "who": "Claude Bernard & Walter Cannon", "t": "Bernard mapped the internal environment and Cannon described negative-feedback homeostasis — constant active correction around a set point rather than frozen stillness." },
+   { "when": "1932", "who": "Max Kleiber", "t": "Plotting mammals from rats to cattle, Max Kleiber showed basal metabolic rate scales roughly with body mass to the 0.75 power, explaining why small endotherms burn far more energy per kilogram." }
+  ],
+  "notes": [
+   { "title": "The three-quarter power", "t": "Across mammals from mice to cattle, metabolic rate rises as M^0.75 — bigger animals burn less energy per kilogram." },
+   { "title": "Small and hungry", "t": "High surface-area-to-volume ratios make small warm animals lose heat fast, forcing them to eat frequently." }
+  ]
+ },
+ "p4": {
+  "stories": [
+   { "when": "1902 & 1921", "who": "Bayliss, Starling, Banting & Best", "t": "Bayliss and Starling discovered secretin (1902) and coined “hormone” (1905). In 1921 Toronto, Banting and Best isolated insulin (purified with Collip), transforming diabetes care." },
+   { "when": "1880 & 1928", "who": "Darwin, Darwin & Frits Went", "t": "Charles and Francis Darwin showed seedling tips sense light direction; Frits Went isolated auxin (1928), the hormone that elongates shaded cells so shoots bend toward light." }
+  ],
+  "notes": [
+   { "title": "A prize split twice", "t": "When Best was omitted from the 1923 Nobel Prize, Banting shared his prize money with Best, and Macleod shared his with biochemist J. B. Collip." },
+   { "title": "Bacteria vote with chemicals", "t": "Quorum-sensing bacteria release autoinducer molecules and switch on group behaviours like bioluminescence only when densely crowded." }
+  ]
+ }
 };
