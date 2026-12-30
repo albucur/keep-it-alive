@@ -1,7 +1,7 @@
 {
- "queued_at": "2026-12-30 ET (round 29)",
+ "queued_at": "2026-12-30 ET (round 30)",
  "approved_total": "367 / 367 bank slots, 0 placeholders (all 4 former placeholders re-rolled and replaced in batch 63). Plus 15 Ch I/II re-roll slots added as needs-reroll.",
- "status": "Round 29: flagged set 43 of 63 worked. Resume at ch11-open. Replace only when clearly better.",
+ "status": "Round 30: flagged set 63 of 63 worked. Nothing remains in the flagged queue.",
  "rule": "Replace only when the new try is clearly better; otherwise keep the current image.",
  "placeholders": [],
  "flagged_reroll_set": {
@@ -120,7 +120,9 @@
    "fin-s3-p02",
    "fin-s4-p03",
    "fin-s4-p06",
-   "ch10-s4-p02"
+   "ch10-s4-p02",
+   "ch10-s4-p06",
+   "ch10-s2-p04"
   ],
   "kept_reroll_not_better": [
    "ch11-s1-p03",
@@ -149,13 +151,9 @@
    "ch07-open",
    "ch08-s2-p01",
    "ch08-s3-p03",
-   "ch10-s2-p03"
-  ],
-  "remaining_in_order": [
+   "ch10-s2-p03",
    "ch11-open",
    "ch10-s4-p03",
-   "ch10-s4-p06",
-   "ch10-s2-p04",
    "ch10-s3-p05",
    "ch01-s2-p05",
    "ch01-s3-p02",
@@ -173,6 +171,7 @@
    "ch02-s4-p06",
    "ch02-s4-p08"
   ],
-  "note": "43 of 63 worked (16 replaced, 27 kept). 20 remain. Round 29 hit the image-generation limit (24 calls); the next run starts at ch11-open. For Ch I/II slots, read each slot's original Art Plan spec and the repo panel first."
+  "remaining_in_order": [],
+  "note": "63 of 63 worked (18 replaced, 45 kept). The flagged queue is complete. The 15 Ch I/II slots stay needs-reroll in the manifest (current repo images kept); wiring any replacement is a build decision."
  }
 }

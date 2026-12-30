@@ -4525,11 +4525,12 @@
     "code_ref": "chapters/ch10/m2/story.js (to be wired at build)",
     "refs": [],
     "status": "approved",
-    "batch": 39,
+    "batch": 67,
     "created_date": null,
-    "notes": "Try 2: 1661 Malpighi (dark brown hair, moustache) at his microscope; small whole frog clearly visible on the parchment, delicate lungs exposed with fine capillary network; pinned insect nearby. A tiny odd creature on a left sheet is minor. Non-gory.",
+    "notes": "Round 30 re-roll: 1661 Malpighi at his microscope with the whole frog specimen, exposed lungs with capillary network, one pinned insect on a card, blank parchment and a teal bottle; no other creature. Clearly better (previously a tiny odd creature on the left sheet).",
     "characters": "Marcello Malpighi",
-    "prompt": "Historical-only scene. People in this image: Marcello Malpighi. 1661 Bologna. Marcello Malpighi (33, dark brown hair, thin moustache, dark 17th-century coat) examines a frog lung under an early microscope; a fine capillary network is visible in the lung tissue; a pinned insect rests nearby on a card; warm window light, one small teal bottle; non-gory. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate, non-gory. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere."
+    "prompt": "Historical-only scene. People in this image: Marcello Malpighi. 1661 Bologna. Marcello Malpighi (33, dark brown hair, thin moustache, dark 17th-century coat) examines a frog lung under an early microscope; a fine capillary network is visible in the lung tissue; a pinned insect rests nearby on a card; warm window light, one small teal bottle; non-gory. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate, non-gory. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere.",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch10-s2-p05",
@@ -4663,9 +4664,10 @@
     "status": "approved",
     "batch": 39,
     "created_date": null,
-    "notes": "Try 1: 1661 Malpighi at microscope; whole frog with exposed lungs showing vessel network. Composition close to ch10-sd2.",
+    "notes": "Try 1: 1661 Malpighi at microscope; whole frog with exposed lungs showing vessel network. Composition close to ch10-sd2. | Round 30: kept, re-roll not better (different composition, but the whole frog is mounted on the glass plate with its lungs spread like wings, which reads oddly; not clearly better).",
     "characters": "Marcello Malpighi",
-    "prompt": "Historical-only scene. People in this image: Marcello Malpighi. 1661 Bologna. Marcello Malpighi (33, dark brown hair, thin moustache) at his microscope, with a prepared frog lung showing the tiny connecting vessels between larger vessels; warm window light, one small teal bottle; non-gory. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate, non-gory. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere."
+    "prompt": "Historical-only scene. People in this image: Marcello Malpighi. 1661 Bologna. Marcello Malpighi (33, dark brown hair, thin moustache) at his microscope, with a prepared frog lung showing the tiny connecting vessels between larger vessels; warm window light, one small teal bottle; non-gory. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate, non-gory. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere.",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch10-s3-p06",
@@ -4749,9 +4751,10 @@
     "status": "approved",
     "batch": 39,
     "created_date": null,
-    "notes": "Try 1: teal hologram slab of finger-like villi with glowing nutrient specks; {P} and Mira study it. Plain clothing.",
+    "notes": "Try 1: teal hologram slab of finger-like villi with glowing nutrient specks; {P} and Mira study it. Plain clothing. | Round 30: kept, re-roll not better (the villi still read as pale hand-like shapes with finger tips; not better).",
     "characters": "{P}, Mira",
-    "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Above the bench floats a luminous hologram of a folded gut wall covered in finger-like villi, with tiny glowing nutrient specks passing through the villi into fine vessels; no labels. {P} and Mira study it. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
+    "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Above the bench floats a luminous hologram of a folded gut wall covered in finger-like villi, with tiny glowing nutrient specks passing through the villi into fine vessels; no labels. {P} and Mira study it. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch10-s4-p04",
@@ -4802,11 +4805,12 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "status": "approved",
-    "batch": 39,
+    "batch": 67,
     "created_date": null,
-    "notes": "Try 1: payoff; microscope with slide, glass vessels; {P} smiles; Mira faint approving look. Plain clothing. Test tubes not prominent (glass beakers at right).",
+    "notes": "Round 30 re-roll: physiology bench payoff with a large, prominent rack of tall glass test tubes of coloured solutions in the foreground centre; {P} smiles; Mira holds her blank teal tablet with a faint approving look. Clearly better (previously tubes understated, only beakers at the right).",
     "characters": "{P}, Mira",
-    "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Physiology bench payoff. Tubes and the microscope with a villi slide on the bench; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
+    "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Physiology bench payoff. Tubes and the microscope with a villi slide on the bench; {P} smiles; Mira holds her blank teal tablet with a rare faint approving look. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch11-open",
@@ -4821,8 +4825,9 @@
     "status": "approved",
     "batch": 40,
     "created_date": null,
-    "notes": "Try 2: savanna deck at dawn; smooth translucent blob Organism with no legs, face or eyes, slumped on sand; bench with bones, joint model, kidney tray, thermometers, plant by lamp; tiny tardigrade on the kidney tray. Organism glow is faint. Try 1 rejected: Organism drawn as a legged tardigrade-like creature with an eye.",
-    "characters": "None"
+    "notes": "Try 2: savanna deck at dawn; smooth translucent blob Organism with no legs, face or eyes, slumped on sand; bench with bones, joint model, kidney tray, thermometers, plant by lamp; tiny tardigrade on the kidney tray. Organism glow is faint. Try 1 rejected: Organism drawn as a legged tardigrade-like creature with an eye. | Round 30: kept, re-roll not better (both tries still show the Organism as a nearly clear glass dome; not better).",
+    "characters": "None",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch11-close",
@@ -7132,9 +7137,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch01 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch01 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (the tardigrade is still large and obvious in the lower right; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch01-s3-p02",
@@ -7149,9 +7155,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch01 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch01 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (the Organism is still a dome rather than swollen round and taut, and Pip is not clearly nervous; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch01-s3-p04",
@@ -7166,9 +7173,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch01 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch01 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (the arrows are gone, but there is no membrane: the hologram is a block of bubbles with no water passing through; worse).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch01-s3-p05",
@@ -7183,9 +7191,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch01 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch01 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (Pip is removed, but Mira now has a star patch on her sleeve and the U-tube is unchanged; not better overall).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s1-p01",
@@ -7200,9 +7209,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same image; the Organism is not dimmer; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s1-p07",
@@ -7217,9 +7227,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same image; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s2-p01",
@@ -7234,9 +7245,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same image, and the patch on the vest remains; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s2-p06",
@@ -7251,9 +7263,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same image; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s3-p01",
@@ -7268,9 +7281,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (Pip lost his sticky notes; worse).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s3-p05",
@@ -7285,9 +7299,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same; the right card is still a folded blob, not visibly warped; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s3-p08",
@@ -7302,9 +7317,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same image; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s4-p01",
@@ -7319,9 +7335,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same image, patch on the vest remains; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s4-p04",
@@ -7336,9 +7353,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same image, patches on clothing remain; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s4-p06",
@@ -7353,9 +7371,10 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (the model is still stacked layers of beads; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch02-s4-p08",
@@ -7370,8 +7389,9 @@
     "status": "needs-reroll",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better.",
+    "notes": "Ch I/II re-roll slot added in round 27 from the Ch I/II queue. Current image copied from the repo assets/art/ch02 (not changed). Replace only when a new try is clearly better. | Round 30: kept, re-roll not better (nearly the same image; the hologram still reads as a curved tube; not better).",
     "characters": "",
-    "reroll_slot": true
+    "reroll_slot": true,
+    "reroll_result": "kept, re-roll not better"
   }
 ]
