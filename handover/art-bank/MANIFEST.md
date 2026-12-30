@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **115 / 116** planned slots | Needs re-roll: **1**
+Updated: 2026-12-29 | Approved: **115 / 149** planned slots | Needs re-roll: **1**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -122,3 +122,36 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch06-s3-p04` | ch06 | VI.3 | HISTORICAL | HIST | `assets/art/ch06/ch06-s3-p04.webp` | approved | 20 | Approved on try 1: Weismann, grey curly hair, full beard, spectacles, dark suit, comparing glass dishes of small aquatic organisms; brass microscope, candle, teal bottle; papers blank. |
 | `ch06-s3-p05` | ch06 | VI.3 | HISTORICAL | HIST | `assets/art/ch06/ch06-s3-p05.webp` | approved | 20 | Approved on try 1: van Beneden, bearded, at a brass microscope; dish of roundworm eggs; drawing plate of an egg with a few large chromosomes; teal bottle; papers blank. |
 | `ch06-s3-p06` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-p06.webp` | approved | 20 | Approved on try 1: {P} and Mira only; {P} fans four slides with teal, coral, violet and amber cells; tray holds the Organism beside four small cells in matching tints; tank clear. |
+| `ch07-open` | ch07 | Key Art | LAB | DAY | `assets/art/ch07/ch07-open.webp` | planned |  |  |
+| `ch07-close` | ch07 | Key Art | LAB | DFN | `assets/art/ch07/ch07-close.webp` | planned |  |  |
+| `ch07-s1-thumb` | ch07 | VII.1 | LAB | DFN | `assets/art/ch07/ch07-s1-thumb.webp` | planned |  |  |
+| `ch07-s2-thumb` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-thumb.webp` | planned |  |  |
+| `ch07-s3-thumb` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-thumb.webp` | planned |  |  |
+| `ch07-s4-thumb` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-thumb.webp` | planned |  |  |
+| `ch07-sd1` | ch07 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch07/ch07-sd1.webp` | planned |  |  |
+| `ch07-sd2` | ch07 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch07/ch07-sd2.webp` | planned |  |  |
+| `ch07-sd3` | ch07 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch07/ch07-sd3.webp` | planned |  |  |
+| `ch07-s1-p01` | ch07 | VII.1 | LAB | DFN | `assets/art/ch07/ch07-s1-p01.webp` | planned |  |  |
+| `ch07-s1-p02` | ch07 | VII.1 | LAB | DFN | `assets/art/ch07/ch07-s1-p02.webp` | planned |  |  |
+| `ch07-s1-p03` | ch07 | VII.1 | LAB | DFN | `assets/art/ch07/ch07-s1-p03.webp` | planned |  |  |
+| `ch07-s1-p04` | ch07 | VII.1 | HISTORICAL | HIST | `assets/art/ch07/ch07-s1-p04.webp` | planned |  |  |
+| `ch07-s1-p05` | ch07 | VII.1 | HISTORICAL | HIST | `assets/art/ch07/ch07-s1-p05.webp` | planned |  |  |
+| `ch07-s1-p06` | ch07 | VII.1 | LAB | DFN | `assets/art/ch07/ch07-s1-p06.webp` | planned |  |  |
+| `ch07-s2-p01` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p01.webp` | planned |  |  |
+| `ch07-s2-p02` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p02.webp` | planned |  |  |
+| `ch07-s2-p03` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p03.webp` | planned |  |  |
+| `ch07-s2-p04` | ch07 | VII.2 | HISTORICAL | HIST | `assets/art/ch07/ch07-s2-p04.webp` | planned |  |  |
+| `ch07-s2-p05` | ch07 | VII.2 | HISTORICAL | HIST | `assets/art/ch07/ch07-s2-p05.webp` | planned |  |  |
+| `ch07-s2-p06` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p06.webp` | planned |  |  |
+| `ch07-s3-p01` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p01.webp` | planned |  |  |
+| `ch07-s3-p02` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p02.webp` | planned |  |  |
+| `ch07-s3-p03` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p03.webp` | planned |  |  |
+| `ch07-s3-p04` | ch07 | VII.3 | HISTORICAL | HIST | `assets/art/ch07/ch07-s3-p04.webp` | planned |  |  |
+| `ch07-s3-p05` | ch07 | VII.3 | HISTORICAL | HIST | `assets/art/ch07/ch07-s3-p05.webp` | planned |  |  |
+| `ch07-s3-p06` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p06.webp` | planned |  |  |
+| `ch07-s4-p01` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p01.webp` | planned |  |  |
+| `ch07-s4-p02` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p02.webp` | planned |  |  |
+| `ch07-s4-p03` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p03.webp` | planned |  |  |
+| `ch07-s4-p04` | ch07 | VII.4 | HISTORICAL | HIST | `assets/art/ch07/ch07-s4-p04.webp` | planned |  |  |
+| `ch07-s4-p05` | ch07 | VII.4 | HISTORICAL | HIST | `assets/art/ch07/ch07-s4-p05.webp` | planned |  |  |
+| `ch07-s4-p06` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p06.webp` | planned |  |  |

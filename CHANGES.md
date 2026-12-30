@@ -1,5 +1,8 @@
 # Keep It Alive · CHANGES
 
+## v2.8 art bank · Chapter VII slot specs (2026-12-29, docs only, app unchanged)
+- Added shot-by-shot specs for all 33 Chapter VII · Packets, Not Paint slots (opening, closing, 4 Shift thumbnails, 3 Specimen Drawer plates, 24 story panels) to `docs/plans/keep-it-alive-art-plan.md` §11.6, in the same table format as §11.5. Chapter VII has four Shifts. VII.2 lists three Discovery Stories, so its story panels show Sutton and Boveri, and Sturtevant, while Morgan is the Specimen Drawer plate `ch07-sd2`. Every Chapter VII prompt names the exact cast ("Exactly N people in this image"). Matching manifest entries were added as planned. Batch 20 staged the VI.2 retries and all six Shift VI.3 panels; `ch06-s2-p01` needs a re-roll. Nothing under `assets/` or `chapters/` changed; service worker stays `kia-v2-8`.
+
 ## v2.8 art bank · Chapter VI slot specs (2026-12-29, docs only, app unchanged)
 - Added shot-by-shot specs for Chapter VI · Splitting and Shuffling to `docs/plans/keep-it-alive-art-plan.md` as new §11.5, in the same table format as Chapters III–V, derived from the Master Script's Chapter VI beats, Art Plan §5.6, the refs/ character guide and shipped canon.
 - Chapter VI has three Shifts, so the section specs 26 slots: opening and closing key art, 3 Shift thumbnails, 3 Specimen Drawer plates and 18 story panels (6 per Shift). Each Shift lists exactly two Discovery Stories, so its two story panels take both.
