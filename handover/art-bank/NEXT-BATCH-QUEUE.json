@@ -1,29 +1,11 @@
 {
-  "queued_at": "2026-12-30 ET (round 18)",
-  "approved_total": "250 / 307",
-  "chapter_x": "Complete (33/33), Batch 39.",
-  "chapter_xi": "Specs Art Plan 11.10 pushed. Key art, 4 thumbnails and 3 Specimen Drawer plates approved (Batch 40): 9/33.",
+  "queued_at": "2026-12-30 ET (round 19)",
+  "approved_total": "266 / 307",
+  "chapter_xi": "25/33 approved. Key art, thumbs, Specimen Drawer (Batch 40); story panels Batches 41-42. One needs-reroll: ch11-s1-p02. Seven unpainted: ch11-s3-p06, ch11-s4-p01..p06.",
   "unreviewed_tries": [],
   "jobs": [
     {
       "slots": [
-        "ch11-s1-p01",
-        "ch11-s1-p02",
-        "ch11-s1-p03",
-        "ch11-s1-p04",
-        "ch11-s1-p05",
-        "ch11-s1-p06",
-        "ch11-s2-p01",
-        "ch11-s2-p02",
-        "ch11-s2-p03",
-        "ch11-s2-p04",
-        "ch11-s2-p05",
-        "ch11-s2-p06",
-        "ch11-s3-p01",
-        "ch11-s3-p02",
-        "ch11-s3-p03",
-        "ch11-s3-p04",
-        "ch11-s3-p05",
         "ch11-s3-p06",
         "ch11-s4-p01",
         "ch11-s4-p02",
@@ -34,21 +16,46 @@
       ],
       "status": "planned",
       "tries_used": 0,
-      "note": "24 story panels, specs Art Plan 11.10. Use /workspace/kia-round17/refs copies: ch11 approved key art for the deck look (convert ready webp to /workspace jpg). Organism in XI.1-XI.3 panels is the smooth blob with no legs, face or eyes (see ch11-open); XI.4 p01 is a small land vertebrate. Strong plain-clothing clause. Pip: sandy-brown hair, cream lab coat over teal waders, sticky notes, no glasses. generateImage allows at most 8 calls per cell. Round 18 prepared prompt ingredients in /workspace/kia-round18/refs (ch11-open, ch11-close, ch11-s1-thumb, ch11-sd1..3, ch10-s4-p02, ch10-s1-p06, pip and mira sheets)."
+      "note": "Specs Art Plan 11.10. XI.4 p01: the Organism is now a small land vertebrate (match ch11-close.jpg). Refs in /workspace/kia-round19/refs/. Strong plain-clothing clause. Pip: sandy-brown hair, cream lab coat over teal waders, sticky notes, no glasses. generateImage allows at most 8 calls per cell."
+    },
+    {
+      "slots": [
+        "ch11-s1-p02"
+      ],
+      "status": "needs-reroll",
+      "tries_used": 3,
+      "note": "3 tries failed: Pip never pushes the joint model's elastic bands like pistons (stretches a loose band, holds bones). Consider a plan clarification first, e.g. 'Pip presses both palms inward on the two elastic bands attached to the knee model on the bench, squeezing them like pistons', push it, then retry. Tries in store rejects/ch11-s1-p02-try1..3.jpg."
+    },
+    {
+      "slots": [
+        "ch12-open",
+        "ch12-close",
+        "ch12-s1-thumb",
+        "ch12-s2-thumb",
+        "ch12-s3-thumb",
+        "ch12-s4-thumb",
+        "ch12-sd1",
+        "ch12-sd2",
+        "ch12-sd3"
+      ],
+      "status": "planned",
+      "tries_used": 0,
+      "note": "Chapter XII key art, thumbs, Specimen Drawer. Specs Art Plan 11.11."
+    },
+    {
+      "slots": [
+        "ch12-s1-p01..ch12-s4-p06"
+      ],
+      "status": "planned",
+      "tries_used": 0,
+      "note": "24 Chapter XII story panels, specs Art Plan 11.11."
     }
   ],
-  "after_chapter_xi": "Write Chapter XII (Fast Signals) specs as Art Plan 11.11 and push before painting.",
   "eyeball": [
-    "ch11-open: the Organism blob is nearly clear with only a faint glow.",
-    "ch10-s4-p03: villi hologram reads as upright finger shapes in a slab.",
-    "ch10-s4-p06: test tubes not prominent.",
-    "ch10-s2-p04: tiny odd creature on the left sheet.",
-    "ch10-s3-p05: composition close to ch10-sd2.",
-    "ch10-s4-p02: Pip sticky notes not visible."
+    "ch11-s1-p03: the opposing muscle pair on the arm hologram is not clearly separated (overlay carries it).",
+    "ch11-s3-p03: the skin-to-core feedback ring reads as a dotted line along the body.",
+    "ch11-s2-p02: Pip framed waist-up.",
+    "ch11-open: the Organism blob is nearly clear with only a faint glow."
   ],
-  "notes": [
-    "Round-17 tries in /workspace/kia-round17/. Reference images must be under /workspace."
-  ],
-  "chapter_xii": "Specs Art Plan 11.11 written and pushed (33 planned slots). Not yet painted. After the Chapter XI story panels, paint ch12-open, ch12-close, ch12-s1..s4-thumb, ch12-sd1..sd3 first.",
-  "round_18_note": "No images generated in round 18: the run had already reached its 24 generateImage limit. No unreviewed tries."
+  "round_19_note": "24 image generations used. Batches 41 and 42 pushed. No unreviewed tries."
 }

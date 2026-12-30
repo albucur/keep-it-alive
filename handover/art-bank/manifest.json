@@ -4980,10 +4980,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "needs-reroll",
+    "batch": 42,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Needs re-roll after 3 tries: Pip never pushes the joint model's elastic bands like pistons (try 1 stretches a loose band in the air; try 2 holds a bone model; try 3 holds two bones between his palms). Cast, clothing and lighting were fine. Tries kept in store rejects/.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5072,10 +5072,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 42,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 3. Dehydrated, collapsed and wrinkled blob Organism beside a bone-dry cracked dish; {P} and Mira concerned.",
     "characters": "{P}, Mira"
   },
   {
@@ -5165,10 +5165,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 42,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 2. Kidney specimen and a row of tubes deepening from pale to deep amber; {P} smiles; Mira holds blank teal tablet.",
     "characters": "{P}, Mira"
   },
   {
@@ -5185,10 +5185,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 42,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Cold night, lanterns; blob Organism on sand; {P} hugs his arms; Mira watches.",
     "characters": "{P}, Mira"
   },
   {
@@ -5206,10 +5206,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 42,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Pip arms spread wide beside insulated warm-water tubes with plain thermometers; {P} arms folded, questioning; Mira unimpressed.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -5226,10 +5226,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 42,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 2. Teal hologram of the Organism as a small land vertebrate with glowing dots along its body; the skin-to-core ring reads as a dotted line (overlay carries the loop).",
     "characters": "{P}, Mira"
   },
   {
@@ -5242,10 +5242,10 @@
     "target_repo_path": "assets/art/ch11/ch11-s3-p04.webp",
     "code_ref": "chapters/ch11/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 42,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Paired: Bernard (greying temples, dark beard) in his lab; Cannon (grey hair, grey moustache) beside a calm cat in a warm box.",
     "characters": "Claude Bernard, Walter Cannon"
   },
   {
@@ -5258,10 +5258,10 @@
     "target_repo_path": "assets/art/ch11/ch11-s3-p05.webp",
     "code_ref": "chapters/ch11/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 42,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.10 (round 17). Not yet painted.",
+    "notes": "Approved try 1. Max Kleiber (dark hair, clean-shaven) between a rat in a glass chamber and a calm cow.",
     "characters": "Max Kleiber"
   },
   {
