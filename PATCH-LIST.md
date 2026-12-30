@@ -1,5 +1,9 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.16 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
+- [x] **Chapter X · Too Big to Breathe 100% complete** (33 art assets, 4 Shifts with vector SVG overlays for all manifest `App overlay:` slots, 4 zero-scroll Wet Labs, 4 Field Trials, 12 LIFE CODE cards [124 total], 3 Specimen Drawer records [30 total], 28 MIRA ASKS items).
+- [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match `DEMO_HASH` in `assets/js/admin.js`. Left `admin.js` untouched; please confirm which passcode is right.
+
 ## v2.15 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
 - [x] **Chapter IX · The Tree of Life 100% complete** (33 art assets, 4 Shifts with vector SVG overlays for all manifest `App overlay:` slots, 4 zero-scroll Wet Labs, 4 Field Trials, 12 LIFE CODE cards [112 total], 3 Specimen Drawer records [27 total], 28 MIRA ASKS items).
 - [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match `DEMO_HASH` in `assets/js/admin.js`. Left `admin.js` untouched; please confirm which passcode is right.
