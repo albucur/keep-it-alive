@@ -2006,6 +2006,288 @@ window.KIA_DECK_DATA = {
     "deep": "",
     "badge": "SCALAR",
     "vec": 0
+  },
+  {
+    "id": "alleles-dominance",
+    "lesson": "l1",
+    "code": "VII.1",
+    "kind": "CONCEPT",
+    "title": "Alleles and Dominance",
+    "plain": "Genes come in discrete versions called alleles. Diploid organisms carry two copies (genotype: AA, Aa, or aa); a dominant allele (A) masks a recessive allele (a) in the phenotype.",
+    "eq": "AA,\\; Aa \\to \\text{Dominant phenotype};\\qquad aa \\to \\text{Recessive phenotype}",
+    "eqp": "AA and Aa show dominant phenotype; only aa shows recessive phenotype",
+    "sym": [
+      {
+        "s": "Aa",
+        "m": "heterozygous carrier genotype",
+        "u": "genotype"
+      }
+    ],
+    "who": "Gregor Mendel (1866)",
+    "when": "1866",
+    "limits": "A dominant allele is NOT automatically the most common or healthiest allele in a population.",
+    "stack": "Chapter VII · VII.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Recessive alleles can hide in heterozygotes for generations without losing potency.",
+    "deep": "Discrete inheritance preserves new mutations instead of diluting them.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "punnett-prob",
+    "lesson": "l1",
+    "code": "VII.1",
+    "kind": "FORMULA",
+    "title": "Punnett Squares and Probability",
+    "plain": "A Punnett square lists each parent’s haploid gametes along the axes to compute offspring genotype and phenotype probabilities (Aa × Aa → 1 AA : 2 Aa : 1 aa, giving a 3:1 phenotype ratio).",
+    "eq": "Aa \\times Aa \\longrightarrow \\tfrac{1}{4}AA : \\tfrac{2}{4}Aa : \\tfrac{1}{4}aa \\; (3:1),\\quad \\chi^2 = \\sum \\frac{(O - E)^2}{E}",
+    "eqp": "Aa × Aa → 1:2:1 genotypes, 3:1 phenotypes; χ² = Σ(O−E)²/E",
+    "sym": [
+      {
+        "s": "\\chi^2",
+        "m": "chi-square goodness-of-fit statistic",
+        "u": "dimensionless"
+      }
+    ],
+    "who": "Reginald Punnett (1905)",
+    "when": "1905",
+    "limits": "Small samples fluctuate widely around 3:1; large counts settle close to expected probabilities.",
+    "stack": "Chapter VII · VII.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> If χ² is below the critical value (3.84 for df=1, p=0.05), deviations fit chance.",
+    "deep": "Mendelian ratios are probabilities of independent gamete draws.",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "chromosome-theory",
+    "lesson": "l2",
+    "code": "VII.2",
+    "kind": "CONCEPT",
+    "title": "Chromosome Theory of Inheritance",
+    "plain": "Mendel’s hereditary factors (genes) physically sit at specific loci on chromosomes, whose pairing and separation during meiosis explain Mendel’s laws.",
+    "eq": "\\text{Homologous Chromosomes (Meiosis)} \\Longleftrightarrow \\text{Mendel’s Segregating Alleles}",
+    "eqp": "Genes occupy physical loci on chromosomes that segregate in meiosis",
+    "sym": [
+      {
+        "s": "\\text{locus}",
+        "m": "physical gene position on a chromosome",
+        "u": "position"
+      }
+    ],
+    "who": "Walter Sutton & Theodor Boveri (1902)",
+    "when": "1902",
+    "limits": "Genes on DIFFERENT chromosomes assort independently; genes close together on the SAME chromosome are linked.",
+    "stack": "Chapter VII · VII.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Sutton traced chromosome pairs in the lubber grasshopper Brachystola magna.",
+    "deep": "Linking cytology (Chapter VI) to genetics (Chapter VII) unified biology.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "linkage-recomb",
+    "lesson": "l2",
+    "code": "VII.2",
+    "kind": "FORMULA",
+    "title": "Linkage and Recombination",
+    "plain": "Genes on the same chromosome tend to be inherited together (linked) unless crossing over separates them. Recombination frequency (%) equals genetic map distance in map units (cM).",
+    "eq": "\\text{RF (\\%)} = \\frac{\\text{Recombinant Offspring}}{\\text{Total Offspring}} \\times 100 = \\text{Distance (map units / cM)}",
+    "eqp": "Recombination frequency (%) = (recombinants / total) × 100 = map units (cM)",
+    "sym": [
+      {
+        "s": "\\text{cM}",
+        "m": "centimorgan / map unit (1% RF)",
+        "u": "map units"
+      }
+    ],
+    "who": "Alfred Sturtevant (1913)",
+    "when": "1913",
+    "limits": "Unlinked genes (or genes very far apart on one chromosome) cap out at 50% recombination.",
+    "stack": "Chapter VII · VII.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Sturtevant drew the first chromosome map as an undergraduate in Morgan’s Fly Room.",
+    "deep": "The farther apart two loci sit, the more likely crossing over falls between them.",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "sex-linkage",
+    "lesson": "l2",
+    "code": "VII.2",
+    "kind": "MECHANISM",
+    "title": "Sex Linkage",
+    "plain": "Genes on the X chromosome follow sex inheritance: XY males carry only one X copy (hemizygous), so a single recessive X-linked allele shows in males, while XX females can be unaffected carriers.",
+    "eq": "X^R X^r \\times X^R Y \\longrightarrow \\tfrac{1}{2}\\text{ sons } X^r Y\\text{ (affected)},\\; 0\\text{ daughters affected}",
+    "eqp": "Carrier mother (X^R X^r) × normal father (X^R Y) → 50% of sons affected, 50% of daughters carriers",
+    "sym": [
+      {
+        "s": "X^r Y",
+        "m": "hemizygous affected male",
+        "u": "genotype"
+      }
+    ],
+    "who": "Thomas Hunt Morgan (1910)",
+    "when": "1910",
+    "limits": "An affected father (X^r Y) passes his X^r to ALL daughters and NEVER to his sons (who get his Y).",
+    "stack": "Chapter VII · VII.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Red–green colour blindness and haemophilia A are classic human X-linked recessive traits.",
+    "deep": "Morgan’s white-eyed male fruit fly gave the first direct proof of sex-linked genes.",
+    "badge": "MECHANISM",
+    "vec": 0
+  },
+  {
+    "id": "pedigree-patterns",
+    "lesson": "l3",
+    "code": "VII.3",
+    "kind": "CONCEPT",
+    "title": "Pedigree Patterns",
+    "plain": "Pedigrees map traits across generations (squares = males, circles = females, shaded = affected). One contradiction rules out a hypothesis: unaffected parents having an affected child proves recessive.",
+    "eq": "\\text{Unaffected parents} \\to \\text{Affected child} \\implies \\text{Recessive (both parents carriers)}",
+    "eqp": "Skipped generation → recessive; every generation → dominant; mostly males via carrier mothers → X-linked recessive",
+    "sym": [
+      {
+        "s": "\\square / \\bigcirc",
+        "m": "male / female pedigree symbols",
+        "u": "symbol"
+      }
+    ],
+    "who": "Archibald Garrod (1902)",
+    "when": "1902",
+    "limits": "A single father-to-son transmission immediately rules out X-linked inheritance.",
+    "stack": "Chapter VII · VII.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Garrod linked inherited alkaptonuria to a missing metabolic enzyme step.",
+    "deep": "Pedigree analysis solves inheritance by elimination when experimental crosses are impossible.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "incomp-codom",
+    "lesson": "l4",
+    "code": "VII.4",
+    "kind": "CONCEPT",
+    "title": "Incomplete Dominance and Codominance",
+    "plain": "In incomplete dominance, heterozygotes show an intermediate phenotype (red × white → pink, F₂ 1:2:1). In codominance, BOTH alleles are expressed fully side by side (AB blood type).",
+    "eq": "C^R C^W \\to \\text{Pink (incomplete)};\\qquad I^A I^B \\to \\text{Type AB (codominant)}",
+    "eqp": "Incomplete dominance: intermediate heterozygote (1:2:1); Codominance: both alleles expressed",
+    "sym": [
+      {
+        "s": "1:2:1",
+        "m": "F₂ phenotype ratio in incomplete dominance",
+        "u": "ratio"
+      }
+    ],
+    "who": "Carl Correns (1900); Karl Landsteiner (1901)",
+    "when": "1900–1901",
+    "limits": "Crossing two pink flowers recovers pure red and pure white — proving the alleles did NOT blend like paint!",
+    "stack": "Chapter VII · VII.4",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Sickle-cell heterozygotes (Hb^A Hb^S) show codominance at the molecular level.",
+    "deep": "Non-3:1 ratios still obey discrete particulate inheritance.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "multiple-alleles",
+    "lesson": "l4",
+    "code": "VII.4",
+    "kind": "CONCEPT",
+    "title": "Multiple Alleles (ABO)",
+    "plain": "A population can carry more than two alleles for a single gene — such as human ABO blood groups (Iᴬ, Iᴮ, i) — even though any individual diploid person carries only two copies.",
+    "eq": "I^A I^A,\\, I^A i \\to \\text{A};\\quad I^B I^B,\\, I^B i \\to \\text{B};\\quad I^A I^B \\to \\text{AB};\\quad ii \\to \\text{O}",
+    "eqp": "Three alleles (I^A, I^B, i) produce four blood phenotypes: A, B, AB, and O",
+    "sym": [
+      {
+        "s": "I^A, I^B, i",
+        "m": "human ABO alleles",
+        "u": "alleles"
+      }
+    ],
+    "who": "Karl Landsteiner (1900–1901)",
+    "when": "1900–1901",
+    "limits": "An AB parent (I^A I^B) and an O parent (ii) can only have Type A or Type B children — never AB or O.",
+    "stack": "Chapter VII · VII.4",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Anti-A and anti-B antibodies clump red cells carrying the matching surface antigen.",
+    "deep": "Multiple alleles expand phenotype diversity at a single locus.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "polygenic-trait",
+    "lesson": "l4",
+    "code": "VII.4",
+    "kind": "CONCEPT",
+    "title": "Polygenic Inheritance",
+    "plain": "Many traits — like plant height, human stature, or wheat kernel shade — are shaped by multiple additive genes plus environment, producing a smooth bell-shaped continuous distribution.",
+    "eq": "k\\text{ additive genes} \\longrightarrow 2k + 1\\text{ discrete steps} \\approx \\text{Bell Curve}",
+    "eqp": "Many discrete additive genes combine to produce a smooth continuous range",
+    "sym": [
+      {
+        "s": "k",
+        "m": "number of additive gene loci",
+        "u": "loci"
+      }
+    ],
+    "who": "Herman Nilsson-Ehle (1909)",
+    "when": "1909",
+    "limits": "Continuous variation does NOT prove blending inheritance — each underlying gene is still a discrete packet.",
+    "stack": "Chapter VII · VII.4",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Nilsson-Ehle resolved the continuous-vs-Mendelian debate using red-to-white wheat kernels.",
+    "deep": "Additive packets bridge Mendel’s discrete laws to Darwin’s continuous variation.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "hist-mendel",
+    "lesson": "l1",
+    "code": "VII.1",
+    "kind": "HISTORY",
+    "title": "HISTORY: Mendel and 1900",
+    "plain": "Gregor Mendel published his 28,000-plant pea crosses in 1866; his work sat unread until Hugo de Vries, Carl Correns, and Erich von Tschermak independently rediscovered it in 1900.",
+    "eq": "",
+    "eqp": "",
+    "sym": [],
+    "who": "Gregor Mendel (1866); de Vries, Correns, Tschermak (1900)",
+    "when": "1866 & 1900",
+    "limits": "Mendel chose traits with clear dominance on separate chromosomes (or far apart), making the laws clean.",
+    "stack": "Chapter VII · VII.1",
+    "bonus": "",
+    "deep": "",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "hist-morgan",
+    "lesson": "l2",
+    "code": "VII.2",
+    "kind": "HISTORY",
+    "title": "HISTORY: Morgan and Sturtevant",
+    "plain": "Thomas Hunt Morgan’s 1910 white-eyed fruit fly proved sex linkage on the X chromosome; his student Alfred Sturtevant turned recombination counts into the first genetic map in 1913.",
+    "eq": "",
+    "eqp": "",
+    "sym": [],
+    "who": "Thomas Hunt Morgan (1910); Alfred Sturtevant (1913)",
+    "when": "1910–1913",
+    "limits": "Morgan won the 1933 Nobel Prize for establishing the role of chromosomes in heredity.",
+    "stack": "Chapter VII · VII.2",
+    "bonus": "",
+    "deep": "",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "dep-blending",
+    "lesson": "l1",
+    "code": "VII.1",
+    "kind": "DEPRECATED",
+    "title": "DEPRECATED: “Traits blend like paint”",
+    "plain": "If traits blended permanently like mixing paint, every useful new variation would halve each generation and wash out before natural selection could act. Instead, discrete alleles stay intact and can reappear.",
+    "eq": "",
+    "eqp": "",
+    "sym": [],
+    "who": "Disproved by Mendel (1866) & Nilsson-Ehle (1909)",
+    "when": "1866–1909",
+    "limits": "Even pink snapdragons (incomplete dominance) recover pure red and white in F₂ — proving no paint-blending occurs.",
+    "stack": "Chapter VII · VII.1",
+    "bonus": "",
+    "deep": "",
+    "badge": "DEPRECATED",
+    "vec": 0
   }
 ]
 };

@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['VII · Packets, Not Paint', 'VIII · The Merger', 'IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['VIII · The Merger', 'IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -317,9 +317,50 @@
     }
     drawer(document.getElementById('drawer'), 'ch6');
   }
+  var LES7 = [
+    { id: 'l1', code: 'VII.1', title: 'Pea Counts', anchor: 'Mendel (1866) & 1900 Rediscovery', toy: 'COUNTING BENCH', field: 'PUNNETT & CHI-SQUARE', blurb: 'Traits travel in discrete packets (alleles); hidden recessive traits return near 3:1.' },
+    { id: 'l2', code: 'VII.2', title: 'Genes Ride Chromosomes', anchor: 'Sutton, Boveri, Morgan & Sturtevant', toy: 'FRUIT FLY SCOPE', field: 'LINKAGE & MAP UNITS', blurb: 'Linked genes ride the same chromosome; recombination frequency maps their distance.' },
+    { id: 'l3', code: 'VII.3', title: 'Family Trees', anchor: 'Garrod (1902) & Royal Pedigrees', toy: 'PEDIGREE PUZZLES', field: 'PEDIGREE DETECTIVE', blurb: 'Read inheritance across generations; one contradiction rules out a hypothesis.' },
+    { id: 'l4', code: 'VII.4', title: 'Beyond Simple Dominance', anchor: 'Landsteiner (1901) & Nilsson-Ehle (1909)', toy: 'BLOOD-TYPE CARD LAB', field: 'ABO & POLYGENIC', blurb: 'Incomplete dominance, codominance, multiple alleles, and polygenic ranges still obey discrete packets.' }
+  ];
+  function rideTile7(from) {
+    var open = K.tierOpen('tide', 7), st = K.state.ride7 || {};
+    var tiers = K.TIERS.map(function (t) {
+      var r = st[t] || {};
+      return '<span class="chip ' + (r.cleared ? 'ok' : K.tierOpen(t, 7) ? 'amber' : '') + '">' + t.toUpperCase() + (r.cleared ? ' ✓' : '') + '</span>';
+    }).join(' ');
+    return el('div', 'panel ride-tile' + (open ? '' : ' locked'),
+      '<div class="t-code">' + ico('ride') + 'MIRA ASKS · CHAPTER VII</div>' +
+      '<h2 style="margin:.25rem 0 .4rem">Packets, Not Paint — Chapter Rounds</h2>' +
+      '<div style="margin:.4rem 0 .8rem">' + tiers + '</div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch7/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all four Shifts)</p>'));
+  }
+  function ch7() {
+    var g = document.getElementById('lessons');
+    LES7.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el('a', 'tile' + (open ? '' : ' locked'));
+      if (open) a.href = l.id + '/index.html?from=ch7'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<span class="t-code">' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<span class="t-sub">' + l.blurb + '</span>' +
+        '<span class="t-meta">' + (done ? '<span class="stable">✓ STABLE</span>' : open ? 'OPEN' : 'LOCKED') + ' · Wet Lab ' + stars(s.toy.stars) + ' · Field ' + stars(s.field.stars) + '</span>';
+      g.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile7('ch7'));
+    var cl = document.getElementById('ch-close');
+    if (cl) {
+      var done7 = K.chapter7Done() || K.preview();
+      cl.hidden = false;
+      cl.innerHTML = done7
+        ? '<img src="../../assets/art/ch07/ch07-close.webp" alt="Chapter VII closing art: evening greenhouse with family-tree chart of tank fish pinned to the wall" width="1152" height="864"><div><div class="sh-kicker">CHAPTER VII · CLOSING</div><h2>Packets, not paint.</h2><p class="muted">Traits do not wash out in a blend — they travel in discrete alleles that can hide, ride chromosomes together, and combine into rich patterns.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER VII · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), 'ch7');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -340,6 +381,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

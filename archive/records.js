@@ -270,5 +270,47 @@ window.KIA_RECORDS = [
       'His counts confirmed August Weismann’s prediction that sexual reproduction must include a reduction division (meiosis) or chromosome numbers would double every generation.'
     ],
     hook: 'Mira: “Weismann predicted halving on paper; van Beneden counted it in a worm with four big threads.”'
+  },
+  {
+    id: 'sd-mendel',
+    gate: 'l1',
+    unlock: 'after Shift VII.1',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1866 · BRNO',
+    title: 'Mendel’s 28,000 Pea Plants',
+    thumb: 'assets/art/ch07/ch07-sd1.webp',
+    body: [
+      'Between 1856 and 1863 in the abbey garden at Brno, Gregor Mendel hand-pollinated roughly 28,000 pea plants across seven clear traits and counted every seed and flower.',
+      'His 3:1 F₂ ratios proved that traits pass on in discrete packets (alleles) rather than blending like paint — a discovery ignored until three botanists rediscovered it independently in 1900.'
+    ],
+    hook: 'Mira: “Count ten peas and you see noise. Count twenty-eight thousand and you see the law.”'
+  },
+  {
+    id: 'sd-morgan-fly',
+    gate: 'l2',
+    unlock: 'after Shift VII.2',
+    type: 'LAB RECORD',
+    status: '1910–1913 · COLUMBIA',
+    title: 'Morgan’s White-Eyed Fly & Sturtevant’s Map',
+    thumb: 'assets/art/ch07/ch07-sd2.webp',
+    body: [
+      'In 1910 Thomas Hunt Morgan spotted a single white-eyed male in a bottle of red-eyed <i>Drosophila</i> fruit flies and proved through crosses that the gene rode the X chromosome.',
+      'His undergraduate student Alfred Sturtevant then realised recombination frequencies between linked genes measure physical distance along a chromosome, publishing the first genetic map in 1913.'
+    ],
+    hook: 'Mira: “Never throw away the one odd fly in the bottle — it gave Mendel’s packets a physical address.”'
+  },
+  {
+    id: 'sd-landsteiner',
+    gate: 'l4',
+    unlock: 'after Shift VII.4',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1900–1901 · VIENNA',
+    title: 'Landsteiner’s ABO Blood Groups',
+    thumb: 'assets/art/ch07/ch07-sd3.webp',
+    body: [
+      'Mixing blood serum and red cells from colleagues in 1900–1901, Karl Landsteiner discovered why some transfusions clumped fatally — identifying groups A, B, and O (originally C), earning the 1930 Nobel Prize.',
+      'The ABO locus became the textbook proof of both multiple alleles (Iᴬ, Iᴮ, i) and codominance (IᴬIᴮ expresses both A and B surface antigens).'
+    ],
+    hook: 'Mira: “Mendel’s packets bend into codominance and multiple alleles — they never break.”'
   }
 ];

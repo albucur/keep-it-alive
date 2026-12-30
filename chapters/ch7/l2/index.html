@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>VII.2 Genes Ride Chromosomes · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch7 l2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER VII</a>
+<div class="tb-title"><small>VII.2 · CHAPTER VII · PACKETS, NOT PAINT</small>Genes Ride Chromosomes</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "l2",
+ "idx": 2,
+ "ch": 7,
+ "code": "VII.2",
+ "title": "Genes Ride Chromosomes",
+ "anchor": "Sutton, Boveri, Morgan & Sturtevant",
+ "crisis": "Two tank-fish traits travel together and a third appears mostly in males. PATTERN: NOT INDEPENDENT.",
+ "nextLabel": "VII.3 · Family Trees",
+ "toy": {
+  "name": "FRUIT FLY SCOPE",
+  "goal": "Sort Drosophila crosses by eye colour, wing shape, and sex to spot X-linked inheritance and compute linkage map distance (cM) from recombination frequency.",
+  "fail": "Mixing males and females hides the X-linked pattern; counting too few flies makes map distance noisy.",
+  "controls": "Pick CROSS (X-LINKED / LINKED AUTOSOMAL), toggle SORT BY SEX (ON / OFF), set SAMPLE (20 / 500), click SORT & MAP, then LOCK IN.",
+  "constraints": "RF (%) = (Recombinants ÷ Total) × 100 = map units (cM).",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Spot X-linked white eyes",
+    "goal": "Select X-LINKED, SORT BY SEX ON, SAMPLE 500, and click SORT & MAP to see 50% of males white-eyed and 0% of females."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Map two linked genes",
+    "goal": "Switch to LINKED AUTOSOMAL (SAMPLE 500) and SORT & MAP to measure RF = 12% → 12 cM."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Catch the sex-mixup fault",
+    "goal": "On X-LINKED, turn SORT BY SEX OFF and SORT & MAP to see how pooling sexes hides X-linkage."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "See small-sample map noise",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> On LINKED AUTOSOMAL, drop SAMPLE to 20 and SORT & MAP to see noisy distance."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "SEXES MIXED",
+   "what": "Pooling male and female flies together hides the crisp X-linked male-only white-eye signature."
+  }
+ },
+ "field": {
+  "name": "LINKAGE & MAP UNITS",
+  "setting": "Greenhouse Fly Room microscope. Mira gives you a 500-fly linked test cross (220 AB, 220 ab, 30 Ab, 30 aB) and a carrier X-linked cross.",
+  "goal": "Compute recombination frequency (%), state map distance (cM), and predict affected sons from a carrier mother (XᴿXʳ × XᴿY).",
+  "controls": "Enter RF (%) and map distance (cM), pick affected sons %, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Every trait assorts independently, always!” Mira: “Rules have addresses.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v7.2",
+  "title": "Chromosome Theory & Linkage Online.",
+  "entries": [
+   {
+    "tag": "ADDRESS",
+    "t": "Sutton & Boveri (1902): Mendel’s alleles physically ride on chromosomes."
+   },
+   {
+    "tag": "SEX-LINK",
+    "t": "Morgan (1910): white-eyed male fruit fly proved X-linked inheritance."
+   },
+   {
+    "tag": "MAP",
+    "t": "Sturtevant (1913): recombination frequency (%) = genetic distance in map units (cM)."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Read inheritance from family trees when crosses aren’t possible (VII.3)."
+   }
+  ],
+  "online": {
+   "card": "CHROMOSOME MAP · ONLINE",
+   "on": "Chromosome theory, linkage, recombination cM, X-linkage.",
+   "off": "Pedigree analysis & non-Mendelian dominance.",
+   "next": "VII.3 · Family Trees"
+  }
+ },
+ "cards": [
+  "chromosome-theory",
+  "linkage-recomb",
+  "sex-linkage",
+  "hist-morgan"
+ ],
+ "prev": "../l1/index.html",
+ "next": "../l3/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>
