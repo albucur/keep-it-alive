@@ -1379,10 +1379,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 14,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: {P} frowns at teal daughter cells with uneven, lumpy shapes and patchy glow; coral helix hologram; Mira arms folded; DFN.",
   "characters": "{P}, Mira"
  },
  {
@@ -1402,10 +1402,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 14,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: new glossy blue helix model beside older dull brass model on the bench; eight tubes each with one thin band at middle height; Mira unconvinced. Try 1 rejected (tubes showed coloured liquid at the bottom, no middle bands; Pip held both models).",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -1424,10 +1424,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 14,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: single Y-shaped hologram, stem helix splitting into two arms, base-pair beads. Try 1 rejected (two separate helices side by side, no Y).",
   "characters": "{P}, Mira"
  },
  {
@@ -1444,10 +1444,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 14,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: Watson and Crick with the metal-plate helix model, brass lamp, teal bottle; HIST; zero text.",
   "characters": "Watson, Crick"
  },
  {
@@ -1464,10 +1464,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 14,
+  "created_date": "2026-12-29",
+  "notes": "Try 3: Meselson and Stahl hold centrifuge cells with thin bands before a viewing light box; teal bottle; HIST. Tries 1-2 rejected (readable 'Caltech' plaque on the apparatus). Try 3 has a tiny dark maker's plate with illegible marks: eyeball.",
   "characters": "Meselson, Stahl"
  },
  {
@@ -1486,10 +1486,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 14,
+  "created_date": "2026-12-29",
+  "notes": "Try 3: Y-shaped unzipped helix hologram; three golden daughter spheres matching the Organism; tubes with middle bands; Mira with blank tablet. Try 1 rejected (intact single helix, one teal sphere). Try 2 rejected (daughters were small teal spheres).",
   "characters": "{P}, Mira"
  },
  {

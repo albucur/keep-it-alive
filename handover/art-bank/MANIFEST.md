@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **72 / 90** planned slots | Needs re-roll: **0**
+Updated: 2026-12-29 | Approved: **78 / 90** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -78,21 +78,21 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch05-s1-p04` | ch05 | V.1 | HISTORICAL | HIST | `assets/art/ch05/ch05-s1-p04.webp` | approved | 13 | Try 1: Griffith comparing two colony dishes, glassware, teal bottle; HIST. |
 | `ch05-s1-p05` | ch05 | V.1 | HISTORICAL | HIST | `assets/art/ch05/ch05-s1-p05.webp` | approved | 13 | Try 2: Avery, MacLeod and McCarty (three men) at tube racks with enzyme bottles and centrifuge; HIST. Try 1 rejected (McCarty drawn as a woman). |
 | `ch05-s1-p06` | ch05 | V.1 | LAB | DFN | `assets/art/ch05/ch05-s1-p06.webp` | approved | 13 | Try 2: {P} holds the DNA spool rod, Mira with blank tablet, blender behind, three matching golden daughter spheres in the tray. Try 1 rejected (tray held rows of teal dishes instead of daughter cells; spool read as a syringe). |
-| `ch05-s2-p01` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p01.webp` | planned | - |  |
-| `ch05-s2-p02` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p02.webp` | planned | - |  |
-| `ch05-s2-p03` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p03.webp` | planned | - |  |
-| `ch05-s2-p04` | ch05 | V.2 | HISTORICAL | HIST | `assets/art/ch05/ch05-s2-p04.webp` | planned | - |  |
-| `ch05-s2-p05` | ch05 | V.2 | HISTORICAL | HIST | `assets/art/ch05/ch05-s2-p05.webp` | planned | - |  |
-| `ch05-s2-p06` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p06.webp` | planned | - |  |
-| `ch05-s3-p01` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p01.webp` | planned | - |  |
-| `ch05-s3-p02` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p02.webp` | planned | - |  |
-| `ch05-s3-p03` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p03.webp` | planned | - |  |
-| `ch05-s3-p04` | ch05 | V.3 | HISTORICAL | HIST | `assets/art/ch05/ch05-s3-p04.webp` | planned | - |  |
-| `ch05-s3-p05` | ch05 | V.3 | HISTORICAL | HIST | `assets/art/ch05/ch05-s3-p05.webp` | planned | - |  |
-| `ch05-s3-p06` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p06.webp` | planned | - |  |
-| `ch05-s4-p01` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p01.webp` | planned | - |  |
-| `ch05-s4-p02` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p02.webp` | planned | - |  |
-| `ch05-s4-p03` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p03.webp` | planned | - |  |
-| `ch05-s4-p04` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p04.webp` | planned | - |  |
-| `ch05-s4-p05` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p05.webp` | planned | - |  |
-| `ch05-s4-p06` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p06.webp` | planned | - |  |
+| `ch05-s2-p01` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p01.webp` | approved | 14 | Try 1: {P} frowns at teal daughter cells with uneven, lumpy shapes and patchy glow; coral helix hologram; Mira arms folded; DFN. |
+| `ch05-s2-p02` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p02.webp` | approved | 14 | Try 2: new glossy blue helix model beside older dull brass model on the bench; eight tubes each with one thin band at middle height; Mira unconvinced. Try 1 rejected (tubes showed coloured liquid at the bottom, no middle bands; Pip held both models). |
+| `ch05-s2-p03` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p03.webp` | approved | 14 | Try 2: single Y-shaped hologram, stem helix splitting into two arms, base-pair beads. Try 1 rejected (two separate helices side by side, no Y). |
+| `ch05-s2-p04` | ch05 | V.2 | HISTORICAL | HIST | `assets/art/ch05/ch05-s2-p04.webp` | approved | 14 | Try 1: Watson and Crick with the metal-plate helix model, brass lamp, teal bottle; HIST; zero text. |
+| `ch05-s2-p05` | ch05 | V.2 | HISTORICAL | HIST | `assets/art/ch05/ch05-s2-p05.webp` | approved | 14 | Try 3: Meselson and Stahl hold centrifuge cells with thin bands before a viewing light box; teal bottle; HIST. Tries 1-2 rejected (readable 'Caltech' plaque on the apparatus). Try 3 has a tiny dark maker's plate with illegible marks: eyeball. |
+| `ch05-s2-p06` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p06.webp` | approved | 14 | Try 3: Y-shaped unzipped helix hologram; three golden daughter spheres matching the Organism; tubes with middle bands; Mira with blank tablet. Try 1 rejected (intact single helix, one teal sphere). Try 2 rejected (daughters were small teal spheres). |
+| `ch05-s3-p01` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p01.webp` | planned |  |  |
+| `ch05-s3-p02` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p02.webp` | planned |  |  |
+| `ch05-s3-p03` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p03.webp` | planned |  |  |
+| `ch05-s3-p04` | ch05 | V.3 | HISTORICAL | HIST | `assets/art/ch05/ch05-s3-p04.webp` | planned |  |  |
+| `ch05-s3-p05` | ch05 | V.3 | HISTORICAL | HIST | `assets/art/ch05/ch05-s3-p05.webp` | planned |  |  |
+| `ch05-s3-p06` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p06.webp` | planned |  |  |
+| `ch05-s4-p01` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p01.webp` | planned |  |  |
+| `ch05-s4-p02` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p02.webp` | planned |  |  |
+| `ch05-s4-p03` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p03.webp` | planned |  |  |
+| `ch05-s4-p04` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p04.webp` | planned |  |  |
+| `ch05-s4-p05` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p05.webp` | planned |  |  |
+| `ch05-s4-p06` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p06.webp` | planned |  |  |
