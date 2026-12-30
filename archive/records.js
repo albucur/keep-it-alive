@@ -183,4 +183,50 @@ window.KIA_RECORDS = [
   "hook": "Mira: “Light charges the battery; the Calvin cycle spends it to build sugar out of thin air.”",
   "status": ""
  }
+,
+ {
+  "id": "sd-hershey-chase",
+  "gate": "j1",
+  "unlock": "after Shift V.1",
+  "type": "SPECIMEN RECORD · V.1",
+  "title": "Hershey & Chase’s Waring Blender (1952)",
+  "thumb": "assets/art/ch05/ch05-sd1.webp",
+  "body": [
+   "Even after Avery, MacLeod and McCarty’s 1944 enzyme-elimination proof, many biologists still bet on protein because proteins have 20 amino acids while DNA has only four bases.",
+   "In 1952 Alfred Hershey and Martha Chase labelled bacteriophage protein coats with radioactive ³⁵S and phage DNA with radioactive ³²P, let them infect bacteria, then spun the mixture in a Waring kitchen blender to shear off empty coats.",
+   "The ³⁵S stayed outside in the liquid; the ³²P went inside the bacteria and directed the building of new phages. DNA was the recipe."
+  ],
+  "hook": "Mira: “Most people bet on protein. A kitchen blender settled the bet.”",
+  "status": ""
+ },
+ {
+  "id": "sd-photo-51",
+  "gate": "j2",
+  "unlock": "after Shift V.2",
+  "type": "SPECIMEN RECORD · V.2",
+  "title": "Rosalind Franklin & Photo 51 (1952)",
+  "thumb": "assets/art/ch05/ch05-sd2.webp",
+  "body": [
+   "At King’s College London in May 1952, Rosalind Franklin and graduate student Raymond Gosling exposed a hydrated DNA fibre in a microfocus X-ray camera for 62 hours to capture Photo 51.",
+   "Its crisp X-shaped diffraction cross immediately signalled a helical structure, and the spacing of the layer lines revealed the exact pitch (3.4 nm per turn, 10 base pairs per turn) with phosphates on the outside.",
+   "Paired with Chargaff’s A=T, G=C ratios, Photo 51 gave Watson and Crick the dimensions for the double helix — and Meselson and Stahl (1958) proved it copies semi-conservatively."
+  ],
+  "hook": "Mira: “A blurred shadow on film told us how every living cell remembers itself.”",
+  "status": ""
+ },
+ {
+  "id": "sd-nirenberg",
+  "gate": "j3",
+  "unlock": "after Shift V.3",
+  "type": "SPECIMEN RECORD · V.3",
+  "title": "Nirenberg & Matthaei’s First Word (1961)",
+  "thumb": "assets/art/ch05/ch05-sd3.webp",
+  "body": [
+   "Crick and Brenner’s frameshift mutations showed the genetic code must be read in three-letter triplets — 64 codons for 20 amino acids — yet nobody knew which triplet meant which amino acid.",
+   "In 1961 Marshall Nirenberg and Heinrich Matthaei set up 20 test tubes of cell-free ribosomes, each with one radioactive amino acid, and fed them a synthetic RNA made exclusively of uracil (poly-U).",
+   "Only one tube made radioactive protein: phenylalanine. UUU = Phe was the first word of the genetic code ever read."
+  ],
+  "hook": "Mira: “One synthetic tape of U’s, twenty tubes, and the cipher broke open.”",
+  "status": ""
+ }
 ];
