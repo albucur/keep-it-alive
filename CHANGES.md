@@ -1,5 +1,10 @@
 # Keep It Alive · CHANGES
 
+## Art-bank docs update (2026-12-30, round 12 — Chapter IX specs §11.8)
+- **Art Plan §11.8:** Added shot-by-shot production specs for all 33 Chapter IX (*The Tree of Life*) slots (opening/closing key art, 4 Shift thumbnails, 3 Specimen Drawer plates, 24 story panels across Shifts IX.1–IX.4), applying the §11.1(5) overlay rule from the start. Closing art is wordless. Specimen Drawer decision: sd1 Wallace (1858), sd2 Woese and Fox (1977), sd3 Redi (1668), so IX.1 and IX.3 story panels take the remaining Discovery Stories.
+- **Art Plan §11.8 · New character locks:** Locked the looks of Charlie (the elderly Darwin as a translucent teal hologram: white hair fringe, long white beard) and The Grinder (stern coach, dark tracksuit, whistle, stopwatch, short iron-grey hair, carved-stone face) for reuse in later chapters.
+- **Art bank manifest:** Added 33 planned Chapter IX entries (planned total 208; Chapters III–VIII are 175/175 approved). No app code or shipped assets changed (live v2.8 untouched).
+
 ## Art-bank docs update (2026-12-30, round 11 — ch08-close re-spec)
 - **Art Plan §11.7:** Re-specced `ch08-close` after three failed tries (labels on the monitor, then patches on clothing). The closing image now shows {P} and Mira from behind, looking out through the glass observation wall into the glowing Tank; no screens or monitors with content are in frame, and clothing is plain. Tries reset; earlier tries stay archived in the store's `rejects/`.
 - Docs and art-bank staging only. No app code or shipped assets changed (live v2.8 untouched).

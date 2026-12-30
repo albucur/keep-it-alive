@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **175 / 175** planned slots | Needs re-roll: **0**
+Updated: 2026-12-30 | Approved: **175 / 208** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -181,3 +181,36 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch08-s3-p04` | ch08 | VIII.3 | HIST | HIST | `assets/art/ch08/ch08-s3-p04.webp` | approved | 29 | Approved on try 1: Schleiden and Schwann (dark hair) in candlelit 1838 conversation over cell sketches, teal decanter; zero text. |
 | `ch08-s3-p05` | ch08 | VIII.3 | HIST | HIST | `assets/art/ch08/ch08-s3-p05.webp` | approved | 29 | Approved on try 1: Palade (early forties, dark hair) arranging electron micrographs of membranes and vesicles on backlit desk, teal bottle; zero text. |
 | `ch08-s3-p06` | ch08 | VIII.3 | LAB | DFN | `assets/art/ch08/ch08-s3-p06.webp` | approved | 29 | Approved on try 1: {P} smiling beside microscope and blue/amber stain droppers, Mira with blank tablet and faint approving look; monitor shows balanced glowing cell; zero text. |
+| `ch09-open` | ch09 | Key Art | LAB | DFN | `assets/art/ch09/ch09-open.webp` | planned |  |  |
+| `ch09-close` | ch09 | Key Art | LAB | DFN | `assets/art/ch09/ch09-close.webp` | planned |  |  |
+| `ch09-s1-thumb` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-thumb.webp` | planned |  |  |
+| `ch09-s2-thumb` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-thumb.webp` | planned |  |  |
+| `ch09-s3-thumb` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-thumb.webp` | planned |  |  |
+| `ch09-s4-thumb` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-thumb.webp` | planned |  |  |
+| `ch09-sd1` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd1.webp` | planned |  |  |
+| `ch09-sd2` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd2.webp` | planned |  |  |
+| `ch09-sd3` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd3.webp` | planned |  |  |
+| `ch09-s1-p01` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p01.webp` | planned |  |  |
+| `ch09-s1-p02` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p02.webp` | planned |  |  |
+| `ch09-s1-p03` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p03.webp` | planned |  |  |
+| `ch09-s1-p04` | ch09 | IX.1 | HIST | HIST | `assets/art/ch09/ch09-s1-p04.webp` | planned |  |  |
+| `ch09-s1-p05` | ch09 | IX.1 | HIST | HIST | `assets/art/ch09/ch09-s1-p05.webp` | planned |  |  |
+| `ch09-s1-p06` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p06.webp` | planned |  |  |
+| `ch09-s2-p01` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p01.webp` | planned |  |  |
+| `ch09-s2-p02` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p02.webp` | planned |  |  |
+| `ch09-s2-p03` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p03.webp` | planned |  |  |
+| `ch09-s2-p04` | ch09 | IX.2 | HIST | HIST | `assets/art/ch09/ch09-s2-p04.webp` | planned |  |  |
+| `ch09-s2-p05` | ch09 | IX.2 | HIST | HIST | `assets/art/ch09/ch09-s2-p05.webp` | planned |  |  |
+| `ch09-s2-p06` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p06.webp` | planned |  |  |
+| `ch09-s3-p01` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p01.webp` | planned |  |  |
+| `ch09-s3-p02` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p02.webp` | planned |  |  |
+| `ch09-s3-p03` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p03.webp` | planned |  |  |
+| `ch09-s3-p04` | ch09 | IX.3 | HIST | HIST | `assets/art/ch09/ch09-s3-p04.webp` | planned |  |  |
+| `ch09-s3-p05` | ch09 | IX.3 | HIST | HIST | `assets/art/ch09/ch09-s3-p05.webp` | planned |  |  |
+| `ch09-s3-p06` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-p06.webp` | planned |  |  |
+| `ch09-s4-p01` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p01.webp` | planned |  |  |
+| `ch09-s4-p02` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p02.webp` | planned |  |  |
+| `ch09-s4-p03` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p03.webp` | planned |  |  |
+| `ch09-s4-p04` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p04.webp` | planned |  |  |
+| `ch09-s4-p05` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p05.webp` | planned |  |  |
+| `ch09-s4-p06` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p06.webp` | planned |  |  |
