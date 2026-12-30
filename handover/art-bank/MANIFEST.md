@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **130 / 149** planned slots | Needs re-roll: **0**
+Updated: 2026-12-30 | Approved: **135 / 149** planned slots | Needs re-roll: **3**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -136,20 +136,20 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch07-s1-p03` | ch07 | VII.1 | LAB | DFN | `assets/art/ch07/ch07-s1-p03.webp` | approved | 22 | Approved on try 2: hologram rows of pea plants, bottom row three purple to one white. Try 1 rejected (ratio off); in rejects/. |
 | `ch07-s1-p04` | ch07 | VII.1 | HISTORICAL | HIST | `assets/art/ch07/ch07-s1-p04.webp` | approved | 22 | Approved on try 1. |
 | `ch07-s1-p05` | ch07 | VII.1 | HISTORICAL | HIST | `assets/art/ch07/ch07-s1-p05.webp` | approved | 22 | Approved on try 1: triptych of the three 1900 rediscoverers with evening primrose, maize and peas; books blank. |
-| `ch07-s1-p06` | ch07 | VII.1 | LAB | DFN | `assets/art/ch07/ch07-s1-p06.webp` | planned |  | Try 1 rejected: all five potted plants have purple/lavender flowers, none white, so the three-purple-to-one-white ratio is missing. In rejects/. 2 tries left. |
-| `ch07-s2-p01` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p01.webp` | planned |  | Try 1 rejected: paper bags carry cursive handwriting; fish traits (paired stripe and long tail, dark spot) not clearly readable. In rejects/. 2 tries left. |
-| `ch07-s2-p02` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p02.webp` | planned |  | Try 1 rejected: the dish holds star-shaped specks instead of fruit flies. In rejects/. 2 tries left. |
-| `ch07-s2-p03` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p03.webp` | planned |  |  |
-| `ch07-s2-p04` | ch07 | VII.2 | HISTORICAL | HIST | `assets/art/ch07/ch07-s2-p04.webp` | planned |  |  |
-| `ch07-s2-p05` | ch07 | VII.2 | HISTORICAL | HIST | `assets/art/ch07/ch07-s2-p05.webp` | planned |  |  |
-| `ch07-s2-p06` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p06.webp` | planned |  |  |
-| `ch07-s3-p01` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p01.webp` | planned |  |  |
-| `ch07-s3-p02` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p02.webp` | planned |  |  |
-| `ch07-s3-p03` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p03.webp` | planned |  |  |
-| `ch07-s3-p04` | ch07 | VII.3 | HISTORICAL | HIST | `assets/art/ch07/ch07-s3-p04.webp` | planned |  |  |
-| `ch07-s3-p05` | ch07 | VII.3 | HISTORICAL | HIST | `assets/art/ch07/ch07-s3-p05.webp` | planned |  |  |
-| `ch07-s3-p06` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p06.webp` | planned |  |  |
-| `ch07-s4-p01` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p01.webp` | planned |  |  |
+| `ch07-s1-p06` | ch07 | VII.1 | LAB | DFN | `assets/art/ch07/ch07-s1-p06.webp` | approved | 23 | Approved on try 3: eight potted pea plants in one row, six deep-purple flowers and two pure white, a visible 3:1 ratio; exactly {P} and Mira. Try 2 rejected (seven purple, one white); in rejects/. |
+| `ch07-s2-p01` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p01.webp` | needs-reroll |  | All 3 tries rejected. Try 2: striped fish have forked tails, not long flowing tails. Try 3: only two giant fish, both striped and long-tailed, no contrast fish and no dark spot. Needs a fresh approach (e.g. edit an approved greenhouse panel). |
+| `ch07-s2-p02` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p02.webp` | needs-reroll |  | All 3 tries rejected. Try 2: tiny dark specks instead of readable fruit flies. Try 3: giant housefly-like insects, all red-eyed. Needs a fresh approach (use ch07-s2-thumb as the fly reference). |
+| `ch07-s2-p03` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p03.webp` | needs-reroll |  | All 3 tries rejected. Try 1: butterfly-like chromosomes. Try 2: rod pairs, no daughter cell. Try 3: crossover does not show the markers swapped apart; sex pair unclear. |
+| `ch07-s2-p04` | ch07 | VII.2 | HISTORICAL | HIST | `assets/art/ch07/ch07-s2-p04.webp` | approved | 23 | Approved on try 1: paired 1902 labs, young clean-shaven Sutton with grasshoppers, moustached Boveri; papers show tally marks only. |
+| `ch07-s2-p05` | ch07 | VII.2 | HISTORICAL | HIST | `assets/art/ch07/ch07-s2-p05.webp` | approved | 23 | Approved on try 1: young Sturtevant in shirtsleeves and waistcoat with a hand lens, milk bottles of flies, gene map drawn as a line and dots; second sheet shows tally marks only. |
+| `ch07-s2-p06` | ch07 | VII.2 | LAB | DFN | `assets/art/ch07/ch07-s2-p06.webp` | planned |  | Try 1 rejected: white flowers instead of flies. Try 2 rejected: flies not sorted, held dish has white specks, star patches on clothing. 1 try left. |
+| `ch07-s3-p01` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p01.webp` | planned |  | Try 1 rejected: several small pedigrees. Try 2 rejected: malformed pedigree, two filled squares on top. 1 try left (try 3 was not generated: run budget). |
+| `ch07-s3-p02` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p02.webp` | planned |  | Try 1 rejected: coloured flower/star icons instead of squares and circles. 2 tries left. |
+| `ch07-s3-p03` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p03.webp` | planned |  | Try 1 rejected: digit-like glyphs in the left hologram panel. 2 tries left. |
+| `ch07-s3-p04` | ch07 | VII.3 | HISTORICAL | HIST | `assets/art/ch07/ch07-s3-p04.webp` | approved | 23 | Approved on try 1: moustached Garrod in a dark suit holds a flask of dark brown-black urine; blank pedigree of squares and circles; tally marks only. |
+| `ch07-s3-p05` | ch07 | VII.3 | HISTORICAL | HIST | `assets/art/ch07/ch07-s3-p05.webp` | approved | 23 | Approved on try 1: no people; large pedigree of squares and circles with shaded squares, oval royal portrait miniatures, teal bottle; no text. |
+| `ch07-s3-p06` | ch07 | VII.3 | LAB | DFN | `assets/art/ch07/ch07-s3-p06.webp` | planned |  | Try 1 rejected: every shape half-shaded, all squares, no circles. 2 tries left. |
+| `ch07-s4-p01` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p01.webp` | planned |  | Try 1 rejected: potted plants all the same height, no short-to-tall range. 2 tries left. |
 | `ch07-s4-p02` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p02.webp` | planned |  |  |
 | `ch07-s4-p03` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p03.webp` | planned |  |  |
 | `ch07-s4-p04` | ch07 | VII.4 | HISTORICAL | HIST | `assets/art/ch07/ch07-s4-p04.webp` | planned |  |  |
