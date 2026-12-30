@@ -1,59 +1,68 @@
 {
- "queued_at": "2026-12-30 ET (round 24)",
- "approved_total": "332 / 367",
- "chapter_xiii": "25/26 approved, of which ch13-s1-p01 is a PLACEHOLDER (try 2, best of 3). ch13-close is needs-reroll.",
- "finale": "0/34 painted. Specs in Art Plan 11.13.",
+ "queued_at": "2026-12-30 ET (round 25)",
+ "approved_total": "352 / 367 (includes 3 placeholders)",
+ "chapter_xiii": "26/26 approved; ch13-s1-p01 is a PLACEHOLDER (try 2). ch13-close re-rolled in round 25 (try 5, faceless Spore).",
+ "finale": "19/34 approved: key art, thumbs, Specimen Drawer, Long Night, fin-s1-p01..p06, fin-s2-p01, p03, p04.",
  "placeholders": [
   "ch11-s1-p02",
   "ch11-s4-p06",
   "ch13-s1-p01"
  ],
  "unreviewed_tries": [],
- "spore_rule": "Spore is a glossy translucent blob with a smooth featureless surface, NO face, no eyes, no mouth; mood only through colour, glow and shape (Art Plan 11.12, round 24). Prompt wording: 'Spore is a glossy translucent blob with a smooth featureless surface, no face, no eyes, no mouth; its mood shows only through colour, glow and shape.'",
+ "spore_rule": "Spore is a glossy translucent blob with a smooth featureless surface, NO face, no eyes, no mouth; mood only through colour, glow and shape (Art Plan 11.12, round 24).",
+ "art_notes_file": "build-log/ART-BANK-NOTES.md (append art notes here only; MORNING-REPORT.md is rewritten by the build job)",
  "jobs": [
   {
    "slots": [
-    "ch13-close"
+    "fin-s2-p02"
    ],
-   "status": "needs-reroll",
+   "status": "planned",
    "tries_used": 1,
-   "note": "Demoted round 24 (cartoon face on Spore). Try 4 rejected: faceless teal Spore but disks on bare agar, no lawn, no clear zones. Retry wording: close-up from above of one large plate covered by a dense pale creamy bacterial lawn; five plain white disks; wide clear round transparent rings around four disks; the fifth ring smaller with one small colony inside it; flattened teal-rose faceless Spore beside the plate; savanna deck blurred behind at night. Refs: ch13-s3-thumb (zones), rejects/ch13-close-try4.jpg."
+   "note": "Try 1 rejected: Pip points up instead of tracing a circle in the air. Retry wording: Pip slowly draws a large circle in the air with one fingertip, his hand following the circle, insisting; the boy points up at the dark dome glass; Mira raises an eyebrow. Refs: refs/pip-osmo-sheet.jpg, rejects/fin-s2-p02-try1.jpg."
   },
   {
    "slots": [
-    "fin-open",
-    "fin-close",
-    "fin-s1-thumb",
-    "fin-s2-thumb",
-    "fin-s3-thumb",
-    "fin-s4-thumb",
-    "fin-sd1",
-    "fin-sd2",
-    "fin-sd3",
-    "fin-longnight"
+    "fin-s2-p05",
+    "fin-s2-p06"
    ],
    "status": "planned",
    "tries_used": 0,
-   "note": "Finale key art, thumbs, Specimen Drawer and Long Night backdrop first. Follow Art Plan 11.13."
+   "note": "Per Art Plan 11.13. fin-s2-p06: Mira only faintly approving, not a full smile."
   },
   {
    "slots": [
-    "fin-s1",
-    "fin-s2",
-    "fin-s3",
-    "fin-s4"
+    "fin-s3-p01",
+    "fin-s3-p02",
+    "fin-s3-p03",
+    "fin-s3-p04",
+    "fin-s3-p05",
+    "fin-s3-p06"
    ],
    "status": "planned",
    "tries_used": 0,
-   "note": "Finale story panels, 6 per part. Follow Art Plan 11.13."
+   "note": "Per Art Plan 11.13."
+  },
+  {
+   "slots": [
+    "fin-s4-p01",
+    "fin-s4-p02",
+    "fin-s4-p03",
+    "fin-s4-p04",
+    "fin-s4-p05",
+    "fin-s4-p06"
+   ],
+   "status": "planned",
+   "tries_used": 0,
+   "note": "Per Art Plan 11.13. fin-s4-p06 is the dawn payoff with Mira's first full smile (see fin-close)."
   },
   {
    "slots": [
     "ch13-s1-p01"
    ],
-   "status": "placeholder",
-   "note": "Optional later re-roll: lime-green Spore stretched thin squeezing through a small pale scuff on the Organism's flank (not hanging under the chest)."
+   "status": "placeholder, re-roll later",
+   "tries_used": 4,
+   "note": "Round 25 try 4 rejected: lime-green Spore hangs from the Organism's mouth like a drip. Re-roll later with a tighter close-up of the flank scrape."
   }
  ],
- "resume_point": "Re-roll ch13-close (faceless Spore, readable clear zones), then Finale key art, thumbs, Specimen Drawer, Long Night, then Finale panels."
+ "resume": "fin-s2-p02 (try 2), then fin-s2-p05, fin-s2-p06, fin-s3-p01..p06, fin-s4-p01..p06"
 }

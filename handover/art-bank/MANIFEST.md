@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **343 / 367** planned slots | Needs re-roll: **0** | Planned: **24** | Batch 60
+Updated: 2026-12-30 | Approved: **352 / 367** planned slots | Needs re-roll: **0** | Planned: **15** | Batch 61
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -349,16 +349,16 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `fin-sd2` | fin | Finale | HIST | HIST | `assets/art/fin/fin-sd2.webp` | approved | 60 | Approved try 1. Lindeman in a boat among reeds and water lilies, sample jar, teal flask, blank notebook. |
 | `fin-sd3` | fin | Finale | HIST | HIST | `assets/art/fin/fin-sd3.webp` | approved | 60 | Approved try 1. Paine crouching on mussel-covered rocks by a tide pool with an ochre starfish, teal flask, blank notebook. |
 | `fin-longnight` | fin | Finale | LAB | DFN | `assets/art/fin/fin-longnight.webp` | approved | 60 | Approved try 1. Mira in examiner look, glasses low, hair pinned, brass clipboard, plain dark clothing, at the control-room console at night. |
-| `fin-s1-p01` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s1-p02` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p02.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s1-p03` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p03.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s1-p04` | fin | F1 | HIST | HIST | `assets/art/fin/fin-s1-p04.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s1-p05` | fin | F1 | HIST | HIST | `assets/art/fin/fin-s1-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s1-p06` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s2-p01` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s2-p02` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p02.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s2-p03` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p03.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s2-p04` | fin | F2 | HIST | HIST | `assets/art/fin/fin-s2-p04.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s1-p01` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p01.webp` | approved | 61 | Approved try 1. Crowded duckweed jar beside a nearly clear jar; {P} and Mira worried; Organism under the bench. Eyeball: Organism is under the bench rather than at the deck edge; bones and a glowing tray on the side bench. |
+| `fin-s1-p02` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p02.webp` | approved | 61 | Approved try 2. Pip pours clear liquid into a jar packed with duckweed; {P} points at a jar; Mira arms crossed, unimpressed. Eyeball: the jar {P} points at is also fairly full. |
+| `fin-s1-p03` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p03.webp` | approved | 61 | Approved try 2. Three hologram tanks, sparse to crowded; dish of small creatures; {P} and Mira behind the bench. Eyeball: {P} smiles; the three stages read as separate tanks. |
+| `fin-s1-p04` | fin | F1 | HIST | HIST | `assets/art/fin/fin-s1-p04.webp` | approved | 61 | Approved try 1. Gause compares two tubes, one cloudy, one clear. Eyeball: nearly the same composition as fin-sd1. |
+| `fin-s1-p05` | fin | F1 | HIST | HIST | `assets/art/fin/fin-s1-p05.webp` | approved | 61 | Approved try 1. Verhulst, sideburns, dark coat, thinking at a desk with quill, blank sheets, teal bottle. |
+| `fin-s1-p06` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p06.webp` | approved | 61 | Approved try 1. Row of culture jars; {P} smiles; Mira holds blank teal tablet with a faint approving look. |
+| `fin-s2-p01` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p01.webp` | approved | 61 | Approved try 1. Planted tank at night, probe in water; {P} and Mira concerned. Eyeball: fish are not clearly listless near the surface. |
+| `fin-s2-p02` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p02.webp` | planned |  | Planned. Try 1 rejected (round 25): Pip points up instead of tracing a circle in the air; {P} also points up. Generation limit reached. |
+| `fin-s2-p03` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p03.webp` | approved | 61 | Approved try 1. Hologram food web of plants, snails, fish and leaves linked by glowing lines. Eyeball: outdoor bench; decomposers returning specks not clearly shown. |
+| `fin-s2-p04` | fin | F2 | HIST | HIST | `assets/art/fin/fin-s2-p04.webp` | approved | 61 | Approved try 1. Lindeman at a lakeside table with sample jars, blank papers, teal bottle. Eyeball: he looks down at the papers rather than out at the lake. |
 | `fin-s2-p05` | fin | F2 | HIST | HIST | `assets/art/fin/fin-s2-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
 | `fin-s2-p06` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
 | `fin-s3-p01` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
