@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../" data-ride="fin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>MIRA ASKS · Finale · The Long Night · Keep It Alive</title>
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/shared.css">
+<link rel="stylesheet" href="../../assets/css/deck.css">
+<link rel="stylesheet" href="../../assets/css/ride.css">
+<link rel="stylesheet" href="../../assets/css/admin.css">
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../assets/css/tank.css">
+</head>
+<body class="ride-page">
+<header class="topbar"><div class="wrap">
+<a href="index.html" id="back-link">← FINALE · THE LONG NIGHT</a>
+<div class="tb-title"><small>FINALE · THE LONG NIGHT · MIRA ASKS</small>Chapter Rounds</div>
+</div></header><nav class="apptabs" aria-label="Sections"><div class="wrap"><a href="../../index.html" data-icon="tank" data-tabkey="hub">THE TANK</a><a href="../../chapters/ch10/index.html" data-icon="chapter" data-tabkey="ch10">FINALE · THE LONG NIGHT</a><a href="../../toys.html" data-icon="toy" data-tabkey="toys">TOYS &amp; FIELD TRIALS</a><a href="../../checkrides.html" data-icon="ride" data-tabkey="checkrides" aria-current="page">MIRA ASKS</a><a href="../../deck/index.html" data-icon="code" data-tabkey="deck">LIFE CODE</a><a href="../../archive/index.html" data-icon="drawer" data-tabkey="archive">SPECIMEN DRAWER</a></div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section class="panel" style="margin-bottom:1rem;display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:1rem;align-items:center">
+  <img src="../../assets/art/fin/fin-longnight.webp" alt="The Long Night: Mira in her examiner look with glasses low and brass clipboard in the biodome control room at night with all five zones glowing through glass" width="1152" height="864" style="width:100%;height:auto;border-radius:10px;display:block">
+  <div>
+    <div class="sh-kicker">MIRA ASKS · THE LONG NIGHT</div>
+    <h2 style="margin:.2rem 0 .4rem">Course-Wide Final · Chapters I–XIII &amp; Finale</h2>
+    <p class="muted" style="margin:0">Every system at once — from membranes, enzymes, ATP, DNA, and evolution to circulation, nerves, immunity, and the living web. Passing Savanna Deck certifies the entire course <span class="stable">✓ STABLE</span> and unlocks Dawn.</p>
+  </div>
+</section>
+<section id="dawn-ending" class="panel ch-close-card" hidden style="margin-bottom:1rem"></section>
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+  var K = window.KIA, host = document.getElementById('dawn-ending');
+  function syncDawn() {
+    if (!K || !host) return;
+    if (K.viableOf(14)) {
+      host.hidden = false;
+      host.innerHTML = '<img class="ch-close-img" src="../../assets/art/fin/fin-close.webp" alt="Dawn in Tidewell: all zones stable, the Organism alive in the living web, the thirteenth tardigrade revealed, and Mira’s first full smile" width="1152" height="864"><div><div class="sh-kicker">DAWN · COURSE COMPLETE · BONUS: 13/13 TARDIGRADES FOUND</div><h2>Alive — And Part of Something That Keeps It Alive.</h2><p class="muted">Mira gives her first full smile: “Alive. And this time, it’s part of something that keeps it alive.” Tidewell is <span class="stable">✓ STABLE</span> across all five zones, and all 13 hidden tardigrades are revealed.</p></div>';
+    }
+  }
+  syncDawn();
+  setInterval(syncDawn, 1200);
+});
+</script>
+<div id="ride-root"></div>
+</main>
+<script src="../../assets/js/store.js"></script>
+<script src="../../assets/js/shell.js"></script>
+<script src="../../assets/js/admin.js"></script>
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../assets/js/math.js"></script>
+<script src="../../assets/js/deck-data.js"></script>
+<script src="../../assets/js/deck.js"></script>
+<script src="../../assets/js/icons.js"></script>
+<script src="../../assets/js/ride-config.js"></script>
+<script src="../../assets/js/ride-splash.js"></script>
+<script src="../../chapters/fin/ride-data.js"></script>
+<script src="../../assets/js/ride.js"></script>
+</body>
+</html>

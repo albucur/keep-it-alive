@@ -1,0 +1,26 @@
+{
+  "chapter": 14,
+  "name": "Finale · Keep It Alive: The Living Web",
+  "checks": [
+    {
+      "id": "s1-lincoln-index",
+      "expr": "(40 * 50) / 10",
+      "expected": 200
+    },
+    {
+      "id": "s2-trophic-efficiency-pct",
+      "expr": "(2000 / 20000) * 100",
+      "expected": 10
+    },
+    {
+      "id": "s3-paine-species-drop",
+      "expr": "15 - 8",
+      "expected": 7
+    },
+    {
+      "id": "s4-sav-halving",
+      "expr": "(6 / 2) / (6 / 1)",
+      "expected": 0.5
+    }
+  ]
+}
