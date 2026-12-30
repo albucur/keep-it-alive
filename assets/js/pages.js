@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['Finale · The Living Web'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -556,9 +556,46 @@
     }
     drawer(document.getElementById('drawer'), 'ch12');
   }
+  var LES13 = [
+    { id: 'r1', code: 'XIII.1', title: 'Walls and Alarms', anchor: 'Metchnikoff’s Starfish & Pasteur', toy: 'BLOOD SMEAR LAB', field: 'BARRIER & PHAGOCYTE AUDIT', blurb: 'Physical and chemical barriers, inflammation, phagocytosis, and fast general innate immunity.' },
+    { id: 'r2', code: 'XIII.2', title: 'Self, Not-Self and Memory', anchor: 'Jenner & Burnet’s Clonal Selection', toy: 'SHAPE-MATCHING MODEL', field: 'CLONAL SELECTION & MEMORY AUDIT', blurb: 'Antigens, antibodies, clonal selection, memory cells, vaccination, and self-tolerance.' },
+    { id: 'r3', code: 'XIII.3', title: 'Infection and Resistance', anchor: 'Fleming, Marshall & Selection', toy: 'ANTIMICROBIAL PLATES LAB', field: 'RESISTANCE & SELECTION AUDIT', blurb: 'Observed zones of inhibition, natural selection for antibiotic resistance, and antigenic change.' }
+  ];
+  function rideTile13(from) {
+    var open = K.chapter13Done() || K.preview();
+    var t = el('div', 'tile' + (open ? '' : ' locked') + (K.viableOf(13) ? ' done' : ''));
+    t.innerHTML = '<span class="t-badge">' + (K.viableOf(13) ? '✓ STABLE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">MIRA ASKS · CHAPTER XIII</span><span class="t-title">The Arms Race · 4 Rounds</span><p class="t-sub">Tide Pool · Reef · Savanna Deck (certifies) · Deep Vent (bonus)</p>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch13/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all three Shifts)</p>');
+    return t;
+  }
+  function ch13() {
+    var host = document.getElementById('lessons');
+    LES13.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html?from=ch13'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="t-thumb" src="../../assets/art/ch13/ch13-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864">' +
+        '<span class="t-badge">' + (done ? '✓ STABLE' : open ? 'OPEN' : 'SEALED') + '</span>' +
+        '<span class="t-code">SHIFT ' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<p class="t-sub">' + l.blurb + '</p>' +
+        '<span class="t-meta"><span>Wet Lab ' + stars(s.toy.stars) + '</span><span>Field Trial ' + stars(s.field.stars) + '</span></span>';
+      host.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile13('ch13'));
+    var closeHost = document.getElementById('ch-close');
+    if (closeHost) {
+      var done13 = K.chapter13Done() || K.preview();
+      closeHost.className = 'panel ch-close-card' + (done13 ? '' : ' locked');
+      closeHost.innerHTML = done13
+        ? '<div style="position:relative;display:inline-block;width:100%"><img class="ch-close-img" src="../../assets/art/ch13/ch13-close.webp" alt="Chapter XIII closing art: agar plate with antimicrobial disks, clear zones of inhibition, one resistant colony inside a zone, and Spore still present" width="1152" height="864"><svg viewBox="0 0 1152 864" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-hidden="true"><circle cx="480" cy="286" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="664" cy="364" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="344" cy="416" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="466" cy="548" r="78" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="660" cy="530" r="78" fill="none" stroke="#ff8a65" stroke-width="5"/><circle cx="664" cy="526" r="24" fill="none" stroke="#ffd166" stroke-width="4"/></svg></div><div><div class="sh-kicker">CHAPTER XIII · CLOSING</div><h2>We Win Rounds. Never the Whole War.</h2><p class="muted">“We win rounds. Never the whole war.” Innate barriers, adaptive memory, vaccination, and antibiotic stewardship are <span class="stable">✓ STABLE</span>.</p></div>'
+        : '<div class="sh-kicker">CHAPTER XIII · CLOSING</div><h2>SEALED</h2><p class="muted">Complete Shifts XIII.1–XIII.3 to unlock the closing plate.</p>';
+    }
+    drawer(document.getElementById('drawer'), 'ch13');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^q/.test(r.gate) ? '&from=ch12' : /^p/.test(r.gate) ? '&from=ch11' : /^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^r/.test(r.gate) ? '&from=ch13' : /^q/.test(r.gate) ? '&from=ch12' : /^p/.test(r.gate) ? '&from=ch11' : /^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -579,6 +616,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, ch11: ch11, ch12: ch12, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, ch11: ch11, ch12: ch12, ch13: ch13, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

@@ -14,7 +14,8 @@
   var REQ10 = ['o1', 'o2', 'o3', 'o4']; /* Chapter X · Too Big to Breathe (v2.16) */
   var REQ11 = ['p1', 'p2', 'p3', 'p4']; /* Chapter XI · Out of Water & Holding Steady (v2.17) */
   var REQ12 = ['q1', 'q2', 'q3', 'q4']; /* Chapter XII · Fast Signals (v2.18) */
-  var ALL = REQ.concat(REQ2, REQ3, REQ4, REQ5, REQ6, REQ7, REQ8, REQ9, REQ10, REQ11, REQ12);
+  var REQ13 = ['r1', 'r2', 'r3']; /* Chapter XIII · The Arms Race (v2.19) */
+  var ALL = REQ.concat(REQ2, REQ3, REQ4, REQ5, REQ6, REQ7, REQ8, REQ9, REQ10, REQ11, REQ12, REQ13);
   var LESSONS = { f1: { code: 'I.1', title: 'Oil and Water', sub: 'LIPID WALL' }, f2: { code: 'I.2', title: 'Bigger Is Not Better', sub: 'SIZE GOVERNOR' }, f3: { code: 'I.3', title: 'The Water Rush', sub: 'WATER BAILER' },
     g1: { code: 'II.1', title: 'The Strange Liquid', sub: 'WATER KIT' }, g2: { code: 'II.2', title: 'Four Kinds of Brick', sub: 'BUILDING BLOCKS' },
     g3: { code: 'II.3', title: 'The Catalyst Bench', sub: 'ENZYMES' }, g4: { code: 'II.4', title: 'Doors and Gates', sub: 'MEMBRANE DOORS' },
@@ -93,8 +94,9 @@
       var r9 = REQ9.indexOf(id); if (r9 >= 0) return r9 === 0 ? KIA.chapter8Done() : KIA.lessonDone(REQ9[r9 - 1]);
       var r10 = REQ10.indexOf(id); if (r10 >= 0) return r10 === 0 ? KIA.chapter9Done() : KIA.lessonDone(REQ10[r10 - 1]);
       var r11 = REQ11.indexOf(id); if (r11 >= 0) return r11 === 0 ? KIA.chapter10Done() : KIA.lessonDone(REQ11[r11 - 1]);
-      var r12 = REQ12.indexOf(id); if (r12 < 0) return false;
-      return r12 === 0 ? KIA.chapter11Done() : KIA.lessonDone(REQ12[r12 - 1]);
+      var r12 = REQ12.indexOf(id); if (r12 >= 0) return r12 === 0 ? KIA.chapter11Done() : KIA.lessonDone(REQ12[r12 - 1]);
+      var r13 = REQ13.indexOf(id); if (r13 < 0) return false;
+      return r13 === 0 ? KIA.chapter12Done() : KIA.lessonDone(REQ13[r13 - 1]);
     },
     chapterDone: function () { return REQ.every(function (id) { return state.les[id].done; }); },
     chapter2Open: function () { return !!mode() || KIA.chapterDone(); },
@@ -119,6 +121,8 @@
     chapter11Done: function () { return REQ11.every(function (id) { return state.les[id].done; }); },
     chapter12Open: function () { return preview || KIA.chapter11Done(); },
     chapter12Done: function () { return REQ12.every(function (id) { return state.les[id].done; }); },
+    chapter13Open: function () { return preview || KIA.chapter12Done(); },
+    chapter13Done: function () { return REQ13.every(function (id) { return state.les[id].done; }); },
     unlockedCards: function (id) { return !!mode() || KIA.lessonDone(id); },
     markDone: function (id) { var l = state.les[id]; if (!l.done) { l.done = 1; save(); return true; } return false; },
     storyAt: function (id, i, n) { var l = state.les[id]; if (i > l.story) l.story = i; if (i >= n - 1) l.read = 1; save(); },
@@ -129,9 +133,14 @@
     file: function (id, card) { state.les[id].filed[card] = 1; save(); },
     stars: function () { var n = 0; ALL.forEach(function (id) { n += state.les[id].toy.stars + state.les[id].field.stars; }); return n; },
     ride: function (t) { return state.ride[t]; },
-    rideOf: function (ch) { return ch === 12 ? state.ride12 : ch === 11 ? state.ride11 : ch === 10 ? state.ride10 : ch === 9 ? state.ride9 : ch === 8 ? state.ride8 : ch === 7 ? state.ride7 : ch === 6 ? state.ride6 : ch === 5 ? state.ride5 : ch === 4 ? state.ride4 : ch === 3 ? state.ride3 : ch === 2 ? state.ride2 : state.ride; },
-    viableOf: function (ch) { return ch === 12 ? !!state.viable12 : ch === 11 ? !!state.viable11 : ch === 10 ? !!state.viable10 : ch === 9 ? !!state.viable9 : ch === 8 ? !!state.viable8 : ch === 7 ? !!state.viable7 : ch === 6 ? !!state.viable6 : ch === 5 ? !!state.viable5 : ch === 4 ? !!state.viable4 : ch === 3 ? !!state.viable3 : ch === 2 ? !!state.viable2 : !!state.viable; },
+    rideOf: function (ch) { return ch === 13 ? state.ride13 : ch === 12 ? state.ride12 : ch === 11 ? state.ride11 : ch === 10 ? state.ride10 : ch === 9 ? state.ride9 : ch === 8 ? state.ride8 : ch === 7 ? state.ride7 : ch === 6 ? state.ride6 : ch === 5 ? state.ride5 : ch === 4 ? state.ride4 : ch === 3 ? state.ride3 : ch === 2 ? state.ride2 : state.ride; },
+    viableOf: function (ch) { return ch === 13 ? !!state.viable13 : ch === 12 ? !!state.viable12 : ch === 11 ? !!state.viable11 : ch === 10 ? !!state.viable10 : ch === 9 ? !!state.viable9 : ch === 8 ? !!state.viable8 : ch === 7 ? !!state.viable7 : ch === 6 ? !!state.viable6 : ch === 5 ? !!state.viable5 : ch === 4 ? !!state.viable4 : ch === 3 ? !!state.viable3 : ch === 2 ? !!state.viable2 : !!state.viable; },
     rideResult: function (t, score, cleared, perfect, ch) {
+      if (ch === 13) {
+        var r13 = state.ride13[t]; r13.runs++; if (score > r13.best) r13.best = score; if (cleared) r13.cleared = 1; if (perfect) r13.perfect = 1;
+        if (t === 'savanna' && cleared) state.viable13 = 1;
+        save(); return;
+      }
       if (ch === 12) {
         var r12 = state.ride12[t]; r12.runs++; if (score > r12.best) r12.best = score; if (cleared) r12.cleared = 1; if (perfect) r12.perfect = 1;
         if (t === 'savanna' && cleared) state.viable12 = 1;

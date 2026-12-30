@@ -78,6 +78,11 @@
     { id: 'q3', n: 3, title: 'Senses and the Control Room', thumb: 'ch12-s3-thumb', sub: 'Müller, Cajal, Golgi & Reflex Arcs' },
     { id: 'q4', n: 4, title: 'Behaviour and Clocks', thumb: 'ch12-s4-thumb', sub: 'Tinbergen, Siffre & Hamilton' }
   ];
+  var SH13 = [
+    { id: 'r1', n: 1, title: 'Walls and Alarms', thumb: 'ch13-s1-thumb', sub: 'Metchnikoff’s Starfish & Pasteur' },
+    { id: 'r2', n: 2, title: 'Self, Not-Self and Memory', thumb: 'ch13-s2-thumb', sub: 'Jenner & Burnet’s Clonal Selection' },
+    { id: 'r3', n: 3, title: 'Infection and Resistance', thumb: 'ch13-s3-thumb', sub: 'Fleming, Marshall & Selection' }
+  ];
   var sel = 0;
   function $(s) { return document.querySelector(s); }
   function stars(n) { return '<span class="stars" aria-label="' + n + ' of 3 stars">' + '★★★'.slice(0, n) + '<span class="off">' + '★★★'.slice(n) + '</span></span>'; }
@@ -95,7 +100,17 @@
   }
   function detail() {
     var c = CH[sel], host = $('#hub-detail'), h;
-    if (sel === 11 && K.chapter12Open()) {
+    if (sel === 12 && K.chapter13Open()) {
+      var nx13 = SH13.filter(function (s) { return !K.lessonDone(s.id); })[0], done13 = K.chapter13Done();
+      var hero13 = done13
+        ? '<div style="position:relative"><img src="assets/art/ch13/ch13-close.webp" alt="Chapter XIII closing art: agar plate with antimicrobial disks, clear zones of inhibition, one resistant colony inside a zone, and Spore still present beside the plate" width="1152" height="864"><svg viewBox="0 0 1152 864" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-hidden="true"><circle cx="480" cy="286" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="664" cy="364" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="344" cy="416" r="82" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="466" cy="548" r="78" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-dasharray="10 6"/><circle cx="660" cy="530" r="78" fill="none" stroke="#ff8a65" stroke-width="5"/><circle cx="664" cy="526" r="24" fill="none" stroke="#ffd166" stroke-width="4"/></svg></div>'
+        : '<img src="assets/art/ch13/ch13-open.webp" alt="Chapter XIII opening art: dim Tidewell biosafety bench with agar plates, incubator, microscope, stained blood-smear slides, and Spore peeking from behind the incubator" width="1152" height="864">';
+      h = '<div class="ch-hero">' + hero13 + '<div><div class="sh-kicker">CHAPTER XIII</div><h2>The Arms Race</h2><p class="sh-muted">Innate barriers and phagocytosis, adaptive clonal selection and immune memory, vaccination, and antibiotic resistance.</p>' + (done13 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
+        SH13.map(function (s) {
+          var open = K.lessonOpen(s.id), l = K.les(s.id), isNext = nx13 && nx13.id === s.id;
+          return '<a class="shift-card' + (isNext ? ' is-next hub-next' : '') + (open ? '' : ' locked') + '" data-shift="' + s.id + '" data-board="Open Shift ' + s.n + ': ' + s.title + '."' + (open ? ' href="chapters/ch13/' + s.id + '/index.html?from=hub"' : ' aria-disabled="true"') + '><img src="assets/art/ch13/' + s.thumb + '.webp" alt="" width="1152" height="864"><span class="sh-kicker">SHIFT ' + s.n + '</span><b>' + s.title + '</b><span class="sh-muted">' + s.sub + '</span><span class="card-state">' + (K.lessonDone(s.id) ? '<span class="stable">✓ STABLE</span> ' : isNext ? '<span class="next-chip">NEXT</span> ' : open ? '' : 'SEALED ') + stars(l.toy.stars) + '</span></a>';
+        }).join('') + '</div><div class="hub-row"><a class="btn' + (done13 ? ' teal hub-next' : '') + '" data-board="Chapter Rounds: MIRA ASKS is open." href="chapters/ch13/ride.html?from=hub">MIRA ASKS · ROUNDS</a><a class="btn ghost" href="chapters/ch13/index.html?from=hub">CHAPTER XIII PAGE</a></div>';
+    } else if (sel === 11 && K.chapter12Open()) {
       var nx12 = SH12.filter(function (s) { return !K.lessonDone(s.id); })[0], done12 = K.chapter12Done();
       h = '<div class="ch-hero"><img src="assets/art/ch12/' + (done12 ? 'ch12-close' : 'ch12-open') + '.webp" alt="' + (done12 ? 'Chapter XII closing art: Organism reacting instantly to a shadow with glowing myelinated nerve pathway from eye to brain to muscle' : 'Chapter XII opening art: dim Tidewell neuro lab with oscilloscope trace, squid specimen tray, reflex hammer, model brain, and choice chamber') + '" width="1152" height="864"><div><div class="sh-kicker">CHAPTER XII</div><h2>Fast Signals</h2><p class="sh-muted">All-or-nothing action potentials, chemical synapses, spinal reflex arcs, and innate vs learned behaviour.</p>' + (done12 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
         SH12.map(function (s) {

@@ -522,5 +522,47 @@ window.KIA_RECORDS = [
       'Tinbergen shared the 1973 Nobel Prize in Physiology or Medicine with Konrad Lorenz and Karl von Frisch for founding modern ethology.'
     ],
     hook: 'Mira: “Behaviour is biology too — some circuits come pre-wired, others rewrite themselves with experience.”'
+  },
+  {
+    id: 'sd-metchnikoff-starfish',
+    gate: 'r1',
+    unlock: 'after Shift XIII.1',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1882 · MESSINA',
+    title: 'Élie Metchnikoff’s Starfish Larvae & Rose Thorns',
+    thumb: 'assets/art/ch13/ch13-sd1.webp',
+    body: [
+      'In a rented seaside room in Messina in 1882, Élie Metchnikoff pushed tiny thorns into transparent starfish larvae and watched through his brass microscope as mobile cells swarmed and engulfed the foreign splinters.',
+      'From that tide-pool experiment he developed the theory of phagocytosis — specialised cells that eat invaders — sharing the 1908 Nobel Prize in Physiology or Medicine with Paul Ehrlich.'
+    ],
+    hook: 'Mira: “Before anyone knew antibodies, a starfish larva showed cells rushing straight to a breach.”'
+  },
+  {
+    id: 'sd-jenner-cowpox',
+    gate: 'r2',
+    unlock: 'after Shift XIII.2',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1796 · BERKELEY',
+    title: 'Edward Jenner’s 1796 Cowpox Inoculation',
+    thumb: 'assets/art/ch13/ch13-sd2.webp',
+    body: [
+      'On 14 May 1796, country physician Edward Jenner inoculated eight-year-old James Phipps with cowpox material from milkmaid Sarah Nelmes; when exposed to smallpox material on 1 July, Phipps remained healthy.',
+      'Historians regard the popular story of Jenner being inspired by milkmaids’ clear complexions as doubtful, but the documented experiment launched vaccination — named from vacca, Latin for cow.'
+    ],
+    hook: 'Mira: “Train the defence on a safe look-alike, and the real pathogen walks straight into a prepared secondary response.”'
+  },
+  {
+    id: 'sd-fleming-mould',
+    gate: 'r3',
+    unlock: 'after Shift XIII.3',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1928 · LONDON',
+    title: 'Alexander Fleming’s Contaminated Mould Plate',
+    thumb: 'assets/art/ch13/ch13-sd3.webp',
+    body: [
+      'At St Mary’s Hospital in London in 1928, Alexander Fleming examined a neglected bacterial agar plate and noticed a blue-green Penicillium mould colony surrounded by a clear ring where bacteria had dissolved.',
+      'That observation led to penicillin — and in his 1945 Nobel lecture Fleming already warned that careless misuse of antibiotics would select for resistant bacteria.'
+    ],
+    hook: 'Mira: “We win rounds. Never the whole war. Use antibiotics wisely, or selection takes them away.”'
   }
 ];
