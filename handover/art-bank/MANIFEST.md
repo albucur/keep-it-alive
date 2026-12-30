@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **318 / 367** planned slots | Needs re-roll: **2** | Planned: **47** | Batch 57
+Updated: 2026-12-30 | Approved: **328 / 367** planned slots | Needs re-roll: **2** | Planned: **37** | Batch 58
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -327,16 +327,16 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch13-s1-p04` | ch13 | XIII.1 | HIST | HIST | `assets/art/ch13/ch13-s1-p04.webp` | approved | 57 | Approved try 1. Metchnikoff, 1882 Messina seaside room, brass microscope, dish of tiny starfish larvae, teal bottle, blank papers. Eyeball: a small spiny larva-like creature lies on the bench (same as ch13-sd1); no thorn visible. |
 | `ch13-s1-p05` | ch13 | XIII.1 | HIST | HIST | `assets/art/ch13/ch13-s1-p05.webp` | approved | 57 | Approved try 1. Pasteur, 1860s Paris lab, row of swan-neck flasks, one cloudy; teal bottle; blank papers. |
 | `ch13-s1-p06` | ch13 | XIII.1 | LAB | DFN | `assets/art/ch13/ch13-s1-p06.webp` | approved | 57 | Approved try 2 (round 24). Microscope and stained blood-smear slide on the bench; {P} smiles and points at the slide; Mira holds a tablet with a plain blank teal screen, serious look. |
-| `ch13-s2-p01` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p01.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s2-p02` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p02.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s2-p03` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p03.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s2-p04` | ch13 | XIII.2 | HIST | HIST | `assets/art/ch13/ch13-s2-p04.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s2-p05` | ch13 | XIII.2 | HIST | HIST | `assets/art/ch13/ch13-s2-p05.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s2-p06` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p06.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s3-p01` | ch13 | XIII.3 | LAB | DFN | `assets/art/ch13/ch13-s3-p01.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s3-p02` | ch13 | XIII.3 | LAB | DFN | `assets/art/ch13/ch13-s3-p02.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s3-p03` | ch13 | XIII.3 | LAB | DFN | `assets/art/ch13/ch13-s3-p03.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
-| `ch13-s3-p04` | ch13 | XIII.3 | HIST | HIST | `assets/art/ch13/ch13-s3-p04.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s2-p01` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p01.webp` | approved | 58 | Approved try 1. Savanna deck; Organism alert, head raised; faceless violet lobed Spore hovers beside it; {P} and Mira watch. |
+| `ch13-s2-p02` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p02.webp` | approved | 58 | Approved try 1. Pip resets a row of plain glass tubes; one small antibody model and a large cluster; {P} points at the cluster; Mira unimpressed. Eyeball: Mira looks unimpressed rather than raising an eyebrow. |
+| `ch13-s2-p03` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p03.webp` | approved | 58 | Approved try 2. Four plain teal spheres with notch receptors around a spiky antigen ball, no faces. Eyeball: clonal multiplication into a cluster and memory cells set aside are not clearly shown; app overlay can carry them. |
+| `ch13-s2-p04` | ch13 | XIII.2 | HIST | HIST | `assets/art/ch13/ch13-s2-p04.webp` | approved | 58 | Approved try 1. Jenner, boy James Phipps seated, milkmaid Sarah Nelmes; vials, lancet laid down, teal bottle. Eyeball: Sarah does not clearly show her hand; the boy looks a little older than eight. |
+| `ch13-s2-p05` | ch13 | XIII.2 | HIST | HIST | `assets/art/ch13/ch13-s2-p05.webp` | approved | 58 | Approved try 2. Burnet, 1950s, thinking over a sheet of plain circle sketches with no faces; microscope, slides, teal bottle. |
+| `ch13-s2-p06` | ch13 | XIII.2 | LAB | DFN | `assets/art/ch13/ch13-s2-p06.webp` | approved | 58 | Approved try 1. Antibody and antigen models on the bench; {P} smiles; Mira holds blank teal tablet, serious look. |
+| `ch13-s3-p01` | ch13 | XIII.3 | LAB | DFN | `assets/art/ch13/ch13-s3-p01.webp` | approved | 58 | Approved try 1. Organism drooping, head down; faceless amber-gold spiky-edged Spore; dish of white disks on the sand; {P} and Mira concerned. |
+| `ch13-s3-p02` | ch13 | XIII.3 | LAB | DFN | `assets/art/ch13/ch13-s3-p02.webp` | approved | 58 | Approved try 1. Pip pours a heap of white disks onto a dish; agar plate with lawn, clear zones and a tiny colony inside the right zone; {P} points; Mira arms crossed. Eyeball: the heap lands in a dish of disks rather than on an agar plate. |
+| `ch13-s3-p03` | ch13 | XIII.3 | LAB | DFN | `assets/art/ch13/ch13-s3-p03.webp` | approved | 58 | Approved try 1. Hologram of three plates: lawn cleared around a disk, a few colonies in the zones, crowded colonies in the zones. |
+| `ch13-s3-p04` | ch13 | XIII.3 | HIST | HIST | `assets/art/ch13/ch13-s3-p04.webp` | approved | 58 | Approved try 1. Fleming holding an agar plate with colonies and blue-green mould with a clear ring. Eyeball: nearly the same composition as ch13-sd3. |
 | `ch13-s3-p05` | ch13 | XIII.3 | HIST | HIST | `assets/art/ch13/ch13-s3-p05.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
 | `ch13-s3-p06` | ch13 | XIII.3 | LAB | DFN | `assets/art/ch13/ch13-s3-p06.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
 | `fin-open` | fin | Finale | LAB | DFN | `assets/art/fin/fin-open.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
