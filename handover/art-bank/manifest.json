@@ -6779,10 +6779,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Pip, {P}, Mira",
-    "batch": null,
-    "status": "planned",
-    "placeholder": false,
-    "notes": "Planned. Try 1 rejected (round 25): Pip points up instead of tracing a circle in the air; {P} also points up. Generation limit reached.",
+    "batch": 62,
+    "status": "approved",
+    "placeholder": true,
+    "notes": "PLACEHOLDER, re-roll later (round 26): best of 3 tries. Kelp-forest deck at night; Pip, {P} and Mira. Pip points up instead of tracing a circle in the air; {P} points up at the dark dome glass; Mira sceptical. Try 2 (Pip points up) and try 3 (Pip points sideways) rejected.",
     "created_date": "2026-12-30"
   },
   {
@@ -6833,10 +6833,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Suzanne Simard",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Simard kneels between a paper birch and a Douglas fir sampling soil with vials; teal flask, blank notebook.",
     "created_date": "2026-12-30"
   },
   {
@@ -6851,10 +6851,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Healthy planted tank; {P} smiles; Mira holds blank teal tablet, faintly approving.",
     "created_date": "2026-12-30"
   },
   {
@@ -6869,10 +6869,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 3. Rocky shore at night crowded with mussels and barnacles, no starfish; {P} and Mira worried. Tries 1 and 2 rejected: starfish visible.",
     "created_date": "2026-12-30"
   },
   {
@@ -6887,10 +6887,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Pip, {P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 2. Pip holds two similar crabs apart; {P} points at the rocks; Mira unimpressed. Eyeball: {P} points at Pip rather than clearly at creatures at different heights.",
     "created_date": "2026-12-30"
   },
   {
@@ -6905,10 +6905,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 2. Hologram spruce with small warblers at different heights; tide-pool rock with ochre starfish, mussels, barnacles. Try 1 rejected: monkeys in the tree.",
     "created_date": "2026-12-30"
   },
   {
@@ -6923,10 +6923,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Robert MacArthur",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. MacArthur with binoculars watching warblers in a spruce; teal flask, blank notebook.",
     "created_date": "2026-12-30"
   },
   {
@@ -6941,10 +6941,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Robert Paine",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Paine crouches by a tide pool touching an ochre starfish; blank notebook, teal flask. Eyeball: he touches the starfish rather than lifting it.",
     "created_date": "2026-12-30"
   },
   {
@@ -6959,10 +6959,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Diverse tide pool with starfish, anemones, mussels, barnacles, plain tape; {P} smiles; Mira faintly approving.",
     "created_date": "2026-12-30"
   },
   {
@@ -6977,10 +6977,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 2. Control room at night; kelp thinning, savanna cracked and dry; translucent Organism unsteady on the floor; {P} and Mira alarmed. Try 1 rejected: no Organism, bone-like object on the savanna.",
     "created_date": "2026-12-30"
   },
   {
@@ -6995,10 +6995,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Pip, {P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Pip turns one plain knob; {P} points at the zones; Mira raises an eyebrow.",
     "created_date": "2026-12-30"
   },
   {
@@ -7013,10 +7013,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Hologram web of glowing threads beside a translucent body showing lungs and kidneys. Eyeball: the body reads as a cutaway torso, not clearly the Organism; heart not distinct.",
     "created_date": "2026-12-30"
   },
   {
@@ -7031,10 +7031,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Stanley Miller, Harold Urey",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Miller adjusts the sealed glass apparatus with a violet spark; Urey watches; teal bottle, blank papers.",
     "created_date": "2026-12-30"
   },
   {
@@ -7049,10 +7049,10 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Still life: sealed flask of gases, blank notebooks, starry window, lamp, teal bottle. No people.",
     "created_date": "2026-12-30"
   },
   {
@@ -7067,10 +7067,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 62,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Dawn; zones stable; Organism among plants; {P} and Mira both smiling, Mira full smile. Eyeball: setting is inside the dome garden rather than the control room; a small pale rounded creature near the Organism.",
     "created_date": "2026-12-30"
   }
 ]

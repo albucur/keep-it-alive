@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **352 / 367** planned slots | Needs re-roll: **0** | Planned: **15** | Batch 61
+Updated: 2026-12-30 | Approved: **367 / 367** planned slots | Needs re-roll: **0** | Planned: **0** | Batch 62 (round 26, final)
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -356,20 +356,20 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `fin-s1-p05` | fin | F1 | HIST | HIST | `assets/art/fin/fin-s1-p05.webp` | approved | 61 | Approved try 1. Verhulst, sideburns, dark coat, thinking at a desk with quill, blank sheets, teal bottle. |
 | `fin-s1-p06` | fin | F1 | LAB | DFN | `assets/art/fin/fin-s1-p06.webp` | approved | 61 | Approved try 1. Row of culture jars; {P} smiles; Mira holds blank teal tablet with a faint approving look. |
 | `fin-s2-p01` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p01.webp` | approved | 61 | Approved try 1. Planted tank at night, probe in water; {P} and Mira concerned. Eyeball: fish are not clearly listless near the surface. |
-| `fin-s2-p02` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p02.webp` | planned |  | Planned. Try 1 rejected (round 25): Pip points up instead of tracing a circle in the air; {P} also points up. Generation limit reached. |
+| `fin-s2-p02` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p02.webp` | approved | 62 | PLACEHOLDER, re-roll later (round 26): best of 3 tries. Kelp-forest deck at night; Pip, {P} and Mira. Pip points up instead of tracing a circle in the air; {P} points up at the dark dome glass; Mira sceptical. Try 2 (Pip points up) and try 3 (Pip points sideways) rejected. |
 | `fin-s2-p03` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p03.webp` | approved | 61 | Approved try 1. Hologram food web of plants, snails, fish and leaves linked by glowing lines. Eyeball: outdoor bench; decomposers returning specks not clearly shown. |
 | `fin-s2-p04` | fin | F2 | HIST | HIST | `assets/art/fin/fin-s2-p04.webp` | approved | 61 | Approved try 1. Lindeman at a lakeside table with sample jars, blank papers, teal bottle. Eyeball: he looks down at the papers rather than out at the lake. |
-| `fin-s2-p05` | fin | F2 | HIST | HIST | `assets/art/fin/fin-s2-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s2-p06` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s3-p01` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s3-p02` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p02.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s3-p03` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p03.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s3-p04` | fin | F3 | HIST | HIST | `assets/art/fin/fin-s3-p04.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s3-p05` | fin | F3 | HIST | HIST | `assets/art/fin/fin-s3-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s3-p06` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s4-p01` | fin | F4 | LAB | DFN | `assets/art/fin/fin-s4-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s4-p02` | fin | F4 | LAB | DFN | `assets/art/fin/fin-s4-p02.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s4-p03` | fin | F4 | LAB | DFN | `assets/art/fin/fin-s4-p03.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s4-p04` | fin | F4 | HIST | HIST | `assets/art/fin/fin-s4-p04.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s4-p05` | fin | F4 | HIST | HIST | `assets/art/fin/fin-s4-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
-| `fin-s4-p06` | fin | F4 | LAB | DAY | `assets/art/fin/fin-s4-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s2-p05` | fin | F2 | HIST | HIST | `assets/art/fin/fin-s2-p05.webp` | approved | 62 | Approved try 1. Simard kneels between a paper birch and a Douglas fir sampling soil with vials; teal flask, blank notebook. |
+| `fin-s2-p06` | fin | F2 | LAB | DFN | `assets/art/fin/fin-s2-p06.webp` | approved | 62 | Approved try 1. Healthy planted tank; {P} smiles; Mira holds blank teal tablet, faintly approving. |
+| `fin-s3-p01` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p01.webp` | approved | 62 | Approved try 3. Rocky shore at night crowded with mussels and barnacles, no starfish; {P} and Mira worried. Tries 1 and 2 rejected: starfish visible. |
+| `fin-s3-p02` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p02.webp` | approved | 62 | Approved try 2. Pip holds two similar crabs apart; {P} points at the rocks; Mira unimpressed. Eyeball: {P} points at Pip rather than clearly at creatures at different heights. |
+| `fin-s3-p03` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p03.webp` | approved | 62 | Approved try 2. Hologram spruce with small warblers at different heights; tide-pool rock with ochre starfish, mussels, barnacles. Try 1 rejected: monkeys in the tree. |
+| `fin-s3-p04` | fin | F3 | HIST | HIST | `assets/art/fin/fin-s3-p04.webp` | approved | 62 | Approved try 1. MacArthur with binoculars watching warblers in a spruce; teal flask, blank notebook. |
+| `fin-s3-p05` | fin | F3 | HIST | HIST | `assets/art/fin/fin-s3-p05.webp` | approved | 62 | Approved try 1. Paine crouches by a tide pool touching an ochre starfish; blank notebook, teal flask. Eyeball: he touches the starfish rather than lifting it. |
+| `fin-s3-p06` | fin | F3 | LAB | DFN | `assets/art/fin/fin-s3-p06.webp` | approved | 62 | Approved try 1. Diverse tide pool with starfish, anemones, mussels, barnacles, plain tape; {P} smiles; Mira faintly approving. |
+| `fin-s4-p01` | fin | F4 | LAB | DFN | `assets/art/fin/fin-s4-p01.webp` | approved | 62 | Approved try 2. Control room at night; kelp thinning, savanna cracked and dry; translucent Organism unsteady on the floor; {P} and Mira alarmed. Try 1 rejected: no Organism, bone-like object on the savanna. |
+| `fin-s4-p02` | fin | F4 | LAB | DFN | `assets/art/fin/fin-s4-p02.webp` | approved | 62 | Approved try 1. Pip turns one plain knob; {P} points at the zones; Mira raises an eyebrow. |
+| `fin-s4-p03` | fin | F4 | LAB | DFN | `assets/art/fin/fin-s4-p03.webp` | approved | 62 | Approved try 1. Hologram web of glowing threads beside a translucent body showing lungs and kidneys. Eyeball: the body reads as a cutaway torso, not clearly the Organism; heart not distinct. |
+| `fin-s4-p04` | fin | F4 | HIST | HIST | `assets/art/fin/fin-s4-p04.webp` | approved | 62 | Approved try 1. Miller adjusts the sealed glass apparatus with a violet spark; Urey watches; teal bottle, blank papers. |
+| `fin-s4-p05` | fin | F4 | HIST | HIST | `assets/art/fin/fin-s4-p05.webp` | approved | 62 | Approved try 1. Still life: sealed flask of gases, blank notebooks, starry window, lamp, teal bottle. No people. |
+| `fin-s4-p06` | fin | F4 | LAB | DAY | `assets/art/fin/fin-s4-p06.webp` | approved | 62 | Approved try 1. Dawn; zones stable; Organism among plants; {P} and Mira both smiling, Mira full smile. Eyeball: setting is inside the dome garden rather than the control room; a small pale rounded creature near the Organism. |
