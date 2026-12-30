@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **78 / 90** planned slots | Needs re-roll: **0**
+Updated: 2026-12-29 | Approved: **88 / 90** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -84,15 +84,15 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch05-s2-p04` | ch05 | V.2 | HISTORICAL | HIST | `assets/art/ch05/ch05-s2-p04.webp` | approved | 14 | Try 1: Watson and Crick with the metal-plate helix model, brass lamp, teal bottle; HIST; zero text. |
 | `ch05-s2-p05` | ch05 | V.2 | HISTORICAL | HIST | `assets/art/ch05/ch05-s2-p05.webp` | approved | 14 | Try 3: Meselson and Stahl hold centrifuge cells with thin bands before a viewing light box; teal bottle; HIST. Tries 1-2 rejected (readable 'Caltech' plaque on the apparatus). Try 3 has a tiny dark maker's plate with illegible marks: eyeball. |
 | `ch05-s2-p06` | ch05 | V.2 | LAB | DFN | `assets/art/ch05/ch05-s2-p06.webp` | approved | 14 | Try 3: Y-shaped unzipped helix hologram; three golden daughter spheres matching the Organism; tubes with middle bands; Mira with blank tablet. Try 1 rejected (intact single helix, one teal sphere). Try 2 rejected (daughters were small teal spheres). |
-| `ch05-s3-p01` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p01.webp` | planned |  |  |
-| `ch05-s3-p02` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p02.webp` | planned |  |  |
-| `ch05-s3-p03` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p03.webp` | planned |  |  |
-| `ch05-s3-p04` | ch05 | V.3 | HISTORICAL | HIST | `assets/art/ch05/ch05-s3-p04.webp` | planned |  |  |
-| `ch05-s3-p05` | ch05 | V.3 | HISTORICAL | HIST | `assets/art/ch05/ch05-s3-p05.webp` | planned |  |  |
-| `ch05-s3-p06` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p06.webp` | planned |  |  |
-| `ch05-s4-p01` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p01.webp` | planned |  |  |
-| `ch05-s4-p02` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p02.webp` | planned |  |  |
-| `ch05-s4-p03` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p03.webp` | planned |  |  |
-| `ch05-s4-p04` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p04.webp` | planned |  |  |
-| `ch05-s4-p05` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p05.webp` | planned |  |  |
-| `ch05-s4-p06` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p06.webp` | planned |  |  |
+| `ch05-s3-p01` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p01.webp` | approved | 15 | Try 3: golden Organism sphere intact in the glass tray; idle dark two-part ribosome model (no faces) on the bench; {P} puzzled, Mira chin on hand; DFN. Try 1 rejected (spiky creature in tray, lumpy rock model). Try 2 rejected (ribosome models had cartoon eyes and faces). |
+| `ch05-s3-p02` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p02.webp` | approved | 15 | Try 2: four smooth coloured marbles (red, yellow, green, blue) beside a tray of ~20 varied amino-acid beads; Pip pointing, {P} counting, Mira deadpan; no markings. Try 1 rejected (Pip held two green beads; letter beads not four distinct colours). |
+| `ch05-s3-p03` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p03.webp` | approved | 15 | Try 1: hologram of coral DNA helix with coral mRNA ribbon peeling off and threading the two-subunit ribosome, teal protein chain on the right. Eyeball: clover-shaped tRNA carriers are not clearly visible. |
+| `ch05-s3-p04` | ch05 | V.3 | HISTORICAL | HIST | `assets/art/ch05/ch05-s3-p04.webp` | approved | 15 | Try 1: Beadle and Tatum with racks of Neurospora tubes, lush vs thin growth, X-ray apparatus, teal bottle; HIST. Papers show only illegible faint scribble. |
+| `ch05-s3-p05` | ch05 | V.3 | HISTORICAL | HIST | `assets/art/ch05/ch05-s3-p05.webp` | approved | 15 | Try 3: Crick (mid-40s, thinning hair) and Brenner (dark wavy hair) compare dishes of pale lawns with clear round plaques; teal bottle; HIST. Tries 1-2 rejected (colonies/rings instead of plaques; Crick grey and bearded). |
+| `ch05-s3-p06` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p06.webp` | approved | 15 | Try 1: lit ribosome model with coral ribbon and folded teal protein; {P} holds bead strip grouped in threes; Mira with teal tablet; golden Organism in tray. |
+| `ch05-s4-p01` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p01.webp` | approved | 16 | Try 1: tray of over-bright glowing daughters with warm wisps; {P} and Mira look on; The Drain with ledger and wisps at the right. |
+| `ch05-s4-p02` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p02.webp` | approved | 16 | Try 1: Pip holds two dishes of different cells; two cylinders with identical white DNA spools; {P} compares spools; Mira sceptical. Sticky notes blank. |
+| `ch05-s4-p03` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p03.webp` | planned |  | Try 1 rejected (rendered as a physical glass-tube device with a helix and beads, not a floating split-view hologram of the repressor switch). Re-roll try 2 not run: image-generation limit reached this run. |
+| `ch05-s4-p04` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p04.webp` | approved | 16 | Try 1: Jacob and Monod in white coats, flasks in a water bath, dishes of pale and blue-tinted colonies, teal bottle; HIST. Papers illegible scribble. |
+| `ch05-s4-p05` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p05.webp` | planned |  | Try 1 rejected (field notebook pages covered in handwriting-like script; spec requires no writing). Re-roll try 2 not run: image-generation limit reached this run. |
+| `ch05-s4-p06` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p06.webp` | approved | 16 | Try 2: pale cream colonies left, turquoise glowing colonies right; tray of four differently coloured daughter cells; {P} gestures, Mira attentive. Try 1 rejected (no daughter-cell tray). |

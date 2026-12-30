@@ -1508,10 +1508,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 15,
+  "created_date": "2026-12-29",
+  "notes": "Try 3: golden Organism sphere intact in the glass tray; idle dark two-part ribosome model (no faces) on the bench; {P} puzzled, Mira chin on hand; DFN. Try 1 rejected (spiky creature in tray, lumpy rock model). Try 2 rejected (ribosome models had cartoon eyes and faces).",
   "characters": "{P}, Mira"
  },
  {
@@ -1531,10 +1531,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 15,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: four smooth coloured marbles (red, yellow, green, blue) beside a tray of ~20 varied amino-acid beads; Pip pointing, {P} counting, Mira deadpan; no markings. Try 1 rejected (Pip held two green beads; letter beads not four distinct colours).",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -1553,10 +1553,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 15,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: hologram of coral DNA helix with coral mRNA ribbon peeling off and threading the two-subunit ribosome, teal protein chain on the right. Eyeball: clover-shaped tRNA carriers are not clearly visible.",
   "characters": "{P}, Mira"
  },
  {
@@ -1573,10 +1573,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 15,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: Beadle and Tatum with racks of Neurospora tubes, lush vs thin growth, X-ray apparatus, teal bottle; HIST. Papers show only illegible faint scribble.",
   "characters": "Beadle, Tatum"
  },
  {
@@ -1593,10 +1593,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 15,
+  "created_date": "2026-12-29",
+  "notes": "Try 3: Crick (mid-40s, thinning hair) and Brenner (dark wavy hair) compare dishes of pale lawns with clear round plaques; teal bottle; HIST. Tries 1-2 rejected (colonies/rings instead of plaques; Crick grey and bearded).",
   "characters": "Crick, Brenner"
  },
  {
@@ -1615,10 +1615,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 15,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: lit ribosome model with coral ribbon and folded teal protein; {P} holds bead strip grouped in threes; Mira with teal tablet; golden Organism in tray.",
   "characters": "{P}, Mira"
  },
  {
@@ -1638,10 +1638,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 16,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: tray of over-bright glowing daughters with warm wisps; {P} and Mira look on; The Drain with ledger and wisps at the right.",
   "characters": "{P}, Mira, The Drain"
  },
  {
@@ -1661,10 +1661,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 16,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: Pip holds two dishes of different cells; two cylinders with identical white DNA spools; {P} compares spools; Mira sceptical. Sticky notes blank.",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -1686,7 +1686,7 @@
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": "",
+  "notes": "Try 1 rejected (rendered as a physical glass-tube device with a helix and beads, not a floating split-view hologram of the repressor switch). Re-roll try 2 not run: image-generation limit reached this run.",
   "characters": "{P}, Mira"
  },
  {
@@ -1703,10 +1703,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 16,
+  "created_date": "2026-12-29",
+  "notes": "Try 1: Jacob and Monod in white coats, flasks in a water bath, dishes of pale and blue-tinted colonies, teal bottle; HIST. Papers illegible scribble.",
   "characters": "Jacob, Monod"
  },
  {
@@ -1726,7 +1726,7 @@
   "status": "planned",
   "batch": null,
   "created_date": null,
-  "notes": "",
+  "notes": "Try 1 rejected (field notebook pages covered in handwriting-like script; spec requires no writing). Re-roll try 2 not run: image-generation limit reached this run.",
   "characters": "Barbara McClintock"
  },
  {
@@ -1745,10 +1745,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "",
+  "status": "approved",
+  "batch": 16,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: pale cream colonies left, turquoise glowing colonies right; tray of four differently coloured daughter cells; {P} gestures, Mira attentive. Try 1 rejected (no daughter-cell tray).",
   "characters": "{P}, Mira"
  }
 ]
