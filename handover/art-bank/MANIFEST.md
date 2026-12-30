@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **98 / 116** planned slots | Needs re-roll: **0**
+Updated: 2026-12-29 | Approved: **107 / 116** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -104,17 +104,17 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch06-sd1` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd1.webp` | approved | 18 | Approved on try 3: Flemming, dark-haired and bearded, at a brass microscope with salamander larvae, aniline dyes and a teal bottle; papers blank. |
 | `ch06-sd2` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd2.webp` | approved | 18 | Approved on try 1: Boveri, moustached, with sea-urchin dishes, a jar of urchins and a teal bottle; papers blank. |
 | `ch06-sd3` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd3.webp` | approved | 18 | Approved on try 2: van Beneden, bearded, with dishes of roundworm eggs, fine needles, a blank notebook and a teal bottle. |
-| `ch06-s1-p01` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p01.webp` | planned |  |  |
-| `ch06-s1-p02` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p02.webp` | planned |  |  |
-| `ch06-s1-p03` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p03.webp` | planned |  |  |
-| `ch06-s1-p04` | ch06 | VI.1 | HISTORICAL | HIST | `assets/art/ch06/ch06-s1-p04.webp` | planned |  |  |
-| `ch06-s1-p05` | ch06 | VI.1 | HISTORICAL | HIST | `assets/art/ch06/ch06-s1-p05.webp` | planned |  |  |
-| `ch06-s1-p06` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p06.webp` | planned |  |  |
+| `ch06-s1-p01` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p01.webp` | approved | 19 | Approved on try 2: {P} and Mira only; Organism in the tray with a small torn, dim patch and no daughter cells; monitor shows resting root-tip cells. Try 1 added Pip, who is not in this scene. |
+| `ch06-s1-p02` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p02.webp` | approved | 19 | Approved on try 3: Pip, {P} and Mira; one dish with a healthy glowing cell holding a full set of violet chromosomes between two smaller, dim, uneven half-cells holding only a few. Pip holds two small broken tubes rather than miming a split with bare hands; acceptable. Tries 1-2 showed loose chromosome shapes instead of half-cells. |
+| `ch06-s1-p03` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p03.webp` | approved | 19 | Approved on try 3: {P} and Mira either side of a hologram row of cells showing mitosis left to right: condensed X chromosomes, lined up, pulled apart, two nuclei, two daughter cells. Tries 1-2 showed rows of loose chromosomes, and try 1 added Pip. |
+| `ch06-s1-p04` | ch06 | VI.1 | HISTORICAL | HIST | `assets/art/ch06/ch06-s1-p04.webp` | approved | 19 | Approved on try 1: Flemming, bearded, shirtsleeves and waistcoat, at a brass microscope with salamander larvae, violet aniline dishes and open pages of hand-drawn chromosomes; no writing. |
+| `ch06-s1-p05` | ch06 | VI.1 | HISTORICAL | HIST | `assets/art/ch06/ch06-s1-p05.webp` | approved | 19 | Approved on try 2: Virchow, clean-shaven, dark frock coat, at a brass microscope with specimen jars, teal bottle and blank papers. Try 1 had handwriting-like marks on the wall sheet and papers. |
+| `ch06-s1-p06` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p06.webp` | approved | 19 | Approved on try 2: {P} and Mira only; tray holds the repaired Organism beside two identical golden daughter cells; monitor shows daughter cells with matching violet chromosome sets. Try 1 added Pip and the daughters were teal, not matching. |
 | `ch06-s2-p01` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p01.webp` | planned |  |  |
-| `ch06-s2-p02` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p02.webp` | planned |  |  |
+| `ch06-s2-p02` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p02.webp` | approved | 19 | Approved on try 1: Pip gesturing 'faster', {P} and Mira; two stained tissue slides, left orderly resting cells, right crowded with dividing cells. |
 | `ch06-s2-p03` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p03.webp` | planned |  |  |
-| `ch06-s2-p04` | ch06 | VI.2 | HISTORICAL | HIST | `assets/art/ch06/ch06-s2-p04.webp` | planned |  |  |
-| `ch06-s2-p05` | ch06 | VI.2 | HISTORICAL | HIST | `assets/art/ch06/ch06-s2-p05.webp` | planned |  |  |
+| `ch06-s2-p04` | ch06 | VI.2 | HISTORICAL | HIST | `assets/art/ch06/ch06-s2-p04.webp` | approved | 19 | Approved on try 1: Boveri, moustached, at a brass microscope with dishes of sea-urchin eggs, a jar of sea urchins, teal bottle and a blank notebook. |
+| `ch06-s2-p05` | ch06 | VI.2 | HISTORICAL | HIST | `assets/art/ch06/ch06-s2-p05.webp` | approved | 19 | Approved on try 1: Hartwell (glasses), Nurse (beard) and Hunt (curly hair, beard) in one 1970s-80s lab with dishes of yeast colonies and pale eggs, teal bottle, blank papers. |
 | `ch06-s2-p06` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p06.webp` | planned |  |  |
 | `ch06-s3-p01` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-p01.webp` | planned |  |  |
 | `ch06-s3-p02` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-p02.webp` | planned |  |  |

@@ -1930,10 +1930,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 2: {P} and Mira only; Organism in the tray with a small torn, dim patch and no daughter cells; monitor shows resting root-tip cells. Try 1 added Pip, who is not in this scene.",
   "characters": "{P}, Mira"
  },
  {
@@ -1953,10 +1953,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 3: Pip, {P} and Mira; one dish with a healthy glowing cell holding a full set of violet chromosomes between two smaller, dim, uneven half-cells holding only a few. Pip holds two small broken tubes rather than miming a split with bare hands; acceptable. Tries 1-2 showed loose chromosome shapes instead of half-cells.",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -1975,10 +1975,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 3: {P} and Mira either side of a hologram row of cells showing mitosis left to right: condensed X chromosomes, lined up, pulled apart, two nuclei, two daughter cells. Tries 1-2 showed rows of loose chromosomes, and try 1 added Pip.",
   "characters": "{P}, Mira"
  },
  {
@@ -1995,10 +1995,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: Flemming, bearded, shirtsleeves and waistcoat, at a brass microscope with salamander larvae, violet aniline dishes and open pages of hand-drawn chromosomes; no writing.",
   "characters": "Walther Flemming"
  },
  {
@@ -2015,10 +2015,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 2: Virchow, clean-shaven, dark frock coat, at a brass microscope with specimen jars, teal bottle and blank papers. Try 1 had handwriting-like marks on the wall sheet and papers.",
   "characters": "Rudolf Virchow"
  },
  {
@@ -2037,10 +2037,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 2: {P} and Mira only; tray holds the repaired Organism beside two identical golden daughter cells; monitor shows daughter cells with matching violet chromosome sets. Try 1 added Pip and the daughters were teal, not matching.",
   "characters": "{P}, Mira"
  },
  {
@@ -2082,10 +2082,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: Pip gesturing 'faster', {P} and Mira; two stained tissue slides, left orderly resting cells, right crowded with dividing cells.",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -2124,10 +2124,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: Boveri, moustached, at a brass microscope with dishes of sea-urchin eggs, a jar of sea urchins, teal bottle and a blank notebook.",
   "characters": "Theodor Boveri"
  },
  {
@@ -2144,10 +2144,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 19,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: Hartwell (glasses), Nurse (beard) and Hunt (curly hair, beard) in one 1970s-80s lab with dishes of yeast colonies and pale eggs, teal bottle, blank papers.",
   "characters": "Hartwell, Nurse, Hunt"
  },
  {
