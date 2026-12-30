@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **44 / 90** planned slots | Needs re-roll: **1**
+Updated: 2026-12-29 | Approved: **46 / 90** planned slots | Needs re-roll: **5**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -51,12 +51,12 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch04-s2-p04` | ch04 | IV.2 | HISTORICAL | HIST | `assets/art/ch04/ch04-s2-p04.webp` | approved | 7 | 1882 Engelmann at brass microscope, prism spectrum onto green algal filament; papers illegible scribble; HIST. |
 | `ch04-s2-p05` | ch04 | IV.2 | HISTORICAL | HIST | `assets/art/ch04/ch04-s2-p05.webp` | approved | 7 | 1941 Ruben & Kamen at glass vacuum manifold, round flasks, spectrometer tube; HIST. |
 | `ch04-s2-p06` | ch04 | IV.2 | LAB | DFN | `assets/art/ch04/ch04-s2-p06.webp` | approved | 7 | {P} holds 4-band chromatogram, Mira with blank tablet, bubbles from lit pondweed; DFN. |
-| `ch04-s3-p01` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p01.webp` | planned | - |  |
-| `ch04-s3-p02` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p02.webp` | planned | - |  |
-| `ch04-s3-p03` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p03.webp` | planned | - |  |
-| `ch04-s3-p04` | ch04 | IV.3 | HISTORICAL | HIST | `assets/art/ch04/ch04-s3-p04.webp` | planned | - |  |
-| `ch04-s3-p05` | ch04 | IV.3 | HISTORICAL | HIST | `assets/art/ch04/ch04-s3-p05.webp` | planned | - |  |
-| `ch04-s3-p06` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p06.webp` | planned | - |  |
+| `ch04-s3-p01` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p01.webp` | needs-reroll | 8 | Needs re-roll: try 1 cabinet interior is crushed black at the top and no oxygen bubbles rise from the pondweed; generation cap reached before retry. |
+| `ch04-s3-p02` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p02.webp` | needs-reroll | 8 | Needs re-roll: try 1 leaf showed no pale covered strip; try 2 had the right blue-black/golden strip but a plain beige studio backdrop instead of the Tidewell lab; cap reached before try 3. |
+| `ch04-s3-p03` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p03.webp` | approved | 8 | Try 2: chloroplast hologram, thylakoid stacks sending golden sparks to stroma where sugar rings assemble; plain teal backdrop, no text. Try 1 rejected (wall sign with text). |
+| `ch04-s3-p04` | ch04 | IV.3 | HISTORICAL | HIST | `assets/art/ch04/ch04-s3-p04.webp` | needs-reroll | 8 | Needs re-roll: try 1 flask holds a green leaf-like spiral instead of a cloudy green chloroplast suspension; cap reached before retry. |
+| `ch04-s3-p05` | ch04 | IV.3 | HISTORICAL | HIST | `assets/art/ch04/ch04-s3-p05.webp` | needs-reroll | 8 | Needs re-roll: try 1 shows a round flask with a plant sprig, not the flat lollipop vessel; cap reached before retry. |
+| `ch04-s3-p06` | ch04 | IV.3 | LAB | DFN | `assets/art/ch04/ch04-s3-p06.webp` | approved | 8 | Try 2: {P} grins holding blue-black iodine-stained leaf with golden stripe on tile; Mira with blank tablet; Organism glowing; DFN. Stripe reads metallic gold (for review). Try 1 rejected (decorative gold-leaf look). |
 | `ch04-s4-p01` | ch04 | IV.4 | LAB | DAY | `assets/art/ch04/ch04-s4-p01.webp` | planned | - |  |
 | `ch04-s4-p02` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p02.webp` | planned | - |  |
 | `ch04-s4-p03` | ch04 | IV.4 | LAB | DFN | `assets/art/ch04/ch04-s4-p03.webp` | planned | - |  |

@@ -857,12 +857,16 @@
   "beat": "Crisis hook & Pip's wrong assumption: Sugar is 0; Pip insists a plant in a dark cabinet still makes sugar.",
   "target_repo_path": "assets/art/ch04/ch04-s3-p01.webp",
   "code_ref": "chapters/ch4/i3/story.js [0] (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.3)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "prompt": "Night watch at the Tidewell kelp-forest tank wet-lab bench. Inside the tall cylindrical kelp tank, streams of tiny oxygen bubbles rise from the lit green pondweed, yet on the bench in front of the tank the Organism's shallow glass nutrient tray sits empty and bare, and the small golden spherical Organism in its dish glows faintly. 19-year-old male lab intern with messy sandy-brown hair (zero blue hair), oversized rumpled cream lab coat over teal waterproof chest waders, blank colourful sticky notes on his sleeve stands beside an open dark wooden cabinet and points at a small potted green plant sitting inside the dark cabinet, insisting proudly that it must be full of sugar. 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt looks at him deadpan with folded arms. 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt glances at the empty tray, puzzled. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round2/refs/ch04/ch04-s1-p02.webp",
+   "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
+  ],
+  "status": "needs-reroll",
+  "batch": 8,
+  "created_date": "2026-12-29",
+  "notes": "Needs re-roll: try 1 cabinet interior is crushed black at the top and no oxygen bubbles rise from the pondweed; generation cap reached before retry."
  },
  {
   "slot_id": "ch04-s3-p02",
@@ -873,12 +877,16 @@
   "beat": "Bench demo: Lifting foil stencil and staining cleared leaf with iodine — lit part blue-black, covered strip brown.",
   "target_repo_path": "assets/art/ch04/ch04-s3-p02.webp",
   "code_ref": "chapters/ch4/i3/story.js [1] (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.3)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "prompt": "Night watch at the Tidewell wet-lab bench. A flat white porcelain tile on the bench holds a boiled, ethanol-decolourised leaf that is pale creamy-white. 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt uses tweezers to carefully peel away a straight rectangular strip of aluminium foil that had covered the middle of the leaf; the strip of leaf that was under the foil is pale golden-brown, while the rest of the leaf, where iodine has been dropped, is stained deep blue-black. 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt holds a glass pipette dripping amber-brown iodine solution onto the leaf. 19-year-old male lab intern with messy sandy-brown hair (zero blue hair), oversized rumpled cream lab coat over teal waterproof chest waders, blank colourful sticky notes on his sleeve watches from the side, sheepish, scratching the back of his head. Plain background with no signs. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round2/refs/ch04/ch04-s1-p02.webp",
+   "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
+  ],
+  "status": "needs-reroll",
+  "batch": 8,
+  "created_date": "2026-12-29",
+  "notes": "Needs re-roll: try 1 leaf showed no pale covered strip; try 2 had the right blue-black/golden strip but a plain beige studio backdrop instead of the Tidewell lab; cap reached before try 3."
  },
  {
   "slot_id": "ch04-s3-p03",
@@ -889,12 +897,16 @@
   "beat": "Mechanism: Hologram of light-reaction ATP/carriers powering carbon fixation in the stroma.",
   "target_repo_path": "assets/art/ch04/ch04-s3-p03.webp",
   "code_ref": "chapters/ch4/i3/story.js [2] (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.3)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "prompt": "Night watch at the Tidewell wet-lab bench, plain background walls with no signs, no screens, no posters. A luminous translucent teal hologram of a single oval chloroplast floats above the bench between 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt on the left and 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt on the right, who study the two-stage handoff. Inside the left half of the chloroplast hologram, green stacks of thylakoid disks glow where light strikes them and give off small golden sparks; streams of golden sparks flow rightward into the open stroma filling the right half, where small grey-and-red carbon-dioxide molecule beads join into glowing golden hexagonal sugar rings. Clean realistic scientific visualisation, no symbols, no lettering. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round2/refs/ch04/ch04-s1-p01.webp",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
+  "status": "approved",
+  "batch": 8,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: chloroplast hologram, thylakoid stacks sending golden sparks to stroma where sugar rings assemble; plain teal backdrop, no text. Try 1 rejected (wall sign with text)."
  },
  {
   "slot_id": "ch04-s3-p04",
@@ -905,12 +917,15 @@
   "beat": "Discovery Story 1: 1937 Robert Hill's isolated chloroplasts releasing O2 in light with iron salt.",
   "target_repo_path": "assets/art/ch04/ch04-s3-p04.webp",
   "code_ref": "chapters/ch4/i3/story.js [3] (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.3)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "prompt": "1937 Cambridge biochemistry laboratory bench. Robert Hill, a 1930s British biochemist in a tweed jacket and tie, examines a glass conical flask of vivid green isolated chloroplast suspension glowing in a shaft of window daylight, beside an amber glass iron-salt reagent bottle and a glass gas-collection tube inverted in a trough of water with a few tiny bubbles. Brass and glass apparatus, wooden bench, one small teal glass bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p08.webp",
+   "/workspace/kia-round2/refs/ch04/ch04-sd2.webp"
+  ],
+  "status": "needs-reroll",
+  "batch": 8,
+  "created_date": "2026-12-29",
+  "notes": "Needs re-roll: try 1 flask holds a green leaf-like spiral instead of a cloudy green chloroplast suspension; cap reached before retry."
  },
  {
   "slot_id": "ch04-s3-p05",
@@ -921,12 +936,15 @@
   "beat": "Discovery Story 2: 1940s-50s Calvin & Benson lollipop vessel and paper chromatography.",
   "target_repo_path": "assets/art/ch04/ch04-s3-p05.webp",
   "code_ref": "chapters/ch4/i3/story.js [4] (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.3)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "prompt": "Late-1940s Berkeley chemistry laboratory. Melvin Calvin and Andrew Benson, two men in white lab coats, work beside a flat round glass lollipop-shaped vessel glowing green with sunlit Chlorella algae culture, held in a clamp above a beaker of hot alcohol on a bench; beside them a large sheet of paper chromatography hangs from a line, showing a scatter of faint blurred dark spots and nothing else. Warm shaded lamp and window daylight, one small teal glass bottle. Period-accurate painted historical oil/gouache illustration in warm umber, parchment, aged brass, and crisp window daylight or warm lantern light with one small teal glass bottle accent; realistic, non-cartoonish, strictly NO modern characters, NO Tidewell biodome elements, NO blue hair; any papers or notebooks show only blank parchment or illegible faint scribble; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p08.webp",
+   "/workspace/kia-round2/refs/ch04/ch04-sd2.webp"
+  ],
+  "status": "needs-reroll",
+  "batch": 8,
+  "created_date": "2026-12-29",
+  "notes": "Needs re-roll: try 1 shows a round flask with a plant sprig, not the flat lollipop vessel; cap reached before retry."
  },
  {
   "slot_id": "ch04-s3-p06",
@@ -937,12 +955,16 @@
   "beat": "Name & payoff: {P} grins holding the patterned iodine-stained leaf as Organism glows warmer.",
   "target_repo_path": "assets/art/ch04/ch04-s3-p06.webp",
   "code_ref": "chapters/ch4/i3/story.js [5] (to be wired at build)",
-  "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.3)",
-  "refs": [],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": ""
+  "prompt": "Night watch at the Tidewell kelp-forest tank bay, plain walls with no signs. 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt grins as he holds a white porcelain tile flat toward the viewer; on the tile lies a real iodine-stained leaf, mostly stained deep blue-black, with one straight pale golden-brown stripe across it where a foil strip had covered it. Beside him 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt makes a note on her slim teal tablet with a blank glowing screen. Behind them in the tall kelp tank the small golden spherical Organism glows warmer and brighter. Game-cinematic anime/game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no watermarks anywhere.",
+  "refs": [
+   "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
+   "/workspace/kia-round2/refs/ch04/ch04-s1-p01.webp",
+   "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
+  ],
+  "status": "approved",
+  "batch": 8,
+  "created_date": "2026-12-29",
+  "notes": "Try 2: {P} grins holding blue-black iodine-stained leaf with golden stripe on tile; Mira with blank tablet; Organism glowing; DFN. Stripe reads metallic gold (for review). Try 1 rejected (decorative gold-leaf look)."
  },
  {
   "slot_id": "ch04-s4-p01",
