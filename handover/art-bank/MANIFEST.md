@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **88 / 116** planned slots | Needs re-roll: **0**
+Updated: 2026-12-29 | Approved: **90 / 116** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -92,9 +92,9 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch05-s3-p06` | ch05 | V.3 | LAB | DFN | `assets/art/ch05/ch05-s3-p06.webp` | approved | 15 | Try 1: lit ribosome model with coral ribbon and folded teal protein; {P} holds bead strip grouped in threes; Mira with teal tablet; golden Organism in tray. |
 | `ch05-s4-p01` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p01.webp` | approved | 16 | Try 1: tray of over-bright glowing daughters with warm wisps; {P} and Mira look on; The Drain with ledger and wisps at the right. |
 | `ch05-s4-p02` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p02.webp` | approved | 16 | Try 1: Pip holds two dishes of different cells; two cylinders with identical white DNA spools; {P} compares spools; Mira sceptical. Sticky notes blank. |
-| `ch05-s4-p03` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p03.webp` | planned |  | Try 1 rejected (rendered as a physical glass-tube device with a helix and beads, not a floating split-view hologram of the repressor switch). Re-roll try 2 not run: image-generation limit reached this run. |
+| `ch05-s4-p03` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p03.webp` | approved | 16b | Approved on try 3: free-floating split-view hologram of the repressor switch above a flat projector disc (left: teal repressor clamped on the coral DNA; right: repressor lifted off with golden sugar beads). Try 2 rejected (hologram enclosed in a glass box). Eyeball: the right-half DNA is not distinctly brighter turquoise. |
 | `ch05-s4-p04` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p04.webp` | approved | 16 | Try 1: Jacob and Monod in white coats, flasks in a water bath, dishes of pale and blue-tinted colonies, teal bottle; HIST. Papers illegible scribble. |
-| `ch05-s4-p05` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p05.webp` | planned |  | Try 1 rejected (field notebook pages covered in handwriting-like script; spec requires no writing). Re-roll try 2 not run: image-generation limit reached this run. |
+| `ch05-s4-p05` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p05.webp` | approved | 16b | Approved on try 2: McClintock with speckled maize ears; notebook pages blank with pressed leaves and kernels, no writing. |
 | `ch05-s4-p06` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p06.webp` | approved | 16 | Try 2: pale cream colonies left, turquoise glowing colonies right; tray of four differently coloured daughter cells; {P} gestures, Mira attentive. Try 1 rejected (no daughter-cell tray). |
 | `ch06-open` | ch06 | Key Art | LAB | DFN | `assets/art/ch06/ch06-open.webp` | planned |  |  |
 | `ch06-close` | ch06 | Key Art | LAB | DAY | `assets/art/ch06/ch06-close.webp` | planned |  |  |

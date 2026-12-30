@@ -1683,10 +1683,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "Try 1 rejected (rendered as a physical glass-tube device with a helix and beads, not a floating split-view hologram of the repressor switch). Re-roll try 2 not run: image-generation limit reached this run.",
+  "status": "approved",
+  "batch": "16b",
+  "created_date": "2026-12-29",
+  "notes": "Approved on try 3: free-floating split-view hologram of the repressor switch above a flat projector disc (left: teal repressor clamped on the coral DNA; right: repressor lifted off with golden sugar beads). Try 2 rejected (hologram enclosed in a glass box). Eyeball: the right-half DNA is not distinctly brighter turquoise.",
   "characters": "{P}, Mira"
  },
  {
@@ -1723,10 +1723,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
-  "created_date": null,
-  "notes": "Try 1 rejected (field notebook pages covered in handwriting-like script; spec requires no writing). Re-roll try 2 not run: image-generation limit reached this run.",
+  "status": "approved",
+  "batch": "16b",
+  "created_date": "2026-12-29",
+  "notes": "Approved on try 2: McClintock with speckled maize ears; notebook pages blank with pressed leaves and kernels, no writing.",
   "characters": "Barbara McClintock"
  },
  {
