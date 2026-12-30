@@ -1,16 +1,98 @@
 {
- "queued_at": "2026-12-30 ET (round 26, final art round)",
- "approved_total": "367 / 367 (includes 4 placeholders)",
- "status": "Art bank complete. No slots remaining.",
- "placeholders": [
-  "ch11-s1-p02",
-  "ch11-s4-p06",
-  "ch13-s1-p01",
-  "fin-s2-p02"
- ],
- "optional_later": "Re-roll the 4 placeholders if wanted: fin-s2-p02 (Pip should trace a circle in the air, not point), ch11-s1-p02, ch11-s4-p06, ch13-s1-p01.",
- "unreviewed_tries": [],
- "spore_rule": "Spore is a glossy translucent blob with a smooth featureless surface, NO face, no eyes, no mouth; mood only through colour, glow and shape (Art Plan 11.12, round 24).",
- "art_notes_file": "build-log/ART-BANK-NOTES.md (append art notes here only; MORNING-REPORT.md is rewritten by the build job)",
- "jobs": []
+  "queued_at": "2026-12-30 ET (round 27)",
+  "approved_total": "367 / 367 bank slots, 0 placeholders (all 4 former placeholders re-rolled and replaced in batch 63). Plus 15 Ch I/II re-roll slots added as needs-reroll.",
+  "status": "Placeholder re-rolls done. Next: re-roll the flagged set below. Replace a current image only when the new try is clearly better.",
+  "rule": "Replace only when the new try is clearly better; otherwise keep the current image.",
+  "placeholders": [],
+  "flagged_reroll_set": {
+    "ch_xi_to_finale_eyeball": {
+      "ch11": [
+        "ch11-s1-p03",
+        "ch11-s2-p02",
+        "ch11-s3-p03",
+        "ch11-s3-p06",
+        "ch11-s4-p01",
+        "ch11-s4-p03",
+        "ch11-s4-p05"
+      ],
+      "ch12": [
+        "ch12-s2-p01",
+        "ch12-s2-p03",
+        "ch12-s2-p06",
+        "ch12-s3-p01",
+        "ch12-s3-thumb",
+        "ch12-s4-p01",
+        "ch12-s4-p06",
+        "ch12-s4-thumb",
+        "ch12-close"
+      ],
+      "ch13": [
+        "ch13-open",
+        "ch13-close",
+        "ch13-s1-thumb",
+        "ch13-sd1",
+        "ch13-s2-p03",
+        "ch13-s2-p04",
+        "ch13-s3-p02",
+        "ch13-s3-p04"
+      ],
+      "finale": [
+        "fin-close",
+        "fin-s1-p01",
+        "fin-s1-p02",
+        "fin-s1-p03",
+        "fin-s1-p04",
+        "fin-s2-p01",
+        "fin-s2-p03",
+        "fin-s2-p04",
+        "fin-s3-p02",
+        "fin-s3-p05",
+        "fin-s4-p03",
+        "fin-s4-p06"
+      ],
+      "note": "Ch XII also has a general eyeball: Mira sleeveless in several panels (sleeves plain, no patches)."
+    },
+    "ch_iii_to_x": [
+      "ch07-sd1",
+      "ch07-s4-p05",
+      "ch07-open",
+      "ch08-s2-p01",
+      "ch08-s3-p03",
+      "ch10-s4-p02",
+      "ch10-s2-p03",
+      "ch11-open",
+      "ch10-s4-p03",
+      "ch10-s4-p06",
+      "ch10-s2-p04",
+      "ch10-s3-p05"
+    ],
+    "ch_i_ii_queue": [
+      "ch01-s2-p05",
+      "ch01-s3-p02",
+      "ch01-s3-p04",
+      "ch01-s3-p05",
+      "ch02-s1-p01",
+      "ch02-s1-p07",
+      "ch02-s2-p01",
+      "ch02-s2-p06",
+      "ch02-s3-p01",
+      "ch02-s3-p05",
+      "ch02-s3-p08",
+      "ch02-s4-p01",
+      "ch02-s4-p04",
+      "ch02-s4-p06",
+      "ch02-s4-p08"
+    ],
+    "counts": {
+      "ch_xi_to_finale": 36,
+      "ch_iii_to_x": 12,
+      "ch_i_ii": 15,
+      "total": 63
+    }
+  },
+  "ch_i_ii_note": "Ch I/II art lives in the repo under assets/art/ch01 and ch02. Copies of the 15 current images are in the bank ready/assets/art/ch01 and ch02 as re-roll slots. The live app files are not touched by the art bank; wiring a replacement is a build decision.",
+  "unreviewed_tries": [],
+  "spore_rule": "Spore is a glossy translucent blob with a smooth featureless surface, NO face, no eyes, no mouth; mood only through colour, glow and shape (Art Plan 11.12, round 24).",
+  "art_notes_file": "build-log/ART-BANK-NOTES.md (append art notes here only; MORNING-REPORT.md is rewritten by the build job)",
+  "jobs": []
 }
