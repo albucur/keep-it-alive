@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **303 / 307** planned slots | Needs re-roll: **1** | Planned: **3** | Batch 51
+Updated: 2026-12-30 | Approved: **306 / 367** planned slots | Needs re-roll: **1** | Planned: **60** | Batch 52; Ch XIII + Finale slots added as planned
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -303,13 +303,73 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch12-s2-p06` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p06.webp` | approved | 50 | Approved try 1. Two-heart flasks on the bench; {P} smiles tapping a rhythm; Mira holds blank teal tablet. Eyeball: Mira looks neutral/serious rather than faintly approving. |
 | `ch12-s3-p01` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p01.webp` | approved | 51 | Approved try 3. Open savanna at night: leopard crouches in grass behind-left; the Organism, a translucent young antelope, stands with its back to the leopard, head turned right, unaware; dry twig at its hind flank; {P} and Mira watch behind a rail, worried. Eyeball: Organism reads as a young antelope; twig lies near rather than clearly touching the flank. |
 | `ch12-s3-p02` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p02.webp` | approved | 51 | Approved try 1. Pip holds cutaway eye model, gesturing broadly; {P} holds plain card with a black cross and a black dot, questioning; Mira raises an eyebrow. Pip sandy-brown hair, cream coat, sticky notes, teal waders. Clothing plain. |
-| `ch12-s3-p03` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p03.webp` | needs-reroll |  | Needs re-roll (round 22). Try 1: reflex path drawn on {P}'s own arm, no loop. Try 2: hologram path runs from fingertip to spinal cord and down the cord, but does not loop back out to the arm muscle. Tries in rejects/. |
+| `ch12-s3-p03` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p03.webp` | needs-reroll |  | Needs re-spec (round 23). Tries 1-4 all failed to draw the reflex loop: try 3 has a star patch on Mira and the path runs down the cord; try 4 bends the arm/cord into an odd hook with a single line. Re-spec as a scene (hand jerking back from a hot spot); app overlay draws the loop. |
 | `ch12-s3-p04` | ch12 | XII.3 | HIST | HIST | `assets/art/ch12/ch12-s3-p04.webp` | approved | 51 | Approved try 1. Muller (about 25, dark brown hair, clean-shaven, dark coat) eyes closed, fingertip pressing one closed eyelid; warm lamp; teal bottle; blank papers. |
 | `ch12-s3-p05` | ch12 | XII.3 | HIST | HIST | `assets/art/ch12/ch12-s3-p05.webp` | approved | 51 | Approved try 1. Paired scene: left Cajal (dark hair, full dark beard) at microscope with slides of faint branching cells; right Golgi (grey hair, grey beard) with slides of a denser dark network; teal bottle each side. |
 | `ch12-s3-p06` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p06.webp` | approved | 51 | Approved try 1. Eye model, reflex hammer and plain card with cross and dot on the bench; {P} smiles glancing sideways; Mira holds blank teal tablet, sleeveless plain. |
 | `ch12-s4-p01` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p01.webp` | approved | 51 | Approved try 1. Organism hesitates at the mouth of a sheltered rock hollow, open sand to the right; {P} and Mira lean in, concerned. Eyeball: glow flicker is subtle. |
-| `ch12-s4-p02` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p02.webp` | planned |  | Not approved (round 22 try 1): Mira has dark tattoo-like marks (circle, stars) on her bare upper arm; otherwise good (woodlice on damp side, Pip waving, {P} pointing). Re-roll with long sleeves / plain arms. Try in rejects/. |
-| `ch12-s4-p03` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p03.webp` | planned |  | Not approved (round 22 try 1): chick pecks a red spot on the glowing ground, not on a gull's bill; faint UI-like lines on the bench panel. Ring of stones is good. Try in rejects/. |
+| `ch12-s4-p02` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p02.webp` | approved | 52 | Approved try 2 (round 23). Pip waves a hand over the choice chamber; {P} points at woodlice gathered on the damp dark side, questioning; Mira arms crossed, unimpressed, long plain olive sleeves, no arm marks. |
+| `ch12-s4-p03` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p03.webp` | approved | 52 | Approved try 2 (round 23). Hologram: adult gull head with yellow bill and red spot, downy chick pecking at the red spot; ring of smooth stones on the right; {P} and Mira study it. Bench plain. |
 | `ch12-s4-p04` | ch12 | XII.4 | HIST | HIST | `assets/art/ch12/ch12-s4-p04.webp` | approved | 51 | Approved try 1. Tinbergen (light brown hair, clean-shaven, plain field jacket) lies low in 1950s dunes watching gull chicks peck the red spot on a cardboard gull-head model; teal flask. |
 | `ch12-s4-p05` | ch12 | XII.4 | HIST | HIST | `assets/art/ch12/ch12-s4-p05.webp` | approved | 51 | Approved try 1. Siffre (dark brown hair, short beard, plain caving clothes, helmet lamp) writes at a camp table in a canvas tent in the cave, camp bed nearby, no clock; teal flask; blank paper. |
-| `ch12-s4-p06` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p06.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s4-p06` | ch12 | XII.4 | LAB | DFN | `assets/art/ch12/ch12-s4-p06.webp` | approved | 52 | Approved try 1. Choice chamber with woodlice on the damp side; {P} smiles; Mira holds blank teal tablet. Eyeball: Mira looks serious rather than faintly approving. |
+| `ch13-open` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-open.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-close` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-close.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s1-thumb` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s1-thumb.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s2-thumb` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s2-thumb.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s3-thumb` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s3-thumb.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-sd1` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-sd1.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-sd2` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-sd2.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-sd3` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-sd3.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s1-p01` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s1-p01.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s1-p02` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s1-p02.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s1-p03` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s1-p03.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s1-p04` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-s1-p04.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s1-p05` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-s1-p05.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s1-p06` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s1-p06.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s2-p01` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s2-p01.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s2-p02` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s2-p02.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s2-p03` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s2-p03.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s2-p04` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-s2-p04.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s2-p05` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-s2-p05.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s2-p06` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s2-p06.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s3-p01` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s3-p01.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s3-p02` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s3-p02.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s3-p03` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s3-p03.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s3-p04` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-s3-p04.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s3-p05` | ch13 | XIII | HIST | HIST | `assets/art/ch13/ch13-s3-p05.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `ch13-s3-p06` | ch13 | XIII | LAB | DFN | `assets/art/ch13/ch13-s3-p06.webp` | planned |  | Planned round 23 from Art Plan §11.12; not yet painted. |
+| `fin-open` | fin | Finale | LAB | DFN | `assets/art/fin/fin-open.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-close` | fin | Finale | LAB | DAY | `assets/art/fin/fin-close.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s1-thumb` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s1-thumb.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s2-thumb` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s2-thumb.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s3-thumb` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s3-thumb.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s4-thumb` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s4-thumb.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-sd1` | fin | Finale | HIST | HIST | `assets/art/fin/fin-sd1.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-sd2` | fin | Finale | HIST | HIST | `assets/art/fin/fin-sd2.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-sd3` | fin | Finale | HIST | HIST | `assets/art/fin/fin-sd3.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-longnight` | fin | Finale | LAB | DFN | `assets/art/fin/fin-longnight.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s1-p01` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s1-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s1-p02` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s1-p02.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s1-p03` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s1-p03.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s1-p04` | fin | Finale | HIST | HIST | `assets/art/fin/fin-s1-p04.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s1-p05` | fin | Finale | HIST | HIST | `assets/art/fin/fin-s1-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s1-p06` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s1-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s2-p01` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s2-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s2-p02` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s2-p02.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s2-p03` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s2-p03.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s2-p04` | fin | Finale | HIST | HIST | `assets/art/fin/fin-s2-p04.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s2-p05` | fin | Finale | HIST | HIST | `assets/art/fin/fin-s2-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s2-p06` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s2-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s3-p01` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s3-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s3-p02` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s3-p02.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s3-p03` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s3-p03.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s3-p04` | fin | Finale | HIST | HIST | `assets/art/fin/fin-s3-p04.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s3-p05` | fin | Finale | HIST | HIST | `assets/art/fin/fin-s3-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s3-p06` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s3-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s4-p01` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s4-p01.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s4-p02` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s4-p02.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s4-p03` | fin | Finale | LAB | DFN | `assets/art/fin/fin-s4-p03.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s4-p04` | fin | Finale | HIST | HIST | `assets/art/fin/fin-s4-p04.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s4-p05` | fin | Finale | HIST | HIST | `assets/art/fin/fin-s4-p05.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
+| `fin-s4-p06` | fin | Finale | LAB | DAY | `assets/art/fin/fin-s4-p06.webp` | planned |  | Planned round 23 from Art Plan §11.13; not yet painted. |
