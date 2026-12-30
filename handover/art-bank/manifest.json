@@ -5557,10 +5557,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "needs-reroll",
-    "batch": null,
+    "status": "approved",
+    "batch": 49,
     "created_date": null,
-    "notes": "Needs re-roll after 2 tries (round 21): try 1 Mira has a star patch on her sleeve and the Organism is mid-stride; try 2 Mira still has a star patch on her sleeve, and the Organism is walking rather than frozen.",
+    "notes": "Approved try 3 (round 22). Savanna deck at night; Organism stands still, legs planted, frozen; predator shadow with toothed jaw on the sand; {P} and Mira alarmed. Mira in a sleeveless olive vest, plain, no patches.",
     "characters": "{P}, Mira"
   },
   {
@@ -5630,10 +5630,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s1-p05.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 49,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Hodgkin and Huxley (dark hair, clean-shaven, white coats) with intact squid in a dish, fine glass electrodes, plain wooden oscilloscope with one green curve, no knobs or markings; teal bottle; no papers.",
     "characters": "Alan Hodgkin, Andrew Huxley"
   },
   {
@@ -5650,10 +5650,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 49,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Frog-leg pair on brass hook and plain unmarked wooden ruler on the bench; {P} smiles, knees bent, arms out; Mira holds blank teal tablet, serious. Clothing plain.",
     "characters": "{P}, Mira"
   },
   {
@@ -5670,10 +5670,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 49,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Organism mid-stride with legs buckling, teal pulses along its body; {P} and Mira concerned. Eyeball: bones on the side bench; the lagging is subtle.",
     "characters": "{P}, Mira"
   },
   {
@@ -5691,10 +5691,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 49,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Pip presses two wire ends together with a spark; two flasks with small hearts joined by a tube; {P} doubtful; Mira unimpressed, arms crossed. Clothing plain.",
     "characters": "Pip, {P}, Mira"
   },
   {

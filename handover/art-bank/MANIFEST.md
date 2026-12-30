@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **286 / 307** planned slots | Needs re-roll: **1** | Planned: **20** | Batch 48
+Updated: 2026-12-30 | Approved: **291 / 307** planned slots | Needs re-roll: **0** | Planned: **16** | Batch 49
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -289,14 +289,14 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch12-sd1` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd1.webp` | approved | 47 | Approved try 2. Galvani (about 50, powdered grey wig, dark coat) with frog-leg pair on brass hook, electrostatic glass-disc machine with spark, candle, teal bottle; no papers; non-gory. |
 | `ch12-sd2` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd2.webp` | approved | 47 | Approved try 2. Loewi (about 48, dark hair, dark moustache, white coat) with two flasks joined by a tube, each holding a small heart, fine electrode; teal bottle; no papers. |
 | `ch12-sd3` | ch12 | Key Art | HIST | HIST | `assets/art/ch12/ch12-sd3.webp` | approved | 46 | Approved try 1. Tinbergen (light brown hair, clean-shaven, field jacket) crouching in dunes watching two downy gull chicks with an adult gull whose yellow bill has a red spot; teal flask; no text. |
-| `ch12-s1-p01` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p01.webp` | needs-reroll |  | Needs re-roll after 2 tries (round 21): try 1 Mira has a star patch on her sleeve and the Organism is mid-stride; try 2 Mira still has a star patch on her sleeve, and the Organism is walking rather than frozen. |
+| `ch12-s1-p01` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p01.webp` | approved | 49 | Approved try 3 (round 22). Savanna deck at night; Organism stands still, legs planted, frozen; predator shadow with toothed jaw on the sand; {P} and Mira alarmed. Mira in a sleeveless olive vest, plain, no patches. |
 | `ch12-s1-p02` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p02.webp` | approved | 48 | Approved try 2. Pip (sandy-brown hair, cream coat, sticky notes, teal waders) pours water through a glass tube into a model muscle; {P} holds the brass stand and points at the frog-leg pair; Mira raises an eyebrow. Clothing plain. Eyeball: {P} wears a sleeveless sand shirt rather than a vest. |
 | `ch12-s1-p03` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p03.webp` | approved | 47 | Approved try 1. {P} and Mira study a teal hologram of a neurone with bead-like myelin segments and a bright pulse along the axon; clothing plain; no labels. |
 | `ch12-s1-p04` | ch12 | XII.1 | HIST | HIST | `assets/art/ch12/ch12-s1-p04.webp` | approved | 48 | Approved try 2. Paired: Galvani (powdered grey wig) with pale frog-leg pair on brass hook and glass-disc machine; Volta (powdered grey hair) stacking a metal-disc battery pile; candles, teal bottles; no papers. |
-| `ch12-s1-p05` | ch12 | XII.1 | HIST | HIST | `assets/art/ch12/ch12-s1-p05.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s1-p06` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p06.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s2-p01` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p01.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s2-p02` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p02.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s1-p05` | ch12 | XII.1 | HIST | HIST | `assets/art/ch12/ch12-s1-p05.webp` | approved | 49 | Approved try 1. Hodgkin and Huxley (dark hair, clean-shaven, white coats) with intact squid in a dish, fine glass electrodes, plain wooden oscilloscope with one green curve, no knobs or markings; teal bottle; no papers. |
+| `ch12-s1-p06` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p06.webp` | approved | 49 | Approved try 1. Frog-leg pair on brass hook and plain unmarked wooden ruler on the bench; {P} smiles, knees bent, arms out; Mira holds blank teal tablet, serious. Clothing plain. |
+| `ch12-s2-p01` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p01.webp` | approved | 49 | Approved try 1. Organism mid-stride with legs buckling, teal pulses along its body; {P} and Mira concerned. Eyeball: bones on the side bench; the lagging is subtle. |
+| `ch12-s2-p02` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p02.webp` | approved | 49 | Approved try 1. Pip presses two wire ends together with a spark; two flasks with small hearts joined by a tube; {P} doubtful; Mira unimpressed, arms crossed. Clothing plain. |
 | `ch12-s2-p03` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p03.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
 | `ch12-s2-p04` | ch12 | XII.2 | HIST | HIST | `assets/art/ch12/ch12-s2-p04.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
 | `ch12-s2-p05` | ch12 | XII.2 | HIST | HIST | `assets/art/ch12/ch12-s2-p05.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
