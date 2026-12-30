@@ -1,0 +1,26 @@
+{
+  "chapter": 13,
+  "name": "Chapter XIII · The Arms Race",
+  "checks": [
+    {
+      "id": "r1-stomach-ph",
+      "expr": "2",
+      "expected": 2
+    },
+    {
+      "id": "r2-secondary-fold-boost",
+      "expr": "1000 / 100",
+      "expected": 10
+    },
+    {
+      "id": "r3-zone-area-d20",
+      "expr": "round(pi * 10**2, 2)",
+      "expected": 314.16
+    },
+    {
+      "id": "r3-zone-ratio-24-vs-14",
+      "expr": "round((12**2) / (7**2), 2)",
+      "expected": 2.94
+    }
+  ]
+}
