@@ -2,7 +2,7 @@
 
 > Taking over with no context? Start at `README.md` (START HERE section), then `START-HERE.md`, `WORKFLOW-RULES.md`, `docs/HANDOVER.md`, `docs/OWNER-RULES-LEDGER.md`, and the Master Script and Art Plan in `docs/plans/`.
 
-**Updated:** 2026-12-30 (America/New_York) · **Branch `build` (unpublished):** v2.14 (Chapter VIII · The Merger 100% complete — hub, Shifts VIII.1–VIII.3 with 18 dedicated story panels + vector SVG Animal-vs-Plant cell-comparison monitor overlay on `ch08-close` & `m3` P06, 3 zero-scroll Wet Labs, 3 Field Trials, 10 LIFE CODE cards [100 total], 3 Specimen Drawer records [24 total], 28 MIRA ASKS items, 26 approved WebP art assets, `kia-v2-14` / 505 SW PRE entries; next up: Chapter IX · The Tree of Life). **Branch `main` (live GitHub Pages):** v2.8 (untouched until full course build completes).
+**Updated:** 2026-12-30 (America/New_York) · **Branch `build` (unpublished):** v2.15 (Chapter IX · The Tree of Life 100% complete — hub, Shifts IX.1–IX.4 with 24 dedicated story panels + vector SVG overlays for all Ch IX manifest overlay slots, 4 zero-scroll Wet Labs, 4 Field Trials, 12 LIFE CODE cards [112 total], 3 Specimen Drawer records [27 total], 28 MIRA ASKS items, 33 approved WebP art assets, `kia-v2-15` / 558 SW PRE entries; next up: Chapter X · Too Big to Breathe). **Branch `main` (live GitHub Pages):** v2.8 (untouched until full course build completes).
 **Previous:** v2.8 (Chapter III · Power Plant — core Shifts III.1–III.4, zero-scroll Wet Labs, MIRA ASKS, Specimen Drawer, and key art) · previous v2.7 (Chapter II complete) · service-worker cache kia-v2-8.
 **Live:** https://albucur.github.io/keep-it-alive/ (repo albucur/keep-it-alive, GitHub Pages from main root).
 **Previous live build:** v2.7 (cache kia-v2-7).
