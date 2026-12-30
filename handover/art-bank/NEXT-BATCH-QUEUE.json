@@ -1,16 +1,60 @@
 {
-  "queued_at": "2026-12-30 ET",
-  "reason": "Round 11 used 11 image generations, all approved. Chapter VIII is 26/26 and the bank is 175/175 planned slots. Round 11 stopped at its step limit before the Chapter IX specs were written.",
-  "jobs": [],
+  "queued_at": "2026-12-30 ET (round 13)",
+  "reason": "Round 13 reconciled the round-12 mid-batch tries and pushed them as Batch 30 (14 Chapter IX slots approved, ch08-s1-p02 Pip outfit re-roll landed). Round 13 hit its step limit before generating any new images, so no new tries exist.",
+  "approved_total": "189 / 208",
+  "unreviewed_tries": [],
+  "jobs": [
+    {
+      "slot": "ch09-s3-thumb",
+      "status": "needs-reroll",
+      "tries_used": 2,
+      "next_try": 3,
+      "note": "Try 1: giant glowing ciliates, not a microscope view. Try 2: circular eyepiece vignette and a starfish. Retry 3 with an edge-to-edge microscope field of a pond-water drop: slipper-shaped ciliates with fine hair fringes, amoeba with pseudopods, glassy diatoms, tiny rod bacteria; no starfish, no circular vignette, no faces. Prompt in /workspace/kia-round12/prompts9.json."
+    },
+    {
+      "slots": [
+        "ch09-s2-p01",
+        "ch09-s2-p02",
+        "ch09-s2-p03",
+        "ch09-s2-p04",
+        "ch09-s2-p05",
+        "ch09-s2-p06"
+      ],
+      "status": "planned",
+      "tries_used": 0
+    },
+    {
+      "slots": [
+        "ch09-s3-p01",
+        "ch09-s3-p02",
+        "ch09-s3-p03",
+        "ch09-s3-p04",
+        "ch09-s3-p05",
+        "ch09-s3-p06"
+      ],
+      "status": "planned",
+      "tries_used": 0
+    },
+    {
+      "slots": [
+        "ch09-s4-p01",
+        "ch09-s4-p02",
+        "ch09-s4-p03",
+        "ch09-s4-p04",
+        "ch09-s4-p05",
+        "ch09-s4-p06"
+      ],
+      "status": "planned",
+      "tries_used": 0
+    }
+  ],
   "next_steps": [
-    "Write Chapter IX (The Tree of Life) specs as Art Plan §11.8 from Master Script lines ~1234-1358, same format as §11.7, overlay rule §11.1(5) from the start. Chapter IX has FOUR Shifts (IX.1 The Grinder's Ledger, IX.2 Splitting Lineages, IX.3 Three Domains and the Small, IX.4 Fungi, Plants, Animals), so 33 slots: open, close, 4 thumbs, 3 Specimen Drawer plates, 24 story panels. Paths assets/art/ch09/...",
-    "Discovery Story rule: p04-p05 take the stories not already on the chapter's Specimen Drawer plate when a Shift lists more than two. IX.1 lists 3 (Wallace & Darwin; Hardy & Weinberg/Punnett; Kettlewell); IX.2 lists 2 (Grants; Darwin's 1837 tree sketch); IX.3 lists 4 (Woese & Fox; Redi; Spallanzani; Pasteur); IX.4 lists 2 (Linnaeus; Whittaker). §5.9 Discovery File subjects: IX.1 Wallace and Darwin 1858, Hardy and Punnett 1908; IX.2 the Grants; IX.3 Woese and Fox 1977, Redi/Spallanzani/Pasteur; IX.4 Linnaeus, bonus Whittaker. Decide the 3 SD plates so every Shift's panels fit; IX.3 has 4 stories for 2 panels + needs an SD plate to absorb the extras (e.g. sd3 = spontaneous-generation trio as one plate, panels = Woese & Fox + ...). Record the decision in §11.8.",
-    "Charlie debuts in IX as a kindly naturalist translucent teal hologram; no Charlie model sheet exists yet, so lock his look in §11.8 (state hair colour, never blue). The Grinder: stern coach, stopwatch, carved-stone face, shown mostly through effects. Hidden tardigrade: in the pond-water sample at the microscope station in ch09-open.",
-    "Closing art shows a branching diagram filled with painted specimens: keep it wordless (no labels), per the no-text rule.",
-    "Add manifest entries and a docs-only CHANGES.md note, run secret_scan, commit and push BEFORE painting; then paint key art/thumbs/Specimen Drawer first."
+    "Paint ch09-s3-thumb try 3 plus Shift IX.2 panels (prompts ready in /workspace/kia-round12/prompts9.json), review, save, push as Batch 31.",
+    "Then Shifts IX.3 and IX.4 panels (Batch 32), completing Chapter IX (33 slots).",
+    "Then write Chapter X (Too Big to Breathe) specs as Art Plan section 11.9 (overlay rule, reuse Charlie/Grinder locks, slot count by Shift count) and push BEFORE painting.",
+    "Pip outfit mismatches to list for Alex (no re-roll unless asked): ch07-s2-p02, ch07-s3-p02, ch07-s4-p02 (teal-and-cream jacket over mustard sweater, glasses); ch08-s2-p02 and ch08-s3-p02 (correct cream coat and teal waders, but wearing glasses)."
   ],
   "notes": [
-    "Pip per refs/: messy sandy-brown hair, oversized cream lab coat over teal waders, blank sticky notes. Older Ch VIII manifest prompts wrongly said curly brown hair and a teal-and-cream jacket; use the refs description.",
-    "ch08-close re-spec (from behind, no screens) worked on the first try."
+    "Round-12 tries in /workspace/kia-round12/ are all archived in the store (originals/ch09/, originals/ch08-s1-p02.jpg, rejects/). ch09 originals live in originals/ch09/."
   ]
 }
