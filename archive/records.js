@@ -137,4 +137,50 @@ window.KIA_RECORDS = [
   "hook": "Mira: “Life isn’t magic outside chemistry. It’s chemistry with very good management.”",
   "status": ""
  }
+,
+ {
+  "id": "sd-van-helmont",
+  "gate": "i1",
+  "unlock": "after Shift IV.1",
+  "type": "SPECIMEN RECORD · IV.1",
+  "title": "Van Helmont’s Five-Year Willow (1648)",
+  "thumb": "assets/art/ch04/ch04-sd1.webp",
+  "body": [
+   "Jan Baptist van Helmont weighed 200 pounds of oven-dried soil, planted a 5-pound willow shoot in an earthen pot, covered the soil against dust, and watered it for five years.",
+   "When he weighed everything again, the willow had gained about 164 pounds while the dried soil had lost only about 2 ounces. Soil was not the tree’s food.",
+   "Van Helmont concluded the new wood came solely from water — half right. Nobody yet knew air held carbon dioxide, the invisible carbon supply that builds most of a plant’s dry mass."
+  ],
+  "hook": "Mira: “Measure carefully and you still only catch what you know to weigh. Air was the missing half.”",
+  "status": ""
+ },
+ {
+  "id": "sd-ingenhousz",
+  "gate": "i2",
+  "unlock": "after Shift IV.2",
+  "type": "SPECIMEN RECORD · IV.2",
+  "title": "Jan Ingenhousz’s Sunlit Pondweed (1779)",
+  "thumb": "assets/art/ch04/ch04-sd2.webp",
+  "body": [
+   "Building on Priestley’s mint-in-a-jar clue, Dutch physician Jan Ingenhousz spent the summer of 1779 running hundreds of submerged-leaf trials in sunlit and shaded glass jars.",
+   "Only the green parts of plants streamed bubbles of oxygen — and only while sunlight hit them. In darkness, the same plants spoiled the air by respiring just like animals.",
+   "A century later Engelmann used oxygen-seeking bacteria on Spirogyra to show red and blue light drive the bubbles, and in 1941 Ruben and Kamen’s ¹⁸O tracer proved the oxygen comes from splitting water."
+  ],
+  "hook": "Mira: “Sun on green tissue makes oxygen. Turn off the sun and the plant is back on The Drain’s ledger.”",
+  "status": ""
+ },
+ {
+  "id": "sd-calvin-benson",
+  "gate": "i3",
+  "unlock": "after Shift IV.3",
+  "type": "SPECIMEN RECORD · IV.3",
+  "title": "Calvin & Benson’s Lollipop Vessel (1940s–50s)",
+  "thumb": "assets/art/ch04/ch04-sd3.webp",
+  "body": [
+   "To catch carbon mid-journey from CO₂ into sugar, Melvin Calvin and Andrew Benson grew green algae in a thin, flat glass disc they called the ‘lollipop’ so light hit every cell evenly.",
+   "They injected a pulse of radioactive ¹⁴CO₂, then dropped the algae into boiling alcohol after just seconds to freeze every reaction in place, separating the labelled compounds by paper chromatography.",
+   "By shortening the exposure to a few seconds, they traced the cyclic pathway of carbon fixation — earning the 1961 Nobel Prize in Chemistry."
+  ],
+  "hook": "Mira: “Light charges the battery; the Calvin cycle spends it to build sugar out of thin air.”",
+  "status": ""
+ }
 ];

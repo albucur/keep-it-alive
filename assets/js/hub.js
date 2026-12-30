@@ -26,6 +26,12 @@
     { id: 'h3', n: 3, title: 'The Proton Dam', thumb: 'ch03-s3-thumb', sub: 'Mitchell and Glynn House' },
     { id: 'h4', n: 4, title: 'Running on Empty', thumb: 'ch03-s4-thumb', sub: 'Pasteur and Buchner' }
   ];
+  var SH4 = [
+    { id: 'i1', n: 1, title: 'Where Does the Tree Come From?', thumb: 'ch04-s1-thumb', sub: 'Van Helmont and Sachs' },
+    { id: 'i2', n: 2, title: 'Splitting Water', thumb: 'ch04-s2-thumb', sub: 'Ingenhousz and Engelmann' },
+    { id: 'i3', n: 3, title: 'Building Sugar', thumb: 'ch04-s3-thumb', sub: 'Hill, Calvin and Benson' },
+    { id: 'i4', n: 4, title: 'Plumbing Without a Pump', thumb: 'ch04-s4-thumb', sub: 'Dixon, Joly and Darwin' }
+  ];
   var sel = 0;
   function $(s) { return document.querySelector(s); }
   function stars(n) { return '<span class="stars" aria-label="' + n + ' of 3 stars">' + '★★★'.slice(0, n) + '<span class="off">' + '★★★'.slice(n) + '</span></span>'; }
@@ -36,14 +42,21 @@
   function list() {
     var host = $('#hub-list'), done = K.chapterDone();
     host.innerHTML = CH.map(function (c, i) {
-      var state = i === 0 ? (done ? '<span class="stable">✓ STABLE</span>' : '<span class="next-chip">NEXT</span>') : i === 1 && K.chapter2Open() ? (K.chapter2Done() ? '<span class="stable">✓ STABLE</span>' : (done || K.preview()) ? '<span class="next-chip">NEXT</span>' : '<span class="sealed">SEALED</span>') : i === 2 && K.chapter3Open() ? (K.chapter3Done() ? '<span class="stable">✓ STABLE</span>' : (K.chapter2Done() || K.preview()) ? '<span class="next-chip">NEXT</span>' : '<span class="sealed">SEALED</span>') : '<span class="sealed">SEALED</span>';
+      var state = i === 0 ? (done ? '<span class="stable">✓ STABLE</span>' : '<span class="next-chip">NEXT</span>') : i === 1 && K.chapter2Open() ? (K.chapter2Done() ? '<span class="stable">✓ STABLE</span>' : (done || K.preview()) ? '<span class="next-chip">NEXT</span>' : '<span class="sealed">SEALED</span>') : i === 2 && K.chapter3Open() ? (K.chapter3Done() ? '<span class="stable">✓ STABLE</span>' : (K.chapter2Done() || K.preview()) ? '<span class="next-chip">NEXT</span>' : '<span class="sealed">SEALED</span>') : i === 3 && K.chapter4Open() ? (K.chapter4Done() ? '<span class="stable">✓ STABLE</span>' : (K.chapter3Done() || K.preview()) ? '<span class="next-chip">NEXT</span>' : '<span class="sealed">SEALED</span>') : '<span class="sealed">SEALED</span>';
       return '<button type="button" class="ch-row' + (i === 0 && !done ? ' is-next' : '') + '" data-ch="' + i + '" aria-pressed="' + (i === sel) + '"><span class="ch-no">' + (c[0] === 'Finale' ? 'FINALE' : 'CHAPTER ' + c[0]) + '</span><span class="ch-name">' + c[1] + '</span>' + state + '</button>';
     }).join('');
     host.querySelectorAll('.ch-row').forEach(function (b) { b.onclick = function () { sel = +b.getAttribute('data-ch'); var y = host.scrollTop; list(); host.scrollTop = y; detail(); }; });
   }
   function detail() {
     var c = CH[sel], host = $('#hub-detail'), h;
-    if (sel === 2 && K.chapter3Open()) {
+    if (sel === 3 && K.chapter4Open()) {
+      var nx4 = SH4.filter(function (s) { return !K.lessonDone(s.id); })[0], done4 = K.chapter4Done();
+      h = '<div class="ch-hero"><img src="assets/art/ch04/' + (done4 ? 'ch04-close' : 'ch04-open') + '.webp" alt="' + (done4 ? 'Chapter IV closing art: dusk over kelp tank with cutaway leaf, glowing chloroplasts, pondweed bubbles, and xylem tubes' : 'Chapter IV opening art: sunlit kelp-forest tank at midday with pondweed funnel and {P} holding a leaf to the light') + '" width="1152" height="864"><div><div class="sh-kicker">CHAPTER IV</div><h2>Catching Light</h2><p class="sh-muted">Air into wood, splitting water, building sugar, and plumbing without a pump.</p>' + (done4 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
+        SH4.map(function (s) {
+          var open = K.lessonOpen(s.id), l = K.les(s.id), isNext = nx4 && nx4.id === s.id;
+          return '<a class="shift-card' + (isNext ? ' is-next hub-next' : '') + (open ? '' : ' locked') + '" data-shift="' + s.id + '" data-board="Open Shift ' + s.n + ': ' + s.title + '."' + (open ? ' href="chapters/ch4/' + s.id + '/index.html?from=hub"' : ' aria-disabled="true"') + '><img src="assets/art/ch04/' + s.thumb + '.webp" alt="" width="1152" height="864"><span class="sh-kicker">SHIFT ' + s.n + '</span><b>' + s.title + '</b><span class="sh-muted">' + s.sub + '</span><span class="card-state">' + (K.lessonDone(s.id) ? '<span class="stable">✓ STABLE</span> ' : isNext ? '<span class="next-chip">NEXT</span> ' : open ? '' : 'SEALED ') + stars(l.toy.stars) + '</span></a>';
+        }).join('') + '</div><div class="hub-row"><a class="btn' + (done4 ? ' teal hub-next' : '') + '" data-board="Chapter Rounds: MIRA ASKS is open." href="chapters/ch4/ride.html?from=hub">MIRA ASKS · ROUNDS</a><a class="btn ghost" href="chapters/ch4/index.html?from=hub">CHAPTER IV PAGE</a></div>';
+    } else if (sel === 2 && K.chapter3Open()) {
       var nx3 = SH3.filter(function (s) { return !K.lessonDone(s.id); })[0], done3 = K.chapter3Done();
       h = '<div class="ch-hero"><img src="assets/art/ch03/' + (done3 ? 'ch03-close' : 'ch03-open') + '.webp" alt="' + (done3 ? 'Chapter III closing art: glowing mitochondrion cutaway with spinning ATP synthase turbines while The Drain frowns at his ledger' : 'Chapter III opening art: deep-vent sub-bay with respirometer, yeast flasks and The Drain holding his ledger') + '" width="1152" height="864"><div><div class="sh-kicker">CHAPTER III</div><h2>Power Plant</h2><p class="sh-muted">Slow fire, ATP, the proton dam and running on empty.</p>' + (done3 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
         SH3.map(function (s) {
@@ -71,7 +84,7 @@
   }
   function drawers() {
     var n = records().filter(function (r) { return K.lessonDone(r.gate) || K.preview(); }).length;
-    var allSh = SH.concat(SH2, SH3);
+    var allSh = SH.concat(SH2, SH3, SH4);
     var files = allSh.filter(function (s) { return K.lessonDone(s.id) || K.preview(); }).length;
     var D = [['code', 'LIFE CODE', cardCount() + ' / ' + KIA_DECK.cards.length + ' cards'], ['slides', 'Living Slides', '4 slides'], ['files', 'Discovery Files', files + ' / ' + allSh.length + ' files'], ['drawer', 'Specimen Drawer', n + ' / ' + records().length + ' records'], ['notes', '<span class="p-name">{P}</span>’s Lab Notes', K.stars() + ' / ' + (6 * allSh.length) + ' stars']];
     $('#hub-drawers').innerHTML = D.map(function (d) { return '<button type="button" class="drawer" data-drawer="' + d[0] + '"><b>' + S.fill(d[1]) + '</b><span>' + d[2] + '</span></button>'; }).join('');
@@ -88,12 +101,13 @@
       var rows = SH.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT ' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch1/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       rows += SH2.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT II.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch2/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       rows += SH3.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT III.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch3/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
+      rows += SH4.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT IV.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch4/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       S.popup({ kicker: 'LIBRARY', title: 'Discovery Files', html: rows });
     }
     if (k === 'notes') notes();
   }
   function notes() {
-    var rows = SH.map(function (s) { var l = K.les(s.id); return '<tr><td>Shift ' + s.n + ' · ' + s.title + '</td><td>Wet Lab ' + stars(l.toy.stars) + '</td><td>Field Trial ' + stars(l.field.stars) + '</td></tr>'; }).join('') + SH2.map(function (s) { var l = K.les(s.id); return '<tr><td>Shift II.' + s.n + ' · ' + s.title + '</td><td>Wet Lab ' + stars(l.toy.stars) + '</td><td>Field Trial ' + stars(l.field.stars) + '</td></tr>'; }).join('') + SH3.map(function (s) { var l = K.les(s.id); return '<tr><td>Shift III.' + s.n + ' · ' + s.title + '</td><td>Wet Lab ' + stars(l.toy.stars) + '</td><td>Field Trial ' + stars(l.field.stars) + '</td></tr>'; }).join('');
+    var rows = SH.map(function (s) { var l = K.les(s.id); return '<tr><td>Shift ' + s.n + ' · ' + s.title + '</td><td>Wet Lab ' + stars(l.toy.stars) + '</td><td>Field Trial ' + stars(l.field.stars) + '</td></tr>'; }).join('') + SH2.map(function (s) { var l = K.les(s.id); return '<tr><td>Shift II.' + s.n + ' · ' + s.title + '</td><td>Wet Lab ' + stars(l.toy.stars) + '</td><td>Field Trial ' + stars(l.field.stars) + '</td></tr>'; }).join('') + SH3.map(function (s) { var l = K.les(s.id); return '<tr><td>Shift III.' + s.n + ' · ' + s.title + '</td><td>Wet Lab ' + stars(l.toy.stars) + '</td><td>Field Trial ' + stars(l.field.stars) + '</td></tr>'; }).join('') + SH4.map(function (s) { var l = K.les(s.id); return '<tr><td>Shift IV.' + s.n + ' · ' + s.title + '</td><td>Wet Lab ' + stars(l.toy.stars) + '</td><td>Field Trial ' + stars(l.field.stars) + '</td></tr>'; }).join('');
     var p = S.popup({ kicker: 'LAB NOTEBOOK', title: '<span class="p-name">{P}</span>’s Lab Notes', html: '<form class="name-form"><label for="p-name">Your name</label><input id="p-name" class="inp" maxlength="14" autocomplete="off"><button type="submit" class="btn teal">SAVE NAME</button></form><table class="notes-table">' + rows + '</table><div class="hub-row"><button type="button" class="btn ghost" data-save>SAVE / RESTORE</button></div><p class="sh-muted sh-ver">Keep It Alive · build ' + S.build + ' · works offline once loaded · progress stays on this device</p>' });
     var inp = p.body.querySelector('input'); inp.value = S.player();
     p.body.querySelector('form').onsubmit = function (e) { e.preventDefault(); S.setPlayer(inp.value); location.reload(); };

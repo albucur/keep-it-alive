@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>IV.3 Building Sugar · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch4 i3">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER IV</a>
+<div class="tb-title"><small>IV.3 · CHAPTER IV · CATCHING LIGHT</small>Building Sugar</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "i3",
+ "idx": 3,
+ "ch": 4,
+ "code": "IV.3",
+ "title": "Building Sugar",
+ "anchor": "Hill (1937), Calvin & Benson (1940s–50s)",
+ "crisis": "Oxygen is online, yet sugar stores still read zero. Pip claims leaves make sugar with or without light. SUGAR: 0.",
+ "nextLabel": "IV.4 · Plumbing Without a Pump",
+ "toy": {
+  "name": "STARCH TEST ON LEAVES",
+  "goal": "Destarch a plant, apply a foil stencil in light, strip chlorophyll in warm ethanol, and stain with iodine to prove light-dependent starch formation.",
+  "fail": "Skipping destarching leaves old starch everywhere; skipping ethanol leaves the blade too green to read iodine.",
+  "controls": "Set DESTARCH (h), toggle FOIL STENCIL, LIGHT (h), ETHANOL BATH, and IODINE, then RUN and LOCK IN.",
+  "constraints": "Clean stencil test requires ≥ 24 h dark destarch, foil on, ≥ 4 h light, ethanol ON, iodine ON.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Clean foil-stencil proof",
+    "goal": "Destarch ≥ 24 h, keep FOIL ON, expose ≥ 4 h light, run ETHANOL + IODINE so only lit tissue turns blue-black."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Catch the undestarched trap",
+    "goal": "Set DESTARCH to 0 h and RUN to see why old starch stains even under the foil."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Test limiting factors",
+    "goal": "Toggle CO₂ LOW under bright light and verify starch production plateaus despite full light."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Skip the ethanol bath",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Turn ETHANOL OFF and RUN to see why chlorophyll masks the iodine stain."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "NO ETHANOL BATH",
+   "what": "Without warm ethanol stripping chlorophyll, the dark green leaf masks the blue-black iodine contrast."
+  }
+ },
+ "field": {
+  "name": "LIMITING FACTORS TRACE",
+  "setting": "Kelp bay greenhouse console. Bright light is maxed out, yet oxygen and sugar output have flattened.",
+  "goal": "Read the plateau rate, calculate total O₂ produced over a timed run, and diagnose the active limiting factor.",
+  "controls": "Enter both values, pick the limiting factor, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Just add more lamps!” Mira: “When CO₂ is empty, ten more lamps buy you nothing.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v4.3",
+  "title": "Sugar Online. Starch Stained.",
+  "entries": [
+   {
+    "tag": "CALVIN CYCLE",
+    "t": "ATP & NADPH from light reactions fix CO₂ into sugar in the chloroplast stroma."
+   },
+   {
+    "tag": "STARCH PROOF",
+    "t": "Destarch → foil stencil → light → hot ethanol → iodine: blue-black only where light fell."
+   },
+   {
+    "tag": "LIMITING FACTORS",
+    "t": "Rate plateaus at the scarcest input (light, CO₂, or temperature)."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Move water to the canopy without a heart or pump (IV.4)."
+   }
+  ],
+  "online": {
+   "card": "CARBON & STARCH · ONLINE",
+   "on": "Iodine starch assay; Calvin cycle; limiting-factor diagnosis.",
+   "off": "Cohesion–tension xylem plumbing & stomatal regulation.",
+   "next": "IV.4 · Plumbing Without a Pump"
+  }
+ },
+ "cards": [
+  "carbon-fixation",
+  "limiting-factors"
+ ],
+ "prev": "../i2/index.html",
+ "next": "../i4/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

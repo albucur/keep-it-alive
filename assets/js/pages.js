@@ -62,11 +62,23 @@
       });
       sec.appendChild(g); host.appendChild(sec);
     });
+    LES4.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id);
+      var sec = el('section', ''); sec.innerHTML = '<h2 style="margin-top:1.2rem">' + l.code + ' · ' + l.title + '</h2>';
+      var g = el('div', 'grid');
+      [['toy', 'WET LAB', l.toy, s.toy.stars], ['field', 'FIELD TRIAL', l.field, s.field.stars]].forEach(function (x) {
+        var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (x[3] ? ' done' : ''));
+        if (open) a.href = R + 'chapters/ch4/' + l.id + '/index.html?from=toys#' + x[0]; else a.setAttribute('aria-disabled', 'true');
+        a.innerHTML = '<span class="t-badge">' + (open ? x[1] : 'SEALED') + '</span><span class="t-code">' + ico(x[0]) + l.code + ' · ' + x[1] + '</span><span class="t-title">' + x[2] + '</span>' + stars(x[3]);
+        g.appendChild(a);
+      });
+      sec.appendChild(g); host.appendChild(sec);
+    });
   }
   function checkrides() {
-    var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides');
+    var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['IV · Catching Light', 'V · The Code and the Copy', 'VI · Splitting and Shuffling', 'VII · Packets, Not Paint', 'VIII · The Merger', 'IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['V · The Code and the Copy', 'VI · Splitting and Shuffling', 'VII · Packets, Not Paint', 'VIII · The Merger', 'IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -172,10 +184,50 @@
     }
     drawer(document.getElementById('drawer'), true);
   }
+  var LES4 = [
+    { id: 'i1', code: 'IV.1', title: 'Where Does the Tree Come From?', anchor: 'Van Helmont & Sachs (1648–1860s)', toy: 'LEAF SECTION MICROSCOPE', field: 'WILLOW CARBON AUDIT', blurb: 'A tree is mostly air rebuilt with sunlight; chloroplasts crowd the lit upper leaf.' },
+    { id: 'i2', code: 'IV.2', title: 'Splitting Water', anchor: 'Ingenhousz & Engelmann (1779–1941)', toy: 'CHROMATOGRAPHY & LEAF DISKS', field: 'ACTION SPECTRUM BENCH', blurb: 'Oxygen comes from water; chlorophyll absorbs red and blue and reflects green.' },
+    { id: 'i3', code: 'IV.3', title: 'Building Sugar', anchor: 'Hill, Calvin & Benson (1937–1950s)', toy: 'STARCH TEST ON LEAVES', field: 'LIMITING FACTORS TRACE', blurb: 'Light charges the carriers; carbon fixation builds sugar and stores starch.' },
+    { id: 'i4', code: 'IV.4', title: 'Plumbing Without a Pump', anchor: 'Dixon, Joly & Darwin (1880–1928)', toy: 'POTOMETER & STOMATA PEEL', field: 'SAVANNA LEAF DESIGN', blurb: 'Cohesion–tension pulls water up xylem; stomata balance CO₂ intake and water loss.' }
+  ];
+  function rideTile4(host, from) {
+    var open = K.tierOpen('tide', 4), st = K.state.ride4 || {};
+    var t = el('div', 'tile' + (open ? '' : ' locked') + (K.state.viable4 ? ' done' : ''));
+    var chips = TIERS.map(function (x) {
+      var cloaked = x[0] === 'vent' && !K.tierOpen('vent', 4);
+      var s = st[x[0]] && st[x[0]].cleared ? ' ✓' : K.tierOpen(x[0], 4) ? '' : ' · sealed';
+      return '<span class="chip ' + (st[x[0]] && st[x[0]].cleared ? 'teal' : '') + '">' + (cloaked ? '? · CLOAKED' : x[1] + s) + '</span>';
+    }).join(' ');
+    t.innerHTML = '<span class="t-badge">' + (K.state.viable4 ? 'STABLE ✓' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('ride') + 'MIRA ASKS</span><span class="t-title">Chapter IV · Catching Light</span>' +
+      '<span class="t-sub">Tide Pool, then Reef, then Savanna Deck. Feed the Tank on light.</span><div class="row gap" style="margin:.3rem 0">' + chips + '</div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch4/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all four Shifts)</p>');
+    host.appendChild(t);
+  }
+  function ch4() {
+    var host = document.getElementById('lessons');
+    LES4.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="shift-thumb" src="../../assets/art/ch04/ch04-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864" loading="lazy"><span class="t-badge">' + (done ? 'DONE' : open ? 'OPEN' : 'SEALED') + '</span><span class="t-code">' + ico('story') + l.code + ' · ' + l.anchor + '</span><span class="t-title">' + l.title + '</span><span class="t-sub">' + l.blurb + '</span><span class="t-sub">WET LAB ' + stars(s.toy.stars) + ' · FIELD ' + stars(s.field.stars) + '</span>';
+      host.appendChild(a);
+    });
+    rideTile4(document.getElementById('ride'), '');
+    var hero = document.getElementById('ch-hero-art'), chDone = K.chapter4Done();
+    if (hero) { hero.src = '../../assets/art/ch04/' + (chDone ? 'ch04-close' : 'ch04-open') + '.webp'; hero.alt = chDone ? 'Chapter IV closing art: dusk over the kelp tank with cutaway leaf, glowing chloroplasts, pondweed bubbles, and xylem tubes' : 'Chapter IV opening art: sunlit kelp-forest tank at midday with pondweed funnel and {P} holding a leaf to the light'; }
+    var close = document.getElementById('ch-close');
+    if (close) {
+      close.hidden = false;
+      close.innerHTML = chDone
+        ? '<img src="../../assets/art/ch04/ch04-close.webp" alt="Chapter IV closing art: dusk over the kelp tank with glowing chloroplasts, pondweed oxygen bubbles, and xylem tubes" width="1152" height="864"><div><div class="sh-kicker">CHAPTER IV · CLOSING</div><h2>It eats light.</h2><p class="muted">Indirectly, expensively, brilliantly — chloroplasts fix carbon, water climbs xylem under tension, and oxygen rises from the kelp tank.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER IV · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), true);
+  }
   function gateOpen(r) { return K.preview() || K.lessonDone(r.gate); }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -196,6 +248,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

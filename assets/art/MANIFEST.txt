@@ -117,3 +117,38 @@ ch03/ch03-s4-p03.webp      1152x864  Shift III.4 P03 (split hologram: 2 ATP anae
 ch03/ch03-s4-p04.webp      1152x864  Shift III.4 P04 (1860s Paris Louis Pasteur curved swan-neck flask, historical-only)
 ch03/ch03-s4-p05.webp      1152x864  Shift III.4 P05 (1907 Cambridge Fletcher & Hopkins muscle bench, historical-only)
 ch03/ch03-s4-p06.webp      1152x864  Shift III.4 P06 (Ch III close: Organism steady, Mira half-smile, Drain frowns)
+
+# Chapter IV · Catching Light — Key Art, Specimen Plates & 24 Story Panels (v2.10, 33 images, 1152x864 WebP, Tank Water)
+ch04/ch04-open.webp        1152x864  Chapter IV opening hero (kelp-forest tank at midday, pondweed, {P} holds leaf)
+ch04/ch04-close.webp       1152x864  Chapter IV closing hero (dusk over kelp tank, cutaway leaf, chloroplasts, xylem)
+ch04/ch04-s1-thumb.webp    1152x864  Shift IV.1 thumb (leaf cross-section microscope & van Helmont willow)
+ch04/ch04-s2-thumb.webp    1152x864  Shift IV.2 thumb (chromatography jar & floating leaf disks)
+ch04/ch04-s3-thumb.webp    1152x864  Shift IV.3 thumb (foil-stencilled leaf & iodine starch test)
+ch04/ch04-s4-thumb.webp    1152x864  Shift IV.4 thumb (potometer with leafy shoot & stomata peel)
+ch04/ch04-sd1.webp         1152x864  Specimen plate: Jan Baptist van Helmont five-year willow (1648, historical-only)
+ch04/ch04-sd2.webp         1152x864  Specimen plate: Jan Ingenhousz sunlit pondweed bubbles (1779, historical-only)
+ch04/ch04-sd3.webp         1152x864  Specimen plate: Calvin & Benson lollipop vessel & chromatography (1940s-50s, historical-only)
+ch04/ch04-s1-p01.webp      1152x864  Shift IV.1 P01
+ch04/ch04-s1-p02.webp      1152x864  Shift IV.1 P02
+ch04/ch04-s1-p03.webp      1152x864  Shift IV.1 P03
+ch04/ch04-s1-p04.webp      1152x864  Shift IV.1 P04
+ch04/ch04-s1-p05.webp      1152x864  Shift IV.1 P05
+ch04/ch04-s1-p06.webp      1152x864  Shift IV.1 P06
+ch04/ch04-s2-p01.webp      1152x864  Shift IV.2 P01
+ch04/ch04-s2-p02.webp      1152x864  Shift IV.2 P02
+ch04/ch04-s2-p03.webp      1152x864  Shift IV.2 P03
+ch04/ch04-s2-p04.webp      1152x864  Shift IV.2 P04
+ch04/ch04-s2-p05.webp      1152x864  Shift IV.2 P05
+ch04/ch04-s2-p06.webp      1152x864  Shift IV.2 P06
+ch04/ch04-s3-p01.webp      1152x864  Shift IV.3 P01
+ch04/ch04-s3-p02.webp      1152x864  Shift IV.3 P02
+ch04/ch04-s3-p03.webp      1152x864  Shift IV.3 P03
+ch04/ch04-s3-p04.webp      1152x864  Shift IV.3 P04
+ch04/ch04-s3-p05.webp      1152x864  Shift IV.3 P05
+ch04/ch04-s3-p06.webp      1152x864  Shift IV.3 P06
+ch04/ch04-s4-p01.webp      1152x864  Shift IV.4 P01
+ch04/ch04-s4-p02.webp      1152x864  Shift IV.4 P02
+ch04/ch04-s4-p03.webp      1152x864  Shift IV.4 P03
+ch04/ch04-s4-p04.webp      1152x864  Shift IV.4 P04
+ch04/ch04-s4-p05.webp      1152x864  Shift IV.4 P05
+ch04/ch04-s4-p06.webp      1152x864  Shift IV.4 P06

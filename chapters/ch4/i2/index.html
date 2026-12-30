@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>IV.2 Splitting Water · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch4 i2">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER IV</a>
+<div class="tb-title"><small>IV.2 · CHAPTER IV · CATCHING LIGHT</small>Splitting Water</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "i2",
+ "idx": 2,
+ "ch": 4,
+ "code": "IV.2",
+ "title": "Splitting Water",
+ "anchor": "Ingenhousz (1779) & Engelmann (1882)",
+ "crisis": "Oxygen drops at night while Pip waves a green lamp at pondweed. O₂ AT NIGHT: FALLING.",
+ "nextLabel": "IV.3 · Building Sugar",
+ "toy": {
+  "name": "CHROMATOGRAPHY & LEAF DISKS",
+  "goal": "Separate leaf pigments by paper chromatography (Rf) and compare leaf-disk flotation rates across blue, green, and red light.",
+  "fail": "Submerging the pigment origin line washes the spot into the solvent; green light barely floats leaf disks.",
+  "controls": "Set SOLVENT LEVEL (below/above origin), pick LIGHT COLOUR (BLUE / GREEN / RED), toggle VACUUM SINK, then RUN and LOCK IN.",
+  "constraints": "Solvent front = 80 mm. Chlorophyll a Rf ≈ 0.45, chlorophyll b ≈ 0.30, xanthophyll ≈ 0.65, carotene ≈ 0.90.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Clean pigment separation",
+    "goal": "Keep solvent BELOW origin line and RUN to separate all four leaf pigment bands cleanly."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Race the colours",
+    "goal": "With vacuum-sunk disks, run BLUE, RED, and GREEN light and verify red & blue float disks much faster than green."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Prove water is the O₂ source",
+    "goal": "Run the ¹⁸O TRACER toggle (H₂¹⁸O vs C¹⁸O₂) and confirm ¹⁸O₂ appears only from labelled water."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Trigger the drowned-origin fault",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Raise solvent ABOVE the origin line and RUN to see the pigment wash out."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "DROWNED ORIGIN",
+   "what": "When solvent rises above the pigment spot, the extract dissolves straight into the jar instead of climbing the paper."
+  }
+ },
+ "field": {
+  "name": "ACTION SPECTRUM BENCH",
+  "setting": "Night-watch kelp bay. Mira hands you a finished chromatogram and a leaf-disk timing sheet.",
+  "goal": "Compute pigment Rf, compute disk-flotation photosynthesis rate (1/ET₅₀), and identify the isotopic source of O₂.",
+  "controls": "Enter Rf and rate, pick the O₂ source, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Green plants must love green light!” Mira: “Green is the colour they throw back.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v4.2",
+  "title": "Water Split. Spectrum Mapped.",
+  "entries": [
+   {
+    "tag": "CHROMATOGRAPHY",
+    "t": "Rf = d_pigment / d_solvent separates chlorophyll a, b, xanthophyll, and carotene."
+   },
+   {
+    "tag": "ACTION SPECTRUM",
+    "t": "Red and blue wavelengths drive rapid O₂ release; green is mostly reflected."
+   },
+   {
+    "tag": "PHOTOLYSIS",
+    "t": "Ruben & Kamen (1941): H₂¹⁸O → ¹⁸O₂ proves O₂ comes from splitting water, not CO₂."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Turn charged ATP & NADPH into sugar and starch (IV.3)."
+   }
+  ],
+  "online": {
+   "card": "LIGHT REACTIONS · ONLINE",
+   "on": "Pigment Rf; action spectrum; photolysis of water.",
+   "off": "Calvin cycle sugar building; xylem plumbing.",
+   "next": "IV.3 · Building Sugar"
+  }
+ },
+ "cards": [
+  "pigments-rf",
+  "action-spectrum",
+  "photolysis",
+  "hist-ingenhousz",
+  "dep-o2-from-co2"
+ ],
+ "prev": "../i1/index.html",
+ "next": "../i3/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

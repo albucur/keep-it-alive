@@ -1,0 +1,350 @@
+{
+ "C4T1": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "plant-mass",
+   "hist-van-helmont",
+   "dep-eat-soil"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Carbon dioxide from the air, fixed into organic molecules using light energy"
+ },
+ "C4T2": {
+  "tier": "tide",
+  "fmt": "tools",
+  "cards": [
+   "pigments-rf"
+  ],
+  "seed1_params": {
+   "d": 30,
+   "front": 100,
+   "rf": 0.3
+  },
+  "seed1_answer": 0.3,
+  "unit": "no unit",
+  "key_html": "cards: pigments-rf<br><b>0.3 no unit</b>"
+ },
+ "C4T3": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "action-spectrum",
+   "pigments-rf"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Green light — chlorophyll reflects and transmits most green wavelengths"
+ },
+ "C4T4": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "carbon-fixation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Exposed blade turns blue-black (starch); foil-covered stripe stays amber-brown"
+ },
+ "C4T5": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "leaf-structure"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: To intercept incoming sunlight before it is scattered or wasted deeper in the leaf"
+ },
+ "C4T6": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "carbon-fixation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: To dissolve and remove green chlorophyll so the blue-black iodine colour is clearly visible"
+ },
+ "C4T7": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "cohesion-tension"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Evaporation from leaf air spaces pulling a continuous hydrogen-bonded water column under tension"
+ },
+ "C4T8": {
+  "tier": "tide",
+  "fmt": "mc",
+  "cards": [
+   "hist-ingenhousz",
+   "photolysis"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Oxygen bubbles stopped, and the plant consumed O₂ and released CO₂ by respiring"
+ },
+ "C4R1": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "cohesion-tension"
+  ],
+  "seed1_params": {
+   "dx": 27,
+   "dt": 2,
+   "q": 42.411500823462205
+  },
+  "seed1_answer": 42.4115,
+  "unit": "mm³/min",
+  "key_html": "cards: cohesion-tension<br><b>42.4115 mm³/min</b>"
+ },
+ "C4R2": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "stomata-tradeoff"
+  ],
+  "seed1_params": {
+   "n": 45,
+   "a": 0.2,
+   "rho": 225
+  },
+  "seed1_answer": 225,
+  "unit": "mm⁻²",
+  "key_html": "cards: stomata-tradeoff<br><b>225 mm⁻²</b>"
+ },
+ "C4R3": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "action-spectrum"
+  ],
+  "seed1_params": {
+   "et": 10,
+   "rate": 0.1
+  },
+  "seed1_answer": 0.1,
+  "unit": "min⁻¹",
+  "key_html": "cards: action-spectrum<br><b>0.1 min⁻¹</b>"
+ },
+ "C4R4": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "limiting-factors"
+  ],
+  "seed1_params": {
+   "r": 17,
+   "t": 5,
+   "tot": 85
+  },
+  "seed1_answer": 85,
+  "unit": "bubbles",
+  "key_html": "cards: limiting-factors<br><b>85 bubbles</b>"
+ },
+ "C4R5": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "leaf-structure"
+  ],
+  "seed1_params": {
+   "pal": 30,
+   "sp": 15,
+   "k": 2
+  },
+  "seed1_answer": 2,
+  "unit": "× (no unit)",
+  "key_html": "cards: leaf-structure<br><b>2 × (no unit)</b>"
+ },
+ "C4R6": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "pigments-rf"
+  ],
+  "seed1_params": {
+   "front": 80,
+   "rf": 0.4,
+   "d": 32
+  },
+  "seed1_answer": 32,
+  "unit": "mm",
+  "key_html": "cards: pigments-rf<br><b>32 mm</b>"
+ },
+ "C4R7": {
+  "tier": "reef",
+  "fmt": "mc",
+  "cards": [
+   "limiting-factors"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: CO₂ concentration has become the limiting factor, capping the Calvin cycle despite extra light"
+ },
+ "C4R8": {
+  "tier": "reef",
+  "fmt": "tools",
+  "cards": [
+   "cohesion-tension",
+   "stomata-tradeoff"
+  ],
+  "seed1_params": {
+   "open": 26,
+   "bag": 6.5
+  },
+  "seed1_answer": 6.5,
+  "unit": "mm/min",
+  "key_html": "cards: cohesion-tension, stomata-tradeoff<br><b>6.5 mm/min</b>"
+ },
+ "C4S1": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "stomata-tradeoff",
+   "leaf-structure"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Thick waxy cuticle, stomata concentrated on the shaded lower epidermis, and guard cells that close under severe drought"
+ },
+ "C4S2": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "pigments-rf"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: The solvent level started above the pigment origin spot, washing the extract straight into the jar"
+ },
+ "C4S3": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "carbon-fixation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Destarching the plant in the dark for 24–48 h beforehand, so old starch remained under the foil"
+ },
+ "C4S4": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "cohesion-tension"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: An air leak at the stem seal broke the continuous water column (cavitation)"
+ },
+ "C4S5": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "limiting-factors"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: CO₂ was the limiting factor; raising it unlocked the Calvin cycle"
+ },
+ "C4S6": {
+  "tier": "savanna",
+  "fmt": "mc",
+  "cards": [
+   "stomata-tradeoff"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Most broad land leaves place the vast majority of their stomata on the shaded lower epidermis"
+ },
+ "C4D1": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "photolysis",
+   "dep-o2-from-co2"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Refute: Ruben & Kamen’s ¹⁸O tracer gave ¹⁸O₂ ONLY from H₂¹⁸O (not C¹⁸O₂), and Hill’s chloroplasts made O₂ with zero CO₂"
+ },
+ "C4D2": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "limiting-factors",
+   "carbon-fixation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Refute: rate rises only while light is limiting; once CO₂ or enzyme speed bottlenecks the Calvin cycle it plateaus, and excess heat denatures enzymes"
+ },
+ "C4D3": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "photolysis",
+   "carbon-fixation"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Light-driven electron transport builds a proton gradient across the thylakoid membrane to spin ATP synthase"
+ },
+ "C4D4": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "leaf-structure"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Rooted plants cannot move away from shade; sensing light at the tip and elongating the shaded side aims leaves into sunlight"
+ },
+ "C4D5": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "hist-ingenhousz",
+   "plant-mass"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Total daytime carbon fixed by photosynthesis must exceed total 24-hour carbon lost by cellular respiration"
+ },
+ "C4D6": {
+  "tier": "vent",
+  "fmt": "mc",
+  "cards": [
+   "cohesion-tension"
+  ],
+  "seed1_params": {},
+  "seed1_answer": null,
+  "unit": null,
+  "key_html": "mc: Hollow tubes remove cell contents that would block flow, lignin resists collapse under tension, and zero ATP is spent moving water"
+ }
+}

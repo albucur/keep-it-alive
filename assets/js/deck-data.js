@@ -1128,6 +1128,361 @@ window.KIA_DECK_DATA = {
    "deep": "",
    "badge": "SCALAR",
    "vec": 0
+  },
+  {
+    "id": "plant-mass",
+    "lesson": "i1",
+    "code": "IV.1",
+    "kind": "CONCEPT",
+    "title": "Where Plant Mass Comes From",
+    "plain": "Most of a plant’s dry mass is carbon fixed from atmospheric CO₂ using light energy — not eaten from soil.",
+    "eq": "6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} \\xrightarrow{\\text{light}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2",
+    "eqp": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (light)",
+    "sym": [
+      {
+        "s": "CO₂",
+        "m": "carbon source from air",
+        "u": "gas"
+      },
+      {
+        "s": "H₂O",
+        "m": "electron & hydrogen source",
+        "u": "liquid"
+      }
+    ],
+    "who": "Van Helmont (1648), Sachs (1860s)",
+    "when": "1648–1860s",
+    "limits": "Soil supplies water and mineral ions (a tiny fraction of dry mass), not bulk organic carbon.",
+    "stack": "Chapter IV · Catching Light",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Roughly 45% of dry wood mass is carbon pulled from the air.",
+    "deep": "Net dry-mass gain equals gross carbon fixed minus respiratory CO₂ lost.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "leaf-structure",
+    "lesson": "i1",
+    "code": "IV.1",
+    "kind": "CONCEPT",
+    "title": "Leaf Structure",
+    "plain": "A leaf is an optical and gas-exchange sandwich: waxy cuticle, upper epidermis, chloroplast-packed palisade mesophyll near the lit top, airy spongy mesophyll, and lower stomata.",
+    "eq": "\\text{Palisade} > \\text{Spongy} \\gg \\text{Epidermis (chloroplasts)}",
+    "eqp": "Palisade mesophyll holds the highest chloroplast density near the lit upper face",
+    "sym": [
+      {
+        "s": "Palisade",
+        "m": "tall upper cells packed with chloroplasts",
+        "u": "layer"
+      },
+      {
+        "s": "Stomata",
+        "m": "adjustable pores flanked by guard cells",
+        "u": "pores"
+      }
+    ],
+    "who": "Plant anatomy tradition",
+    "when": "19th c.",
+    "limits": "A thick freehand section blurs the layers; a thin wet mount shows air spaces clearly.",
+    "stack": "Chapter IV · Leaf Section Microscope",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Sun leaves often grow two palisade layers; shade leaves stay thinner.",
+    "deep": "Internal air spaces give CO₂ a huge moist surface area to dissolve into mesophyll cells.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "hist-van-helmont",
+    "lesson": "i1",
+    "code": "IV.1",
+    "kind": "HISTORY",
+    "title": "Van Helmont’s Willow (1648)",
+    "plain": "Five years of careful weighing proved a willow gained ~164 lb while the dry soil lost ~2 oz — disproving soil-eating, though air’s CO₂ was still unknown.",
+    "eq": "\\Delta m_{\\text{tree}} \\approx 164\\ \\text{lb},\\quad \\Delta m_{\\text{soil}} \\approx -2\\ \\text{oz}",
+    "eqp": "Tree +164 lb vs soil −2 oz over 5 years",
+    "sym": [
+      {
+        "s": "Δm",
+        "m": "mass change",
+        "u": "lb / oz"
+      }
+    ],
+    "who": "Jan Baptist van Helmont",
+    "when": "1648 (published)",
+    "limits": "Soil loss was ~0.08% of tree gain; water + CO₂ explained the rest.",
+    "stack": "Specimen Drawer · IV.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Sachs (1860s) later stained chloroplasts with iodine to show starch forms right inside lit chloroplasts.",
+    "deep": "Good measurement can rule out a wrong hypothesis even before the true mechanism is discovered.",
+    "badge": "HISTORY",
+    "vec": 0
+  },
+  {
+    "id": "dep-eat-soil",
+    "lesson": "i1",
+    "code": "IV.1",
+    "kind": "DEPRECATED",
+    "title": "DEPRECATED: “Plants eat soil”",
+    "plain": "Pip’s assumption fails van Helmont’s balance: soil provides mineral ions and anchors water, while atmospheric CO₂ supplies the carbon skeleton of the plant.",
+    "eq": "\\text{Dry mass} \\neq \\text{soil eaten}",
+    "eqp": "Soil supplies minerals, not bulk dry mass",
+    "sym": [
+      {
+        "s": "CO₂",
+        "m": "primary carbon source",
+        "u": "air"
+      }
+    ],
+    "who": "Refuted by van Helmont (1648)",
+    "when": "1648",
+    "limits": "Hydroponic crops grow full-sized with zero soil when given water, mineral ions, light, and air.",
+    "stack": "Chapter IV · IV.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Mineral ions like nitrate and magnesium are still essential for proteins and chlorophyll.",
+    "deep": "Replaced by carbon fixation from atmospheric CO₂.",
+    "badge": "DEPRECATED",
+    "vec": 0
+  },
+  {
+    "id": "pigments-rf",
+    "lesson": "i2",
+    "code": "IV.2",
+    "kind": "CONCEPT",
+    "title": "Chlorophyll and Pigments",
+    "plain": "Leaves contain multiple pigments (chlorophyll a, chlorophyll b, carotenoids, xanthophylls) separable by chromatography and identified by retention factor Rf.",
+    "eq": "R_f = \\dfrac{d_{\\text{pigment}}}{d_{\\text{solvent}}}",
+    "eqp": "Rf = pigment travel / solvent front travel",
+    "sym": [
+      {
+        "s": "Rf",
+        "m": "retention factor (0 to 1)",
+        "u": "no unit"
+      },
+      {
+        "s": "d",
+        "m": "distance from origin line",
+        "u": "mm"
+      }
+    ],
+    "who": "Mikhail Tsvet (1903)",
+    "when": "1903",
+    "limits": "Origin line must stay above the solvent level or the spot washes directly into the jar.",
+    "stack": "Chapter IV · Chromatography",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Carotenoids absorb blue-green wavelengths chlorophyll misses and protect against excess light.",
+    "deep": "More non-polar pigments travel further in non-polar organic solvents (higher Rf).",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "action-spectrum",
+    "lesson": "i2",
+    "code": "IV.2",
+    "kind": "CONCEPT",
+    "title": "Absorption and Action Spectra",
+    "plain": "Chlorophyll absorbs strongly in blue (~430–450 nm) and red (~650–680 nm) and reflects green (~520–560 nm); the photosynthetic rate (action spectrum) tracks those peaks.",
+    "eq": "\\text{Rate}(\\lambda) \\propto \\text{Absorption}(\\lambda)",
+    "eqp": "Photosynthesis peaks in red and blue light, dips in green",
+    "sym": [
+      {
+        "s": "λ",
+        "m": "wavelength of light",
+        "u": "nm"
+      }
+    ],
+    "who": "Theodor Engelmann (1882)",
+    "when": "1882",
+    "limits": "Accessory pigments broaden the action spectrum slightly beyond pure chlorophyll a.",
+    "stack": "Chapter IV · IV.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Engelmann used oxygen-seeking bacteria on Spirogyra as living microscopic oxygen meters.",
+    "deep": "Green leaves look green mainly because green wavelengths are reflected or transmitted rather than absorbed.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "photolysis",
+    "lesson": "i2",
+    "code": "IV.2",
+    "kind": "CONCEPT",
+    "title": "Light-Dependent Reactions & Photolysis",
+    "plain": "In thylakoid membranes, light excites chlorophyll electrons, splits water (photolysis) to release O₂, and charges ATP and NADPH for sugar building.",
+    "eq": "2\\,\\text{H}_2\\text{O} \\xrightarrow{\\text{light}} \\text{O}_2 + 4\\,\\text{H}^+ + 4\\,e^-",
+    "eqp": "2 H₂O → O₂ + 4 H⁺ + 4 e⁻ (photolysis)",
+    "sym": [
+      {
+        "s": "O₂",
+        "m": "oxygen gas released",
+        "u": "from water"
+      }
+    ],
+    "who": "Hill (1937), Ruben & Kamen (1941)",
+    "when": "1937–1941",
+    "limits": "Requires light; stops immediately in darkness while respiration continues.",
+    "stack": "Chapter IV · IV.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Thylakoid membranes also build a proton gradient to spin ATP synthase — the same turbine as Chapter III.",
+    "deep": "Isotopic ¹⁸O labelling proved O₂ originates exclusively from H₂O.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "hist-ingenhousz",
+    "lesson": "i2",
+    "code": "IV.2",
+    "kind": "HISTORY",
+    "title": "Ingenhousz & Sunlight (1779)",
+    "plain": "Jan Ingenhousz showed that only green plant parts release oxygen bubbles, and only in sunlight; in darkness plants consume oxygen just like animals.",
+    "eq": "\\text{Light} \\Rightarrow \\text{O}_2\\uparrow,\\quad \\text{Dark} \\Rightarrow \\text{CO}_2\\uparrow",
+    "eqp": "Green tissue + light → O₂; dark → respiration only",
+    "sym": [
+      {
+        "s": "O₂",
+        "m": "oxygen bubbles",
+        "u": "gas"
+      }
+    ],
+    "who": "Jan Ingenhousz",
+    "when": "1779",
+    "limits": "Explained why Priestley’s mint-in-a-jar only worked by a sunlit window.",
+    "stack": "Specimen Drawer · IV.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Ingenhousz ran over 500 experiments in a single summer in England.",
+    "deep": "Net gas exchange flips from O₂ release in bright light to O₂ uptake in darkness.",
+    "badge": "HISTORY",
+    "vec": 0
+  },
+  {
+    "id": "dep-o2-from-co2",
+    "lesson": "i2",
+    "code": "IV.2",
+    "kind": "DEPRECATED",
+    "title": "DEPRECATED: “Oxygen comes from CO₂”",
+    "plain": "Ruben and Kamen (1941) fed plants H₂¹⁸O vs C¹⁸O₂: heavy ¹⁸O₂ appeared ONLY when water was labelled, proving O₂ comes from splitting water.",
+    "eq": "\\text{H}_2\\text{}^{18}\\text{O} \\to \\text{}^{18}\\text{O}_2",
+    "eqp": "H₂¹⁸O → ¹⁸O₂; C¹⁸O₂ → sugar/water, not O₂",
+    "sym": [
+      {
+        "s": "¹⁸O",
+        "m": "heavy oxygen isotope tracer",
+        "u": "isotope"
+      }
+    ],
+    "who": "Ruben & Kamen (1941)",
+    "when": "1941",
+    "limits": "Oxygen atoms from CO₂ end up in carbohydrate and newly formed water.",
+    "stack": "Chapter IV · IV.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Robert Hill (1937) also got isolated chloroplasts to make O₂ with zero CO₂ present.",
+    "deep": "Replaced by photolysis of water in the light-dependent reactions.",
+    "badge": "DEPRECATED",
+    "vec": 0
+  },
+  {
+    "id": "carbon-fixation",
+    "lesson": "i3",
+    "code": "IV.3",
+    "kind": "CONCEPT",
+    "title": "Carbon Fixation & Starch Storage",
+    "plain": "In the chloroplast stroma, the Calvin cycle uses ATP and NADPH from the light reactions to fix CO₂ into triose sugars, stored as iodine-stainable starch.",
+    "eq": "\\text{CO}_2 + \\text{ATP} + \\text{NADPH} \\to \\text{sugar} \\to \\text{starch}",
+    "eqp": "CO₂ + ATP + NADPH → sugar → starch (blue-black with iodine)",
+    "sym": [
+      {
+        "s": "Starch",
+        "m": "insoluble storage polymer",
+        "u": "blue-black in I₂"
+      }
+    ],
+    "who": "Calvin & Benson (1940s–50s)",
+    "when": "1940s–1950s",
+    "limits": "Destarching in darkness (24–48 h) and boiling ethanol chlorophyll removal are required for a clean leaf starch test.",
+    "stack": "Chapter IV · IV.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Called ‘light-independent’ because light isn’t directly absorbed, though it still stalls in the dark once ATP/NADPH run out.",
+    "deep": "RuBisCO fixes CO₂ onto a 5-carbon RuBP acceptor to start the cycle.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "limiting-factors",
+    "lesson": "i3",
+    "code": "IV.3",
+    "kind": "CONCEPT",
+    "title": "Limiting Factors",
+    "plain": "Photosynthetic rate is capped by whichever single requirement — light intensity, CO₂ concentration, or temperature — is in shortest supply.",
+    "eq": "\\text{Rate} = \\min(f_{\\text{light}},\\, f_{\\text{CO}_2},\\, f_T)",
+    "eqp": "Rate plateaus when another factor becomes limiting",
+    "sym": [
+      {
+        "s": "f",
+        "m": "factor-limited rate",
+        "u": "O₂/min"
+      }
+    ],
+    "who": "Frederick Blackman (1905)",
+    "when": "1905",
+    "limits": "Extreme heat (>40–45 °C) denatures photosynthetic enzymes and crashes rate rather than plateauing.",
+    "stack": "Chapter IV · IV.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Commercial greenhouses pump in extra CO₂ on sunny days because CO₂ becomes the bottleneck.",
+    "deep": "Increasing a non-limiting factor produces a flat plateau until the bottleneck is raised.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "cohesion-tension",
+    "lesson": "i4",
+    "code": "IV.4",
+    "kind": "CONCEPT",
+    "title": "Transpiration & Cohesion–Tension",
+    "plain": "Evaporation from leaf air spaces pulls a continuous hydrogen-bonded water column up dead xylem tubes under negative pressure — plumbing with zero mechanical pump.",
+    "eq": "Q = \\dfrac{\\pi r^2 \\Delta x}{\\Delta t}",
+    "eqp": "Water uptake rate Q = π r² Δx / Δt (potometer)",
+    "sym": [
+      {
+        "s": "Q",
+        "m": "volume uptake rate",
+        "u": "mm³/min"
+      },
+      {
+        "s": "Δx",
+        "m": "bubble travel distance",
+        "u": "mm"
+      },
+      {
+        "s": "r",
+        "m": "capillary inner radius",
+        "u": "mm"
+      }
+    ],
+    "who": "Henry Dixon & John Joly (1894–95)",
+    "when": "1894–1895",
+    "limits": "An air leak in the tubing breaks the continuous water column (cavitation) and stalls the potometer.",
+    "stack": "Chapter IV · IV.4",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Transpiration is powered by the sun’s heat evaporating water — zero ATP spent by xylem.",
+    "deep": "Cohesion (water–water H-bonds) and adhesion (water–xylem wall) sustain tens of metres of tension.",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "stomata-tradeoff",
+    "lesson": "i4",
+    "code": "IV.4",
+    "kind": "CONCEPT",
+    "title": "Stomata & the Water Trade-off",
+    "plain": "Open stomata let CO₂ diffuse in for photosynthesis but inevitably lose water vapour; guard cells open and close the pores to balance carbon gain against wilting.",
+    "eq": "\\rho_{\\text{stomata}} = \\dfrac{N}{A}",
+    "eqp": "Stomatal density = count / field area (mm⁻²)",
+    "sym": [
+      {
+        "s": "N",
+        "m": "stomata counted",
+        "u": "pores"
+      },
+      {
+        "s": "A",
+        "m": "microscope field area",
+        "u": "mm²"
+      }
+    ],
+    "who": "Plant physiology",
+    "when": "19th–20th c.",
+    "limits": "Many land leaves place far more stomata on the shaded lower epidermis to cut water loss.",
+    "stack": "Chapter IV · IV.4",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Wind and low humidity steepen the vapour gradient and speed up transpiration; a humid bag slows it.",
+    "deep": "Dry-habitat (savanna/xerophyte) leaves combine thick cuticles, sunken lower stomata, and regulated closure.",
+    "badge": "SCALAR",
+    "vec": 0
   }
- ]
+]
 };
