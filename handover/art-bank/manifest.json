@@ -5711,10 +5711,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 50,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 2. Hologram of two nerve-ending tips facing each other across a clear empty gap, golden messenger spheres crossing; {P} and Mira study it. Mira sleeveless olive vest, plain. Eyeball: receptor cups on the far side are subtle.",
     "characters": "{P}, Mira"
   },
   {
@@ -5727,10 +5727,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s2-p04.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 50,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Loewi (dark hair, moustache, dressing gown) writing at bedside desk by lamp on blank paper; two-heart flasks glimpsed through doorway; teal bottle.",
     "characters": "Otto Loewi"
   },
   {
@@ -5743,10 +5743,10 @@
     "target_repo_path": "assets/art/ch12/ch12-s2-p05.webp",
     "code_ref": "chapters/ch12/ (to be wired at build)",
     "refs": [],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 50,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Sherrington (dark brown hair, moustache, dark suit) taps the knee of a calm dog on a padded table with a small hammer; warm window light; teal bottle.",
     "characters": "Charles Sherrington"
   },
   {
@@ -5763,10 +5763,10 @@
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 50,
     "created_date": null,
-    "notes": "Spec: Art Plan 11.11 (round 18). Not yet painted.",
+    "notes": "Approved try 1. Two-heart flasks on the bench; {P} smiles tapping a rhythm; Mira holds blank teal tablet. Eyeball: Mira looks neutral/serious rather than faintly approving.",
     "characters": "{P}, Mira"
   },
   {

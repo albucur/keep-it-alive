@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **291 / 307** planned slots | Needs re-roll: **0** | Planned: **16** | Batch 49
+Updated: 2026-12-30 | Approved: **295 / 307** planned slots | Needs re-roll: **0** | Planned: **12** | Batch 50
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -297,10 +297,10 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch12-s1-p06` | ch12 | XII.1 | LAB | DFN | `assets/art/ch12/ch12-s1-p06.webp` | approved | 49 | Approved try 1. Frog-leg pair on brass hook and plain unmarked wooden ruler on the bench; {P} smiles, knees bent, arms out; Mira holds blank teal tablet, serious. Clothing plain. |
 | `ch12-s2-p01` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p01.webp` | approved | 49 | Approved try 1. Organism mid-stride with legs buckling, teal pulses along its body; {P} and Mira concerned. Eyeball: bones on the side bench; the lagging is subtle. |
 | `ch12-s2-p02` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p02.webp` | approved | 49 | Approved try 1. Pip presses two wire ends together with a spark; two flasks with small hearts joined by a tube; {P} doubtful; Mira unimpressed, arms crossed. Clothing plain. |
-| `ch12-s2-p03` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p03.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s2-p04` | ch12 | XII.2 | HIST | HIST | `assets/art/ch12/ch12-s2-p04.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s2-p05` | ch12 | XII.2 | HIST | HIST | `assets/art/ch12/ch12-s2-p05.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
-| `ch12-s2-p06` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p06.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
+| `ch12-s2-p03` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p03.webp` | approved | 50 | Approved try 2. Hologram of two nerve-ending tips facing each other across a clear empty gap, golden messenger spheres crossing; {P} and Mira study it. Mira sleeveless olive vest, plain. Eyeball: receptor cups on the far side are subtle. |
+| `ch12-s2-p04` | ch12 | XII.2 | HIST | HIST | `assets/art/ch12/ch12-s2-p04.webp` | approved | 50 | Approved try 1. Loewi (dark hair, moustache, dressing gown) writing at bedside desk by lamp on blank paper; two-heart flasks glimpsed through doorway; teal bottle. |
+| `ch12-s2-p05` | ch12 | XII.2 | HIST | HIST | `assets/art/ch12/ch12-s2-p05.webp` | approved | 50 | Approved try 1. Sherrington (dark brown hair, moustache, dark suit) taps the knee of a calm dog on a padded table with a small hammer; warm window light; teal bottle. |
+| `ch12-s2-p06` | ch12 | XII.2 | LAB | DFN | `assets/art/ch12/ch12-s2-p06.webp` | approved | 50 | Approved try 1. Two-heart flasks on the bench; {P} smiles tapping a rhythm; Mira holds blank teal tablet. Eyeball: Mira looks neutral/serious rather than faintly approving. |
 | `ch12-s3-p01` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p01.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
 | `ch12-s3-p02` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p02.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
 | `ch12-s3-p03` | ch12 | XII.3 | LAB | DFN | `assets/art/ch12/ch12-s3-p03.webp` | planned |  | Spec: Art Plan 11.11 (round 18). Not yet painted. |
