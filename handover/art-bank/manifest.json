@@ -904,9 +904,9 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
   "status": "approved",
-  "batch": 8,
+  "batch": 17,
   "created_date": "2026-12-29",
-  "notes": "Try 2: chloroplast hologram, thylakoid stacks sending golden sparks to stroma where sugar rings assemble; plain teal backdrop, no text. Try 1 rejected (wall sign with text)."
+  "notes": "Batch 17 re-roll 1: chloroplast hologram (thylakoid stacks sending golden sparks to the stroma where sugar rings assemble) held between {P} and Mira in a readable Tidewell lab: arched windows, glassware shelves, warm bench lamps, brass-banded reef tank behind; no text. Previous keeper archived as rejects/ch04-s3-p03-superseded.jpg."
  },
  {
   "slot_id": "ch04-s3-p04",
@@ -962,9 +962,9 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
   "status": "approved",
-  "batch": 8,
+  "batch": 17,
   "created_date": "2026-12-29",
-  "notes": "Try 2: {P} grins holding blue-black iodine-stained leaf with golden stripe on tile; Mira with blank tablet; Organism glowing; DFN. Stripe reads metallic gold (for review). Try 1 rejected (decorative gold-leaf look)."
+  "notes": "Batch 17 re-roll 1: {P} holds the blue-black iodine-stained leaf with a stripe of crinkled silver aluminium foil; Mira with blank tablet; reef tank behind; no text. Previous keeper archived as rejects/ch04-s3-p06-superseded.jpg."
  },
  {
   "slot_id": "ch04-s4-p01",
@@ -1058,9 +1058,9 @@
   "prompt": "(planned — brief in docs/plans/keep-it-alive-art-plan.md §11.3)",
   "refs": [],
   "status": "approved",
-  "batch": 10,
+  "batch": 17,
   "created_date": null,
-  "notes": "Try 1: dusk, {P} sipping through a glass straw, Mira with blank teal tablet and subtle half-smile, upright plants; DFN. Potometer not visible in frame."
+  "notes": "Batch 17 re-roll 1: potometer on the bench: leafy shoot clamped in a water-filled jar on a stand, side tube running to a horizontal glass capillary with a visible air bubble; {P} sips through a glass straw, Mira with blank teal tablet; glasshouse and reef tank; no text. Previous keeper archived as rejects/ch04-s4-p06-superseded.jpg."
  },
  {
   "slot_id": "ch05-open",
@@ -1078,9 +1078,9 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
   "status": "approved",
-  "batch": 11,
+  "batch": 17,
   "created_date": null,
-  "notes": "Try 1: Mira studies a bold dark X on a glowing light box; cylinder of red strawberry extract with white fibrous DNA strands; brass centrifuge; DFN, no text. The X is a solid painted cross rather than fuzzy diffraction dashes."
+  "notes": "Batch 17 re-roll 2: light box shows a Photo 51-style diffraction X built from separate short dark dashes in evenly spaced layer-line rows, with a clear centre gap; no text. Re-roll 1 rejected (fuzzy but continuous bands). Previous keeper archived as rejects/ch05-open-superseded.jpg."
  },
  {
   "slot_id": "ch05-close",
@@ -1465,9 +1465,9 @@
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
   "status": "approved",
-  "batch": 14,
+  "batch": 17,
   "created_date": "2026-12-29",
-  "notes": "Try 3: Meselson and Stahl hold centrifuge cells with thin bands before a viewing light box; teal bottle; HIST. Tries 1-2 rejected (readable 'Caltech' plaque on the apparatus). Try 3 has a tiny dark maker's plate with illegible marks: eyeball.",
+  "notes": "Batch 17 re-roll 1: Meselson and Stahl with centrifuge cells before the viewing light box; the maker's plate is gone, no lettering anywhere; papers blank; HIST. Previous keeper archived as rejects/ch05-s2-p05-superseded.jpg.",
   "characters": "Meselson, Stahl"
  },
  {
@@ -1554,9 +1554,9 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
   "status": "approved",
-  "batch": 15,
+  "batch": 17,
   "created_date": "2026-12-29",
-  "notes": "Try 1: hologram of coral DNA helix with coral mRNA ribbon peeling off and threading the two-subunit ribosome, teal protein chain on the right. Eyeball: clover-shaped tRNA carriers are not clearly visible.",
+  "notes": "Batch 17 re-roll 2: three small glowing bead-built cloverleaf tRNA models, each carrying a coloured amino-acid bead, hover just above the two-subunit ribosome and touch its cleft; coral DNA/mRNA on the left, teal protein chain on the right; no text. Re-roll 1 rejected (tRNAs read as plant clovers on stems). Previous keeper archived as rejects/ch05-s3-p03-superseded.jpg.",
   "characters": "{P}, Mira"
  },
  {
