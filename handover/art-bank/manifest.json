@@ -2318,8 +2318,9 @@
     "status": "approved",
     "batch": 21,
     "created_date": "2026-12-29",
-    "notes": "Approved on try 1: sunlit greenhouse bench, pea plants with purple and white flowers, paper bags over blossoms, tweezers, notebook of tally marks, fruit-fly vials and stereo microscope; small translucent tardigrade on a pea pod in the foreground seed tray. No people, no text.",
-    "characters": "None"
+    "notes": "Approved on try 1: sunlit greenhouse bench, pea plants with purple and white flowers, paper bags over blossoms, tweezers, notebook of tally marks, fruit-fly vials and stereo microscope; small translucent tardigrade on a pea pod in the foreground seed tray. No people, no text. | Round 29: kept, re-roll not better (the tardigrade is still clearly visible on the pea pod).",
+    "characters": "None",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch07-close",
@@ -2440,8 +2441,9 @@
     "status": "approved",
     "batch": 22,
     "created_date": "2026-12-29",
-    "notes": "Approved on try 1: Gregor Mendel, friar in his forties with round spectacles, black cassock, 1860s abbey garden, tying a paper bag over a pea blossom; notebook shows tally marks only.",
-    "characters": "Gregor Mendel (1856–1866)"
+    "notes": "Approved on try 1: Gregor Mendel, friar in his forties with round spectacles, black cassock, 1860s abbey garden, tying a paper bag over a pea blossom; notebook shows tally marks only. | Round 29: kept, re-roll not better (Mendel still has grey hair).",
+    "characters": "Gregor Mendel (1856–1866)",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch07-sd2",
@@ -2975,8 +2977,9 @@
     "status": "approved",
     "batch": 25,
     "created_date": "2026-12-29",
-    "notes": "Approved on try 1: 1909 Svalöv Herman Nilsson-Ehle in tweed suit arranging wheat ears & kernels from white through pink to deep red; teal bottle, tally marks only. (Eyeball note: hair reads silvery-grey rather than mid-30s brown.)",
-    "characters": "Herman Nilsson-Ehle"
+    "notes": "Approved on try 1: 1909 Svalöv Herman Nilsson-Ehle in tweed suit arranging wheat ears & kernels from white through pink to deep red; teal bottle, tally marks only. (Eyeball note: hair reads silvery-grey rather than mid-30s brown.) | Round 29: kept, re-roll not better (Nilsson-Ehle still has grey hair).",
+    "characters": "Herman Nilsson-Ehle",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch07-s4-p06",
@@ -3299,8 +3302,9 @@
     "status": "approved",
     "batch": 28,
     "created_date": "2026-12-30",
-    "notes": "Approved on try 1: monitor shows a translucent host cell holding a glowing amber bacterium pinching in two; {P} surprised, Mira watchful; zero text.",
-    "characters": "{P}, Mira"
+    "notes": "Approved on try 1: monitor shows a translucent host cell holding a glowing amber bacterium pinching in two; {P} surprised, Mira watchful; zero text. | Round 29: kept, re-roll not better (the host cell is still capsule-shaped).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch08-s2-p02",
@@ -3465,8 +3469,9 @@
     "status": "approved",
     "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "Approved on try 1: jewel-like hologram of cutaway cell with violet nucleus and amber mitochondria, {P} and Mira admiring; zero text.",
-    "characters": "{P}, Mira"
+    "notes": "Approved on try 1: jewel-like hologram of cutaway cell with violet nucleus and amber mitochondria, {P} and Mira admiring; zero text. | Round 29: kept, re-roll not better (ER and Golgi still not distinct; mitochondria dominate).",
+    "characters": "{P}, Mira",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch08-s3-p04",
@@ -4504,9 +4509,10 @@
     "status": "approved",
     "batch": 37,
     "created_date": null,
-    "notes": "Try 1: hologram of two feathery gill filaments, one teal and one amber, with soft opposing streams of light; {P} and Mira point.",
+    "notes": "Try 1: hologram of two feathery gill filaments, one teal and one amber, with soft opposing streams of light; {P} and Mira point. | Round 29: kept, re-roll not better (still two gill filaments, not a comb of many).",
     "characters": "{P}, Mira",
-    "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Above the bench floats a luminous hologram of a feathery gill arch with fine filaments, with two soft streams of light flowing past each other in opposite directions, one teal and one warm amber; no arrows with text, no labels. {P} and Mira study it. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
+    "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Above the bench floats a luminous hologram of a feathery gill arch with fine filaments, with two soft streams of light flowing past each other in opposite directions, one teal and one warm amber; no arrows with text, no labels. {P} and Mira study it. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch10-s2-p04",
@@ -4719,11 +4725,12 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "status": "approved",
-    "batch": 38,
+    "batch": 66,
     "created_date": null,
-    "notes": "Try 1: Pip (sandy-brown hair, cream coat, teal waders) grinds food in a stone mortar; starch tubes and a white spot tile on the bench; {P} doubtful; Mira unimpressed. Pip sticky notes not visible (arms cropped by coat).",
+    "notes": "Round 29 re-roll: Pip grinds food in a mortar, his cream coat now covered with blank pastel sticky notes; {P} doubtful, Mira unimpressed. Clearly better (previously no sticky notes).",
     "characters": "Pip, {P}, Mira",
-    "prompt": "Exactly three people in this image: Pip Osmo, a lanky 19-year-old intern with messy sandy-brown hair (zero blue hair), an oversized cream lab coat over teal chest-high rubber waders, blank pastel sticky notes on the sleeves, no glasses; the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Bench demo. Pip grinds food in a mortar, insisting chewing is enough to make food usable. Test tubes of starch solution and a white iodine spot tile sit on the bench; {P} looks doubtful; Mira is unimpressed with Pip. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere."
+    "prompt": "Exactly three people in this image: Pip Osmo, a lanky 19-year-old intern with messy sandy-brown hair (zero blue hair), an oversized cream lab coat over teal chest-high rubber waders, blank pastel sticky notes on the sleeves, no glasses; the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Bench demo. Pip grinds food in a mortar, insisting chewing is enough to make food usable. Test tubes of starch solution and a white iodine spot tile sit on the bench; {P} looks doubtful; Mira is unimpressed with Pip. Setting: the Tidewell dissection and physiology bench at night watch (a stainless and dark-wood bench, a preserved fish on a shallow tray, a specimen jar holding a heart, agar cubes dyed with indicator on a cutting board, a stethoscope, a microscope with a blood-smear slide, glass tubes and water baths, warm amber bench lamps, glass walls looking out into dark Tank water); calm, clinical, non-gory. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, bench, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges, zero star patches; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch10-s4-p03",
@@ -6064,8 +6071,9 @@
     "batch": 53,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Stained blood smear on the microscope stage: pink-red cells and larger white cells with purple nuclei. Eyeball: painted, slightly stylised rather than strict brightfield.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 1. Stained blood smear on the microscope stage: pink-red cells and larger white cells with purple nuclei. Eyeball: painted, slightly stylised rather than strict brightfield. | Round 29: kept, re-roll not better (still a stylised smear, about the same as the current image).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch13-s2-thumb",
@@ -6118,8 +6126,9 @@
     "batch": 53,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Metchnikoff, 1882 Messina seaside room, brass microscope, dish of tiny starfish larvae, teal bottle, blank papers. Eyeball: a small spiny larva-like creature lies on the bench.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 1. Metchnikoff, 1882 Messina seaside room, brass microscope, dish of tiny starfish larvae, teal bottle, blank papers. Eyeball: a small spiny larva-like creature lies on the bench. | Round 29: kept, re-roll not better (the small spiny larva-like creature is still on the bench).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch13-sd2",
@@ -6316,8 +6325,9 @@
     "batch": 58,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 2. Four plain teal spheres with notch receptors around a spiky antigen ball, no faces. Eyeball: clonal multiplication into a cluster and memory cells set aside are not clearly shown; app overlay can carry them.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 2. Four plain teal spheres with notch receptors around a spiky antigen ball, no faces. Eyeball: clonal multiplication into a cluster and memory cells set aside are not clearly shown; app overlay can carry them. | Round 29: kept, re-roll not better (shows one cell splitting into two and a small cluster, but memory cells are still not distinct; not clearly better).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch13-s2-p04",
@@ -6407,8 +6417,9 @@
     "batch": 58,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Pip pours a heap of white disks onto a dish; agar plate with lawn, clear zones and a tiny colony inside the right zone; {P} points; Mira arms crossed. Eyeball: the heap lands in a dish of disks rather than on an agar plate.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 1. Pip pours a heap of white disks onto a dish; agar plate with lawn, clear zones and a tiny colony inside the right zone; {P} points; Mira arms crossed. Eyeball: the heap lands in a dish of disks rather than on an agar plate. | Round 29: kept, re-roll not better (disks still in a bowl/dish, not laid onto a plate).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch13-s3-p03",
@@ -6443,8 +6454,9 @@
     "batch": 58,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Fleming holding an agar plate with colonies and blue-green mould with a clear ring. Eyeball: nearly the same composition as ch13-sd3.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 1. Fleming holding an agar plate with colonies and blue-green mould with a clear ring. Eyeball: nearly the same composition as ch13-sd3. | Round 29: kept, re-roll not better (still nearly the same composition as ch13-sd3).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "ch13-s3-p05",
@@ -6515,8 +6527,9 @@
     "batch": 60,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Dawn in the biodome; {P} and Mira both smiling (Mira first full smile); Organism, small translucent land vertebrate, among plants by the water. Eyeball: hidden tardigrade not visible; setting reads as inside the dome garden rather than the control room.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 1. Dawn in the biodome; {P} and Mira both smiling (Mira first full smile); Organism, small translucent land vertebrate, among plants by the water. Eyeball: hidden tardigrade not visible; setting reads as inside the dome garden rather than the control room. | Round 29: kept, re-roll not better (still reads as the dome garden, not the control room).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "fin-s1-thumb",
@@ -6677,8 +6690,9 @@
     "batch": 61,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Crowded duckweed jar beside a nearly clear jar; {P} and Mira worried; Organism under the bench. Eyeball: Organism is under the bench rather than at the deck edge; bones and a glowing tray on the side bench.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 1. Crowded duckweed jar beside a nearly clear jar; {P} and Mira worried; Organism under the bench. Eyeball: Organism is under the bench rather than at the deck edge; bones and a glowing tray on the side bench. | Round 29: kept, re-roll not better (the Organism is still under the bench).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "fin-s1-p02",
@@ -6695,8 +6709,9 @@
     "batch": 61,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 2. Pip pours clear liquid into a jar packed with duckweed; {P} points at a jar; Mira arms crossed, unimpressed. Eyeball: the jar {P} points at is also fairly full.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 2. Pip pours clear liquid into a jar packed with duckweed; {P} points at a jar; Mira arms crossed, unimpressed. Eyeball: the jar {P} points at is also fairly full. | Round 29: kept, re-roll not better (the jar {P} points at is now nearly empty, but Pip lost his sticky notes and the row of jars is reduced; not clearly better overall).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "fin-s1-p03",
@@ -6713,8 +6728,9 @@
     "batch": 61,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 2. Three hologram tanks, sparse to crowded; dish of small creatures; {P} and Mira behind the bench. Eyeball: {P} smiles; the three stages read as separate tanks.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 2. Three hologram tanks, sparse to crowded; dish of small creatures; {P} and Mira behind the bench. Eyeball: {P} smiles; the three stages read as separate tanks. | Round 29: kept, re-roll not better ({P} still smiles).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "fin-s1-p04",
@@ -6728,11 +6744,12 @@
     "refs": [],
     "prompt": "",
     "characters": "Georgy Gause",
-    "batch": 61,
+    "batch": 66,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Gause compares two tubes, one cloudy, one clear. Eyeball: nearly the same composition as fin-sd1.",
-    "created_date": "2026-12-30"
+    "notes": "Round 29 re-roll: Gause stands at the culture shelf holding up two tubes to compare, one cloudy and one nearly clear. Clearly better: a different composition from fin-sd1 (previously nearly the same as fin-sd1).",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "fin-s1-p05",
@@ -6782,11 +6799,12 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": 61,
+    "batch": 66,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Planted tank at night, probe in water; {P} and Mira concerned. Eyeball: fish are not clearly listless near the surface.",
-    "created_date": "2026-12-30"
+    "notes": "Round 29 re-roll: several pale fish hang listless right at the water surface of the planted tank; {P} and Mira concerned. Clearly better (previously fish not clearly listless near the surface).",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "fin-s2-p02",
@@ -6819,11 +6837,12 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": 61,
+    "batch": 66,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Hologram food web of plants, snails, fish and leaves linked by glowing lines. Eyeball: outdoor bench; decomposers returning specks not clearly shown.",
-    "created_date": "2026-12-30"
+    "notes": "Round 29 re-roll: indoor biodome bench at night; the pond food-web hologram shows fallen leaves and decomposers at its base with glowing specks rising. Clearly better (previously outdoor bench, returning specks not clear).",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "fin-s2-p04",
@@ -6837,11 +6856,12 @@
     "refs": [],
     "prompt": "",
     "characters": "Raymond Lindeman",
-    "batch": 61,
+    "batch": 66,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Lindeman at a lakeside table with sample jars, blank papers, teal bottle. Eyeball: he looks down at the papers rather than out at the lake.",
-    "created_date": "2026-12-30"
+    "notes": "Round 29 re-roll: Lindeman at his lakeside table looks out across the reedy lake toward the horizon. Clearly better (previously he looked down at the papers).",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "fin-s2-p05",
@@ -6909,11 +6929,12 @@
     "refs": [],
     "prompt": "",
     "characters": "Pip, {P}, Mira",
-    "batch": 62,
+    "batch": 66,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 2. Pip holds two similar crabs apart; {P} points at the rocks; Mira unimpressed. Eyeball: {P} points at Pip rather than clearly at creatures at different heights.",
-    "created_date": "2026-12-30"
+    "notes": "Round 29 re-roll: Pip holds two crabs apart; {P} points at the rocky shore face with barnacles high, mussels in the middle and seaweed low; Pip has sticky notes. Clearly better (previously {P} pointed at Pip).",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "fin-s3-p03",
@@ -6966,8 +6987,9 @@
     "batch": 62,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Paine crouches by a tide pool touching an ochre starfish; blank notebook, teal flask. Eyeball: he touches the starfish rather than lifting it.",
-    "created_date": "2026-12-30"
+    "notes": "Approved try 1. Paine crouches by a tide pool touching an ochre starfish; blank notebook, teal flask. Eyeball: he touches the starfish rather than lifting it. | Round 29: kept, re-roll not better (Paine still reaches to the starfish on the rock rather than lifting it).",
+    "created_date": "2026-12-30",
+    "reroll_result": "kept, re-roll not better"
   },
   {
     "slot_id": "fin-s3-p06",
@@ -7035,11 +7057,12 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": 62,
+    "batch": 66,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Hologram web of glowing threads beside a translucent body showing lungs and kidneys. Eyeball: the body reads as a cutaway torso, not clearly the Organism; heart not distinct.",
-    "created_date": "2026-12-30"
+    "notes": "Round 29 re-roll: the hologram shows the whole Organism in side view, standing on four legs, with a distinct glowing heart and other organs, linked to the web. Clearly better (previously a cutaway torso, heart not distinct).",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "fin-s4-p04",
@@ -7089,11 +7112,12 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": 62,
+    "batch": 66,
     "status": "approved",
     "placeholder": false,
-    "notes": "Approved try 1. Dawn; zones stable; Organism among plants; {P} and Mira both smiling, Mira full smile. Eyeball: setting is inside the dome garden rather than the control room; a small pale rounded creature near the Organism.",
-    "created_date": "2026-12-30"
+    "notes": "Round 29 re-roll: dawn payoff inside the control room with curved consoles and blank screens; {P} smiles, Mira gives her first full smile; the Organism alive beyond the glass, no extra creature. Clearly better (previously dome garden, small pale creature near the Organism).",
+    "created_date": "2026-12-30",
+    "reroll_result": "replaced"
   },
   {
     "slot_id": "ch01-s2-p05",

@@ -1,7 +1,7 @@
 {
- "queued_at": "2026-12-30 ET (round 28)",
+ "queued_at": "2026-12-30 ET (round 29)",
  "approved_total": "367 / 367 bank slots, 0 placeholders (all 4 former placeholders re-rolled and replaced in batch 63). Plus 15 Ch I/II re-roll slots added as needs-reroll.",
- "status": "Round 28: 3 small fixes done. Flagged set: 19 of 63 worked. Resume at ch13-s1-thumb. Replace only when clearly better.",
+ "status": "Round 29: flagged set 43 of 63 worked. Resume at ch11-open. Replace only when clearly better.",
  "rule": "Replace only when the new try is clearly better; otherwise keep the current image.",
  "placeholders": [],
  "flagged_reroll_set": {
@@ -112,7 +112,15 @@
    "ch12-s4-p06",
    "ch12-s4-thumb",
    "ch12-close",
-   "ch13-s2-p04"
+   "ch13-s2-p04",
+   "fin-s1-p04",
+   "fin-s2-p01",
+   "fin-s2-p03",
+   "fin-s2-p04",
+   "fin-s3-p02",
+   "fin-s4-p03",
+   "fin-s4-p06",
+   "ch10-s4-p02"
   ],
   "kept_reroll_not_better": [
    "ch11-s1-p03",
@@ -125,9 +133,7 @@
    "ch12-s2-p01",
    "ch12-s4-p01",
    "ch13-open",
-   "ch13-close"
-  ],
-  "remaining_in_order": [
+   "ch13-close",
    "ch13-s1-thumb",
    "ch13-sd1",
    "ch13-s2-p03",
@@ -137,21 +143,15 @@
    "fin-s1-p01",
    "fin-s1-p02",
    "fin-s1-p03",
-   "fin-s1-p04",
-   "fin-s2-p01",
-   "fin-s2-p03",
-   "fin-s2-p04",
-   "fin-s3-p02",
    "fin-s3-p05",
-   "fin-s4-p03",
-   "fin-s4-p06",
    "ch07-sd1",
    "ch07-s4-p05",
    "ch07-open",
    "ch08-s2-p01",
    "ch08-s3-p03",
-   "ch10-s4-p02",
-   "ch10-s2-p03",
+   "ch10-s2-p03"
+  ],
+  "remaining_in_order": [
    "ch11-open",
    "ch10-s4-p03",
    "ch10-s4-p06",
@@ -173,6 +173,6 @@
    "ch02-s4-p06",
    "ch02-s4-p08"
   ],
-  "note": "19 of 63 worked (8 replaced, 11 kept). 44 remain. This run hit the image-generation limit (24 calls); the next run starts at ch13-s1-thumb."
+  "note": "43 of 63 worked (16 replaced, 27 kept). 20 remain. Round 29 hit the image-generation limit (24 calls); the next run starts at ch11-open. For Ch I/II slots, read each slot's original Art Plan spec and the repo panel first."
  }
 }
