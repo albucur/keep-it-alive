@@ -538,3 +538,136 @@ Per-chapter counts below = opening + closing + chapter card (counted in global) 
 - The word "lesson" is not used as a label; Shift is used throughout.
 - Neither banned phrasing appears.
 - No personal details about the player.
+
+
+---
+
+## 11. v2.9+ Canonical Spec Alignment & Shot-by-Shot Production Manifest (Ch III–V)
+
+**Revised:** 2026-12-29 (America/New_York) · **Scope:** Locks the v2.8 shipped standard and resolves all slot-level ambiguities before pre-generating art for Chapters III, IV, and V.
+
+### 11.1 Resolution, Path & Cast Clarifications (superseding §1.1 proposal where they conflict)
+
+1. **Uniform slot format (locked from shipped v2.5–v2.8):** Every painted asset — chapter openings, closings, Shift thumbnails, story panels, and Specimen Drawer plates — is delivered as **4:3, 1152×864 WebP**, shown uncropped via `object-fit: contain`.
+2. **Canonical repo-relative paths:**
+   - Opening / Closing: `assets/art/ch{NN}/ch{NN}-open.webp`, `assets/art/ch{NN}/ch{NN}-close.webp`
+   - Shift thumbnails (4 per chapter): `assets/art/ch{NN}/ch{NN}-s{k}-thumb.webp`
+   - Story panels: `assets/art/ch{NN}/ch{NN}-s{k}-p{nn}.webp` (2-digit panel index `p01`–`p06`)
+   - Specimen Drawer plates (3 per chapter, wired in `archive/records.js`): `assets/art/ch{NN}/ch{NN}-sd{1..3}.webp`
+3. **The Drain (locked from shipped `ch03-open.webp` and `ch03-close.webp`):** Tall, gaunt, pale-grey accountant figure in a long dark charcoal coat, slicked-back dark hair (NEVER blue hair), faint pale heat-shimmer wisps rising from his shoulders, holding a dark leather ledger. Use `assets/art/ch03/ch03-open.webp` as his visual reference.
+4. **Lighting modes:**
+   - **Day-for-Night Tank Water (DFN):** For all night, dim, or deep-vent scenes — cool oceanic teal-navy ambient fill and moonlit/bioluminescent rim light so walls, shelves, and props remain fully readable, balanced with warm amber-gold practical lamps (`#f2b84b`). Zero crushed blacks; never washed out.
+   - **Daylight Tank Water (DAY):** For sunlit midday/dawn biodome scenes — warm golden sun shafts through the glass dome, cool teal water reflections, crisp readable shadows.
+   - **Historical Painted (HIST):** Period-accurate oil/gouache illustration in umber, parchment, brass, and window daylight or lantern light, with one subtle teal glass accent. Strictly NO modern cast, NO Tidewell elements, NO `{P}` reference images passed.
+
+---
+
+### 11.2 Chapter III · Power Plant — Dedicated Story Panels (24 slots; key art & sd1–sd3 already shipped in v2.8)
+
+*Replaces the temporary key-art placeholders in `chapters/ch3/h1..h4/story.js`. Six dedicated panels per Shift align 1-to-1 with the Master Script beats and preserve every dialogue beat currently in `h1..h4/story.js`.*
+
+#### Shift III.1 · Slow Fire (`chapters/ch3/h1/story.js`)
+| Slot ID | Target Repo Path | Set | Lighting | Characters | Setting & Composition |
+|---|---|---|---|---|---|
+| `ch03-s1-p01` | `assets/art/ch03/ch03-s1-p01.webp` | LAB | DFN | {P}, Mira, The Drain | Deep-vent sub-bay bench at night watch; {P} (sand vest, blue hair) and Mira (olive jacket) look across a stalled glowing glass tray holding the dim golden Organism while The Drain (gaunt charcoal coat, open ledger, heat wisps) stands at the edge of the lamplight. |
+| `ch03-s1-p02` | `assets/art/ch03/ch03-s1-p02.webp` | LAB | DFN | Pip, {P}, Mira | Wet-lab bench; Pip (cream lab coat over teal waders, blank sticky notes) holds tongs over a crucible where a sugar cube erupts in a bright orange flare leaving grey ash; {P} recoils slightly, Mira watches deadpan with folded arms. |
+| `ch03-s1-p03` | `assets/art/ch03/ch03-s1-p03.webp` | LAB | DFN | {P}, Mira | Bench close-to-medium shot; a luminous teal-and-amber hologram rises between {P} and Mira showing a golden sugar ring breaking down along a descending staircase of glowing amber energy steps, with small teal sparks caught at each step rather than one big flame. |
+| `ch03-s1-p04` | `assets/art/ch03/ch03-s1-p04.webp` | HIST | HIST | Lavoisier, Laplace | Winter 1782–83 Paris stone laboratory by a frosted mullioned window; Antoine Lavoisier (blue period coat, powdered hair) and Pierre-Simon Laplace measure meltwater dripping from a nested copper-and-brass ice calorimeter into a glass cylinder beside a brass balance and a guinea pig in a wire basket. |
+| `ch03-s1-p05` | `assets/art/ch03/ch03-s1-p05.webp` | HIST | HIST | Joseph Priestley | 1770s sunlit English study bench; Joseph Priestley in dark Georgian coat and white cravat observes two large inverted glass bell jars over a water trough — one with a fresh green sprig of mint thriving beside a small white mouse, the other with a burned-down candle stub; brass instruments and one teal apothecary bottle. |
+| `ch03-s1-p06` | `assets/art/ch03/ch03-s1-p06.webp` | LAB | DFN | {P}, Mira | Deep-vent wet-lab bench; {P} grins and gestures with steady rhythm beside a glass germinating-seed respirometer with a glowing teal fluid drop in its capillary tube and a copper ice calorimeter; Mira nods approvingly with her blank teal tablet. |
+
+#### Shift III.2 · The Energy Coin (`chapters/ch3/h2/story.js`)
+| Slot ID | Target Repo Path | Set | Lighting | Characters | Setting & Composition |
+|---|---|---|---|---|---|
+| `ch03-s2-p01` | `assets/art/ch03/ch03-s2-p01.webp` | LAB | DFN | Pip, Mira, The Drain | Wet-lab bench; Pip enthusiastically holds a warm brass heat lamp over a glass tray holding the stalled Organism, while a mercury thermometer bulb glows red and the tiny teal membrane pumps stay completely still; Mira points at the stalled tray, The Drain stands in the background shaking his head over his ledger. |
+| `ch03-s2-p02` | `assets/art/ch03/ch03-s2-p02.webp` | LAB | DFN | Mira, {P} | Dark-box bench section lit by warm amber practical glow; Mira pipettes a clear drop into a glass vial of firefly extract in a brass rack, causing it to burst into luminous golden-amber bioluminescence while {P} leans in wide-eyed beside a brass luminometer chamber. |
+| `ch03-s2-p03` | `assets/art/ch03/ch03-s2-p03.webp` | LAB | DFN | {P}, Mira | Hologram stage above the bench; a crisp bioluminescent hologram shows a glowing golden three-bead ATP token snapping off its third amber bead onto a teal membrane pump, making the pump spin and push a bright bead uphill, while the two-bead ADP floats back to recharge. {P} points at the cycle while Mira watches. |
+| `ch03-s2-p04` | `assets/art/ch03/ch03-s2-p04.webp` | HIST | HIST | Lohmann / Fiske & SubbaRow | 1929 early-twentieth-century biochemistry bench lit by warm green-shaded desk lamp and tall window daylight; two glass racks of muscle-extract precipitate tubes, brass analytical balance, glass pipettes, and white crystalline powder on a watch glass beside one small teal reagent bottle (no readable labels). |
+| `ch03-s2-p05` | `assets/art/ch03/ch03-s2-p05.webp` | HIST | HIST | Fritz Lipmann | 1941 wartime-era laboratory desk; Fritz Lipmann (middle-aged scientist in tweed jacket and round glasses) leans over a wooden desk sketching an illegible circular energy-cycle diagram on parchment beside glass Warburg manometer flasks and brass clamps, warm lamp and cool window fill. |
+| `ch03-s2-p06` | `assets/art/ch03/ch03-s2-p06.webp` | LAB | DFN | {P}, Mira, Pip | Wet-lab bench; {P} stands ready at the brass luminometer surrounded by glowing golden luciferase vials, Mira holds her blank glowing teal tablet, and Pip sheepishly holds a steaming boiled test tube that stays completely dark. |
+
+#### Shift III.3 · The Proton Dam (`chapters/ch3/h3/story.js`)
+| Slot ID | Target Repo Path | Set | Lighting | Characters | Setting & Composition |
+|---|---|---|---|---|---|
+| `ch03-s3-p01` | `assets/art/ch03/ch03-s3-p01.webp` | LAB | DFN | Pip, Mira, The Drain | Hologram stage in the deep-vent sub-bay; Pip holds a steaming mug of hot water gesturing happily as heat wisps drift upward into nothing, while Mira points at a flat, lifeless holographic membrane above the console; The Drain tallies in his open ledger at the right. |
+| `ch03-s3-p02` | `assets/art/ch03/ch03-s3-p02.webp` | LAB | DFN | {P}, Mira | Hologram stage; a dramatic glowing holographic cutaway of a folded mitochondrial inner membrane stretches between {P} and Mira — golden protein pumps embedded in the dark teal membrane actively push bright cyan proton spheres to the upper chamber, building a dense glowing reservoir like water behind a dam. |
+| `ch03-s3-p03` | `assets/art/ch03/ch03-s3-p03.webp` | LAB | DFN | {P}, Mira | Close-in hologram view with {P} and Mira framed on either side; cyan protons rush down through a spinning golden rotary ATP synthase turbine embedded in the membrane, throwing off warm golden ATP sparks on the far side, while a small red-rimmed breach elsewhere shows what a leak would do. |
+| `ch03-s3-p04` | `assets/art/ch03/ch03-s3-p04.webp` | HIST | HIST | Peter Mitchell, Jennifer Moyle | 1960s private laboratory inside Glynn House, Cornwall — tall leaded manor windows showing misty twilight hills, wooden bookshelves, glass pH electrodes and round-bottom flasks on a heavy oak bench as Peter Mitchell (tweed jacket) and Jennifer Moyle (lab coat) adjust a glass electrode rig under a warm brass desk lamp. |
+| `ch03-s3-p05` | `assets/art/ch03/ch03-s3-p05.webp` | HIST | HIST | Boyer & Walker era lab | 1990s structural biology laboratory bench (historical-only, no Tidewell cast); a detailed brass-and-glass physical molecular model of the stalk-and-rotor ATP synthase turbine sits on a wooden bench beside X-ray diffraction film plates on a warm light box and a small teal glass bottle. |
+| `ch03-s3-p06` | `assets/art/ch03/ch03-s3-p06.webp` | LAB | DFN | {P}, Mira | Deep-vent hologram console; {P} leans forward determinedly with his hand near the console while the holographic proton dam and golden spinning turbines glow brightly and steadily; Mira stands beside him looking sharp and focused, the Organism glowing healthier in its tray. |
+
+#### Shift III.4 · Running on Empty (`chapters/ch3/h4/story.js`)
+| Slot ID | Target Repo Path | Set | Lighting | Characters | Setting & Composition |
+|---|---|---|---|---|---|
+| `ch03-s4-p01` | `assets/art/ch03/ch03-s4-p01.webp` | LAB | DFN | {P}, Mira, Pip | Chase bay overlooking the deep-vent tank; dim pulsing amber warning reflections in the glass, the Organism's teal glow flickering low in the tank behind them; Pip throws his hands up worriedly while Mira points calmly to a sealed glass yeast flask on the bench whose amber balloon is still inflating. |
+| `ch03-s4-p02` | `assets/art/ch03/ch03-s4-p02.webp` | LAB | DFN | {P}, Mira, Pip | Wet-lab bench comparison; two side-by-side glass yeast flasks — left open to air with gentle steady bubbles, right sealed inside an anaerobic glass bell jar with a gas syringe and vigorous foamy bubbling; {P} peers closely at the gas syringe while Mira explains and Pip holds a blank sticky note. |
+| `ch03-s4-p03` | `assets/art/ch03/ch03-s4-p03.webp` | LAB | DFN | {P}, Mira | Hologram above the bench comparing two energy pathways: on the left, a short dim amber backup track yielding just two glowing golden ATP coins; on the right, a full mitochondrial powerhouse glowing bright teal and gold yielding a rich shower of thirty golden ATP coins. {P} and Mira examine the stark contrast. |
+| `ch03-s4-p04` | `assets/art/ch03/ch03-s4-p04.webp` | HIST | HIST | Louis Pasteur | 1860s Paris laboratory; bearded Louis Pasteur in a dark waistcoat and coat holds a curved swan-neck glass flask of golden bubbling yeast broth up toward tall arched window light, with a brass microscope and rows of apothecary jars on the oak bench. |
+| `ch03-s4-p05` | `assets/art/ch03/ch03-s4-p05.webp` | HIST | HIST | Fletcher & Hopkins (1907) | 1907 Cambridge physiology laboratory bench (clinical, non-gory); brass kymograph drum with blank smoked paper, glass respiration chambers, silver-wire electrodes, and reagent flasks arranged beside a warm brass oil lamp and tall leaded window with one small teal glass bottle. |
+| `ch03-s4-p06` | `assets/art/ch03/ch03-s4-p06.webp` | LAB | DFN | {P}, Mira, The Drain | Deep-vent sub-bay bench; {P} smiles wryly leaning on the bench beside the bubbling yeast respirometer flasks, Mira gives her rare subtle half-smile holding her blank teal tablet as the Organism glows steady emerald-teal in the tank, while The Drain in the background frowns down at his balanced ledger. |
+
+---
+
+### 11.3 Chapter IV · Catching Light — Key Art, Specimen Drawer & Story Panels (33 slots)
+
+#### Key Art & Specimen Drawer Plates (9 slots — mirror `assets/art/ch03/` exactly)
+| Slot ID | Target Repo Path | Set | Lighting | Characters | Setting & Composition |
+|---|---|---|---|---|---|
+| `ch04-open` | `assets/art/ch04/ch04-open.webp` | LAB | DAY | {P} | Kelp-forest tank bay at midday; tall sun shafts pour through the arched glass dome into emerald-teal kelp water; on the foreground wet-lab bench sit pondweed in a glass funnel under an inverted tube, fresh leaves, and a chromatography jar; {P} (sand vest, blue hair) holds a translucent green leaf up toward the sunbeam. |
+| `ch04-close` | `assets/art/ch04/ch04-close.webp` | LAB | DFN | None (Organism/specimen hero) | Dusk over the kelp-forest tank with warm brass bench lamps; a vivid scientific cutaway of a leaf (microscope-section style) shows palisade cells packed with luminous green-teal stacked chloroplasts, streams of crisp oxygen bubbles rising from submerged pondweed, and fine translucent xylem tubes climbing a stem. Include one tiny, easily missed hidden tardigrade near the lower epidermis of the leaf section. |
+| `ch04-s1-thumb` | `assets/art/ch04/ch04-s1-thumb.webp` | LAB | DFN | None | Realistic scientific brightfield/phase-contrast microscope view of a stained plant leaf cross-section: crisp upper epidermis, tall column-like palisade cells packed with emerald-teal chloroplasts, spongy mesophyll with air spaces, and lower epidermis with stomata; warm brass microscope edge glow. |
+| `ch04-s2-thumb` | `assets/art/ch04/ch04-s2-thumb.webp` | LAB | DFN | None | Tall glass chromatography jar on a dark slate wet-lab bench lit by warm amber lamp and cool teal tank fill; a crisp vertical filter-paper strip displays distinct separated pigment bands (yellow-orange carotene, yellow xanthophyll, blue-green chlorophyll a, olive-green chlorophyll b) beside a small mortar with crushed green leaves. |
+| `ch04-s3-thumb` | `assets/art/ch04/ch04-s3-thumb.webp` | LAB | DFN | None | White porcelain spotting tile on the dark wet-lab bench holding a cleared green leaf half-stained deep blue-black with amber iodine solution where light struck it, while the strip that had been covered by a foil stencil remains pale golden-brown; glass iodine dropper bottle beside it. |
+| `ch04-s4-thumb` | `assets/art/ch04/ch04-s4-thumb.webp` | LAB | DFN | None | Glass potometer apparatus mounted on a brass retort stand on the wet-lab bench: a leafy green shoot sealed tightly into a water-filled glass reservoir connected to a horizontal capillary tube containing a tiny bright air bubble, lit by warm amber desk lamp and cool teal dome glow. |
+| `ch04-sd1` | `assets/art/ch04/ch04-sd1.webp` | HIST | HIST | Jan Baptist van Helmont | 1640s Flemish stone courtyard/study; Jan Baptist van Helmont in dark 17th-century Dutch doublet and white collar stands beside a large earthenware tub holding a thriving young willow sapling, a heavy wrought-iron hanging balance scale, a ceramic watering pitcher, and a woven basket of dried dark soil in soft window daylight with one small teal glass vessel. |
+| `ch04-sd2` | `assets/art/ch04/ch04-sd2.webp` | HIST | HIST | Jan Ingenhousz | 1779 sunlit English country-house conservatory bench; Jan Ingenhousz in 18th-century brown coat and waistcoat leans close to two clear glass bell jars of water containing submerged green aquatic twigs — the jar in a bright sunbeam shimmers with streams of tiny silver-teal oxygen bubbles, while the shaded jar beside it is completely still. |
+| `ch04-sd3` | `assets/art/ch04/ch04-sd3.webp` | HIST | HIST | Dixon & Joly (1894) | 1894 Trinity College Dublin laboratory bench; Henry Dixon and John Joly in late-Victorian wool jackets examine a tall vertical glass tube sealed to a fresh leafy branch with a mercury manometer column rising from a glass dish below, brass clamps and tall arched daylight windows, one small teal reagent bottle. |
+
+#### Chapter IV Story Panels (24 slots — 6 per Shift, wired when Ch IV is built)
+- **Shift IV.1 · Where Does the Tree Come From? (`ch04-s1-p01`..`p06`):**
+  - `ch04-s1-p01` [LAB, DAY]: {P} and Mira inspect empty food-store canisters beside the kelp-forest tank as bright midday sun shafts pour through the glass roof; the Organism floats dimly in the tank.
+  - `ch04-s1-p02` [LAB, DAY]: Pip proudly sets a heavy terracotta pot of dark garden soil on the wet-lab bench, gesturing as if he solved the crisis; Mira raises a sceptical eyebrow while {P} looks puzzled.
+  - `ch04-s1-p03` [LAB, DFN]: {P} and Mira peer into a binocular lab microscope beside a freshly sliced leaf on a glass slide; a glowing teal hologram beside the eyepiece reveals layered leaf anatomy with chloroplasts packed near the upper lit surface.
+  - `ch04-s1-p04` [HIST, HIST]: Jan Baptist van Helmont's 1648 willow experiment — a thriving willow tree in a large clay pot beside a brass balance weighing a tiny mound of dry soil, soft Dutch-master window light.
+  - `ch04-s1-p05` [HIST, HIST]: 1860s Würzburg laboratory; Julius Sachs in dark frock coat examines a glass slide under a brass microscope beside iodine-stained leaf pieces on a white porcelain dish showing dark starch footprints.
+  - `ch04-s1-p06` [LAB, DAY]: {P} holds a broad green leaf up into a sunbeam in the kelp bay grinning as Mira stands beside him with her blank teal tablet, faint glowing carbon-dioxide motes drifting in the sunlight around the leaf.
+- **Shift IV.2 · Splitting Water (`ch04-s2-p01`..`p06`):**
+  - `ch04-s2-p01` [LAB, DFN]: Night watch at the kelp-forest tank; the underwater pondweed stands dark and bubble-free while the Organism's glow dims; Pip points confidently at a CO₂ cylinder while Mira folds her arms.
+  - `ch04-s2-p02` [LAB, DFN]: Wet-lab bench; {P} and Mira watch tiny punched green leaf disks rising through clear bicarbonate water in glass beakers lit by separate red, blue, and green glass light filters — disks float high under red and blue, sunk under green.
+  - `ch04-s2-p03` [LAB, DFN]: Glowing holographic cutaway of a chloroplast thylakoid membrane between {P} and Mira: beams of red and blue light strike green chlorophyll rings, splitting pale-teal water molecules to release bright rising oxygen bubbles and glowing energy carriers, while green rays bounce off.
+  - `ch04-s2-p04` [HIST, HIST]: 1882 Utrecht laboratory; Theodor Engelmann peers through a brass microscope rigged with a glass prism casting a rainbow spectrum across a glowing green filament of *Spirogyra* algae on the stage.
+  - `ch04-s2-p05` [HIST, HIST]: 1941 Berkeley chemistry bench (Ruben and Kamen); glass vacuum manifold, round-bottom flasks of heavy-isotope water, and a brass mass-spectrometer tube under a warm shaded lamp and cool window light.
+  - `ch04-s2-p06` [LAB, DFN]: {P} holds up a developed chromatography paper strip with bright green and yellow pigment bands beside the glowing kelp tank as bubbles rise from lit pondweed; Mira nods approvingly.
+- **Shift IV.3 · Building Sugar (`ch04-s3-p01`..`p06`):**
+  - `ch04-s3-p01` [LAB, DFN]: Kelp-tank wet-lab bench; oxygen bubbles stream from pondweed, yet the Organism's nutrient tray sits empty; Pip points at a potted plant sitting in a dark cabinet insisting it must be full of sugar while Mira looks deadpan.
+  - `ch04-s3-p02` [LAB, DFN]: {P} carefully lifts a foil stencil off a boiled, ethanol-cleared leaf on a white tile while Mira adds amber iodine drops with a glass pipette — the lit region turns deep blue-black while the covered strip stays pale brown, Pip watching sheepishly.
+  - `ch04-s3-p03` [LAB, DFN]: Hologram above the bench showing golden ATP and carrier sparks flowing from sunlit green thylakoid stacks into the calm stroma where carbon-dioxide beads assemble into glowing golden sugar rings; {P} and Mira study the two-stage handoff.
+  - `ch04-s3-p04` [HIST, HIST]: 1937 Cambridge biochemistry bench; Robert Hill examines a glass flask of vivid green isolated chloroplast suspension glowing in a shaft of daylight beside an amber iron-salt reagent bottle and gas-collection tube.
+  - `ch04-s3-p05` [HIST, HIST]: Late-1940s Berkeley lab (Calvin and Benson); a flat glass "lollipop" vessel glowing green with sunlit *Chlorella* algae suspended above a boiling alcohol beaker, beside a large hanging sheet of paper chromatography showing faint blurred dark spots (no text).
+  - `ch04-s3-p06` [LAB, DFN]: {P} grins holding the dramatically patterned blue-black-and-amber iodine-stained leaf on its porcelain tile as Mira makes a note on her blank teal tablet and the Organism glows warmer in the tank.
+- **Shift IV.4 · The Plant's Plumbing (`ch04-s4-p01`..`p06`):**
+  - `ch04-s4-p01` [LAB, DAY]: Warm sunlit afternoon in the kelp-and-shore deck; tall saplings droop at their upper crowns; Pip crouches by the roots gesturing like a pumping heart while Mira looks up at the wilting top leaves.
+  - `ch04-s4-p02` [LAB, DFN]: Wet-lab bench; {P} watches a tiny air bubble race along the glass capillary tube of a potometer with a cut leafy shoot as a brass desk fan blows gently across the leaves; Pip scratches his head seeing a rootless shoot still pulling water.
+  - `ch04-s4-p03` [LAB, DFN]: Luminous holographic cutaway of a tall plant stem and leaf between {P} and Mira: a continuous shimmering chain of pale-teal water beads climbs narrow vertical xylem tubes under tension as mist evaporates out of paired bean-shaped green guard cells (stomata) at the leaf underside.
+  - `ch04-s4-p04` [HIST, HIST]: 1880 Down House study window; elderly bearded Charles Darwin and his son Francis Darwin examine tiny oat seedlings in small clay pots bending toward a sunlit leaded window, with one seedling tip capped in a tiny silver foil hood standing straight upright.
+  - `ch04-s4-p05` [HIST, HIST]: 1928 Utrecht laboratory bench (Frits Went); small glass petri dishes holding translucent agar blocks beside tiny cut oat coleoptile shoots curving gently in soft amber darkroom-safe lamplight, brass tweezers and one teal glass bottle.
+  - `ch04-s4-p06` [LAB, DFN]: Dusk over the kelp-forest tank; the tall saplings stand upright and lush again; {P} smiles sipping water through a tall clear glass straw beside the potometer while Mira gives a subtle half-smile holding her blank teal tablet.
+
+---
+
+### 11.4 Chapter V · The Code and the Copy — Key Art, Specimen Drawer & Planned Story Panels (33 slots)
+
+#### Key Art & Specimen Drawer Plates (9 slots)
+| Slot ID | Target Repo Path | Set | Lighting | Characters | Setting & Composition |
+|---|---|---|---|---|---|
+| `ch05-open` | `assets/art/ch05/ch05-open.webp` | LAB | DFN | Mira | Darkened molecular biology bay lit by bioluminescent teal and warm amber practicals; brass bench centrifuge, chilled glass tube of clear ethanol with white threadlike DNA rising from mashed red strawberries, and a glowing darkroom light box showing a crisp dark X-shaped diffraction pattern (no text); Mira studies the pattern intently. |
+| `ch05-close` | `assets/art/ch05/ch05-close.webp` | LAB | DAY | None | Molecular lab at cool-gold dawn through the biodome glass; a luminous bioluminescent teal-and-coral double-helix hologram gently unzips into two strands, each assembling a matching partner strand, beside a detailed brass-and-glass ribosome model on the bench. |
+| `ch05-s1-thumb` | `assets/art/ch05/ch05-s1-thumb.webp` | LAB | DFN | None | Close-up on the wet-lab bench: a slender glass stirring rod lifting a delicate spool of pearly-white fibrous DNA strands right out of the boundary between dark red strawberry extract and chilled clear ethanol in a tall glass cylinder. |
+| `ch05-s2-thumb` | `assets/art/ch05/ch05-s2-thumb.webp` | LAB | DFN | None | Painted recreation of a glowing X-ray diffraction plate resting on a warm-rimmed darkroom light box on the wet-lab bench: a crisp, unmistakable dark X-shaped cross of concentric fuzzy dashes on luminous misty grey-teal film, completely free of text or numbers. |
+| `ch05-s3-thumb` | `assets/art/ch05/ch05-s3-thumb.webp` | LAB | DFN | None | Detailed non-cartoonish physical molecular model of a two-part ribosome resting on the dark wet-lab bench, a glowing coral ribbon threading through its cleft while a folded teal protein chain emerges from the top, lit by warm amber lamp and cool teal tank glow. |
+| `ch05-s4-thumb` | `assets/art/ch05/ch05-s4-thumb.webp` | LAB | DFN | None | Two glass agar petri dishes side by side on the dark bench under cool-teal and warm-amber light: the left plate holds pale cream bacterial colonies (switch off), while the right plate glows with vivid turquoise-blue colonies (reporter gene switched on). |
+| `ch05-sd1` | `assets/art/ch05/ch05-sd1.webp` | HIST | HIST | Hershey & Chase (1952) | 1952 Cold Spring Harbor bench; Alfred Hershey and Martha Chase in crisp mid-century lab coats operate a gleaming chrome-and-glass kitchen Waring blender beside glass centrifuge tubes and wooden test-tube racks in warm window daylight with one small teal glass bottle. |
+| `ch05-sd2` | `assets/art/ch05/ch05-sd2.webp` | HIST | HIST | Rosalind Franklin (1952) | 1952 King's College London basement lab; Rosalind Franklin in a tailored dark skirt and crisp white lab coat adjusts a brass-and-steel microfocus X-ray diffraction camera on a heavy wooden bench under a warm shaded lamp and cool basement window light, diffraction plate holder nearby (no text). |
+| `ch05-sd3` | `assets/art/ch05/ch05-sd3.webp` | HIST | HIST | Nirenberg & Matthaei (1961) | 1961 Bethesda NIH laboratory bench; Marshall Nirenberg and Heinrich Matthaei in white lab coats pipette drops into a long row of twenty numbered-free glass test tubes in a wooden rack beside a brass water bath and glass flasks, warm practical lamp and cool window fill. |
+
+*Chapter V story panels (`ch05-s1-p01..p06` through `ch05-s4-p01..p06`, 24 slots) are tracked as `planned` in the art-bank manifest and follow the identical 6-panel-per-Shift structure (Crisis hook, Pip's wrong assumption + bench demo, Hologram mechanism, 2 Historical Discovery Story panels, Name & payoff).*

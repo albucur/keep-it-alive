@@ -2113,3 +2113,13 @@ Four rounds, in order, following section 0.5. Hints come from Sample Reserves, o
 - **MIRA ASKS:** Deep Vent unlocks as soon as Savanna Deck is passed; no perfect run is needed (section 0.5).
 - **Discovery Stories** in this document were source-checked for this finalisation pass (Nollet 1748, Spallanzani's sponges, Gause 1932–1934, Mendel's citations, Margulis's submissions, Paine 1966, Pasteur's chicken cholera notebook and Loewi 1921 among them). When a chapter is built, any quoted phrase is re-checked against its primary source before it ships; no story here rests on an unverified claim.
 - **Every Wet Lab fault is a real biological fault** (section 0.4).
+
+
+---
+
+## Art-Slot Alignment Note (v2.9+, 2026-12-29)
+
+- Every painted asset across Chapters III–V uses the v2.8+ canonical **4:3, 1152×864 WebP** standard (`object-fit: contain`, zero crop, zero text).
+- **Chapter III (`chapters/ch3/h1..h4/story.js`):** expands the v2.8 temporary 3–4 key-art placeholders into **6 dedicated story panels per Shift** (`ch03-s1-p01..p06` through `ch03-s4-p01..p06`, 24 panels total), preserving every existing dialogue beat while giving each Master Script Discovery Story its own historical panel.
+- **Chapter IV & Chapter V:** each chapter ships **9 key-art/Specimen plates** (`open`, `close`, `s1..s4-thumb`, `sd1..sd3`) plus **24 dedicated story panels** (6 per Shift), detailed slot-by-slot in `docs/plans/keep-it-alive-art-plan.md` §11.
+- **The Drain:** locked to his shipped `ch03-open.webp` / `ch03-close.webp` appearance (tall, gaunt, pale-grey accountant in a long dark charcoal coat, slicked-back dark hair, faint heat-shimmer wisps, dark leather ledger; never blue hair).

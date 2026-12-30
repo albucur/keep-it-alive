@@ -1,5 +1,8 @@
 # Keep It Alive · CHANGES
 
+## v2.8 plan audit · Master Art Plan & Script alignment (2026-12-29, docs only, app unchanged)
+- Added `docs/plans/keep-it-alive-art-plan.md` §11 and an alignment note in `docs/plans/keep-it-alive-master-script.md`: locked the v2.8+ uniform 4:3 1152×864 WebP slot standard, locked The Drain's visual canon from shipped `ch03-open.webp`, and authored shot-by-shot briefs for Chapter III story panels (24 slots), Chapter IV key art/Specimen Drawer/story panels (33 slots), and Chapter V key art/Specimen Drawer/planned story panels (33 slots). Service worker stays `kia-v2-8`.
+
 ## v2.8 handover · Zero-start docs (2026-12-29, docs only, app unchanged)
 - Added `docs/plans/keep-it-alive-master-script.md` and `docs/plans/keep-it-alive-art-plan.md` (with their PDFs): the complete 13-chapter + Finale Master Script and Master Art Plan, so a bot cloning only this repo has the full plan. One wording change in the Art Plan copy replaces a personal-detail term the secret scan forbids.
 - `README.md` now opens with a "START HERE — Zero-Start Bot Orientation" section and the current course map.
