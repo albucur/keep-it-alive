@@ -3198,7 +3198,7 @@
     "status": "approved",
     "batch": 28,
     "created_date": "2026-12-30",
-    "notes": "Approved on try 1: Pip shrugging dismissively, {P} frowning, Mira unimpressed; bench monitor shows tiny bacteria beside a larger cell; DFN.",
+    "notes": "Approved on try 1: Pip shrugging dismissively, {P} frowning, Mira unimpressed; bench monitor shows tiny bacteria beside a larger cell; DFN. Batch 30 re-roll: Pip now in cream lab coat over teal waders, sandy-brown hair; previous keeper archived as rejects/ch08-s1-p02-superseded.jpg.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -3540,10 +3540,10 @@
       "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
     ],
     "prompt": "Exactly one person in this image: Charlie, the translucent teal hologram of the elderly naturalist Charles Darwin in his late sixties (bald crown with white hair at the sides, long full white beard, heavy brow, slightly stooped, dark Victorian frock coat, slightly untidy), softly glowing teal and see-through with faint scan lines, kind and curious. No other people. Tidewell specimen hall, no modern cast. Tall cabinets of glass jars holding preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets, and a large blank branching diagram (plain lines only) on the back wall. Charlie's translucent teal hologram (elderly Darwin, white hair fringe, long white beard) flickers on among the jars, curious. Hidden tardigrade: one tiny translucent tardigrade in the pond-water sample jar at the microscope station. App overlay: status (LINEAGE: UNKNOWN · SPECIMENS: 212). Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 2: single translucent teal elderly Charlie (white hair, white beard); tiny pale tardigrade in pond-water jar at microscope station.",
     "characters": "Charlie"
   },
   {
@@ -3561,10 +3561,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly three people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling; Charlie, the translucent teal hologram of the elderly naturalist Charles Darwin in his late sixties (bald crown with white hair at the sides, long full white beard, heavy brow, slightly stooped, dark Victorian frock coat, slightly untidy), softly glowing teal and see-through with faint scan lines, kind and curious. No other people. The back-wall branching diagram is now filled with painted specimens from bacteria to animals (glowing microbes, protists, fungi, ferns, fish, insects, birds, mammals) joined by glowing teal branch lines, completely wordless. Charlie's teal hologram leans in to peer at a glass beetle jar on a cabinet; {P} and Mira stand nearby, quietly satisfied. Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: wordless back-wall tree of life filled with painted specimens on glowing teal branches; elderly teal Charlie (white hair, white beard) leans over a beetle jar; {P} and Mira quietly satisfied; DFN, zero text.",
     "characters": "{P}, Mira, Charlie"
   },
   {
@@ -3580,10 +3580,10 @@
       "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
     ],
     "prompt": "No people in this image. Close-up on the hall bench: cloth bags of coloured glass beads (teal and amber) beside a shallow tray of pinned peppered-moth specimens, light speckled and dark, under a warm brass lamp. App overlay: drift and frequency charts. Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 3.",
     "characters": "None"
   },
   {
@@ -3599,10 +3599,10 @@
       "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
     ],
     "prompt": "No people in this image. Close-up of a row of small mounted Darwin's-finch specimens with clearly different beak shapes (thick crushing beak, slender insect beak, long cactus beak) on a wooden tray, warm lamp and cool teal fill. Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 2: mounted finches with differing beaks.",
     "characters": "None"
   },
   {
@@ -3618,10 +3618,10 @@
       "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
     ],
     "prompt": "No people in this image. Microscope-view close-up of a pond-water drop: translucent slipper-shaped ciliates with fine hair fringes, a blobby amoeba with pseudopods, glassy boat-shaped diatoms, tiny rod bacteria; no faces or eyes on any organism. Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "needs-reroll",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: giant glowing ciliates, not a microscope view. Try 2: circular eyepiece vignette and a starfish (not a microbe). Retry with edge-to-edge microscope field, microbes only.",
     "characters": "None"
   },
   {
@@ -3637,10 +3637,10 @@
       "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
     ],
     "prompt": "No people in this image. Close-up of a mushroom lying on its side on the bench, pale gills exposed, beside a dark spore print on white paper and a brass hand lens. Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 2.",
     "characters": "None"
   },
   {
@@ -3654,10 +3654,10 @@
     "code_ref": "archive/records.js (to be wired at build)",
     "refs": [],
     "prompt": "Historical-only scene. People in this image: Alfred Russel Wallace. 1858 Malay Archipelago, a simple island house room during Wallace's fever. Alfred Russel Wallace (35, dark brown hair, full dark-brown beard), wrapped in a light blanket at a wooden writing desk, writes his natural-selection essay with a pen beside a sealed envelope, collecting boxes of beetles and bird skins, and a brass lens; warm lantern light and humid window daylight, one small teal glass bottle; papers blank. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: 1858 Wallace (dark brown hair, full dark beard) wrapped in a blanket writing at a desk, blank papers, sealed envelope, beetle boxes, bird skins, brass lens, teal bottle; zero text.",
     "characters": "Alfred Russel Wallace"
   },
   {
@@ -3671,10 +3671,10 @@
     "code_ref": "archive/records.js (to be wired at build)",
     "refs": [],
     "prompt": "Historical-only scene. People in this image: Carl Woese, George Fox. 1977 University of Illinois microbiology lab. Carl Woese (49, greying brown hair, full greying beard, glasses) and George Fox (early thirties, dark brown hair, moustache) lean over a light box studying autoradiogram films with dark band patterns (no text), beside gel trays and glass flasks; one small teal bottle. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: 1977 Woese (greying hair and beard, glasses) and Fox (dark brown hair, moustache) study autoradiogram band films over a light box; teal bottle; zero text.",
     "characters": "Carl Woese, George Fox"
   },
   {
@@ -3688,10 +3688,10 @@
     "code_ref": "archive/records.js (to be wired at build)",
     "refs": [],
     "prompt": "Historical-only scene. People in this image: Francesco Redi. 1668 Florence. Francesco Redi (42, long dark-brown curled hair, thin moustache, dark 17th-century coat with white collar) examines a row of glass jars of meat, some covered with fine gauze and some open, with flies near the open jars; warm window daylight, one small teal glass bottle; no text. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: 1668 Redi (long dark curled hair, moustache) studies meat jars, some cloth-covered and some open, flies near the open jars; teal bottle; zero text.",
     "characters": "Francesco Redi"
   },
   {
@@ -3709,10 +3709,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly three people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling; The Grinder, a broad stern coach in a plain dark charcoal tracksuit, whistle on a cord, steel stopwatch in hand, short iron-grey hair (zero blue), weathered impassive face like carved grey stone. No other people. Specimen hall. A glass tank's conditions have changed (water turned murky and cooler-looking); inside, one group of small fish has dwindled to a few while another group thrives. {P} and Mira watch, concerned. At the edge of the scene The Grinder (broad stern coach, dark tracksuit, whistle, stopwatch, short iron-grey hair, carved-stone face) stands with arms crossed beside an open dark ledger. App overlay: status (POPULATION: SHIFTING · GENERATIONS: 20). Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: {P} and Mira concerned before a glass tank of fish; The Grinder (short iron-grey hair, dark tracksuit, whistle, stopwatch, carved-stone face) arms crossed beside a closed dark ledger; DFN, zero text.",
     "characters": "{P}, Mira, The Grinder"
   },
   {
@@ -3731,10 +3731,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "prompt": "Exactly four people in this image: Pip Osmo, a lanky 19-year-old intern with messy sandy-brown hair (zero blue hair), an oversized cream lab coat over teal chest-high rubber waders, blank pastel sticky notes on the sleeves, no glasses; the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling; Charlie, the translucent teal hologram of the elderly naturalist Charles Darwin in his late sixties (bald crown with white hair at the sides, long full white beard, heavy brow, slightly stooped, dark Victorian frock coat, slightly untidy), softly glowing teal and see-through with faint scan lines, kind and curious. No other people. Specimen hall bench with bead bags and moth trays. Pip gestures confidently, claiming struggling creatures decide to change. Charlie's teal hologram tilts his head, gently questioning; {P} looks thoughtful; Mira is unimpressed with Pip. Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 2: single Charlie hologram; Pip in cream lab coat and teal waders.",
     "characters": "Pip, {P}, Mira, Charlie"
   },
   {
@@ -3752,10 +3752,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Specimen hall. Above the bench floats a luminous teal hologram of a small population of moths, some light and some dark, resting on a dark bark-like surface, with a few birds nearby in the hologram. {P} and Mira study which moths stand out. App overlay: selection vs. drift curves, Hardy–Weinberg baseline. Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: {P} and Mira study a teal hologram of moths on a bark-like log; moths mostly pale (few clearly dark) and no birds in the hologram; DFN, zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -3769,10 +3769,10 @@
     "code_ref": "chapters/ch9/m1/story.js (to be wired at build)",
     "refs": [],
     "prompt": "Historical-only scene. People in this image: G. H. Hardy, Reginald Punnett. 1908 Cambridge rooms. G. H. Hardy (31, dark brown hair, clean-shaven, tweed suit) works simple algebra on a blank chalkboard while Reginald Punnett (33, dark brown hair, neat moustache) watches, a cricket bat leaning by the door; warm firelight and window light, one small teal bottle; board shows only faint unreadable marks. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: 1908 Hardy (dark hair, clean-shaven) writes faint marks on a chalkboard while Punnett (dark hair, moustache) watches; cricket bat, teal bottle; zero text.",
     "characters": "G. H. Hardy, Reginald Punnett"
   },
   {
@@ -3786,10 +3786,10 @@
     "code_ref": "chapters/ch9/m1/story.js (to be wired at build)",
     "refs": [],
     "prompt": "Historical-only scene. People in this image: Bernard Kettlewell. 1950s English woodland. Bernard Kettlewell (mid-forties, dark brown hair, glasses, field jacket) releases marked peppered moths onto tree trunks, some pale lichen-covered and some soot-darkened, with a moth trap nearby; soft daylight, one small teal tin; no text. Historical painted illustration in period-accurate oil/gouache style with umber, parchment, brass, and warm window daylight or lantern light, one subtle teal glass accent; realistic, never cartoonish, teen-appropriate. No modern people, no Tidewell, no teenagers, no tablets. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no writing on papers, no logos, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: 1950s Kettlewell (dark hair, glasses) places marked peppered moths on lichen-pale and soot-dark bark, moth trap nearby, teal tin; zero text.",
     "characters": "Bernard Kettlewell"
   },
   {
@@ -3807,10 +3807,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper {P} with spiky dark hair with cobalt-blue streaks (the ONLY character with blue hair), plain unadorned khaki-sand field vest over a dark navy tee; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a grey tee, unsmiling. No other people. Specimen hall payoff. {P} smiles beside trays of light and dark moth specimens and bead bags; Mira holds her blank teal tablet with a thoughtful look. App overlay: named terms (natural selection, genetic drift, allele frequency). Setting: the Tidewell specimen hall at night watch (tall dark-wood and brass specimen cabinets, glass jars of preserved sea creatures, fossil slabs, a microscope station with pond-water jars, droppers and slides, pressed plant sheets in portfolios, trays of pinned insect specimens, warm amber brass lamps, glass walls looking out into dark Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, cabinet, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, holograms and glowing specimens; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no glyphs, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 30,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1: {P} smiles beside trays of moth specimens; Mira holds a blank glowing teal tablet; DFN, zero text.",
     "characters": "{P}, Mira"
   },
   {

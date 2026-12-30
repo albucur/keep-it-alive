@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **175 / 208** planned slots | Needs re-roll: **0**
+Updated: 2026-12-30 | Approved: **189 / 208** planned slots | Needs re-roll: **1**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -164,7 +164,7 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch08-sd2` | ch08 | Specimen Drawer | HIST | HIST | `assets/art/ch08/ch08-sd2.webp` | approved | 28 | Approved on try 2: young Schleiden and Schwann (dark hair), two brass microscopes, plant slides, blank notebooks, teal bottle. Try 1 rejected for letter-like marks in the notebook. |
 | `ch08-sd3` | ch08 | Specimen Drawer | HIST | HIST | `assets/art/ch08/ch08-sd3.webp` | approved | 28 | Approved on try 3: George Palade, early forties, dark hair, lab coat, towering EM column, membrane micrograph plate, teal bottle. Tries 1-2 rejected for ruled notebook lines and letter-like marks on the column. |
 | `ch08-s1-p01` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p01.webp` | approved | 28 | Approved on try 2: {P} and Mira concerned before the monitor showing the Organism sphere with stalled teal buds; plain vest. Try 1 rejected for a lettered chest patch on the vest. |
-| `ch08-s1-p02` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p02.webp` | approved | 28 | Approved on try 1: Pip shrugging dismissively, {P} frowning, Mira unimpressed; bench monitor shows tiny bacteria beside a larger cell; DFN. |
+| `ch08-s1-p02` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p02.webp` | approved | 28 | Approved on try 1: Pip shrugging dismissively, {P} frowning, Mira unimpressed; bench monitor shows tiny bacteria beside a larger cell; DFN. Batch 30 re-roll: Pip now in cream lab coat over teal waders, sandy-brown hair; previous keeper archived as rejects/ch08-s1-p02-superseded.jpg. |
 | `ch08-s1-p03` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-p03.webp` | approved | 28 | Approved on try 1: small bright-rimmed sphere and giant pale sphere hologram over a glowing bench panel, {P} and Mira studying; zero text. |
 | `ch08-s1-p04` | ch08 | VIII.1 | HIST | HIST | `assets/art/ch08/ch08-s1-p04.webp` | approved | 28 | Approved on try 1: 1967 Lynn Margulis (late twenties, dark wavy hair, cardigan) at typewriter with blank sheet and blank manuscript stacks; zero text. |
 | `ch08-s1-p05` | ch08 | VIII.1 | HIST | HIST | `assets/art/ch08/ch08-s1-p05.webp` | approved | 28 | Approved on try 1: two dark-haired biochemists comparing a bacterium micrograph with a mitochondrion-packed cell micrograph; blank papers; zero text. |
@@ -181,21 +181,21 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch08-s3-p04` | ch08 | VIII.3 | HIST | HIST | `assets/art/ch08/ch08-s3-p04.webp` | approved | 29 | Approved on try 1: Schleiden and Schwann (dark hair) in candlelit 1838 conversation over cell sketches, teal decanter; zero text. |
 | `ch08-s3-p05` | ch08 | VIII.3 | HIST | HIST | `assets/art/ch08/ch08-s3-p05.webp` | approved | 29 | Approved on try 1: Palade (early forties, dark hair) arranging electron micrographs of membranes and vesicles on backlit desk, teal bottle; zero text. |
 | `ch08-s3-p06` | ch08 | VIII.3 | LAB | DFN | `assets/art/ch08/ch08-s3-p06.webp` | approved | 29 | Approved on try 1: {P} smiling beside microscope and blue/amber stain droppers, Mira with blank tablet and faint approving look; monitor shows balanced glowing cell; zero text. |
-| `ch09-open` | ch09 | Key Art | LAB | DFN | `assets/art/ch09/ch09-open.webp` | planned |  |  |
-| `ch09-close` | ch09 | Key Art | LAB | DFN | `assets/art/ch09/ch09-close.webp` | planned |  |  |
-| `ch09-s1-thumb` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-thumb.webp` | planned |  |  |
-| `ch09-s2-thumb` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-thumb.webp` | planned |  |  |
-| `ch09-s3-thumb` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-thumb.webp` | planned |  |  |
-| `ch09-s4-thumb` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-thumb.webp` | planned |  |  |
-| `ch09-sd1` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd1.webp` | planned |  |  |
-| `ch09-sd2` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd2.webp` | planned |  |  |
-| `ch09-sd3` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd3.webp` | planned |  |  |
-| `ch09-s1-p01` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p01.webp` | planned |  |  |
-| `ch09-s1-p02` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p02.webp` | planned |  |  |
-| `ch09-s1-p03` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p03.webp` | planned |  |  |
-| `ch09-s1-p04` | ch09 | IX.1 | HIST | HIST | `assets/art/ch09/ch09-s1-p04.webp` | planned |  |  |
-| `ch09-s1-p05` | ch09 | IX.1 | HIST | HIST | `assets/art/ch09/ch09-s1-p05.webp` | planned |  |  |
-| `ch09-s1-p06` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p06.webp` | planned |  |  |
+| `ch09-open` | ch09 | Key Art | LAB | DFN | `assets/art/ch09/ch09-open.webp` | approved | 30 | Try 2: single translucent teal elderly Charlie (white hair, white beard); tiny pale tardigrade in pond-water jar at microscope station. |
+| `ch09-close` | ch09 | Key Art | LAB | DFN | `assets/art/ch09/ch09-close.webp` | approved | 30 | Try 1: wordless back-wall tree of life filled with painted specimens on glowing teal branches; elderly teal Charlie (white hair, white beard) leans over a beetle jar; {P} and Mira quietly satisfied; DFN, zero text. |
+| `ch09-s1-thumb` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-thumb.webp` | approved | 30 | Try 3. |
+| `ch09-s2-thumb` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-thumb.webp` | approved | 30 | Try 2: mounted finches with differing beaks. |
+| `ch09-s3-thumb` | ch09 | IX.3 | LAB | DFN | `assets/art/ch09/ch09-s3-thumb.webp` | needs-reroll | 30 | Try 1: giant glowing ciliates, not a microscope view. Try 2: circular eyepiece vignette and a starfish (not a microbe). Retry with edge-to-edge microscope field, microbes only. |
+| `ch09-s4-thumb` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-thumb.webp` | approved | 30 | Try 2. |
+| `ch09-sd1` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd1.webp` | approved | 30 | Try 1: 1858 Wallace (dark brown hair, full dark beard) wrapped in a blanket writing at a desk, blank papers, sealed envelope, beetle boxes, bird skins, brass lens, teal bottle; zero text. |
+| `ch09-sd2` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd2.webp` | approved | 30 | Try 1: 1977 Woese (greying hair and beard, glasses) and Fox (dark brown hair, moustache) study autoradiogram band films over a light box; teal bottle; zero text. |
+| `ch09-sd3` | ch09 | Specimen Drawer | HIST | HIST | `assets/art/ch09/ch09-sd3.webp` | approved | 30 | Try 1: 1668 Redi (long dark curled hair, moustache) studies meat jars, some cloth-covered and some open, flies near the open jars; teal bottle; zero text. |
+| `ch09-s1-p01` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p01.webp` | approved | 30 | Try 1: {P} and Mira concerned before a glass tank of fish; The Grinder (short iron-grey hair, dark tracksuit, whistle, stopwatch, carved-stone face) arms crossed beside a closed dark ledger; DFN, zero text. |
+| `ch09-s1-p02` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p02.webp` | approved | 30 | Try 2: single Charlie hologram; Pip in cream lab coat and teal waders. |
+| `ch09-s1-p03` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p03.webp` | approved | 30 | Try 1: {P} and Mira study a teal hologram of moths on a bark-like log; moths mostly pale (few clearly dark) and no birds in the hologram; DFN, zero text. |
+| `ch09-s1-p04` | ch09 | IX.1 | HIST | HIST | `assets/art/ch09/ch09-s1-p04.webp` | approved | 30 | Try 1: 1908 Hardy (dark hair, clean-shaven) writes faint marks on a chalkboard while Punnett (dark hair, moustache) watches; cricket bat, teal bottle; zero text. |
+| `ch09-s1-p05` | ch09 | IX.1 | HIST | HIST | `assets/art/ch09/ch09-s1-p05.webp` | approved | 30 | Try 1: 1950s Kettlewell (dark hair, glasses) places marked peppered moths on lichen-pale and soot-dark bark, moth trap nearby, teal tin; zero text. |
+| `ch09-s1-p06` | ch09 | IX.1 | LAB | DFN | `assets/art/ch09/ch09-s1-p06.webp` | approved | 30 | Try 1: {P} smiles beside trays of moth specimens; Mira holds a blank glowing teal tablet; DFN, zero text. |
 | `ch09-s2-p01` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p01.webp` | planned |  |  |
 | `ch09-s2-p02` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p02.webp` | planned |  |  |
 | `ch09-s2-p03` | ch09 | IX.2 | LAB | DFN | `assets/art/ch09/ch09-s2-p03.webp` | planned |  |  |
