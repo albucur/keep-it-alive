@@ -2628,10 +2628,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch beside a softly backlit glass aquarium of biodome tank fish. One large, vivid golden-striped fish with a long flowing translucent tail glides right across the front glass in warm underwater light while smaller plain silver tank fish swim behind it. {P} leans in close, pointing at the golden-striped fish with a puzzled frown; Mira stands just behind his shoulder studying the tank. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 24,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): golden-striped long-tailed fish gliding across backlit aquarium with plain silver fish behind; {P} pointing puzzled, Mira observant; DFN greenhouse, zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -2644,18 +2644,17 @@
     "target_repo_path": "assets/art/ch07/ch07-s2-p02.webp",
     "code_ref": "chapters/ch7/l2/story.js (to be wired at build)",
     "refs": [
-      "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
       "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg",
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg",
-      "/cursor/stores/store-787b91c2-675e-4f8e-ac5e-ec646ef7b095/keep-it-alive/art-bank/ready/assets/art/ch07/ch07-s2-thumb.webp"
+      "/workspace/keep-it-alive/handover/art-bank/ready/assets/art/ch07/ch07-s2-thumb.webp"
     ],
     "prompt": "Exactly three people in this image: Pip, a 16-year-old boy junior keeper with curly brown hair (zero blue hair), round tortoiseshell glasses, teal-and-cream Tidewell lab coat over a warm ochre sweater; {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Greenhouse bench demo at night watch. Pip stands proudly beside a neat row of small stoppered glass fruit-fly vials, gesturing confidently with open hands. In the foreground on a clean white porcelain dish under a warm brass lamp sits one realistic close-up fruit fly with pale white eyes (matching the realistic fruit-fly reference, not a cartoon and not a housefly) beside a brass hand lens; {P} leans in toward the dish with a sceptical look while Mira raises a sceptical eyebrow at Pip. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
     "status": "planned",
     "batch": null,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Re-specced try 1 rejected: letter 'P' patches on Pip and {P} clothing + oversized wasp-like fly. Retrying.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -2674,10 +2673,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch. Floating in mid-air above the wooden bench is a single large, clean bioluminescent hologram of one pair of glowing translucent rod-like chromosomes — one cool teal-violet, one warm coral-amber — standing upright side by side with their lower arms gently crossing over each other in a glowing X-shaped embrace, a soft bright aura where the two arms touch (pure luminous organic forms, no butterflies, no faces, no dots or labels). {P} and Mira stand side by side looking up at the glowing chromosome pair in quiet focus. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 24,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): single glowing translucent chromosome pair (teal-violet & coral-amber) crossing arms in X-embrace hologram; {P} and Mira studying it; DFN greenhouse, zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -2734,13 +2733,13 @@
       "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg",
       "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
-      "/cursor/stores/store-787b91c2-675e-4f8e-ac5e-ec646ef7b095/keep-it-alive/art-bank/ready/assets/art/ch07/ch07-s2-thumb.webp"
+      "/workspace/keep-it-alive/handover/art-bank/ready/assets/art/ch07/ch07-s2-thumb.webp"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch beside a stereo microscope and a wooden rack of stoppered glass fly vials. Illuminated by a warm brass bench lamp, {P} holds a clean white porcelain sorting dish containing a few realistic tiny fruit flies (matching the realistic fruit-fly reference, no flowers, no star patches on clothing) and holds a fine wooden-handled sorting brush, smiling with quiet satisfaction; Mira stands beside him holding her blank dark teal tablet. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 24,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): {P} holding white porcelain dish with realistic fruit flies (matching ch07-s2-thumb) and sorting brush, Mira with blank teal tablet; DFN greenhouse, zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -2759,10 +2758,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch beside a softly lit glass aquarium of biodome tank fish. {P} leans over a large open archival leather binder resting flat on the wooden bench, seen at a steep oblique foreshortened angle so its cream parchment pages show only faint out-of-focus branching ink lines with zero legible symbols, zero boxes, and zero text; {P} frowns thoughtfully as he taps the open page, while Mira stands beside him studying the glowing fish tank. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 24,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): {P} and Mira over open archival leather binder with abstract branching lines (no text/letters), backlit fish tank behind; DFN greenhouse.",
     "characters": "{P}, Mira"
   },
   {
@@ -2782,10 +2781,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "prompt": "Exactly three people in this image: Pip, a 16-year-old boy junior keeper with curly brown hair (zero blue hair), round tortoiseshell glasses, teal-and-cream Tidewell lab coat over a warm ochre sweater; {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Greenhouse bench demo at night watch. Pip grins carelessly and flicks a smooth, completely blank round brass token into the air with his thumb, shrugging. On the wooden bench in front of them lie three open manila archive folders seen at a steep oblique angle with only soft out-of-focus branching lines on their pages (no readable symbols, no icons, no text). {P} rests one hand firmly on the archive folders, looking unconvinced by Pip; Mira watches Pip with a sceptical expression. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 24,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): Pip grinning and flicking blank brass token, three oblique archive pages with soft branching silhouettes, {P} unconvinced, Mira sceptical; DFN greenhouse, zero text.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -2804,10 +2803,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: {P}, a 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, practical olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people: no Pip, no lab assistant, no third person. Greenhouse bench at night watch. Floating above the wooden bench is a wide, luminous bioluminescent teal hologram of an abstract three-dimensional branching light-web — delicate glowing teal lines connecting soft round points of warm amber and cool teal light, seen in atmospheric three-quarter perspective (pure luminous abstract constellation-like tree, absolutely no squares, no glyphs, no digits, no letters). {P} and Mira stand side by side studying the glowing branching web in quiet concentration. Setting: the Tidewell greenhouse (glass-and-iron greenhouse roof and walls, long wooden benches, trays of pea plants with purple and white flowers, small paper bags tied over some blossoms, tweezers, seed trays with pea pods, a rack of fruit-fly vials, a stereo microscope, warm brass bench lamps). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, shelf and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; ABSOLUTELY NO text, no letters, no numbers, no labels, no logos, no readable screens, no pedigree symbols, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 24,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Approved on try 1 (re-specced): luminous teal branching family-tree light-web hologram with amber/teal nodes, zero glyphs/text; {P} and Mira studying it; DFN greenhouse.",
     "characters": "{P}, Mira"
   },
   {
@@ -2869,7 +2868,7 @@
     "status": "planned",
     "batch": null,
     "created_date": "2026-12-29",
-    "notes": "Re-specced (overlay rule); old tries archived in rejects/.",
+    "notes": "Re-specced try 1 rejected: letter-like scribble marks on bottom-left paper bags. Retrying.",
     "characters": "{P}, Mira"
   },
   {
