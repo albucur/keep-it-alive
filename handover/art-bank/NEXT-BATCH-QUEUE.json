@@ -1,0 +1,87 @@
+{
+  "queued_at": "2026-12-30 ET",
+  "reason": "Round 9 reached the 24-image generation limit per run. Chapters III–VII are 100% complete (149/149); Chapter VIII specs (§11.7) are pushed and 1/26 painted (150/175 total).",
+  "jobs": [
+    {
+      "k": "ch08-open-try2",
+      "note": "Try 1 had tiny UI sidebar lines on the monitor edges. Request full-bleed edge-to-edge cutaway cell filling the entire dark monitor screen with zero UI sidebars, zero text, zero micro-lines; keep tall brass EM column, sample-grid case, and subtle tardigrade on side micrograph."
+    },
+    {
+      "k": "ch08-close-try1"
+    },
+    {
+      "k": "ch08-s1-thumb-try1"
+    },
+    {
+      "k": "ch08-s2-thumb-try1"
+    },
+    {
+      "k": "ch08-sd1-try1",
+      "note": "1967 Lynn Margulis (late twenties, wavy dark hair, cardigan) with stack of blank manila envelopes and microscope."
+    },
+    {
+      "k": "ch08-sd2-try1",
+      "note": "1838–39 Schleiden & Schwann in Berlin with two brass microscopes and blank cell sketches."
+    },
+    {
+      "k": "ch08-sd3-try1",
+      "note": "1950s George Palade beside towering RCA electron microscope column with dark film micrograph."
+    },
+    {
+      "k": "ch08-s1-p01-try1"
+    },
+    {
+      "k": "ch08-s1-p02-try1"
+    },
+    {
+      "k": "ch08-s1-p03-try1"
+    },
+    {
+      "k": "ch08-s1-p04-try1"
+    },
+    {
+      "k": "ch08-s1-p05-try1"
+    },
+    {
+      "k": "ch08-s1-p06-try1"
+    },
+    {
+      "k": "ch08-s2-p01-try1"
+    },
+    {
+      "k": "ch08-s2-p02-try1"
+    },
+    {
+      "k": "ch08-s2-p03-try1"
+    },
+    {
+      "k": "ch08-s2-p04-try1"
+    },
+    {
+      "k": "ch08-s2-p05-try1"
+    },
+    {
+      "k": "ch08-s2-p06-try1"
+    },
+    {
+      "k": "ch08-s3-p01-try1"
+    },
+    {
+      "k": "ch08-s3-p02-try1"
+    },
+    {
+      "k": "ch08-s3-p03-try1"
+    },
+    {
+      "k": "ch08-s3-p04-try1"
+    },
+    {
+      "k": "ch08-s3-p05-try1"
+    },
+    {
+      "k": "ch08-s3-p06-try1"
+    }
+  ],
+  "needs_reroll_fresh_approach": [],
+  "then": "Finish Chapter VIII (25 slots left), then write Chapter IX (The Tree of Life) specs as Art Plan 11.8, push, then paint."
+}

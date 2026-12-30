@@ -3017,7 +3017,7 @@
     "status": "planned",
     "batch": null,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Try 1 rejected: tiny UI/text sidebar lines along left/right edges of the monitor screen. 2 tries left (request full-bleed edge-to-edge cell image on monitor, zero UI bars).",
     "characters": "None (establishing suite)"
   },
   {
@@ -3095,10 +3095,10 @@
       "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
     ],
     "prompt": "No people in this image. Close-up of a glass microscope slide resting on a warm-lit Tidewell microscopy stage, revealing translucent methylene-blue stained cheek cells with distinct darker cobalt-blue round nuclei visible inside soft irregular cell borders; beside the stage sit a small amber-glass dropper bottle of deep blue stain, a clean glass coverslip, and a gleaming brass microscope objective lens. Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, instrument, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, micrographs, and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 27,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: methylene-blue stained cheek cells with crisp cobalt-blue nuclei on glass slide, dropper bottles, brass microscope objective; DFN, zero text.",
     "characters": "None (stained slide close-up)"
   },
   {
