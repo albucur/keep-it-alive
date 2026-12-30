@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **212 / 241** planned slots | Needs re-roll: **0** | Planned: **29** | Chapter IX complete; Pip consistency re-rolls done
+Updated: 2026-12-30 | Approved: **217 / 241** planned slots | Needs re-roll: **0** | Planned: **24** | Chapter IX complete; Pip consistency re-rolls done
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -215,14 +215,14 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch09-s4-p05` | ch09 | IX.4 | HIST | HIST | `assets/art/ch09/ch09-s4-p05.webp` | approved | 31 | Try 1: 1969 Whittaker with mushroom, potted plant, preserved animal jar, microbe dish; blank papers; teal bottle. |
 | `ch09-s4-p06` | ch09 | IX.4 | LAB | DFN | `assets/art/ch09/ch09-s4-p06.webp` | approved | 32 | Try 1: payoff; specimens sorted into neat groups; {P} smiles; Mira holds blank teal tablet with faint approving look; plain clothing. |
 | `ch10-open` | ch10 | Key Art | LAB | DFN | `assets/art/ch10/ch10-open.webp` | approved | 33 | Try 1: physiology bench with preserved fish, heart jar, indicator agar cubes, stethoscope, microscope; tiny tardigrade; glowing Organism with dark centre on the glass behind; DFN. |
-| `ch10-close` | ch10 | Key Art | LAB | DFN | `assets/art/ch10/ch10-close.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-close` | ch10 | Key Art | LAB | DFN | `assets/art/ch10/ch10-close.webp` | approved | 34 | Try 2: translucent fish-like Organism in reef tank, see-through cutaway showing feathery gills, orange heart and branching vessels; warm tank lamp. |
 | `ch10-s1-thumb` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-thumb.webp` | approved | 33 | Try 1: cut agar cubes, small cubes purple throughout, big cubes purple outside with pale centres; plain unmarked ruler. |
 | `ch10-s2-thumb` | ch10 | X.2 | LAB | DFN | `assets/art/ch10/ch10-s2-thumb.webp` | approved | 33 | Try 1: fish on tray with flank opened to show rows of red gill filaments; non-gory. |
 | `ch10-s3-thumb` | ch10 | X.3 | LAB | DFN | `assets/art/ch10/ch10-s3-thumb.webp` | approved | 33 | Try 1: prepared heart specimen shown as a frontal cutaway with chambers and great vessels, beside a stethoscope; non-gory. |
-| `ch10-s4-thumb` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-thumb.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-sd1` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd1.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-sd2` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd2.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
-| `ch10-sd3` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd3.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
+| `ch10-s4-thumb` | ch10 | X.4 | LAB | DFN | `assets/art/ch10/ch10-s4-thumb.webp` | approved | 34 | Try 2: edge-to-edge microscope field of finger-like villi with brush borders, teal and warm tones, no vignette. |
+| `ch10-sd1` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd1.webp` | approved | 34 | Try 1: 1638 Galileo (elderly, white hair, white beard) compares a slender small bone with a huge thick bone; unlabelled bone sketches; teal bottle. |
+| `ch10-sd2` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd2.webp` | approved | 34 | Try 1: 1661 Malpighi (young, dark brown curly hair, moustache) at an early brass microscope; prepared lung specimen with branching vessels on the table; teal bottle. |
+| `ch10-sd3` | ch10 | Specimen Drawer | HIST | HIST | `assets/art/ch10/ch10-sd3.webp` | approved | 34 | Try 1: 1628 Harvey (dark hair, pointed beard) with prepared heart specimen, pendulum, sheet of tally marks; teal bottle. |
 | `ch10-s1-p01` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p01.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s1-p02` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p02.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
 | `ch10-s1-p03` | ch10 | X.1 | LAB | DFN | `assets/art/ch10/ch10-s1-p03.webp` | planned |  | Spec: Art Plan 11.9 (round 14). Not yet painted. |
