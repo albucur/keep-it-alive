@@ -6024,9 +6024,9 @@
     "refs": [],
     "prompt": "",
     "characters": "Spore",
-    "batch": 55,
-    "status": "needs-reroll",
-    "notes": "NEEDS RE-ROLL (round 24): demoted because Spore has a cartoon face. Try 4 (round 24) rejected: faceless teal Spore, but plates show disks on bare agar with no lawn and no clear zones. Earlier placeholder try 3 kept in rejects/ch13-close-demoted-round24-cartoon-face.webp (also had a face). Generation limit reached.",
+    "batch": 60,
+    "status": "approved",
+    "notes": "Approved try 5 (round 25, faceless Spore). Close-up of one agar plate with a pale bacterial lawn, five plain white disks, clear round zones around them; flattened faceless teal Spore beside the plate; savanna and acacias behind at night. Eyeball: the fifth disk is small but no colony is visible inside its zone.",
     "created_date": "2026-12-30"
   },
   {
@@ -6152,7 +6152,7 @@
     "batch": 59,
     "status": "approved",
     "placeholder": true,
-    "notes": "PLACEHOLDER, re-roll later (round 24). Best of 3 tries: Organism, a small translucent land vertebrate, stands on the savanna deck; faceless lime-green Spore near its flank; {P} and Mira watch. Defect: Spore hangs as a drip under the chest rather than clearly squeezing through a scrape on the flank.",
+    "notes": "PLACEHOLDER, re-roll later (round 24). Best of 3 tries: Organism, a small translucent land vertebrate, stands on the savanna deck; faceless lime-green Spore near its flank; {P} and Mira watch. Defect: Spore hangs as a drip under the chest rather than clearly squeezing through a scrape on the flank. Round 25 try 4 rejected: lime-green Spore hangs from the Organism mouth like a drip, not entering a flank scrape. Placeholder try 2 kept.",
     "created_date": "2026-12-30"
   },
   {
@@ -6473,10 +6473,10 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Biodome control room at night, plain glowing console panels; tide pool/rocky shore, reef, kelp forest, savanna, deep vent through the glass. No people.",
     "created_date": "2026-12-30"
   },
   {
@@ -6491,10 +6491,10 @@
     "refs": [],
     "prompt": "",
     "characters": "{P}, Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Dawn in the biodome; {P} and Mira both smiling (Mira first full smile); Organism, small translucent land vertebrate, among plants by the water. Eyeball: hidden tardigrade not visible; setting reads as inside the dome garden rather than the control room.",
     "created_date": "2026-12-30"
   },
   {
@@ -6509,10 +6509,10 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Row of jars: duckweed from sparse to crowded, cloudy yeast cultures from thin to milky; no labels.",
     "created_date": "2026-12-30"
   },
   {
@@ -6527,10 +6527,10 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Planted tank with green plants, small fish, snails, plain oxygen probe; warm lamp.",
     "created_date": "2026-12-30"
   },
   {
@@ -6545,10 +6545,10 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Rocky shore transect: plain tape, square quadrat, mussels, barnacles, seaweed, ochre starfish.",
     "created_date": "2026-12-30"
   },
   {
@@ -6563,10 +6563,10 @@
     "refs": [],
     "prompt": "",
     "characters": "None",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Control room at night, zones linked by glowing teal threads.",
     "created_date": "2026-12-30"
   },
   {
@@ -6581,10 +6581,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Georgy Gause",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Gause, young, dark curly hair, lab coat, culture tubes and flasks, teal bottle, blank papers.",
     "created_date": "2026-12-30"
   },
   {
@@ -6599,10 +6599,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Raymond Lindeman",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Lindeman in a boat among reeds and water lilies, sample jar, teal flask, blank notebook.",
     "created_date": "2026-12-30"
   },
   {
@@ -6617,10 +6617,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Robert Paine",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Paine crouching on mussel-covered rocks by a tide pool with an ochre starfish, teal flask, blank notebook.",
     "created_date": "2026-12-30"
   },
   {
@@ -6635,10 +6635,10 @@
     "refs": [],
     "prompt": "",
     "characters": "Mira",
-    "batch": null,
-    "status": "planned",
+    "batch": 60,
+    "status": "approved",
     "placeholder": false,
-    "notes": "Planned round 23 from Art Plan §11.13; not yet painted.",
+    "notes": "Approved try 1. Mira in examiner look, glasses low, hair pinned, brass clipboard, plain dark clothing, at the control-room console at night.",
     "created_date": "2026-12-30"
   },
   {
