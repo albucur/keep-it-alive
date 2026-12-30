@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>X.3 The Pump and the Pipes · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch10 o3">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER X</a>
+<div class="tb-title"><small>X.3 · CHAPTER X · TOO BIG TO BREATHE</small>The Pump and the Pipes</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "o3",
+ "idx": 3,
+ "ch": 10,
+ "code": "X.3",
+ "title": "The Pump and the Pipes",
+ "anchor": "William Harvey (1628) & Malpighi",
+ "crisis": "Blood sloshes back and forth without delivering oxygen. FLOW: STALLED.",
+ "nextLabel": "X.4 · Breaking Food Down",
+ "toy": {
+  "name": "HEART SPECIMEN & PULSE",
+  "goal": "Test one-way heart valves, switch between resting (70 bpm) and shift-sprint (140 bpm) heart rates, and compute Harvey’s cardiac output Q = HR × SV.",
+  "fail": "Disabling valves lets blood slosh backwards and drops net delivery to zero.",
+  "controls": "Pick VALVES (ONE-WAY / BROKEN), STATE (REST 70 bpm / SPRINT 140 bpm), click PUMP, then LOCK IN.",
+  "constraints": "Stroke volume SV = 70 mL/beat; Q = HR × SV.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Pump resting circulation",
+    "goal": "Set VALVES ONE-WAY, STATE REST (70 bpm), and click PUMP (Q = 4.9 L/min)."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Double output on sprint",
+    "goal": "Set STATE SPRINT (140 bpm) with ONE-WAY valves and PUMP (Q = 9.8 L/min)."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Break the valves",
+    "goal": "Set VALVES BROKEN and PUMP to see backflow stall net circulation."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Verify Harvey’s 30-min proof",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Complete M1–M3 to confirm 147 L in 30 min proves closed circulation!"
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "BROKEN VALVES",
+   "what": "Without one-way valves, blood sloshes back and forth and net delivery collapses."
+  }
+ },
+ "field": {
+  "name": "HARVEY’S ARITHMETIC",
+  "setting": "Physiology bench. Mira hands you Harvey’s 1628 calculation and a vessel-wall audit.",
+  "goal": "Compute cardiac output (mL/min) at 70 bpm × 70 mL/beat, pick which vessel is one cell thick, and pick what stops backflow.",
+  "controls": "Enter Q (mL/min), pick both vessel answers, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Blood ebbs and flows like tides!” Mira: “Count it. Harvey did — with arithmetic.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v10.3",
+  "title": "Closed Circulation Online.",
+  "entries": [
+   {
+    "tag": "PUMP",
+    "t": "Cardiac output Q = HR × SV; one-way valves lock blood into a closed loop."
+   },
+   {
+    "tag": "PIPES",
+    "t": "Thick arteries (out, high P) → 1-cell capillaries (exchange) → valved veins (return)."
+   },
+   {
+    "tag": "HISTORY",
+    "t": "William Harvey (1628) proved circulation by arithmetic; Malpighi (1661) found capillaries."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Break food polymers down with enzymes and absorb across villi (X.4)."
+   }
+  ],
+  "online": {
+   "card": "CIRCULATION · ONLINE",
+   "on": "Heart valves, cardiac output, arteries/capillaries/veins.",
+   "off": "Digestive enzymes & villi.",
+   "next": "X.4 · Breaking Food Down"
+  }
+ },
+ "cards": [
+  "circulation-loop",
+  "vessels-capillaries",
+  "hist-harvey-malpighi"
+ ],
+ "prev": "../o2/index.html",
+ "next": "../o4/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

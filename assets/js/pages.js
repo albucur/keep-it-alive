@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -438,9 +438,49 @@
     }
     drawer(document.getElementById('drawer'), 'ch9');
   }
+  var LES10 = [
+    { id: 'o1', code: 'X.1', title: 'The Square-Cube Wall', anchor: 'Galileo (1638) & Cork Cold Case', toy: 'AGAR CUBE DIFFUSION', field: 'SQUARE-CUBE AUDIT', blurb: 'Doubling size 4× surface and 8× volume — big bodies must fold surfaces and build transport.' },
+    { id: 'o2', code: 'X.2', title: 'Gills and Lungs', anchor: 'Malpighi (1661) & Countercurrent Flow', toy: 'GILL DISSECTION VIEW', field: 'COUNTERCURRENT CHECK', blurb: 'Opposing water and blood flow keeps an O₂ gradient across the whole gill; lungs stay internal and moist.' },
+    { id: 'o3', code: 'X.3', title: 'The Pump and the Pipes', anchor: 'William Harvey (1628) & Malpighi', toy: 'HEART SPECIMEN & PULSE', field: 'HARVEY’S ARITHMETIC', blurb: 'One-way valves, arteries, veins, and one-cell-thick capillaries circulate blood continuously.' },
+    { id: 'o4', code: 'X.4', title: 'Breaking Food Down', anchor: 'Spallanzani, Beaumont & Pavlov', toy: 'DIGESTION ENZYME LAB', field: 'ENZYME & VILLI AUDIT', blurb: 'Amylase, proteases, and lipases break food into absorbable molecules across folded intestinal villi.' }
+  ];
+  function rideTile10(from) {
+    var open = K.tierOpen('tide', 10), st = K.state.ride10 || {};
+    var cleared = ['tide', 'reef', 'savanna', 'vent'].filter(function (t) { return st[t] && st[t].cleared; }).length;
+    var v = K.viableOf(10);
+    var box = el('div', 'panel ride-card' + (open ? '' : ' locked'));
+    box.innerHTML = '<div><div class="sh-kicker">CHAPTER X · MIRA ASKS</div><h2>Chapter Rounds · Too Big to Breathe</h2>' +
+      '<p class="muted">' + (v ? '<span class="stable">✓ STABLE</span> · ' : '') + cleared + ' / 4 depths cleared.</p></div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch10/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all four Shifts)</p>');
+    return box;
+  }
+  function ch10() {
+    var g = document.getElementById('lessons');
+    LES10.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile lesson-tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html?from=ch10'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="t-thumb" src="../../assets/art/ch10/ch10-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864">' +
+        '<span class="t-badge">' + (done ? '✓ STABLE' : open ? 'OPEN' : 'SEALED') + '</span>' +
+        '<span class="t-code">' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<p class="muted" style="margin:.35rem 0 0">' + l.blurb + '</p>' + stars(s.toy.stars);
+      g.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile10('ch10'));
+    var cl = document.getElementById('ch-close');
+    if (cl) {
+      var done10 = K.chapter10Done() || K.preview();
+      cl.hidden = false;
+      cl.innerHTML = done10
+        ? '<img class="ch-close-img" src="../../assets/art/ch10/ch10-close.webp" alt="Chapter X closing art: small fish-like vertebrate swimming in reef tank with glowing cutaway gills, beating heart, and branching vessels" width="1152" height="864"><div><div class="sh-kicker">CHAPTER X · CLOSING</div><h2>Big Bodies Build Around Diffusion.</h2><p class="muted">“Big bodies don’t beat diffusion. They build around it.” Folded exchange surfaces, countercurrent gills, one-way circulation, and enzymatic digestion are <span class="stable">✓ STABLE</span>.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER X · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), 'ch10');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^o/.test(r.gate) ? '&from=ch10' : /^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -461,6 +501,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, ch10: ch10, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

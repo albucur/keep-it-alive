@@ -250,8 +250,8 @@
       return o;
     }
     var pg2 = doc.body.getAttribute('data-page');
-    o.text = { toys: 'Pick a Wet Lab or a Field Trial. Sealed ones open in order.', checkrides: 'Choose a chapter’s rounds.', deck: 'LIFE CODE: cards are decoded as you pass each Wet Lab.', archive: 'Specimen Drawer: open a record.', record: 'Specimen record.', ch1: 'Open a Shift.', ch2: 'Open a Shift.', ch3: 'Open a Shift.', ch4: 'Open a Shift.', ch5: 'Open a Shift.', ch6: 'Open a Shift.', ch7: 'Open a Shift.', ch8: 'Open a Shift.', ch9: 'Open a Shift.' }[pg2] || '';
-    if (pg2 === 'ch1' || pg2 === 'ch2' || pg2 === 'ch3' || pg2 === 'ch4' || pg2 === 'ch5' || pg2 === 'ch6' || pg2 === 'ch7' || pg2 === 'ch8' || pg2 === 'ch9') o.act = true;
+    o.text = { toys: 'Pick a Wet Lab or a Field Trial. Sealed ones open in order.', checkrides: 'Choose a chapter’s rounds.', deck: 'LIFE CODE: cards are decoded as you pass each Wet Lab.', archive: 'Specimen Drawer: open a record.', record: 'Specimen record.', ch1: 'Open a Shift.', ch2: 'Open a Shift.', ch3: 'Open a Shift.', ch4: 'Open a Shift.', ch5: 'Open a Shift.', ch6: 'Open a Shift.', ch7: 'Open a Shift.', ch8: 'Open a Shift.', ch9: 'Open a Shift.', ch10: 'Open a Shift.' }[pg2] || '';
+    if (pg2 === 'ch1' || pg2 === 'ch2' || pg2 === 'ch3' || pg2 === 'ch4' || pg2 === 'ch5' || pg2 === 'ch6' || pg2 === 'ch7' || pg2 === 'ch8' || pg2 === 'ch9' || pg2 === 'ch10') o.act = true;
     return o;
   }
   function refresh() {

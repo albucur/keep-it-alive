@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>X.1 The Square-Cube Wall · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch10 o1">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER X</a>
+<div class="tb-title"><small>X.1 · CHAPTER X · TOO BIG TO BREATHE</small>The Square-Cube Wall</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "o1",
+ "idx": 1,
+ "ch": 10,
+ "code": "X.1",
+ "title": "The Square-Cube Wall",
+ "anchor": "Galileo (1638) & Cork Cold Case",
+ "crisis": "The multicellular Organism grows past 1 mm and its centre goes dark. CENTRE: STARVING.",
+ "nextLabel": "X.2 · Gills and Lungs",
+ "toy": {
+  "name": "AGAR CUBE DIFFUSION",
+  "goal": "Soak indicator agar cubes (1 cm, 2 cm, 4 cm) and a folded sheet in acid bath, cut them open, and compare SA:V and percent volume reached.",
+  "fail": "A 4 cm cube leaves most of its core pale and unreached even though diffusion depth is identical.",
+  "controls": "Pick SHAPE (1 cm / 2 cm / 4 cm / FOLDED), click SOAK & CUT, then LOCK IN.",
+  "constraints": "Fixed 5-minute soak penetrates 0.5 cm from every outer face.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Cut the 1 cm cube",
+    "goal": "Select 1 cm CUBE and click SOAK & CUT to see 100% purple penetration (SA:V = 6:1)."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Compare the 2 cm cube",
+    "goal": "Select 2 cm CUBE and SOAK & CUT to see SA:V halve to 3:1."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Hit the 4 cm diffusion wall",
+    "goal": "Select 4 cm CUBE and SOAK & CUT to see a large pale starved core (SA:V = 1.5:1)."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Beat the wall by folding",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Select FOLDED SHEET and SOAK & CUT to restore 100% reach!"
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "GIANT 4 cm CUBE",
+   "what": "Scaling up without folding leaves a huge unreached core."
+  }
+ },
+ "field": {
+  "name": "SQUARE-CUBE AUDIT",
+  "setting": "Physiology bench. Mira hands you a 3 cm agar cube and asks for its SA:V ratio and why big bodies fold surfaces.",
+  "goal": "Compute SA (cm²), Volume (cm³), and SA:V (cm⁻¹) for a 3 cm cube.",
+  "controls": "Enter SA, Volume, and SA:V, then LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Bigger just means more of the same!” Mira: “Not in the same proportions.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v10.1",
+  "title": "Square-Cube Wall Mapped. Cork Cold Case Closed.",
+  "entries": [
+   {
+    "tag": "LAW",
+    "t": "Doubling L multiplies SA by 4 and Volume by 8 — halving SA:V."
+   },
+   {
+    "tag": "CASE CLOSED",
+    "t": "Chapter I’s cork monk rooms explained: cells stay small; big bodies fold and pump."
+   },
+   {
+    "tag": "HISTORY",
+    "t": "Galileo (1638) proved scaling limits bone strength and body geometry."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Engineer countercurrent gills and moist internal lungs (X.2)."
+   }
+  ],
+  "online": {
+   "card": "SQUARE-CUBE · ONLINE",
+   "on": "SA:V scaling, diffusion limit, surface folding.",
+   "off": "Countercurrent gills & alveoli.",
+   "next": "X.2 · Gills and Lungs"
+  }
+ },
+ "cards": [
+  "square-cube-law",
+  "surface-folding",
+  "hist-galileo-1638"
+ ],
+ "prev": null,
+ "next": "../o2/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>

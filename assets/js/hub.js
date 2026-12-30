@@ -60,6 +60,12 @@
     { id: 'n3', n: 3, title: 'Three Domains and the Small', thumb: 'ch09-s3-thumb', sub: 'Woese, Fox, Redi & Pasteur' },
     { id: 'n4', n: 4, title: 'Fungi, Plants, Animals', thumb: 'ch09-s4-thumb', sub: 'Linnaeus & Whittaker' }
   ];
+  var SH10 = [
+    { id: 'o1', n: 1, title: 'The Square-Cube Wall', thumb: 'ch10-s1-thumb', sub: 'Galileo & the Cork Cold Case' },
+    { id: 'o2', n: 2, title: 'Gills and Lungs', thumb: 'ch10-s2-thumb', sub: 'Malpighi & Countercurrent Flow' },
+    { id: 'o3', n: 3, title: 'The Pump and the Pipes', thumb: 'ch10-s3-thumb', sub: 'Harvey & Malpighi' },
+    { id: 'o4', n: 4, title: 'Breaking Food Down', thumb: 'ch10-s4-thumb', sub: 'Spallanzani, Beaumont & Pavlov' }
+  ];
   var sel = 0;
   function $(s) { return document.querySelector(s); }
   function stars(n) { return '<span class="stars" aria-label="' + n + ' of 3 stars">' + '★★★'.slice(0, n) + '<span class="off">' + '★★★'.slice(n) + '</span></span>'; }
@@ -77,7 +83,14 @@
   }
   function detail() {
     var c = CH[sel], host = $('#hub-detail'), h;
-    if (sel === 8 && K.chapter9Open()) {
+    if (sel === 9 && K.chapter10Open()) {
+      var nx10 = SH10.filter(function (s) { return !K.lessonDone(s.id); })[0], done10 = K.chapter10Done();
+      h = '<div class="ch-hero"><img src="assets/art/ch10/' + (done10 ? 'ch10-close' : 'ch10-open') + '.webp" alt="' + (done10 ? 'Chapter X closing art: small fish-like vertebrate swimming in reef tank with glowing cutaway gills, heart, and branching vessels' : 'Chapter X opening art: Tidewell physiology bench with preserved fish, heart specimen jar, indicator agar cubes, and stethoscope') + '" width="1152" height="864"><div><div class="sh-kicker">CHAPTER X</div><h2>Too Big to Breathe</h2><p class="sh-muted">Square-cube wall, countercurrent gills, one-way circulation, and digestive enzymes.</p>' + (done10 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
+        SH10.map(function (s) {
+          var open = K.lessonOpen(s.id), l = K.les(s.id), isNext = nx10 && nx10.id === s.id;
+          return '<a class="shift-card' + (isNext ? ' is-next hub-next' : '') + (open ? '' : ' locked') + '" data-shift="' + s.id + '" data-board="Open Shift ' + s.n + ': ' + s.title + '."' + (open ? ' href="chapters/ch10/' + s.id + '/index.html?from=hub"' : ' aria-disabled="true"') + '><img src="assets/art/ch10/' + s.thumb + '.webp" alt="" width="1152" height="864"><span class="sh-kicker">SHIFT ' + s.n + '</span><b>' + s.title + '</b><span class="sh-muted">' + s.sub + '</span><span class="card-state">' + (K.lessonDone(s.id) ? '<span class="stable">✓ STABLE</span> ' : isNext ? '<span class="next-chip">NEXT</span> ' : open ? '' : 'SEALED ') + stars(l.toy.stars) + '</span></a>';
+        }).join('') + '</div><div class="hub-row"><a class="btn' + (done10 ? ' teal hub-next' : '') + '" data-board="Chapter Rounds: MIRA ASKS is open." href="chapters/ch10/ride.html?from=hub">MIRA ASKS · ROUNDS</a><a class="btn ghost" href="chapters/ch10/index.html?from=hub">CHAPTER X PAGE</a></div>';
+    } else if (sel === 8 && K.chapter9Open()) {
       var nx9 = SH9.filter(function (s) { return !K.lessonDone(s.id); })[0], done9 = K.chapter9Done();
       h = '<div class="ch-hero"><img src="assets/art/ch09/' + (done9 ? 'ch09-close' : 'ch09-open') + '.webp" alt="' + (done9 ? 'Chapter IX closing art: back-wall branching diagram filled with painted specimens from bacteria to animals joined by glowing teal lines' : 'Chapter IX opening art: Tidewell specimen hall with jars, fossils, microscope station, and Charlie hologram') + '" width="1152" height="864"><div><div class="sh-kicker">CHAPTER IX</div><h2>The Tree of Life</h2><p class="sh-muted">Selection, genetic drift, speciation, three domains, and body plans.</p>' + (done9 ? '<span class="stable">✓ STABLE</span>' : '') + '</div></div><div class="shift-grid">' +
         SH9.map(function (s) {
@@ -149,6 +162,7 @@
       rows += SH7.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT VII.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch7/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       rows += SH8.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT VIII.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch8/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       rows += SH9.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT IX.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch9/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
+      rows += SH10.map(function (s) { var got = K.lessonDone(s.id) || K.preview(); return '<div class="file-row"><div><div class="sh-kicker">SHIFT X.' + s.n + '</div><b>' + (got ? s.sub : 'Sealed file') + '</b></div>' + (got ? '<a class="btn" href="chapters/ch10/' + s.id + '/index.html?from=hub#story">OPEN SHIFT ' + s.n + ' STORY</a>' : '<span class="sh-muted">Pass the Shift ' + s.n + ' Wet Lab</span>') + '</div>'; }).join('');
       S.popup({ kicker: 'LIBRARY', title: 'Discovery Files', html: rows });
     }
     if (k === 'notes') notes();

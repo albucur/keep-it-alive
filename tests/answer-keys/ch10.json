@@ -1,0 +1,36 @@
+{
+  "chapter": 10,
+  "name": "Chapter X · Too Big to Breathe",
+  "checks": [
+    {
+      "id": "o1-cube3-sa",
+      "expr": "6 * 3**2",
+      "expected": 54
+    },
+    {
+      "id": "o1-cube3-vol",
+      "expr": "3**3",
+      "expected": 27
+    },
+    {
+      "id": "o1-cube3-sav",
+      "expr": "54 / 27",
+      "expected": 2
+    },
+    {
+      "id": "o2-concurrent-cap",
+      "expr": "50",
+      "expected": 50
+    },
+    {
+      "id": "o3-harvey-q",
+      "expr": "70 * 70",
+      "expected": 4900
+    },
+    {
+      "id": "o4-pepsin-ph",
+      "expr": "2",
+      "expected": 2
+    }
+  ]
+}

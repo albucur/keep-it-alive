@@ -396,5 +396,47 @@ window.KIA_RECORDS = [
       'The broth stayed sterile until tilted to touch the trapped dust — proving biogenesis: living things arise only from pre-existing living things.'
     ],
     hook: 'Mira: “The shape of a piece of glass settled a two-hundred-year argument.”'
+  },
+  {
+    id: 'sd-galileo-bones',
+    gate: 'o1',
+    unlock: 'after Shift X.1',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1638 · FLORENCE',
+    title: 'Galileo’s Square-Cube Bone Sketch',
+    thumb: 'assets/art/ch10/ch10-sd1.webp',
+    body: [
+      'In Two New Sciences (1638), Galileo Galilei showed that doubling an animal’s linear size quadruples bone cross-section (strength) while octupling volume (weight), so giant animals need disproportionately thicker bones.',
+      'The same square-cube law closes Chapter I’s cork cold case: cells stay microscopic, and large bodies must fold surfaces and build transport systems.'
+    ],
+    hook: 'Mira: “Same rink math from the tide pool — now for a whole body.”'
+  },
+  {
+    id: 'sd-harvey-heart',
+    gate: 'o3',
+    unlock: 'after Shift X.3',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1628–1661 · LONDON & BOLOGNA',
+    title: 'Harvey’s Arithmetic & Malpighi’s Capillaries',
+    thumb: 'assets/art/ch10/ch10-sd2.webp',
+    body: [
+      'In De Motu Cordis (1628), William Harvey multiplied stroke volume by heartbeats in half an hour and proved the heart pumps far more blood than the body holds — so blood must circulate in a closed loop.',
+      'In 1661, Marcello Malpighi used a microscope to spot one-cell-thick capillaries in a frog’s lung, supplying the missing link between arteries and veins.'
+    ],
+    hook: 'Mira: “Harvey proved circulation with multiplication before anyone saw a capillary.”'
+  },
+  {
+    id: 'sd-spallanzani-digestion',
+    gate: 'o4',
+    unlock: 'after Shift X.4',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1780s–1830s · PAVIA & MACKINAC',
+    title: 'Spallanzani & Beaumont’s Gastric Studies',
+    thumb: 'assets/art/ch10/ch10-sd3.webp',
+    body: [
+      'In the 1780s, Lazzaro Spallanzani collected gastric juice with tiny sponges on threads and proved digestion is chemical breakdown, not merely mechanical grinding.',
+      'In the 1820s–30s, William Beaumont observed gastric digestion directly through Alexis St Martin’s healed stomach fistula, and Ivan Pavlov later mapped neural control of digestive secretions (1904 Nobel Prize).'
+    ],
+    hook: 'Mira: “Food only counts once enzymes break it small enough to cross the villi.”'
   }
 ];
