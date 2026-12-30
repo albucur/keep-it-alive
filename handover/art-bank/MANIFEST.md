@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-30 | Approved: **164 / 175** planned slots | Needs re-roll: **1**
+Updated: 2026-12-30 | Approved: **164 / 175** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -156,7 +156,7 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch07-s4-p05` | ch07 | VII.4 | HISTORICAL | HIST | `assets/art/ch07/ch07-s4-p05.webp` | approved | 25 | Approved on try 1: 1909 Svalöv Herman Nilsson-Ehle in tweed suit arranging wheat ears & kernels from white through pink to deep red; teal bottle, tally marks only. (Eyeball note: hair reads silvery-grey rather than mid-30s brown.) |
 | `ch07-s4-p06` | ch07 | VII.4 | LAB | DFN | `assets/art/ch07/ch07-s4-p06.webp` | approved | 25 | Approved on try 1 (re-specced): {P} holding clean white porcelain 3-well blood-typing slide (2 smooth ruby drops, 1 grainy clumped drop, zero text), Mira with blank teal tablet, flower tray; DFN greenhouse. |
 | `ch08-open` | ch08 | Key Art | LAB | DFN | `assets/art/ch08/ch08-open.webp` | approved | 28 | Approved on try 2: full-bleed cutaway cell on monitor with no UI sidebars; tall brass EM column, sample-grid case, subtle tardigrade on side micrograph; DFN, zero text. |
-| `ch08-close` | ch08 | Key Art | LAB | DFN | `assets/art/ch08/ch08-close.webp` | needs-reroll | 28 | Needs re-roll: 3 tries failed. Try 1 text-like labels on monitor; try 2 lettered chest patch on vest; try 3 star patch on Mira sleeve plus vest patch. Next: fresh approach, e.g. view from behind so clothing fronts are hidden, monitor shows only wordless cell paintings. |
+| `ch08-close` | ch08 | Key Art | LAB | DFN | `assets/art/ch08/ch08-close.webp` | planned | 28 | Re-specced round 11 (no screens, from behind, plain clothing). Tries reset: previous 3 tries archived in rejects/ (try 1 labels on monitor; try 2 vest patch; try 3 sleeve star patch + vest patch). |
 | `ch08-s1-thumb` | ch08 | VIII.1 | LAB | DFN | `assets/art/ch08/ch08-s1-thumb.webp` | approved | 28 | Approved on try 1: darkfield lens view, tiny teal rod bacteria beside one much larger eukaryotic cell with nucleus; scale is app overlay; zero text. |
 | `ch08-s2-thumb` | ch08 | VIII.2 | LAB | DFN | `assets/art/ch08/ch08-s2-thumb.webp` | approved | 28 | Approved on try 1: lengthwise-cut mitochondrion with double membrane and folded cristae in silver-teal light; zero text. |
 | `ch08-s3-thumb` | ch08 | VIII.3 | LAB | DFN | `assets/art/ch08/ch08-s3-thumb.webp` | approved | 27 | Approved on try 1: methylene-blue stained cheek cells with crisp cobalt-blue nuclei on glass slide, dropper bottles, brass microscope objective; DFN, zero text. |

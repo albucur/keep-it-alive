@@ -1,5 +1,9 @@
 # Keep It Alive · CHANGES
 
+## Art-bank docs update (2026-12-30, round 11 — ch08-close re-spec)
+- **Art Plan §11.7:** Re-specced `ch08-close` after three failed tries (labels on the monitor, then patches on clothing). The closing image now shows {P} and Mira from behind, looking out through the glass observation wall into the glowing Tank; no screens or monitors with content are in frame, and clothing is plain. Tries reset; earlier tries stay archived in the store's `rejects/`.
+- Docs and art-bank staging only. No app code or shipped assets changed (live v2.8 untouched).
+
 ## Art-bank docs update (2026-12-30, round 9 — Chapter VIII specs §11.7)
 - **Art Plan §11.7:** Added shot-by-shot production specs for all 26 Chapter VIII (*The Merger*) slots (opening/closing key art, 3 Shift thumbnails, 3 Specimen Drawer plates, 18 story panels across Shifts VIII.1–VIII.3), applying the §11.1(5) overlay rule from the start.
 - **Art bank manifest:** Added 26 planned Chapter VIII entries (bringing planned total to 175; Chapters III–VII are 149/149 approved). No app code or shipped assets changed (live v2.8 untouched).
