@@ -1,49 +1,16 @@
 {
   "queued_at": "2026-12-30 ET",
-  "reason": "Round 10 used its ~24 image generations (24). Chapter VIII is 24/26 approved (164/175 overall). ch08-close is needs-reroll after 3 tries; ch08-s2-p02 has 1 of 3 tries used.",
-  "jobs": [
-    {
-      "k": "ch08-close-try4",
-      "note": "Fresh approach, new 3-try allowance only if Alex agrees; otherwise one careful attempt. View {P} and Mira from behind / three-quarter rear so vest front and jacket sleeves are hidden (patches kept appearing). Wide monitor shows only two wordless painted cells side by side, animal cell and plant cell with green chloroplasts, full-bleed, no UI, no labels."
-    },
-    {
-      "k": "ch08-s2-p02-try2",
-      "note": "Try 1 rejected: Pip had blue streaks in his hair. Stress Pip's hair is plain curly brown with zero blue; only {P} has blue hair. Plain clothing, no patches; monitor shows engulfed bacterium dividing into two inside host cell, no UI."
-    },
-    {
-      "k": "ch08-s2-p04-try1",
-      "note": "1905 Kazan. Konstantin Mereschkowski, late forties, neat beard, pince-nez, dark 1900s suit; moss and algae slides, lichen specimens, blank papers, teal bottle."
-    },
-    {
-      "k": "ch08-s2-p05-try1",
-      "note": "1970s woman researcher, thirties, hair colour stated (e.g. dark brown, no grey), plain white lab coat, backlit autoradiogram with dark band patterns, no text or digits."
-    },
-    {
-      "k": "ch08-s2-p06-try1"
-    },
-    {
-      "k": "ch08-s3-p01-try1"
-    },
-    {
-      "k": "ch08-s3-p02-try1"
-    },
-    {
-      "k": "ch08-s3-p03-try1"
-    },
-    {
-      "k": "ch08-s3-p04-try1",
-      "note": "Schleiden and Schwann young, dark hair, no grey; blank parchment sheets."
-    },
-    {
-      "k": "ch08-s3-p05-try1",
-      "note": "George Palade early forties, dark hair, no grey; plain EM column with no maker's plate; wordless micrographs."
-    },
-    {
-      "k": "ch08-s3-p06-try1"
-    }
+  "reason": "Round 11 used 11 image generations, all approved. Chapter VIII is 26/26 and the bank is 175/175 planned slots. Round 11 stopped at its step limit before the Chapter IX specs were written.",
+  "jobs": [],
+  "next_steps": [
+    "Write Chapter IX (The Tree of Life) specs as Art Plan §11.8 from Master Script lines ~1234-1358, same format as §11.7, overlay rule §11.1(5) from the start. Chapter IX has FOUR Shifts (IX.1 The Grinder's Ledger, IX.2 Splitting Lineages, IX.3 Three Domains and the Small, IX.4 Fungi, Plants, Animals), so 33 slots: open, close, 4 thumbs, 3 Specimen Drawer plates, 24 story panels. Paths assets/art/ch09/...",
+    "Discovery Story rule: p04-p05 take the stories not already on the chapter's Specimen Drawer plate when a Shift lists more than two. IX.1 lists 3 (Wallace & Darwin; Hardy & Weinberg/Punnett; Kettlewell); IX.2 lists 2 (Grants; Darwin's 1837 tree sketch); IX.3 lists 4 (Woese & Fox; Redi; Spallanzani; Pasteur); IX.4 lists 2 (Linnaeus; Whittaker). §5.9 Discovery File subjects: IX.1 Wallace and Darwin 1858, Hardy and Punnett 1908; IX.2 the Grants; IX.3 Woese and Fox 1977, Redi/Spallanzani/Pasteur; IX.4 Linnaeus, bonus Whittaker. Decide the 3 SD plates so every Shift's panels fit; IX.3 has 4 stories for 2 panels + needs an SD plate to absorb the extras (e.g. sd3 = spontaneous-generation trio as one plate, panels = Woese & Fox + ...). Record the decision in §11.8.",
+    "Charlie debuts in IX as a kindly naturalist translucent teal hologram; no Charlie model sheet exists yet, so lock his look in §11.8 (state hair colour, never blue). The Grinder: stern coach, stopwatch, carved-stone face, shown mostly through effects. Hidden tardigrade: in the pond-water sample at the microscope station in ch09-open.",
+    "Closing art shows a branching diagram filled with painted specimens: keep it wordless (no labels), per the no-text rule.",
+    "Add manifest entries and a docs-only CHANGES.md note, run secret_scan, commit and push BEFORE painting; then paint key art/thumbs/Specimen Drawer first."
   ],
-  "needs_reroll_fresh_approach": [
-    "ch08-close"
-  ],
-  "then": "Finish Chapter VIII, then write Chapter IX (The Tree of Life) specs as Art Plan 11.8, push, then paint key art/thumbs/Specimen Drawer first."
+  "notes": [
+    "Pip per refs/: messy sandy-brown hair, oversized cream lab coat over teal waders, blank sticky notes. Older Ch VIII manifest prompts wrongly said curly brown hair and a teal-and-cream jacket; use the refs description.",
+    "ch08-close re-spec (from behind, no screens) worked on the first try."
+  ]
 }

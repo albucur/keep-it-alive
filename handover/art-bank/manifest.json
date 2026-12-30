@@ -3035,10 +3035,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image, both seen from behind: the 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a plain unadorned khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), wearing a plain olive-green field jacket. No other people. Camera is behind the two keepers inside the Tidewell electron-microscopy suite at night watch: we see the backs of their heads, shoulders and backs as they stand side by side at a tall curved glass observation wall, looking out in quiet shared awe into the vast glowing oceanic Tank. Beyond the glass, a living reef of kelp fronds, corals, small fish and drifting luminous plankton glows softly in teal and amber, lighting the two figures with a cool rim light. There are NO screens, NO monitors and NO consoles with any content anywhere in the frame; the view is the glass wall and the glowing Tank. The backs of their clothing are plain, smooth fabric with no patches, no badges, no emblems, no prints. Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so the walls, floor and props stay clearly readable, balanced with warm amber-gold practical lamplight from brass lamps at the sides; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, game-cinematic painted illustration in the Tidewell Tank Water grade. ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no watermarks anywhere.",
-    "status": "planned",
-    "batch": 28,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "Re-specced round 11 (no screens, from behind, plain clothing). Tries reset: previous 3 tries archived in rejects/ (try 1 labels on monitor; try 2 vest patch; try 3 sleeve star patch + vest patch).",
+    "notes": "Approved on re-spec try 1: {P} and Mira seen from behind at the curved glass wall, glowing reef Tank beyond; no screens, plain clothing backs, no patches; DFN, zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -3318,10 +3318,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "prompt": "Exactly three people in this image: Pip, a 16-year-old boy junior keeper with curly brown hair (zero blue hair), round tortoiseshell glasses, plain unadorned teal-and-cream jacket over a warm ochre crew-neck sweater (NO text or patches); the 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a plain unadorned khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Inside the Tidewell electron-microscopy suite at night watch, Pip gestures matter-of-factly with one hand while holding a small clear glass beaker in the other, smiling confidently. On the glowing monitor right beside them, a large translucent host cell clearly holds two bright golden dividing guest bacteria inside it. The boy keeper points back at the monitor with a challenging look while Mira raises a sceptical eyebrow at Pip. Setting: the Tidewell electron-microscopy suite (tall brushed-steel and brass electron microscope column rising beside a console desk, softly glowing dark-glass viewing monitors, tiny brass sample-grid cases, glass slide trays, compound light microscope with glass staining dropper bottles, warm amber brass desk lamps, cool glass observation walls looking out into the dark oceanic Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, instrument, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, micrographs, and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "Try 1 rejected: Pip has blue streaks in his hair (only {P} may have blue). 2 tries left; stress Pip hair is plain curly brown with zero blue.",
+    "notes": "Approved on try 2: Pip (sandy-brown hair, cream lab coat, teal waders, blank sticky notes) with beaker, {P} pointing at monitor showing host cell with dividing guest bacteria, Mira sceptical; zero text.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -3358,10 +3358,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/hooke-historical-sheet.jpg"
     ],
     "prompt": "1905 Russian botanical laboratory in Kazan. Exactly one person: Konstantin Mereschkowski, a Russian botanist in his late forties with a neat dark beard and pince-nez spectacles, wearing a dark Edwardian suit and waistcoat. He leans over a tall gleaming brass microscope examining bright green algae and lichen specimens arranged on glass dishes beside a warm sunlit window; one small teal glass reagent bottle rests on the wooden bench; notebooks show only faint unlabelled plant sketches, zero text. Period-accurate historical painted oil-and-gouache illustration in rich umber, warm parchment, aged brass, and soft window daylight or warm desk lamplight, with one subtle small teal glass bottle accent on the bench; realistic human anatomy and era-accurate clothing, never cartoonish, calm uncluttered lower band; strictly NO modern characters, NO blue hair, NO modern lab gear; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no watermarks anywhere (any papers or notebooks are blank or show only faint unlabelled pencil sketches/tally marks).",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: 1905 Mereschkowski (late forties, dark hair and beard, pince-nez) at brass microscope with lichen and moss dishes, teal bottle, blank papers; zero text.",
     "characters": "Konstantin Mereschkowski"
   },
   {
@@ -3377,10 +3377,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/hooke-historical-sheet.jpg"
     ],
     "prompt": "Late-1970s university molecular biology laboratory. Exactly one person: a focused woman scientist in her early thirties with her hair tied back, wearing a plain unadorned white lab coat over a knit turtleneck. She holds a translucent dark photographic gel film strip up toward a warm glowing glass light box, inspecting crisp soft horizontal band patterns (pure dark bands on film, zero letters, zero numbers). Vintage glass flasks, pipettes, and one small teal glass bottle sit on the dark lab bench. Period-accurate historical painted oil-and-gouache illustration in rich umber, warm parchment, aged brass, and soft window daylight or warm desk lamplight, with one subtle small teal glass bottle accent on the bench; realistic human anatomy and era-accurate clothing, never cartoonish, calm uncluttered lower band; strictly NO modern characters, NO blue hair, NO modern lab gear; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no watermarks anywhere (any papers or notebooks are blank or show only faint unlabelled pencil sketches/tally marks).",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: 1970s woman researcher (thirties, auburn-brown hair) holding backlit autoradiogram with dark band patterns, teal bottle; zero text.",
     "characters": "1970s molecular biologist (woman researcher)"
   },
   {
@@ -3398,10 +3398,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a plain unadorned khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Inside the Tidewell electron-microscopy suite at night watch, the boy keeper smiles with quiet pride as he carefully holds a tiny gleaming round brass electron-microscope sample grid with fine steel tweezers under a warm desk lamp; Mira stands beside him holding her blank dark teal tablet with an approving expression. On the dark monitor behind them glows a serene complex cell filled with warm amber mitochondria and emerald-green chloroplasts (zero text). Setting: the Tidewell electron-microscopy suite (tall brushed-steel and brass electron microscope column rising beside a console desk, softly glowing dark-glass viewing monitors, tiny brass sample-grid cases, glass slide trays, compound light microscope with glass staining dropper bottles, warm amber brass desk lamps, cool glass observation walls looking out into the dark oceanic Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, instrument, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, micrographs, and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: {P} holding brass sample grid with tweezers, Mira with blank teal tablet; wall screen shows cell with mitochondria and green chloroplasts; zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -3419,10 +3419,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a plain unadorned khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Inside the Tidewell electron-microscopy suite at night watch, the boy keeper leans toward the console monitor looking puzzled and slightly dismayed while Mira studies the screen calmly. On the dark-glass monitor, one large translucent cell interior with no dividing compartments is filled with chaotic swirling teal and warm amber glowing droplets colliding into one another in a messy cloud (pure visual imagery, zero text, zero UI). Setting: the Tidewell electron-microscopy suite (tall brushed-steel and brass electron microscope column rising beside a console desk, softly glowing dark-glass viewing monitors, tiny brass sample-grid cases, glass slide trays, compound light microscope with glass staining dropper bottles, warm amber brass desk lamps, cool glass observation walls looking out into the dark oceanic Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, instrument, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, micrographs, and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: {P} puzzled and Mira calm before monitor showing chaotic uncompartmentalised cell interior; DFN, zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -3441,10 +3441,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
     ],
     "prompt": "Exactly three people in this image: Pip, a 16-year-old boy junior keeper with curly brown hair (zero blue hair), round tortoiseshell glasses, plain unadorned teal-and-cream jacket over a warm ochre crew-neck sweater (NO text or patches); the 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a plain unadorned khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Inside the Tidewell electron-microscopy suite at night watch, Pip waves a hand dismissively beside a cluttered tray of open mixed glass jars on the wooden bench. Beside him, Mira points decisively at two separate stoppered glass flasks — one holding clear warm amber liquid and the other holding luminous cool teal liquid — with an unimpressed expression; the boy keeper looks between the flasks and Pip, catching Mira's point. Setting: the Tidewell electron-microscopy suite (tall brushed-steel and brass electron microscope column rising beside a console desk, softly glowing dark-glass viewing monitors, tiny brass sample-grid cases, glass slide trays, compound light microscope with glass staining dropper bottles, warm amber brass desk lamps, cool glass observation walls looking out into the dark oceanic Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, instrument, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, micrographs, and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: Pip (sandy-brown hair) waving dismissively beside mixed open jars; Mira pointing at separate amber and teal flasks; {P} watching; zero text.",
     "characters": "Pip, {P}, Mira"
   },
   {
@@ -3462,10 +3462,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a plain unadorned khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Inside the Tidewell electron-microscopy suite at night watch, floating above the console bench is a breathtaking luminous 3D bioluminescent hologram of a single cutaway eukaryotic cell: a round glowing violet-teal central nucleus surrounded by gracefully folded ribbon-like membrane stacks, several warm amber-gold bean-shaped mitochondria, and tiny glowing pearl-like transport vesicles drifting neatly between compartments (pure architectural light sculpture, zero text, zero callout lines, zero labels). The boy keeper and Mira gaze at it in quiet wonder. Setting: the Tidewell electron-microscopy suite (tall brushed-steel and brass electron microscope column rising beside a console desk, softly glowing dark-glass viewing monitors, tiny brass sample-grid cases, glass slide trays, compound light microscope with glass staining dropper bottles, warm amber brass desk lamps, cool glass observation walls looking out into the dark oceanic Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, instrument, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, micrographs, and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: jewel-like hologram of cutaway cell with violet nucleus and amber mitochondria, {P} and Mira admiring; zero text.",
     "characters": "{P}, Mira"
   },
   {
@@ -3481,10 +3481,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/hooke-historical-sheet.jpg"
     ],
     "prompt": "1838 Berlin evening study after dinner, warm candlelit oil-painting mood. Exactly two men in dark 1830s coats and cravats: Matthias Schleiden (mid-thirties, animated) and Theodor Schwann (late twenties, wearing round spectacles) leaning across a polished oak table in excited conversation. On the table between them lie open parchment pages with simple faint pencil sketches of round plant cells and animal cells (zero text, zero letters), a small brass pocket magnifying glass, warm brass candlesticks, and one subtle small teal glass decanter. Period-accurate historical painted oil-and-gouache illustration in rich umber, warm parchment, aged brass, and soft window daylight or warm desk lamplight, with one subtle small teal glass bottle accent on the bench; realistic human anatomy and era-accurate clothing, never cartoonish, calm uncluttered lower band; strictly NO modern characters, NO blue hair, NO modern lab gear; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no watermarks anywhere (any papers or notebooks are blank or show only faint unlabelled pencil sketches/tally marks).",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: Schleiden and Schwann (dark hair) in candlelit 1838 conversation over cell sketches, teal decanter; zero text.",
     "characters": "Matthias Schleiden, Theodor Schwann"
   },
   {
@@ -3500,10 +3500,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/hooke-historical-sheet.jpg"
     ],
     "prompt": "1950s Rockefeller Institute laboratory bench. Exactly one person: George Palade, a clean-shaven cell biologist in his early forties with neatly combed dark hair, wearing a plain unadorned white lab coat over a dark suit and tie. He arranges a neat row of four glossy black-and-white electron-micrograph prints across a warm backlit viewing desk, showing folded dark membrane ribbons and tiny round vesicles (pure photographic micrographs, zero text, zero numbers). Warm brass desk lamp, dark wood cabinets, one small teal glass bottle on the shelf. Period-accurate historical painted oil-and-gouache illustration in rich umber, warm parchment, aged brass, and soft window daylight or warm desk lamplight, with one subtle small teal glass bottle accent on the bench; realistic human anatomy and era-accurate clothing, never cartoonish, calm uncluttered lower band; strictly NO modern characters, NO blue hair, NO modern lab gear; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no watermarks anywhere (any papers or notebooks are blank or show only faint unlabelled pencil sketches/tally marks).",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: Palade (early forties, dark hair) arranging electron micrographs of membranes and vesicles on backlit desk, teal bottle; zero text.",
     "characters": "George Palade"
   },
   {
@@ -3521,10 +3521,10 @@
       "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
     ],
     "prompt": "Exactly two people in this image: the 14-year-old boy keeper with spiky dark-and-cobalt-blue hair (the ONLY character with blue hair), wearing a plain unadorned khaki-sand field vest over a dark navy crew-neck t-shirt; Mira, a 17-year-old female senior keeper with dark brown hair in a messy bun (zero blue hair), sharp dark brows, plain olive-green field jacket over a heather grey crew-neck t-shirt, unsmiling. No other people. Inside the Tidewell electron-microscopy suite at night watch, the boy keeper beams with warm satisfaction beside a tidy microscopy bench holding a brass compound microscope, two small glass dropper bottles of deep blue and golden-amber stain, and freshly prepared glass slides; Mira stands beside him holding her blank dark teal tablet with a rare subtle approving half-smile. On the glowing monitor behind them, a serene, harmoniously organised eukaryotic cell shines in warm amber and luminous teal (zero text). Setting: the Tidewell electron-microscopy suite (tall brushed-steel and brass electron microscope column rising beside a console desk, softly glowing dark-glass viewing monitors, tiny brass sample-grid cases, glass slide trays, compound light microscope with glass staining dropper bottles, warm amber brass desk lamps, cool glass observation walls looking out into the dark oceanic Tank water). Game-cinematic painted illustration in the Tidewell Tank Water grade: Hollywood day-for-night lighting with luminous cool oceanic teal-navy ambient fill and rim light so every wall, instrument, and prop stays clearly readable, balanced with warm amber-gold practical lamplight (#f2b84b), bioluminescent teal (#3fe0cf) reserved for living organisms, micrographs, and holograms; no crushed blacks, never washed out, never cartoonish, realistic materials, teen-appropriate, calm uncluttered lower band; plain unadorned clothing with zero letter patches, zero badges; ABSOLUTELY NO text, no words, no letters, no numbers, no labels, no logos, no readable UI screens, no watermarks anywhere.",
-    "status": "planned",
-    "batch": null,
+    "status": "approved",
+    "batch": 29,
     "created_date": "2026-12-30",
-    "notes": "",
+    "notes": "Approved on try 1: {P} smiling beside microscope and blue/amber stain droppers, Mira with blank tablet and faint approving look; monitor shows balanced glowing cell; zero text.",
     "characters": "{P}, Mira"
   }
 ]
