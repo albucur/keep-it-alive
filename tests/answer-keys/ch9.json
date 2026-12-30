@@ -1,0 +1,36 @@
+{
+  "chapter": 9,
+  "name": "Chapter IX · The Tree of Life",
+  "checks": [
+    {
+      "id": "n1-hw-q",
+      "expr": "sqrt(0.04)",
+      "expected": 0.2
+    },
+    {
+      "id": "n1-hw-p",
+      "expr": "1 - 0.2",
+      "expected": 0.8
+    },
+    {
+      "id": "n1-hw-2pq",
+      "expr": "2 * 0.8 * 0.2",
+      "expected": 0.32
+    },
+    {
+      "id": "n2-derived-steps",
+      "expr": "1 + 1 + 1",
+      "expected": 3
+    },
+    {
+      "id": "n3-domains",
+      "expr": "1 + 1 + 1",
+      "expected": 3
+    },
+    {
+      "id": "n4-whittaker-kingdoms",
+      "expr": "5",
+      "expected": 5
+    }
+  ]
+}

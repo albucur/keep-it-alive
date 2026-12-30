@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -398,9 +398,49 @@
     }
     drawer(document.getElementById('drawer'), 'ch8');
   }
+  var LES9 = [
+    { id: 'n1', code: 'IX.1', title: 'The Grinder’s Ledger', anchor: 'Wallace, Darwin, Hardy & Kettlewell', toy: 'BEAD-BAG & DATA', field: 'HARDY–WEINBERG AUDIT', blurb: 'Natural selection shifts fit traits; genetic drift swings small populations; Hardy–Weinberg is the baseline.' },
+    { id: 'n2', code: 'IX.2', title: 'Splitting Lineages', anchor: 'Darwin’s Tree & the Grants’ Finches', toy: 'CLADOGRAM BUILDER', field: 'CLADE & SEQUENCE CHECK', blurb: 'Separated populations diverge into species; read kinship from shared derived features and DNA, not costumes.' },
+    { id: 'n3', code: 'IX.3', title: 'Three Domains and the Small', anchor: 'Woese–Fox (1977) & Pasteur', toy: 'POND-WATER SURVEY', field: 'THREE DOMAINS & BIOGENESIS', blurb: 'Most life is microbial: Bacteria, Archaea, and Eukarya — and living things come only from living things.' },
+    { id: 'n4', code: 'IX.4', title: 'Fungi, Plants, Animals', anchor: 'Linnaeus (1735) & Whittaker (1969)', toy: 'SPECIMEN COMPARISON', field: 'KINGDOMS & BODY PLANS', blurb: 'Sort eukaryotic kingdoms by nutrition mode and body plan; fungi are closer kin to animals than to plants.' }
+  ];
+  function rideTile9(from) {
+    var open = K.tierOpen('tide', 9), st = K.state.ride9 || {};
+    var cleared = ['tide', 'reef', 'savanna', 'vent'].filter(function (t) { return st[t] && st[t].cleared; }).length;
+    var v = K.viableOf(9);
+    var box = el('div', 'panel ride-card' + (open ? '' : ' locked'));
+    box.innerHTML = '<div><div class="sh-kicker">CHAPTER IX · MIRA ASKS</div><h2>Chapter Rounds · The Tree of Life</h2>' +
+      '<p class="muted">' + (v ? '<span class="stable">✓ STABLE</span> · ' : '') + cleared + ' / 4 depths cleared.</p></div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch9/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all four Shifts)</p>');
+    return box;
+  }
+  function ch9() {
+    var g = document.getElementById('lessons');
+    LES9.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el(open ? 'a' : 'div', 'tile lesson-tile' + (open ? '' : ' locked') + (done ? ' done' : ''));
+      if (open) a.href = l.id + '/index.html?from=ch9'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<img class="t-thumb" src="../../assets/art/ch09/ch09-s' + l.id.slice(1) + '-thumb.webp" alt="" width="1152" height="864">' +
+        '<span class="t-badge">' + (done ? '✓ STABLE' : open ? 'OPEN' : 'SEALED') + '</span>' +
+        '<span class="t-code">' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<p class="muted" style="margin:.35rem 0 0">' + l.blurb + '</p>' + stars(s.toy.stars);
+      g.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile9('ch9'));
+    var cl = document.getElementById('ch-close');
+    if (cl) {
+      var done9 = K.chapter9Done() || K.preview();
+      cl.hidden = false;
+      cl.innerHTML = done9
+        ? '<img class="ch-close-img" src="../../assets/art/ch09/ch09-close.webp" alt="Chapter IX closing art: back-wall branching diagram filled with painted specimens from bacteria to animals joined by glowing teal lines" width="1152" height="864"><div><div class="sh-kicker">CHAPTER IX · CLOSING</div><h2>Everything Here Is Related.</h2><p class="muted">“Some just more recently than others.” Selection, drift, speciation, three domains, and body plans are <span class="stable">✓ STABLE</span>.</p></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER IX · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all four Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), 'ch9');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^n/.test(r.gate) ? '&from=ch9' : /^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -421,6 +461,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, ch9: ch9, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();
