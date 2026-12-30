@@ -1,5 +1,10 @@
 # Keep It Alive · PATCH LIST (open fixes and requests)
 
+## v2.17 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
+- [x] **Chapter XI · Out of Water & Holding Steady 100% complete** (33 art assets, 4 Shifts with vector SVG overlays for all manifest `App overlay:` slots + explicit teaching overlays on placeholder slots `ch11-s1-p02` & `ch11-s4-p06`, 4 zero-scroll Wet Labs, 4 Field Trials, 13 LIFE CODE cards [137 total], 3 Specimen Drawer records [33 total], 28 MIRA ASKS items).
+- [ ] **Parked for later art re-roll:** `assets/art/ch11/ch11-s1-p02.webp` and `assets/art/ch11/ch11-s4-p06.webp` are placeholder art slots (wired normally; app SVG overlays carry the exact teaching points).
+- [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match `DEMO_HASH` in `assets/js/admin.js`. Left `admin.js` untouched; please confirm which passcode is right.
+
 ## v2.16 status on `build` branch (2026-12-30, unpublished; `main`/live is still v2.8)
 - [x] **Chapter X · Too Big to Breathe 100% complete** (33 art assets, 4 Shifts with vector SVG overlays for all manifest `App overlay:` slots, 4 zero-scroll Wet Labs, 4 Field Trials, 12 LIFE CODE cards [124 total], 3 Specimen Drawer records [30 total], 28 MIRA ASKS items).
 - [ ] **Parked for Alex:** Vault `KIA_DEMO_PW` does not match `DEMO_HASH` in `assets/js/admin.js`. Left `admin.js` untouched; please confirm which passcode is right.

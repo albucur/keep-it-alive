@@ -1,6 +1,6 @@
 # Keep It Alive · HANDOVER (zero-start pickup)
 
-> **Read `README.md` → `START-HERE.md` → `WORKFLOW-RULES.md` first.** This is the technical manual behind them. Updated 2026-12-30 (America/New_York) — `build` branch is at **v2.16** (unpublished, Ch I–X 100% complete); live `main` remains **v2.8** to a bot on another account with no prior context and no files from the previous bot.
+> **Read `README.md` → `START-HERE.md` → `WORKFLOW-RULES.md` first.** This is the technical manual behind them. Updated 2026-12-30 (America/New_York) — `build` branch is at **v2.17** (unpublished, Ch I–XI 100% complete); live `main` remains **v2.8** to a bot on another account with no prior context and no files from the previous bot.
 
 ## 1. Project
 Interactive, offline-capable, iPad-first (landscape) biology course for Avram (14). Owner: Alex Bucur (GitHub `albucur`, America/New_York). The player `{P}` (default **Avi**) is the junior night-shift keeper of **The Organism** in **THE TANK** at **Tidewell Biodome**.

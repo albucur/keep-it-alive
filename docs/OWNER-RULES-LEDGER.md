@@ -1,6 +1,6 @@
 # Keep It Alive · OWNER RULES LEDGER
 
-> The current non-negotiable list is `WORKFLOW-RULES.md` (repo root; the **Current rules (v2)** section wins over older rules). This ledger is the dated history behind it. Updated 2026-12-30 for v2.16 on unpublished `build` branch (`main` stays v2.8).
+> The current non-negotiable list is `WORKFLOW-RULES.md` (repo root; the **Current rules (v2)** section wins over older rules). This ledger is the dated history behind it. Updated 2026-12-30 for v2.17 on unpublished `build` branch (`main` stays v2.8).
 
 ## Standing rules (Alex, 2026-12-13)
 1. **Build on the bot's own computer**, not in the Cursor agent: working copy, coding, tests, typechecks, builds, screenshots and screenshot review all happen there.
