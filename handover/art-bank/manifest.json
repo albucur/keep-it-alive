@@ -1956,7 +1956,7 @@
   "status": "approved",
   "batch": 19,
   "created_date": null,
-  "notes": "Approved on try 3: Pip, {P} and Mira; one dish with a healthy glowing cell holding a full set of violet chromosomes between two smaller, dim, uneven half-cells holding only a few. Pip holds two small broken tubes rather than miming a split with bare hands; acceptable. Tries 1-2 showed loose chromosome shapes instead of half-cells.",
+  "notes": "Approved on try 3: Pip, {P} and Mira; one dish with a healthy glowing cell holding a full set of violet chromosomes between two smaller, dim, uneven half-cells holding only a few. Pip holds two small broken tubes rather than miming a split with bare hands; acceptable. Tries 1-2 showed loose chromosome shapes instead of half-cells. Alex asked (round 6) for a re-roll with bare-hand mime: three replacement tries (rr1-rr3) failed, Pip's empty hands read as presenting or shrugging, and the half-cells became brown lumps or loose chromosomes. Keeper unchanged; replacements in rejects/ch06-s1-p02-rr1..rr3.jpg.",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -2059,10 +2059,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "needs-reroll",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Needs re-roll after 3 tries. Try 1 added Pip. Try 2 (prompt said exactly two people) dropped Pip, but the daughters became coral-like blobs, not damaged cells mid-division. Try 3: {P} and Mira only; daughters are round cells with dark damaged patches, but none is caught mid-division and Mira lifts two cells out of the tray. All tries in rejects/.",
   "characters": "{P}, Mira"
  },
  {
@@ -2104,10 +2104,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 3: {P} and Mira only; hologram ring of the cell cycle with three gates: small cell, cell with a violet X chromosome, lined-up violet chromosomes; damaged cell paused at lower left, lumpy fragments at lower right. No check marks. Third gate shows lined-up chromosomes without visible spindle threads. Try 1 added Pip and check marks; try 2 was a straight line, not a ring.",
   "characters": "{P}, Mira"
  },
  {
@@ -2166,10 +2166,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 2: {P} and Mira only; tray of healthy, even golden daughters; monitor shows orderly cells. {P} points at the Organism rather than tapping the bench edge. Try 1 added Pip; try 3 lost the daughters and {P} pointed again.",
   "characters": "{P}, Mira"
  },
  {
@@ -2188,10 +2188,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: {P} and Mira only; row of six identical pale, dull daughter cells in the tray; cylindrical tank behind is murky. The Organism itself is not in the tray; acceptable.",
   "characters": "{P}, Mira"
  },
  {
@@ -2211,10 +2211,10 @@
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg",
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: Pip holding two slides, {P} and Mira; hologram strip of three cells with growing violet chromosome sets ending in a pile. {P} also holds a slide. Trays of garlic-like bulbs on the bench.",
   "characters": "Pip, {P}, Mira"
  },
  {
@@ -2233,10 +2233,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 2: {P} and Mira only; hologram row of cells with violet and coral chromosomes: paired, lined up, first division, second division, then exactly four smaller cells with different violet/coral mixes. Chromosomes are rod-shaped and crossing-over colour swaps are not clearly visible. Try 1 had seven cells and no clear stages; try 3 showed loose chromosome clusters, not the division sequence.",
   "characters": "{P}, Mira"
  },
  {
@@ -2253,10 +2253,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: Weismann, grey curly hair, full beard, spectacles, dark suit, comparing glass dishes of small aquatic organisms; brass microscope, candle, teal bottle; papers blank.",
   "characters": "August Weismann"
  },
  {
@@ -2273,10 +2273,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: van Beneden, bearded, at a brass microscope; dish of roundworm eggs; drawing plate of an egg with a few large chromosomes; teal bottle; papers blank.",
   "characters": "Édouard van Beneden"
  },
  {
@@ -2295,10 +2295,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 20,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: {P} and Mira only; {P} fans four slides with teal, coral, violet and amber cells; tray holds the Organism beside four small cells in matching tints; tank clear.",
   "characters": "{P}, Mira"
  }
 ]
