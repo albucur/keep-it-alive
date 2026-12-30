@@ -1,5 +1,10 @@
 # Keep It Alive · CHANGES
 
+## v2.8 art bank · Chapter VI slot specs (2026-12-29, docs only, app unchanged)
+- Added shot-by-shot specs for Chapter VI · Splitting and Shuffling to `docs/plans/keep-it-alive-art-plan.md` as new §11.5, in the same table format as Chapters III–V, derived from the Master Script's Chapter VI beats, Art Plan §5.6, the refs/ character guide and shipped canon.
+- Chapter VI has three Shifts, so the section specs 26 slots: opening and closing key art, 3 Shift thumbnails, 3 Specimen Drawer plates and 18 story panels (6 per Shift). Each Shift lists exactly two Discovery Stories, so its two story panels take both.
+- Art bank: Batches 15–16 staged Shift V.3 (6 approved) and Shift V.4 (4 approved; `ch05-s4-p03` and `ch05-s4-p05` await a re-roll). Nothing under `assets/` or `chapters/` changed; service worker stays `kia-v2-8`.
+
 ## v2.8 art bank · Chapter V story-panel specs (2026-12-29, docs only, app unchanged)
 - Added shot-by-shot specs for the 24 Chapter V story panels (`ch05-s1-p01..p06` through `ch05-s4-p01..p06`) to `docs/plans/keep-it-alive-art-plan.md` §11.4, in the same table format as the Chapter III panels, derived from the Master Script's Chapter V beats, the refs/ character guide and shipped canon. Discovery Story panels use the stories not already shown on the Chapter V Specimen Drawer plates. Matching prompts and reference images were added to the art-bank manifest (`handover/art-bank/manifest.json`), which also gained full prompts for `ch05-s3-thumb` and `ch05-sd1..sd3`. Service worker stays `kia-v2-8`.
 

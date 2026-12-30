@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **88 / 90** planned slots | Needs re-roll: **0**
+Updated: 2026-12-29 | Approved: **88 / 116** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -96,3 +96,29 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch05-s4-p04` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p04.webp` | approved | 16 | Try 1: Jacob and Monod in white coats, flasks in a water bath, dishes of pale and blue-tinted colonies, teal bottle; HIST. Papers illegible scribble. |
 | `ch05-s4-p05` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p05.webp` | planned |  | Try 1 rejected (field notebook pages covered in handwriting-like script; spec requires no writing). Re-roll try 2 not run: image-generation limit reached this run. |
 | `ch05-s4-p06` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p06.webp` | approved | 16 | Try 2: pale cream colonies left, turquoise glowing colonies right; tray of four differently coloured daughter cells; {P} gestures, Mira attentive. Try 1 rejected (no daughter-cell tray). |
+| `ch06-open` | ch06 | Key Art | LAB | DFN | `assets/art/ch06/ch06-open.webp` | planned |  |  |
+| `ch06-close` | ch06 | Key Art | LAB | DAY | `assets/art/ch06/ch06-close.webp` | planned |  |  |
+| `ch06-s1-thumb` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-thumb.webp` | planned |  |  |
+| `ch06-s2-thumb` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-thumb.webp` | planned |  |  |
+| `ch06-s3-thumb` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-thumb.webp` | planned |  |  |
+| `ch06-sd1` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd1.webp` | planned |  |  |
+| `ch06-sd2` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd2.webp` | planned |  |  |
+| `ch06-sd3` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd3.webp` | planned |  |  |
+| `ch06-s1-p01` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p01.webp` | planned |  |  |
+| `ch06-s1-p02` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p02.webp` | planned |  |  |
+| `ch06-s1-p03` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p03.webp` | planned |  |  |
+| `ch06-s1-p04` | ch06 | VI.1 | HISTORICAL | HIST | `assets/art/ch06/ch06-s1-p04.webp` | planned |  |  |
+| `ch06-s1-p05` | ch06 | VI.1 | HISTORICAL | HIST | `assets/art/ch06/ch06-s1-p05.webp` | planned |  |  |
+| `ch06-s1-p06` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p06.webp` | planned |  |  |
+| `ch06-s2-p01` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p01.webp` | planned |  |  |
+| `ch06-s2-p02` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p02.webp` | planned |  |  |
+| `ch06-s2-p03` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p03.webp` | planned |  |  |
+| `ch06-s2-p04` | ch06 | VI.2 | HISTORICAL | HIST | `assets/art/ch06/ch06-s2-p04.webp` | planned |  |  |
+| `ch06-s2-p05` | ch06 | VI.2 | HISTORICAL | HIST | `assets/art/ch06/ch06-s2-p05.webp` | planned |  |  |
+| `ch06-s2-p06` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-p06.webp` | planned |  |  |
+| `ch06-s3-p01` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-p01.webp` | planned |  |  |
+| `ch06-s3-p02` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-p02.webp` | planned |  |  |
+| `ch06-s3-p03` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-p03.webp` | planned |  |  |
+| `ch06-s3-p04` | ch06 | VI.3 | HISTORICAL | HIST | `assets/art/ch06/ch06-s3-p04.webp` | planned |  |  |
+| `ch06-s3-p05` | ch06 | VI.3 | HISTORICAL | HIST | `assets/art/ch06/ch06-s3-p05.webp` | planned |  |  |
+| `ch06-s3-p06` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-p06.webp` | planned |  |  |
