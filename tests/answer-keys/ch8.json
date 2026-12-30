@@ -1,0 +1,36 @@
+{
+  "chapter": 8,
+  "name": "Chapter VIII · The Merger",
+  "checks": [
+    {
+      "id": "m1-graticule",
+      "expr": "8 * 2.5",
+      "expected": 20
+    },
+    {
+      "id": "m1-magnification",
+      "expr": "40000 / 20",
+      "expected": 2000
+    },
+    {
+      "id": "m1-sav-10x",
+      "expr": "(3/20) / (3/2)",
+      "expected": 0.1
+    },
+    {
+      "id": "m2-membranes",
+      "expr": "1 + 1",
+      "expected": 2
+    },
+    {
+      "id": "m2-case-5clues",
+      "expr": "5 * 20",
+      "expected": 100
+    },
+    {
+      "id": "m3-delta-ph",
+      "expr": "7.2 - 4.8",
+      "expected": 2.4
+    }
+  ]
+}

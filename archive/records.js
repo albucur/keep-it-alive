@@ -312,5 +312,47 @@ window.KIA_RECORDS = [
       'The ABO locus became the textbook proof of both multiple alleles (Iᴬ, Iᴮ, i) and codominance (IᴬIᴮ expresses both A and B surface antigens).'
     ],
     hook: 'Mira: “Mendel’s packets bend into codominance and multiple alleles — they never break.”'
+  },
+  {
+    id: 'sd-margulis',
+    gate: 'm1',
+    unlock: 'after Shift VIII.1',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1967 · BOSTON',
+    title: 'Margulis’s Fifteen Rejections',
+    thumb: 'assets/art/ch08/ch08-sd1.webp',
+    body: [
+      'In 1967 Lynn Margulis submitted <i>On the Origin of Mitosing Cells</i> to at least fifteen journals before it was finally accepted — arguing that mitochondria and chloroplasts descended from free-living bacteria.',
+      'Largely dismissed for a decade, her endosymbiotic theory was vindicated once molecular sequencing matched mitochondrial and chloroplast DNA directly to alpha-proteobacteria and cyanobacteria.'
+    ],
+    hook: 'Mira: “Fifteen rejection letters didn’t change a single base pair inside your mitochondria.”'
+  },
+  {
+    id: 'sd-mito-em',
+    gate: 'm2',
+    unlock: 'after Shift VIII.2',
+    type: 'LAB RECORD',
+    status: 'ELECTRON MICROGRAPH',
+    title: 'Mitochondrial Double Membrane & Circular DNA',
+    thumb: 'assets/art/ch08/ch08-sd2.webp',
+    body: [
+      'Electron micrographs reveal mitochondria wrapped in TWO membranes — an outer host-derived vesicle membrane and a deeply folded inner bacterial membrane (cristae) — housing circular DNA and bacteria-like 70S ribosomes.',
+      'They even divide independently inside the cell by binary fission, just like free-living bacteria.'
+    ],
+    hook: 'Mira: “One clue is coincidence. Five independent clues are a bacterial passport.”'
+  },
+  {
+    id: 'sd-palade',
+    gate: 'm3',
+    unlock: 'after Shift VIII.3',
+    type: 'HISTORICAL SPECIMEN',
+    status: '1950s · ROCKEFELLER',
+    title: 'Palade’s Secretory Pathway',
+    thumb: 'assets/art/ch08/ch08-sd3.webp',
+    body: [
+      'Using high-resolution electron microscopy and radioactive amino-acid pulses, George Palade mapped the cell’s postal service (1974 Nobel Prize): proteins built on rough-ER ribosomes travel to the Golgi apparatus for sorting and out via vesicles.',
+      'Compartmentalisation lets cells run acidic digestion inside lysosomes right beside neutral protein synthesis without collision.'
+    ],
+    hook: 'Mira: “Try running a recycling centre in the middle of a kitchen — that’s why eukaryotes built walls.”'
   }
 ];

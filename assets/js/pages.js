@@ -90,7 +90,7 @@
   function checkrides() {
     var host = document.getElementById('list'); rideTile(host, 'checkrides'); rideTile2(host, 'checkrides'); rideTile3(host, 'checkrides'); rideTile4(host, 'checkrides'); rideTile5(host, 'checkrides');
     var g = el('div', 'grid'); g.style.marginTop = '1rem';
-    ['VIII · The Merger', 'IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
+    ['IX · The Tree of Life', 'X · Too Big to Breathe', 'XI · Out of Water & Holding Steady', 'XII · Fast Signals', 'XIII · The Arms Race'].forEach(function (n) { var t = el('div', 'tile locked', '<span class="t-badge">UPCOMING</span><span class="t-code">MIRA ASKS · CHAPTER ' + n.split(' · ')[0] + '</span><span class="t-title">' + n.split(' · ')[1] + '</span>'); t.setAttribute('aria-disabled', 'true'); g.appendChild(t); });
     host.appendChild(g);
   }
   function ch1() {
@@ -358,9 +358,49 @@
     }
     drawer(document.getElementById('drawer'), 'ch7');
   }
+  var LES8 = [
+    { id: 'm1', code: 'VIII.1', title: 'The Energy-per-Gene Wall', anchor: 'Margulis (1967) & Lane–Martin', toy: 'SCALE COMPARISON', field: 'GRATICULE & SCALE', blurb: 'Outer-membrane SA:V caps bacterial energy per gene — complexity needed a partner.' },
+    { id: 'm2', code: 'VIII.2', title: 'Swallowed, Not Digested', anchor: 'Mereschkowski (1905) & Margulis', toy: 'EVIDENCE TABLE', field: 'ENDOSYMBIOSIS CASE', blurb: 'Double membranes, circular DNA, 70S ribosomes, and binary fission prove bacterial origins.' },
+    { id: 'm3', code: 'VIII.3', title: 'Tour Inside the Cell', anchor: 'Schleiden–Schwann & Palade (1974)', toy: 'STAINING LAB', field: 'CELL POSTAL SERVICE', blurb: 'Organelles separate incompatible jobs into specialised eukaryotic compartments.' }
+  ];
+  function rideTile8(from) {
+    var open = K.tierOpen('tide', 8), st = K.state.ride8 || {};
+    var tiers = K.TIERS.map(function (t) {
+      var r = st[t] || {};
+      return '<span class="chip ' + (r.cleared ? 'ok' : K.tierOpen(t, 8) ? 'amber' : '') + '">' + t.toUpperCase() + (r.cleared ? ' ✓' : '') + '</span>';
+    }).join(' ');
+    return el('div', 'panel ride-tile' + (open ? '' : ' locked'),
+      '<div class="t-code">' + ico('ride') + 'MIRA ASKS · CHAPTER VIII</div>' +
+      '<h2 style="margin:.25rem 0 .4rem">The Merger — Chapter Rounds</h2>' +
+      '<div style="margin:.4rem 0 .8rem">' + tiers + '</div>' +
+      (open ? '<a class="btn amber" href="' + R + 'chapters/ch8/ride.html' + (from ? '?from=' + from : '') + '">START ROUNDS</a>' : '<p class="muted" style="margin:0"><i>Mira: “Finish the files. Then we’ll see.”</i> (all three Shifts)</p>'));
+  }
+  function ch8() {
+    var g = document.getElementById('lessons');
+    LES8.forEach(function (l) {
+      var open = K.lessonOpen(l.id), s = K.les(l.id), done = K.lessonDone(l.id);
+      var a = el('a', 'tile' + (open ? '' : ' locked'));
+      if (open) a.href = l.id + '/index.html?from=ch8'; else a.setAttribute('aria-disabled', 'true');
+      a.innerHTML = '<span class="t-code">' + l.code + ' · ' + l.anchor + '</span>' +
+        '<span class="t-title">' + l.title + '</span>' +
+        '<span class="t-sub">' + l.blurb + '</span>' +
+        '<span class="t-meta">' + (done ? '<span class="stable">✓ STABLE</span>' : open ? 'OPEN' : 'LOCKED') + ' · Wet Lab ' + stars(s.toy.stars) + ' · Field ' + stars(s.field.stars) + '</span>';
+      g.appendChild(a);
+    });
+    document.getElementById('ride').appendChild(rideTile8('ch8'));
+    var cl = document.getElementById('ch-close');
+    if (cl) {
+      var done8 = K.chapter8Done() || K.preview();
+      cl.hidden = false;
+      cl.innerHTML = done8
+        ? '<img src="../../assets/art/ch08/ch08-close.webp" alt="Chapter VIII closing art: rear view of Avi and Mira looking into the Tank" width="1152" height="864"><div><div class="sh-kicker">CHAPTER VIII · CLOSING</div><h2>It didn’t invent a power plant. It moved in with one.</h2><p class="muted">Endosymbiosis broke the energy-per-gene ceiling and opened the door to compartmentalised eukaryotic life.</p><svg viewBox="0 0 480 120" width="100%" style="display:block;max-height:130px;margin-top:.5rem;font-family:\'Plex Mono\',monospace;font-weight:700" role="img" aria-label="Animal vs Plant Eukaryote cell comparison monitor"><rect x="4" y="4" width="228" height="112" rx="10" fill="#081d26" stroke="#3fe0cf" stroke-width="2"/><text x="118" y="28" fill="#3fe0cf" font-size="16" text-anchor="middle">ANIMAL EUKARYOTE</text><circle cx="64" cy="70" r="24" fill="#183f52" stroke="#f2b84b" stroke-width="2"/><text x="64" y="76" fill="#f2b84b" font-size="16" text-anchor="middle">Nuc</text><ellipse cx="158" cy="60" rx="34" ry="14" fill="#2d1d16" stroke="#ff6b6b" stroke-width="2"/><text x="158" y="66" fill="#eaf4f4" font-size="16" text-anchor="middle">Mito</text><text x="158" y="98" fill="#93aeb6" font-size="16" text-anchor="middle">ER · Golgi · Lyso</text><rect x="248" y="4" width="228" height="112" rx="6" fill="#081d26" stroke="#5be08c" stroke-width="3"/><text x="362" y="28" fill="#5be08c" font-size="16" text-anchor="middle">PLANT EUKARYOTE</text><circle cx="298" cy="70" r="22" fill="#183f52" stroke="#f2b84b" stroke-width="2"/><text x="298" y="76" fill="#f2b84b" font-size="16" text-anchor="middle">Nuc</text><ellipse cx="394" cy="56" rx="38" ry="14" fill="#103624" stroke="#5be08c" stroke-width="2"/><text x="394" y="62" fill="#5be08c" font-size="16" text-anchor="middle">Chloro</text><text x="394" y="98" fill="#93aeb6" font-size="16" text-anchor="middle">Wall · Mito · Vac</text></svg></div>'
+        : '<div class="ch-close-locked"><div class="sh-kicker">CHAPTER VIII · CLOSING</div><p class="muted" style="margin:0">The closing scene appears once all three Shifts are <span class="stable">✓ STABLE</span>.</p></div>';
+    }
+    drawer(document.getElementById('drawer'), 'ch8');
+  }
   function drawer(host, half) {
     (window.KIA_RECORDS || []).forEach(function (r) {
-      var open = gateOpen(r), from = half ? (/^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
+      var open = gateOpen(r), from = half ? (/^m/.test(r.gate) ? '&from=ch8' : /^l/.test(r.gate) ? '&from=ch7' : /^k/.test(r.gate) ? '&from=ch6' : /^j/.test(r.gate) ? '&from=ch5' : /^i/.test(r.gate) ? '&from=ch4' : /^h/.test(r.gate) ? '&from=ch3' : /^g/.test(r.gate) ? '&from=ch2' : '&from=ch1') : '';
       var a = el(open ? 'a' : 'div', 'tile drawer-card' + (half ? ' half' : '') + (open ? '' : ' locked'));
       if (open) a.href = R + 'archive/record.html?id=' + r.id + from; else a.setAttribute('aria-disabled', 'true');
       a.innerHTML = '<img src="' + R + r.thumb + '" alt="" class="dr-thumb' + (open ? '' : ' sealed') + '" loading="lazy" width="320" height="240"><span class="t-code">' + ico('drawer') + r.type + '</span><span class="t-title">' + r.title + '</span><span class="t-sub">' + (open ? (r.status || 'unlocked') : 'unlocks ' + r.unlock) + '</span>';
@@ -381,6 +421,6 @@
   }
   var page = document.body.getAttribute('data-page');
   retLink();
-  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, archive: archive, record: record }[page] || function () { })();
+  ({ toys: toys, checkrides: checkrides, ch1: ch1, ch2: ch2, ch3: ch3, ch4: ch4, ch5: ch5, ch6: ch6, ch7: ch7, ch8: ch8, archive: archive, record: record }[page] || function () { })();
   window.KIA_PAGES = { rideTile: rideTile, LES: LES };
 })();

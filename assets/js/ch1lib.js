@@ -52,7 +52,7 @@
       var lk = el('div', 'panel', '<h2>' + C.code + ' is still sealed</h2><p class="muted">' + lkMsg + '</p><a class="btn" href="../index.html">← CHAPTER ' + (chN === 5 ? 'V' : chN === 4 ? 'IV' : chN === 3 ? 'III' : chN === 2 ? 'II' : 'I') + '</a>');
       $('#main').insertBefore(lk, $('#story'));
     }
-    var saved = A.restore((C.ch === 7 ? 'ch7' : C.ch === 6 ? 'ch6' : C.ch === 5 ? 'ch5' : C.ch === 4 ? 'ch4' : C.ch === 3 ? 'ch3' : C.ch === 2 ? 'ch2' : 'ch1') + C.id);
+    var saved = A.restore((C.ch === 8 ? 'ch8' : C.ch === 7 ? 'ch7' : C.ch === 6 ? 'ch6' : C.ch === 5 ? 'ch5' : C.ch === 4 ? 'ch4' : C.ch === 3 ? 'ch3' : C.ch === 2 ? 'ch2' : 'ch1') + C.id);
     var start = (location.hash || '').slice(1) || (saved && saved.tab ? saved.tab.slice(1) : 'story');
     show(start, true);
     KIA_DECKTAB.mount(C.id, $('#code-root'), C.cards);

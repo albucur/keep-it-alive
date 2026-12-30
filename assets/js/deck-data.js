@@ -2288,6 +2288,244 @@ window.KIA_DECK_DATA = {
     "deep": "",
     "badge": "DEPRECATED",
     "vec": 0
+  },
+  {
+    "id": "energy-per-gene",
+    "lesson": "m1",
+    "code": "VIII.1",
+    "kind": "CONCEPT",
+    "title": "Energy-per-Gene Limit",
+    "plain": "Prokaryotes generate ATP across their outer plasma membrane. Growing larger shrinks surface-area-to-volume ratio, capping the energy available per gene and holding bacteria small and lean.",
+    "eq": "\\text{Energy per Gene} \\propto \\frac{\\text{Respiring Membrane Area}}{\\text{Genome Size (Genes)}}",
+    "eqp": "Prokaryotic ATP supply scales with outer membrane area, capping genome complexity",
+    "sym": [
+      {
+        "s": "SA:V",
+        "m": "surface-area-to-volume ratio",
+        "u": "µm⁻¹"
+      }
+    ],
+    "who": "Nick Lane & William Martin",
+    "when": "2010",
+    "limits": "Internalising hundreds of mitochondria broke the outer-surface bottleneck, giving eukaryotes orders of magnitude more energy per gene.",
+    "stack": "Chapter VIII · VIII.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Eukaryotes can support ~20,000+ genes and specialised tissues thanks to internalised power plants.",
+    "deep": "Complexity required an energy breakthrough, not just time.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "surface-revisited",
+    "lesson": "m1",
+    "code": "VIII.1",
+    "kind": "FORMULA",
+    "title": "Surface Limits Revisited & Microscopy Scale",
+    "plain": "Calibrating an eyepiece graticule against a stage micrometer gives actual cell size, and Magnification = Image size ÷ Actual size (same units; 1 mm = 1,000 µm).",
+    "eq": "M = \\frac{I}{A},\\qquad 1\\text{ mm} = 1000\\,\\mu\\text{m}",
+    "eqp": "Magnification = Image size / Actual size (convert to matching units first)",
+    "sym": [
+      {
+        "s": "\\mu\\text{m}",
+        "m": "micrometre (10⁻⁶ m)",
+        "u": "length"
+      }
+    ],
+    "who": "Microscopy & Lane–Martin",
+    "when": "19th–21st c.",
+    "limits": "Skipping graticule calibration at each objective magnification produces size errors by 4× to 100×.",
+    "stack": "Chapter VIII · VIII.1",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Typical bacteria are 1–5 µm wide; eukaryotic cells are 10–100 µm (1,000× larger in volume).",
+    "deep": "Revisits Chapter I’s SA:V law at the evolutionary boundary between prokaryotes and eukaryotes.",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "endosymbiosis",
+    "lesson": "m2",
+    "code": "VIII.2",
+    "kind": "MECHANISM",
+    "title": "Endosymbiosis",
+    "plain": "Eukaryotes originated when an ancestral host cell engulfed an aerobic bacterium without digesting it, forming a permanent partnership in which the guest became the mitochondrion.",
+    "eq": "\\text{Host Cell} + \\text{Aerobic Bacterium} \\xrightarrow{\\text{Endosymbiosis}} \\text{Eukaryote with Mitochondria}",
+    "eqp": "Ancestral host + engulfed aerobic bacterium → eukaryotic cell with mitochondria",
+    "sym": [
+      {
+        "s": "\\text{Symbiosis}",
+        "m": "living together for mutual benefit",
+        "u": "mechanism"
+      }
+    ],
+    "who": "Konstantin Mereschkowski (1905); Lynn Margulis (1967)",
+    "when": "1905 & 1967",
+    "limits": "Over time many bacterial genes moved to the host nucleus, making the partnership irreversible.",
+    "stack": "Chapter VIII · VIII.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Serial endosymbiosis explains why eukaryotes gained mitochondria first, then plant ancestors gained chloroplasts.",
+    "deep": "Evolution innovates by merging teams, not only by slow solo mutation.",
+    "badge": "MECHANISM",
+    "vec": 0
+  },
+  {
+    "id": "mito-evidence",
+    "lesson": "m2",
+    "code": "VIII.2",
+    "kind": "CONCEPT",
+    "title": "Evidence for Mitochondrial Origins",
+    "plain": "Five independent lines of evidence prove mitochondria descend from bacteria: (1) double membrane, (2) circular naked DNA, (3) bacteria-like 70S ribosomes, (4) binary fission division, and (5) bacterium-sized ~1–2 µm scale.",
+    "eq": "\\text{Double Membrane} + \\text{Circular DNA} + \\text{70S Ribosomes} + \\text{Binary Fission}",
+    "eqp": "Double membrane + circular DNA + 70S ribosomes + binary fission + bacterial DNA sequence",
+    "sym": [
+      {
+        "s": "70\\text{S}",
+        "m": "prokaryotic-type ribosome size",
+        "u": "Svedberg"
+      }
+    ],
+    "who": "Lynn Margulis & molecular phylogeneticists",
+    "when": "1967–1970s",
+    "limits": "One clue alone is weak; independent structural AND molecular lines converging make the case airtight.",
+    "stack": "Chapter VIII · VIII.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Mitochondrial ribosomal RNA sequences cluster directly inside alpha-proteobacteria.",
+    "deep": "Strong scientific theories stand on multiple independent lines of evidence.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "chloro-origins",
+    "lesson": "m2",
+    "code": "VIII.2",
+    "kind": "CONCEPT",
+    "title": "Chloroplast Origins",
+    "plain": "In the ancestor of plants and algae, a second endosymbiotic merger engulfed a photosynthetic cyanobacterium, giving rise to chloroplasts (which also retain double membranes, circular DNA, and 70S ribosomes).",
+    "eq": "\\text{Mitochondria-bearing Eukaryote} + \\text{Cyanobacterium} \\longrightarrow \\text{Plant / Algal Lineage}",
+    "eqp": "Eukaryote + engulfed photosynthetic cyanobacterium → chloroplasts",
+    "sym": [
+      {
+        "s": "\\text{Chl}",
+        "m": "chloroplast organelle",
+        "u": "organelle"
+      }
+    ],
+    "who": "Mereschkowski (1905); Margulis (1967)",
+    "when": "1905–1967",
+    "limits": "All plants have BOTH mitochondria AND chloroplasts — chloroplasts make sugars; mitochondria burn them for ATP day and night.",
+    "stack": "Chapter VIII · VIII.2",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Secondary endosymbiosis even gave kelp and diatoms four-membrane plastids!",
+    "deep": "Two mergers built the entire green biosphere.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "organelles-job",
+    "lesson": "m3",
+    "code": "VIII.3",
+    "kind": "CONCEPT",
+    "title": "Organelles by Job",
+    "plain": "Nucleus protects DNA; ribosomes build proteins; rough ER & Golgi fold, tag, and ship them; lysosomes digest waste; mitochondria release ATP; chloroplasts fix light; vacuoles store; cytoskeleton moves cargo.",
+    "eq": "\\text{DNA (Nucleus)} \\to \\text{Ribosome / Rough ER} \\to \\text{Golgi} \\to \\text{Vesicle Export}",
+    "eqp": "Nucleus → Rough ER → Golgi → Vesicles (Palade’s secretory pathway)",
+    "sym": [
+      {
+        "s": "\\text{ER}",
+        "m": "endoplasmic reticulum",
+        "u": "organelle"
+      }
+    ],
+    "who": "George Palade (1974 Nobel)",
+    "when": "1940s–1950s",
+    "limits": "Plant cells add a rigid cellulose cell wall, chloroplasts, and a large central vacuole not found in animal cells.",
+    "stack": "Chapter VIII · VIII.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Smooth ER synthesises lipids and detoxifies drugs without studded ribosomes.",
+    "deep": "Learn organelles by the job each solves, not as a memorised list.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "compartmentalisation",
+    "lesson": "m3",
+    "code": "VIII.3",
+    "kind": "MECHANISM",
+    "title": "Compartmentalisation",
+    "plain": "Internal membrane-bound compartments let incompatible chemical environments — such as pH 4.8 digestive enzymes inside lysosomes and pH 7.2 protein synthesis in the cytosol — run safely side by side.",
+    "eq": "\\text{Membrane Walls} \\implies \\text{Local pH, Enzyme Concentration, and Dedicated Proton Gradients}",
+    "eqp": "Internal membranes isolate conflicting reactions and concentrate enzymes",
+    "sym": [
+      {
+        "s": "\\Delta\\text{pH}",
+        "m": "isolated compartment acidity",
+        "u": "pH units"
+      }
+    ],
+    "who": "Cell biology & Palade",
+    "when": "20th century",
+    "limits": "Organelles are not passive rooms — their membranes actively create gradients, fold area, and gate traffic.",
+    "stack": "Chapter VIII · VIII.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Folded cristae and thylakoids pack huge membrane area inside tiny volumes.",
+    "deep": "Compartmentalisation turns one crowded kitchen into a coordinated factory.",
+    "badge": "MECHANISM",
+    "vec": 0
+  },
+  {
+    "id": "cell-theory",
+    "lesson": "m3",
+    "code": "VIII.3",
+    "kind": "CONCEPT",
+    "title": "Cell Theory",
+    "plain": "All living organisms are made of one or more cells; the cell is the basic unit of life; and every new cell arises from a pre-existing cell.",
+    "eq": "\\text{All Life} = \\text{Cells};\\quad \\text{Basic Unit} = \\text{Cell};\\quad \\text{Cell} \\leftarrow \\text{Pre-existing Cell}",
+    "eqp": "1. All organisms are cells  2. Basic unit of life  3. All cells come from pre-existing cells",
+    "sym": [
+      {
+        "s": "\\text{Cell}",
+        "m": "fundamental unit of structure and function",
+        "u": "unit"
+      }
+    ],
+    "who": "Schleiden (1838), Schwann (1839), Virchow (1855)",
+    "when": "1838–1855",
+    "limits": "Schleiden originally thought cells crystallised around nuclei (wrong), yet his core claim that all plants are cellular held.",
+    "stack": "Chapter VIII · VIII.3",
+    "bonus": "<span class=\"bonus-tag\">BONUS:</span> Striated muscle fibres and giant fungal hyphae stretch the classic one-nucleus-per-cell picture.",
+    "deep": "Unifies bacteria, plants, fungi, and animals under one shared architecture.",
+    "badge": "CONCEPT",
+    "vec": 0
+  },
+  {
+    "id": "hist-margulis",
+    "lesson": "m1",
+    "code": "VIII.1",
+    "kind": "HISTORY",
+    "title": "HISTORY: Lynn Margulis",
+    "plain": "After at least fifteen journal rejections, Lynn Margulis published her 1967 endosymbiosis paper — transforming biology by proving eukaryotes evolved through bacterial merger.",
+    "eq": "",
+    "eqp": "",
+    "sym": [],
+    "who": "Lynn Margulis",
+    "when": "1967",
+    "limits": "Her theory waited over a decade until DNA/rRNA sequencing confirmed mitochondrial and chloroplast ancestry.",
+    "stack": "Chapter VIII · VIII.1",
+    "bonus": "",
+    "deep": "",
+    "badge": "SCALAR",
+    "vec": 0
+  },
+  {
+    "id": "dep-lazy-bacteria",
+    "lesson": "m1",
+    "code": "VIII.1",
+    "kind": "DEPRECATED",
+    "title": "DEPRECATED: “Bacteria are simple because they’re lazy”",
+    "plain": "Bacteria are extraordinarily optimised, not lazy. Outer-membrane SA:V limits cap their energy per gene, favouring fast, compact genomes until endosymbiosis broke the ceiling.",
+    "eq": "",
+    "eqp": "",
+    "sym": [],
+    "who": "Disproved by biophysics (Lane & Martin 2010)",
+    "when": "2010",
+    "limits": "Prokaryotes still dominate Earth in biomass, metabolic diversity, and extreme habitats.",
+    "stack": "Chapter VIII · VIII.1",
+    "bonus": "",
+    "deep": "",
+    "badge": "DEPRECATED",
+    "vec": 0
   }
 ]
 };

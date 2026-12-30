@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>VIII.1 The Energy-per-Gene Wall · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson ch8 m1">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← CHAPTER VIII</a>
+<div class="tb-title"><small>VIII.1 · CHAPTER VIII · THE MERGER</small>The Energy-per-Gene Wall</div>
+</div></header>
+<nav class="ltabs" aria-label="Shift sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "m1",
+ "idx": 1,
+ "ch": 8,
+ "code": "VIII.1",
+ "title": "The Energy-per-Gene Wall",
+ "anchor": "Margulis (1967) & Lane–Martin",
+ "crisis": "Adding 12 new genes drains the prokaryotic energy budget. Pip says bacteria are lazy. NEW GENES: 12 · ENERGY: INSUFFICIENT.",
+ "nextLabel": "VIII.2 · Swallowed, Not Digested",
+ "toy": {
+  "name": "SCALE COMPARISON",
+  "goal": "Calibrate the eyepiece graticule against the stage micrometer, measure bacterial vs eukaryotic cell diameters, and compare energy per gene as outer-membrane SA:V drops.",
+  "fail": "Skipping calibration gives raw graticule readings off by 10×; scaling up a bacterium without internal mitochondria starves each gene.",
+  "controls": "Toggle CALIBRATE (ON / OFF), pick CELL (BACTERIUM 2 µm / GIANT BACT 20 µm / EUKARYOTE 20 µm), click MEASURE, then LOCK IN.",
+  "constraints": "Calibrated 400× objective: 1 graticule unit = 2.5 µm.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Measure calibrated bacterium",
+    "goal": "Set CALIBRATE ON and CELL BACTERIUM (2 µm), then click MEASURE."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Hit the giant-bacterium wall",
+    "goal": "Select GIANT BACT (20 µm) with CALIBRATE ON and MEASURE to see SA:V drop 10× and energy/gene turn RED."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Break the wall with mitochondria",
+    "goal": "Select EUKARYOTE (20 µm + mitochondria) and MEASURE to see internal cristae restore huge energy/gene."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Catch the uncalibrated fault",
+    "goal": "<span class=\"bonus-tag\">BONUS:</span> Turn CALIBRATE OFF and MEASURE to see the 10× calibration error."
+   }
+  ],
+  "par": "★ M1 passed · ★★ M1–M3 passed · ★★★ M1–M4 passed.",
+  "breakrule": {
+   "name": "SKIP CALIBRATION",
+   "what": "Without calibrating the eyepiece graticule to the stage micrometer, size readings are off by 10×."
+  }
+ },
+ "field": {
+  "name": "GRATICULE & SCALE",
+  "setting": "EM suite microscope bench. Mira hands you a calibrated graticule reading (1 unit = 2.5 µm) and a micrograph magnification problem.",
+  "goal": "Convert 8 graticule units to µm, compute magnification M = I / A (converting mm to µm), and identify why bacteria hit an energy ceiling.",
+  "controls": "Enter cell width (µm) and magnification, pick the ceiling reason, and LOCK IN.",
+  "scoring": "★ one right · ★★ two right · ★★★ all three right on first lock-in.",
+  "lines": "Pip: “Bacteria are just lazy!” Mira: “Nothing in evolution is lazy. Check the membrane math.”",
+  "time": "3–4 min"
+ },
+ "log": {
+  "version": "v8.1",
+  "title": "Energy-per-Gene Wall Mapped.",
+  "entries": [
+   {
+    "tag": "CEILING",
+    "t": "Prokaryotes respire on their outer membrane; growing larger shrinks SA:V and starves energy per gene."
+   },
+   {
+    "tag": "SCALE",
+    "t": "Always calibrate eyepiece graticule to stage micrometer; M = Image / Actual (1 mm = 1,000 µm)."
+   },
+   {
+    "tag": "DEPRECATED",
+    "t": "“Bacteria are simple because they’re lazy.” They are biophysically optimised for small size."
+   },
+   {
+    "tag": "NEXT",
+    "t": "Weigh the evidence that mitochondria were once free-living bacteria (VIII.2)."
+   }
+  ],
+  "online": {
+   "card": "SCALE & ENERGY · ONLINE",
+   "on": "Graticule calibration, SA:V energy-per-gene ceiling.",
+   "off": "Endosymbiosis evidence & organelles.",
+   "next": "VIII.2 · Swallowed, Not Digested"
+  }
+ },
+ "cards": [
+  "energy-per-gene",
+  "surface-revisited",
+  "hist-margulis",
+  "dep-lazy-bacteria"
+ ],
+ "prev": null,
+ "next": "../m2/index.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>
