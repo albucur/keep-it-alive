@@ -25,7 +25,7 @@
   function draw() {
     bg();
     txt('GAS EXCHANGE & COUNTERCURRENT AUDIT', 320, 44, '#3fe0cf', 18, 'center');
-    txt('1. Hard % extraction cap for same-direction (concurrent) flow:', 36, 114, '#eaf4f4', 16);
+    txt('1. Hard % cap for same-direction (concurrent) flow:', 36, 114, '#eaf4f4', 16);
     txt('2. Why does countercurrent extract ~80% O₂?', 36, 184, '#eaf4f4', 16);
     txt('   Selection: ' + (whyAns === 'grad' ? 'KEEPS ΔO₂ FULL LENGTH' : whyAns ? 'BOILS WATER' : '—'), 36, 214, '#5be08c', 16);
     txt('3. Why do land vertebrates keep alveoli inside the body?', 36, 278, '#eaf4f4', 16);
