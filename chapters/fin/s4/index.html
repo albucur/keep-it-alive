@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061820">
+<title>F.4 Synthesis · Keep It Alive · Keep It Alive</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/css/shared.css">
+<link rel="stylesheet" href="../../../assets/css/deck.css">
+<link rel="stylesheet" href="../../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../../assets/css/tank.css">
+</head>
+<body class="lesson fin s4">
+<header class="topbar"><div class="wrap">
+<a href="../index.html" id="back-link">← FINALE</a>
+<div class="tb-title"><small>F.4 · FINALE · THE LIVING WEB</small>Synthesis · Keep It Alive</div>
+</div></header>
+<nav class="ltabs" aria-label="Part sections"><div class="wrap" role="tablist">
+<a role="tab" href="#story" id="tab-story" data-tab="story" aria-controls="story" data-icon="story">STORY</a>
+<a role="tab" href="#toy" id="tab-toy" data-tab="toy" aria-controls="toy" data-icon="toy">WET LAB</a>
+<a role="tab" href="#code" id="tab-code" data-tab="code" aria-controls="code" data-icon="code">LIFE CODE</a>
+<a role="tab" href="#field" id="tab-field" data-tab="field" aria-controls="field" data-icon="field">FIELD TRIAL</a>
+<a role="tab" href="#notes" id="tab-notes" data-tab="notes" aria-controls="notes" data-icon="notes">MARGIN NOTES</a>
+<a role="tab" href="#log" id="tab-log" data-tab="log" aria-controls="log" data-icon="log">MUTATION LOG</a>
+</div></nav>
+<main class="wrap" id="main">
+<div id="ret-slot"></div>
+<section id="story" class="ltab-sec" role="tabpanel" aria-labelledby="tab-story"><div id="story-root"></div></section>
+<section id="toy" class="ltab-sec" role="tabpanel" aria-labelledby="tab-toy" hidden><div id="toy-root"></div></section>
+<section id="code" class="ltab-sec" role="tabpanel" aria-labelledby="tab-code" hidden><div id="code-root"></div></section>
+<section id="field" class="ltab-sec" role="tabpanel" aria-labelledby="tab-field" hidden><div id="field-root"></div></section>
+<section id="notes" class="ltab-sec" role="tabpanel" aria-labelledby="tab-notes" hidden><div id="notes-root"></div></section>
+<section id="log" class="ltab-sec" role="tabpanel" aria-labelledby="tab-log" hidden><div id="log-root"></div></section>
+</main>
+<script src="../../../assets/js/store.js"></script>
+<script src="../../../assets/js/shell.js"></script>
+<script src="../../../assets/js/admin.js"></script>
+<script src="../../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/mhchem.min.js"></script>
+<script src="../../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../../../assets/js/math.js"></script>
+<script src="../../../assets/js/deck-data.js"></script>
+<script src="../../../assets/js/deck.js"></script>
+<script src="../../../assets/js/decktab.js"></script>
+<script src="../../../assets/js/icons.js"></script>
+<script src="../notes-data.js"></script>
+<script>
+window.KIA_LESSON = {
+ "id": "s4",
+ "idx": 4,
+ "ch": 14,
+ "code": "F.4",
+ "title": "Synthesis · Keep It Alive",
+ "anchor": "Cascades, Miller–Urey & Dawn",
+ "crisis": "Several systems wobble at once — oxygen, nutrients, a predator, a kidney. CASCADE RISK.",
+ "nextLabel": "MIRA ASKS · THE LONG NIGHT",
+ "toy": {
+  "name": "CASCADE PREDICTOR LAB",
+  "goal": "Test a real biological fault (blocked lung gas exchange, lost decomposers, or lost keystone), trace the exact failure cascade across scales, and apply the stabilising intervention to reach Dawn.",
+  "fail": "Turning one random knob without fixing the root biological link lets the cascade spread.",
+  "controls": "Pick FAULT (LUNG O₂ / DECOMPOSERS / KEYSTONE), pick INTERVENTION, click SIMULATE, then LOCK IN.",
+  "constraints": "Every organ system and ecosystem link depends on upstream energy, O₂, water, or nutrient flow.",
+  "missions": [
+   {
+    "id": "M1",
+    "label": "M1",
+    "title": "Trace physiology cascade",
+    "goal": "Select FAULT=LUNG O₂ and click SIMULATE to see O₂ → ATP → Kidney/Nerve cascade."
+   },
+   {
+    "id": "M2",
+    "label": "M2",
+    "title": "Trace ecosystem cascade",
+    "goal": "Select FAULT=DECOMPOSERS and click SIMULATE to see Nutrients → Producers → O₂ cascade."
+   },
+   {
+    "id": "M3",
+    "label": "M3",
+    "title": "Trace keystone cascade",
+    "goal": "Select FAULT=KEYSTONE and click SIMULATE to see Predator → Grazer → Diversity cascade."
+   },
+   {
+    "id": "M4",
+    "label": "M4 · APEX",
+    "title": "Stabilise to Dawn",
+    "goal": "Match the exact INTERVENTION to the active FAULT, click SIMULATE, then LOCK IN!"
+   }
+  ],
+  "par": 5,
+  "breakrule": {
+   "name": "Pip’s Single-Knob Fix",
+   "what": "Toggle BREAK RULE to turn one unrelated knob — ignoring dependencies makes the cascade worse!"
+  }
+ },
+ "field": {
+  "name": "SYSTEMS SYNTHESIS AUDIT",
+  "setting": "Tidewell control room · 3 whole-course synthesis checks",
+  "goal": "Verify SA:V scaling, physiological O₂ cascade order, and Miller–Urey’s 1953 finding.",
+  "controls": "Enter the SA:V ratio change when cube side doubles and pick the exact synthesis answers, then LOCK IN.",
+  "scoring": "3★ = 3/3 · 2★ = 2/3 · 1★ = 1/3",
+  "lines": [
+   "Dawn breaks. Alive — and part of something that keeps it alive."
+  ],
+  "time": 45
+ },
+ "log": {
+  "version": "v2.20",
+  "title": "FINALE PART 4 · BIODOME STABLE AT DAWN",
+  "entries": [
+   {
+    "tag": "PHYSIOLOGY",
+    "t": "Blocked gas exchange → low blood O₂ → ATP shortage → active transport fails in kidneys & nerves."
+   },
+   {
+    "tag": "WEB",
+    "t": "Lost decomposers or keystone predators ripple through every trophic level in predictable order."
+   },
+   {
+    "tag": "DAWN",
+    "t": "Mira’s first full smile: “Alive. And this time, it’s part of something that keeps it alive.”"
+   },
+   {
+    "tag": "NEXT",
+    "t": "Enter MIRA ASKS: The Long Night to certify the whole course ✓ STABLE & reveal 13/13 tardigrades!"
+   }
+  ],
+  "online": {
+   "card": "LIVING WEB · ONLINE",
+   "on": "Full physiology + ecosystem interdependence.",
+   "off": "The Long Night final.",
+   "next": "MIRA ASKS · THE LONG NIGHT"
+  }
+ },
+ "cards": [
+  "systems-interdependence"
+ ],
+ "prev": "../s3/index.html",
+ "next": "../ride.html"
+};
+</script>
+<script src="../../../assets/js/ch1lib.js"></script>
+<script src="story.js"></script>
+<script src="toys.js"></script>
+<script src="field.js"></script>
+</body>
+</html>
