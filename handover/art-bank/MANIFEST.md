@@ -1,6 +1,6 @@
 # Keep It Alive — Art Bank Manifest
 
-Updated: 2026-12-29 | Approved: **90 / 116** planned slots | Needs re-roll: **0**
+Updated: 2026-12-29 | Approved: **98 / 116** planned slots | Needs re-roll: **0**
 
 Status key: generated = approved keeper from Batches 1-6 (round 1); approved = approved keeper from round 2 onward; needs-reroll = no keeper after 3 tries; planned = not yet painted. Keepers live in ready/<target repo path>.
 
@@ -96,14 +96,14 @@ Status key: generated = approved keeper from Batches 1-6 (round 1); approved = a
 | `ch05-s4-p04` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p04.webp` | approved | 16 | Try 1: Jacob and Monod in white coats, flasks in a water bath, dishes of pale and blue-tinted colonies, teal bottle; HIST. Papers illegible scribble. |
 | `ch05-s4-p05` | ch05 | V.4 | HISTORICAL | HIST | `assets/art/ch05/ch05-s4-p05.webp` | approved | 16b | Approved on try 2: McClintock with speckled maize ears; notebook pages blank with pressed leaves and kernels, no writing. |
 | `ch05-s4-p06` | ch05 | V.4 | LAB | DFN | `assets/art/ch05/ch05-s4-p06.webp` | approved | 16 | Try 2: pale cream colonies left, turquoise glowing colonies right; tray of four differently coloured daughter cells; {P} gestures, Mira attentive. Try 1 rejected (no daughter-cell tray). |
-| `ch06-open` | ch06 | Key Art | LAB | DFN | `assets/art/ch06/ch06-open.webp` | planned |  |  |
-| `ch06-close` | ch06 | Key Art | LAB | DAY | `assets/art/ch06/ch06-close.webp` | planned |  |  |
-| `ch06-s1-thumb` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-thumb.webp` | planned |  |  |
-| `ch06-s2-thumb` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-thumb.webp` | planned |  |  |
-| `ch06-s3-thumb` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-thumb.webp` | planned |  |  |
-| `ch06-sd1` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd1.webp` | planned |  |  |
-| `ch06-sd2` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd2.webp` | planned |  |  |
-| `ch06-sd3` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd3.webp` | planned |  |  |
+| `ch06-open` | ch06 | Key Art | LAB | DFN | `assets/art/ch06/ch06-open.webp` | approved | 18 | Approved on try 4: night-watch microscopy room, Mira at the root-tip monitor; tiny translucent tardigrade on the far edge of the foreground slide (hidden collectible). Tries 1-2 had an oversized glowing tardigrade; try 3 lost it. |
+| `ch06-close` | ch06 | Key Art | LAB | DAY | `assets/art/ch06/ch06-close.webp` | approved | 18 | Approved on try 4: Pip beside two monitors, left with two identical daughter cells, right with exactly four smaller cells in violet, coral, teal and amber; blank sticky notes on the bench. Earlier tries showed five cells on the right monitor. |
+| `ch06-s1-thumb` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-thumb.webp` | approved | 18 | Approved on try 3: stained onion root-tip squash beside the objective, violet chromosomes at several mitosis stages. |
+| `ch06-s2-thumb` | ch06 | VI.2 | LAB | DFN | `assets/art/ch06/ch06-s2-thumb.webp` | approved | 18 | Approved on try 4: two stained tissue slides, left orderly resting cells with round nuclei, right crowded tissue with many cells showing violet chromosome clusters mid-division. |
+| `ch06-s3-thumb` | ch06 | VI.3 | LAB | DFN | `assets/art/ch06/ch06-s3-thumb.webp` | approved | 18 | Approved on try 5: lily anther section on the stage, cells with violet and coral homologous partners lying side by side and crossing. |
+| `ch06-sd1` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd1.webp` | approved | 18 | Approved on try 3: Flemming, dark-haired and bearded, at a brass microscope with salamander larvae, aniline dyes and a teal bottle; papers blank. |
+| `ch06-sd2` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd2.webp` | approved | 18 | Approved on try 1: Boveri, moustached, with sea-urchin dishes, a jar of urchins and a teal bottle; papers blank. |
+| `ch06-sd3` | ch06 | Specimen Drawer | HISTORICAL | HIST | `assets/art/ch06/ch06-sd3.webp` | approved | 18 | Approved on try 2: van Beneden, bearded, with dishes of roundworm eggs, fine needles, a blank notebook and a teal bottle. |
 | `ch06-s1-p01` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p01.webp` | planned |  |  |
 | `ch06-s1-p02` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p02.webp` | planned |  |  |
 | `ch06-s1-p03` | ch06 | VI.1 | LAB | DFN | `assets/art/ch06/ch06-s1-p03.webp` | planned |  |  |

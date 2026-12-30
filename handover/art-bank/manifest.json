@@ -1767,10 +1767,10 @@
    "/workspace/keep-it-alive/refs/avram-bunk-stretch.png",
    "/workspace/keep-it-alive/refs/model-sheets/mira-default-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 18,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 4: night-watch microscopy room, Mira at the root-tip monitor; tiny translucent tardigrade on the far edge of the foreground slide (hidden collectible). Tries 1-2 had an oversized glowing tardigrade; try 3 lost it.",
   "characters": "Mira"
  },
  {
@@ -1788,10 +1788,10 @@
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg",
    "/workspace/keep-it-alive/refs/model-sheets/pip-osmo-sheet.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 18,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 4: Pip beside two monitors, left with two identical daughter cells, right with exactly four smaller cells in violet, coral, teal and amber; blank sticky notes on the bench. Earlier tries showed five cells on the right monitor.",
   "characters": "Pip"
  },
  {
@@ -1808,10 +1808,10 @@
    "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 18,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 3: stained onion root-tip squash beside the objective, violet chromosomes at several mitosis stages.",
   "characters": "None"
  },
  {
@@ -1828,10 +1828,10 @@
    "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 18,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 4: two stained tissue slides, left orderly resting cells with round nuclei, right crowded tissue with many cells showing violet chromosome clusters mid-division.",
   "characters": "None"
  },
  {
@@ -1848,10 +1848,10 @@
    "/workspace/keep-it-alive/assets/art/ch02/ch02-s1-p01.webp",
    "/workspace/keep-it-alive/refs/bio-lume-lab-style-swatch.jpg"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 18,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 5: lily anther section on the stage, cells with violet and coral homologous partners lying side by side and crossing.",
   "characters": "None"
  },
  {
@@ -1868,10 +1868,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 18,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 3: Flemming, dark-haired and bearded, at a brass microscope with salamander larvae, aniline dyes and a teal bottle; papers blank.",
   "characters": "Walther Flemming (1882)"
  },
  {
@@ -1888,10 +1888,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 18,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 1: Boveri, moustached, with sea-urchin dishes, a jar of urchins and a teal bottle; papers blank.",
   "characters": "Theodor Boveri (c. 1902)"
  },
  {
@@ -1908,10 +1908,10 @@
    "/workspace/kia-round4/refs/ch02-s1-p08.webp",
    "/workspace/kia-round4/refs/ch04-sd1.webp"
   ],
-  "status": "planned",
-  "batch": null,
+  "status": "approved",
+  "batch": 18,
   "created_date": null,
-  "notes": "",
+  "notes": "Approved on try 2: van Beneden, bearded, with dishes of roundworm eggs, fine needles, a blank notebook and a teal bottle.",
   "characters": "Édouard van Beneden (1883)"
  },
  {
