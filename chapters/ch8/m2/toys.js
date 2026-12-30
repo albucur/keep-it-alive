@@ -42,8 +42,9 @@
     };
   });
 
-  cv.c.addEventListener('click', function (e) {
-    var r = cv.c.getBoundingClientRect();
+  var cvEl = refs.stage.querySelector('canvas');
+  if (cvEl) cvEl.addEventListener('click', function (e) {
+    var r = cvEl.getBoundingClientRect();
     var x = (e.clientX - r.left) * (640 / r.width);
     var y = (e.clientY - r.top) * (440 / r.height);
     if (x >= 16 && x <= 412) {
